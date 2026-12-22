@@ -75,7 +75,7 @@ Quelques usages possibles :
 
 ## Créer du jeu avec les complications
 
-Une réussite avec effet négatif ou un échec critique ne doit pas bloquer l'[[🌳Histoire]].
+Une réussite avec effet négatif ou un échec critique ne doit pas bloquer l'histoire.
 
 Elle doit plutôt créer une nouvelle tension.
 

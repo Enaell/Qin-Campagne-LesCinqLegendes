@@ -1,6 +1,6 @@
 # 🏹 Brigand archer
 
-[Stat Bloc](<Brigand archer - Stat Bloc.md>)
+[[Brigand archer - Stat Bloc|Stat Bloc]]
 
 ## 📌 Résumé
 
@@ -10,7 +10,7 @@ Brigand ordinaire de la Griffe Brisée utilisé pour les tirs d’embuscade et l
 
 - **Origine :** variable
 - **Fonction :** homme de main et tireur
-- **Faction :** [Clan de la Griffe Brisée](<Clan de la Griffe Brisée>)
+- **Faction :** [[Clan de la griffe brisée|Clan de la Griffe Brisée]]
 - **Statut :** sbire
 
 ### 👁️ Apparence et comportement visible
@@ -25,7 +25,7 @@ Brigand ordinaire de la Griffe Brisée utilisé pour les tirs d’embuscade et l
 
 ## 🤝 Relations
 
-- [Clan de la Griffe Brisée](<Clan de la Griffe Brisée>) — faction.
+- [[Clan de la griffe brisée|Clan de la Griffe Brisée]] — faction.
 
 ## 📖 Rôle dans la campagne
 

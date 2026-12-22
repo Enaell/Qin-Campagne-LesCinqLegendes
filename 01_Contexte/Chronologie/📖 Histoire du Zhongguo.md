@@ -67,7 +67,7 @@ Après l'emprisonnement de [[🐍Huò shé]], les cinq héros se séparent dans 
 - [[☄️Fu Hao]], devenue une commandante importante de la maison Zhao, se laisse convaincre par [[🦋Shen Tai]] de rompre son allégeance et de remettre une région stratégique au [[🏯Qin]] ;
 - lorsque les forces de Zhao reviennent reconquérir le territoire, 🦋Shen Tai reçoit l'ordre de se retirer et abandonne ☄️Fu Hao ;
 - [[🏹Wei Song]] participe à la campagne qui écrase la rébellion et doit faire exécuter son ancienne camarade ;
-- consumée par la haine et incapable d'accepter sa mort, ☄️Fu Hao revient sous une forme de [[Jiang Shi]] ;
+- consumée par la haine et incapable d'accepter sa mort, ☄️Fu Hao revient sous une forme de [[_🧟 Jiang shi|Jiang shi]] ;
 - [[🍶Sima Zian]] accomplit ensuite les rites destinés à contenir son esprit et se retire progressivement du monde des hommes.
 
 La date exacte peut être placée selon les besoins de la campagne, tant qu'elle reste **postérieure au scellement de 🐍Huò shé** et idéalement **antérieure ou proche de l'éclatement définitif du Jin**.
@@ -109,7 +109,7 @@ Les progrès techniques et administratifs — développement du travail du fer, 
 ## ⚔️ La période de la campagne principale : autour de −239 av. J.-C.
 
 > [!tip] Date recommandée
-> **−239 av. J.-C.** est particulièrement cohérent avec la campagne : [[👑Ying Zheng]] règne déjà sur le [[🏯Qin]], [[👑Zhao Daoxiangwang]] règne encore sur le [[🏯Zhao]], la grande coalition anti-Qin vient d'échouer et la rébellion historique de [[Cheng Jiao]] appartient précisément à cette période.
+> **−239 av. J.-C.** est particulièrement cohérent avec la campagne : [[👑Ying Zheng]] règne déjà sur le [[🏯Qin]], [[👑Zhao Daoxiangwang]] règne encore sur le [[🏯Zhao]], la grande coalition anti-Qin vient d'échouer et la rébellion historique de [[👑Cheng Jiao]] appartient précisément à cette période.
 
 ### Le [[🏯Qin]], futur Empire
 
@@ -147,6 +147,6 @@ Les progrès techniques et administratifs — développement du travail du fer, 
 - Le **[[🏯Qin]]** est déjà la puissance dominante, mais l'unification n'est pas encore acquise.
 - Le **[[🏯Zhao]]** est affaibli sans être encore condamné : il dispose toujours d'armées, de généraux, de richesses et d'une capacité diplomatique importante.
 - La grande coalition anti-Qin de **−241** vient d'échouer, ce qui nourrit à la fois la peur du Qin et la recherche désespérée de nouvelles alliances.
-- La présence de [[Cheng Jiao]] peut être intégrée directement à l'histoire : la campagne peut transformer sa rébellion historique de **−239** en une sécession plus longue autour de Quzhi.
+- La présence de [[👑Cheng Jiao]] peut être intégrée directement à l'histoire : la campagne peut transformer sa rébellion historique de **−239** en une sécession plus longue autour de Quzhi.
 - Les liens anciens avec [[🏹Wei Song]] et les peuples des steppes donnent une profondeur légendaire à la tentative moderne du Zhao de renouer une alliance septentrionale.
 - Le retour de [[🐍Huò shé]], plus de deux siècles après son emprisonnement, fait ainsi écho à une Chine qui se trouve une nouvelle fois au bord d'un changement d'époque.

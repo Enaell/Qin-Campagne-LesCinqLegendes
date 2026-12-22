@@ -1,46 +1,41 @@
-### [[_🪷Aspects]] :
-
-- [[⚙️Métal]] 
-- [[💧Eau]] 
-- [[🌳Bois]]
-- [[🔥Feu]] 
-- [[🪨Terre]] 
 ---
-### ⚖️ Aspects secondaires :
+type: stat-bloc
+statut: brouillon
+public: mj
+---
+# 📊 Nom
+
+## Aspects
+
+| Métal | Eau | Terre | Bois | Feu |
+|---:|---:|---:|---:|---:|
+|  |  |  |  |  |
+
+## Aspects secondaires
 
 - **Chi :** 
-- **Souffle vital :** 
+- **Souffle vital :** total (normal / contusion / légère / grave / fatale)
 - **Défense passive :** 
+- **Résistance :** 
 - **Renommée :** 
----
-### 🎭 Don & Faiblesse :
+
+## Don et Faiblesse
 
 - **Don :** 
 - **Faiblesse :** 
----
-### [[_📚Talents]] :
+
+## Talents
 
 - 
-- 
-- 
-- 
-- 
----
-### [[_⚔️Manœuvres]] :
+
+## Manœuvres
 
 - 
-- 
-- 
----
-### [[_☯️Taos]] :
+
+## Taos et pouvoirs
 
 - 
-- 
-- 
-- 
----
-### 🧾 Équipement  :
 
-- 
-- 
+## Équipement
+
 - 

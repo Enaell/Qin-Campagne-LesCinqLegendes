@@ -1,10 +1,10 @@
-### [\_🪷Aspects](_🪷Aspects) :
+### [[_🪷Aspects]] :
 
-- [⚙️Métal](⚙️Métal) : **2**
-- [💧Eau](💧Eau) : **2**
-- [🌳Bois](🌳Bois) : **2**
-- [🔥Feu](🔥Feu) : **5**
-- [🪨Terre](🪨Terre) : **3**
+- [[⚙️Métal]] : **2**
+- [[💧Eau]] : **2**
+- [[🌳Bois]] : **2**
+- [[🔥Feu]] : **5**
+- [[🪨Terre]] : **3**
 
 ---
 
@@ -24,7 +24,7 @@
 
 ---
 
-### [\_📚Talents](_📚Talents) :
+### [[_📚Talents]] :
 
 - Herboristerie : **2**
 - Médecine : **1**
@@ -37,14 +37,14 @@
 
 ---
 
-### [\_⚔️Manœuvres](_⚔️Manœuvres) :
+### [[_⚔️Manœuvres]] :
 
-- Daoshù — [⚔️Coup précis](<⚔️Coup précis>)
-- Daoshù — [⚔️Harcèlement](⚔️Harcèlement)
+- Daoshù — [[⚔️Coup précis]]
+- Daoshù — [[⚔️Harcèlement]]
 
 ---
 
-### [\_☯️Taos](_☯️Taos) :
+### [[_☯️Taos]] :
 
 - Tao du Pas léger : **2**
 - Tao de la Présence sereine : **3**

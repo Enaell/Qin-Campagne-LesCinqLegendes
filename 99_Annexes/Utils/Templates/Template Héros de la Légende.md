@@ -1,3 +1,8 @@
+---
+type: pnj
+statut: brouillon
+public: mj
+---
 **Héros/Héroine - xxxx**
 
 ---

@@ -1,10 +1,10 @@
-### [\_🪷Aspects](_🪷Aspects) :
+### [[_🪷Aspects]] :
 
-- [⚙️Métal](⚙️Métal) : **4**
-- [💧Eau](💧Eau) : **4**
-- [🌳Bois](🌳Bois) : **4**
-- [🔥Feu](🔥Feu) : **3**
-- [🪨Terre](🪨Terre) : **4**
+- [[⚙️Métal]] : **4**
+- [[💧Eau]] : **4**
+- [[🌳Bois]] : **4**
+- [[🔥Feu]] : **3**
+- [[🪨Terre]] : **4**
 
 ---
 
@@ -24,7 +24,7 @@
 
 ---
 
-### [\_📚Talents](_📚Talents) :
+### [[_📚Talents]] :
 
 - Architecture : **2**
 - Histoire : **3**
@@ -41,18 +41,18 @@
 
 ---
 
-### [\_⚔️Manœuvres](_⚔️Manœuvres) :
+### [[_⚔️Manœuvres]] :
 
-- ChuiShù — [⚔️Assommer](⚔️Assommer)
-- Jiànshù — [⚔️Coup précis](<⚔️Coup précis>)
-- Jiànshù — [⚔️Parade tournoyante](<⚔️Parade tournoyante>)
-- Jiànshù — [⚔️Harcèlement](⚔️Harcèlement)
-- Jiànshù — [⚔️Aveugler](⚔️Aveugler)
-- Gongshù — [⚔️Tir rapide](<⚔️Tir rapide>)
+- ChuiShù — [[⚔️Assommer]]
+- Jiànshù — [[⚔️Coup précis]]
+- Jiànshù — [[⚔️Parade tournoyante]]
+- Jiànshù — [[⚔️Harcèlement]]
+- Jiànshù — [[⚔️Aveugler]]
+- Gongshù — [[⚔️Tir rapide]]
 
 ---
 
-### [\_☯️Taos](_☯️Taos) :
+### [[_☯️Taos]] :
 
 - Tao des Six Directions : **3**
 - Tao du Souffle destructeur : **2**

@@ -25,7 +25,7 @@
 ## Expert (3)
 
 - [[✨Sceller l'Énergie interne|Sceller l'Énergie interne]] - Scelle le flux du Chi d’une cible touchée et lui interdit temporairement d’utiliser 
-    [_☯️Taos](_☯️Taos)
+    [[_☯️Taos]]
  et techniques magiques.
 - [[✨Explorer les Univers|Explorer les Univers]] - Établit un contact mental à grande distance avec une personne connue pour lire ou projeter des pensées.
 - [[✨Voyager au-delà du Corps|Voyager au-delà du Corps]] - Libère l’esprit du corps afin de voyager sous forme astrale, invisible et capable de traverser la matière.

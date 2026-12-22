@@ -25,7 +25,7 @@ Une action correspond à une [[03 - Tour et passes d armes|passe d’armes]].
 
 ## Actions gratuites mineures
 
-Une action qui ne demande aucun engagement réel peut rester gratuite, à la [[💧Discrétion]] du MJ.
+Une action qui ne demande aucun engagement réel peut rester gratuite, à la discrétion du MJ.
 
 Exemples :
 

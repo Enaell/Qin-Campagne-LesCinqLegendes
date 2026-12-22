@@ -1,7 +1,7 @@
 
 
 > [!tip] Période recommandée pour la campagne
-> La campagne fonctionne particulièrement bien autour de **−239 av. J.-C.** : [[👑Ying Zheng]] est déjà roi du [[🏯Qin]], [[👑Zhao Daoxiangwang]] règne encore sur le [[🏯Zhao]], la coalition anti-Qin de −241 vient d'échouer et [[Cheng Jiao]] entre précisément dans la période de sa rébellion historique.
+> La campagne fonctionne particulièrement bien autour de **−239 av. J.-C.** : [[👑Ying Zheng]] est déjà roi du [[🏯Qin]], [[👑Zhao Daoxiangwang]] règne encore sur le [[🏯Zhao]], la coalition anti-Qin de −241 vient d'échouer et [[👑Cheng Jiao]] entre précisément dans la période de sa rébellion historique.
 
 Pour l'époque ancienne des héros légendaires, voir [[🗓️ Chronologie des Cinq Légendes (−500 → −453 av. J.-C.)]].
 
@@ -31,7 +31,7 @@ Pour l'époque ancienne des héros légendaires, voir [[🗓️ Chronologie des 
 - L'offensive échoue.
 - Cette défaite renforce l'impression que le Qin devient presque impossible à arrêter par une coalition classique.
 
-###[[☄️Fu Hao]]: **Rébellion de [[Cheng Jiao]] — date idéale pour la campagne**
+### −239 : **Rébellion de [[👑Cheng Jiao]] — date idéale pour la campagne**
 
 - Historiquement, Cheng Jiao, demi-frère de [[👑Ying Zheng]], se soulève alors qu'il commande une armée du Qin engagée contre le Zhao.
 - Dans la campagne, cet épisode peut être librement transformé : au lieu de mourir rapidement à Tunliu, Cheng Jiao peut survivre, se retrancher à **Quzhi**, se proclamer dirigeant local et chercher à contester la légitimité de son frère.

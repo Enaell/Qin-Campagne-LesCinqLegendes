@@ -12,7 +12,7 @@ actes: [Acte I]
 Gouverneur de [[Jinyan]], Yuan Shu convoque les PJ et leur présente officiellement la mission d'escorte de [[🎭Hua Mingyue]]. Il expose les termes politiques de l'alliance et fournit les moyens nécessaires au départ.
 
 ## 🎭 Situation
-- **Royaume :** [[Zhao]]
+- **Royaume :** [[🏯Zhao]]
 - **Fonction :** gouverneur de [[Jinyan]]
 - **Rôle :** commanditaire officiel local de la mission
 
@@ -26,7 +26,7 @@ Yuan Shu apparaît **prudent, méthodique et préoccupé par les responsabilité
 Il se montre courtois avec les PJ mais va rapidement à l’essentiel. Son attitude laisse comprendre qu’il considère leur mission comme une affaire politique sérieuse, où **une mauvaise décision peut avoir des conséquences bien au-delà de leur groupe**.
 
 ## 🎯 Motivations
-1. Garantir l'alliance entre le Zhao et les [[Xiongnu]].
+1. Garantir l'alliance entre le Zhao et les [[🏯Xiongnu]].
 2. Sécuriser la frontière et les routes commerciales autour de Jinyan.
 3. Obtenir la protection Xiongnu à l'ouest de la forêt.
 4. Limiter autant que possible les concessions territoriales.
@@ -46,4 +46,4 @@ Il peut fournir rations, chevaux, escorte, palanquin, lettre portant le sceau ro
 
 ## 🔒 Secrets
 > [!danger] 🔒 MJ uniquement
-> Yuan Shu soupçonne l'existence d'un traître, mais ignore que [[Sung Cho-Kuan]] est au cœur de la manipulation.
+> Yuan Shu soupçonne l'existence d'un traître, mais ignore que [[👑Sung Cho-Kuan]] est au cœur de la manipulation.

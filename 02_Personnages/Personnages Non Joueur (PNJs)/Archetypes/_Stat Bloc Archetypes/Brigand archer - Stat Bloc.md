@@ -1,10 +1,10 @@
-### [\_🪷Aspects](_🪷Aspects) :
+### [[_🪷Aspects]] :
 
-- [⚙️Métal](⚙️Métal) : **3**
-- [💧Eau](💧Eau) : **2**
-- [🌳Bois](🌳Bois) : **1**
-- [🔥Feu](🔥Feu) : **2**
-- [🪨Terre](🪨Terre) : **2**
+- [[⚙️Métal]] : **3**
+- [[💧Eau]] : **2**
+- [[🌳Bois]] : **1**
+- [[🔥Feu]] : **2**
+- [[🪨Terre]] : **2**
 
 ---
 
@@ -24,7 +24,7 @@
 
 ---
 
-### [\_📚Talents](_📚Talents) :
+### [[_📚Talents]] :
 
 - Gongshù (tir à l’arc) : **2**
 - Jiànshù (Escrime) : **1**
@@ -33,13 +33,13 @@
 
 ---
 
-### [\_⚔️Manœuvres](_⚔️Manœuvres) :
+### [[_⚔️Manœuvres]] :
 
-- Gongshù — [⚔️Embuscade](⚔️Embuscade)
+- Gongshù — [[⚔️Embuscade]]
 
 ---
 
-### [\_☯️Taos](_☯️Taos) :
+### [[_☯️Taos]] :
 
 - —
 

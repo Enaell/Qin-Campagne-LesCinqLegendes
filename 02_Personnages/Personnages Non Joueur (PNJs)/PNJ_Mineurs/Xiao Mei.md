@@ -11,7 +11,7 @@ actes: [Acte I]
 ## 📌 Résumé
 Fillette d'environ huit à dix ans rencontrée dans le village de pêcheurs sur la route de Yanshan. Sa mère a disparu quelques mois auparavant et les habitants la nourrissent depuis.
 
-Elle donne un **visage humain aux disparitions de la région** et provoque une confrontation possible avec le [[Clan de la Griffe Brisée]].
+Elle donne un **visage humain aux disparitions de la région** et provoque une confrontation possible avec le [[Clan de la griffe brisée|Clan de la Griffe Brisée]].
 
 ## 🎭 Situation
 - **Âge :** environ 8–10 ans
@@ -37,7 +37,7 @@ Sa colère apparaît très rapidement lorsqu’elle parle des disparitions autou
 Xiao Mei accuse directement les brigands présents dans le village d'être responsables des disparitions. Ils l'attrapent et menacent de l'emmener si les PJ n'interviennent pas.
 
 La scène permet :
-- de caractériser le [[Clan de la Griffe Brisée]] ;
+- de caractériser le [[Clan de la griffe brisée|Clan de la Griffe Brisée]] ;
 - de donner aux PJ une raison personnelle d'intervenir ;
 - d'introduire les disparitions avant le surnaturel ;
 - de permettre aux PJ de remarquer un signe distinctif sur un brigand qu'ils reverront plus tard parmi leur escorte.
@@ -48,4 +48,4 @@ La scène permet :
 
 ## 🔮 Développement possible
 > [!tip] Piste à décider plus tard
-> Le brouillon ne précise pas le sort de sa mère. Il serait possible de relier sa disparition à [[Fu Hao]] ou aux femmes enlevées dans la forêt, mais ce lien n'est pas encore établi.
+> Le brouillon ne précise pas le sort de sa mère. Il serait possible de relier sa disparition à [[☄️Fu Hao]] ou aux femmes enlevées dans la forêt, mais ce lien n'est pas encore établi.

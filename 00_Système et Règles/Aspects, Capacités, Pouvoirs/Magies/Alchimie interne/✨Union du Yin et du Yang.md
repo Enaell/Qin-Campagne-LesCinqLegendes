@@ -14,7 +14,7 @@
 | Coût en Chi | / |
 | Amélioration | Aucune |
 
-Tout comme l’union du Yin et du Yang amène au [_☯️Taos](_☯️Taos), l’union d’un homme et d’une femme permet d’accéder au principe universel et régénérateur. Le plaisir sexuel est source de vitalité, à condition de ne pas être gaspillé.
+Tout comme l’union du Yin et du Yang amène au [[_☯️Taos]], l’union d’un homme et d’une femme permet d’accéder au principe universel et régénérateur. Le plaisir sexuel est source de vitalité, à condition de ne pas être gaspillé.
 
 Lorsqu’il fait l’amour, le pratiquant peut, au moment de l’orgasme, retenir le principe vital émis et le faire circuler en lui. Il effectue alors un Test de [[🪨Terre]] + [[🪨Alchimie interne]] contre un SR dépendant des circonstances : 2 + Carte MJ si la relation a été préparée et qu’il a pu se concentrer, 4 + Carte MJ s’il s’agit d’une relation inopinée et non préparée, 6 + Carte MJ si son esprit est perturbé par des sentiments empêchant une bonne concentration, etc.
 

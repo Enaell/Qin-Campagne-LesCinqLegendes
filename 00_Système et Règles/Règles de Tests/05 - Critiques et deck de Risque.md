@@ -29,7 +29,7 @@ Une réussite critique signifie que l'action est accomplie avec éclat, rapidit�
 Exemples :
 
 - l'attaque inflige un effet supplémentaire ;
-- l'[[💧Escalade]] est silencieuse et rapide ;
+- l'escalade est silencieuse et rapide ;
 - le personnage impressionne les témoins ;
 - l'action coûte moins de temps ou de ressources ;
 - le personnage obtient une information supplémentaire ;
@@ -83,7 +83,7 @@ Attention : Seule la réussite critique via les cartes de risque rend du Chi au 
 Exemples :
 
 - l'attaque inflige un effet supplémentaire ;
-- l'[[💧Escalade]] est silencieuse et rapide ;
+- l'escalade est silencieuse et rapide ;
 - le personnage impressionne les témoins ;
 - l'action coûte moins de temps ou de ressources ;
 - le personnage obtient une information supplémentaire ;
@@ -169,7 +169,7 @@ Exemples :
 - une porte s'ouvre, mais déclenche une alarme ;
 - un mensonge est cru, mais par la mauvaise personne.
 
-Une Catastrophe doit compliquer la scène, pas bloquer l'[[🌳Histoire]].
+Une Catastrophe doit compliquer la scène, pas bloquer l'histoire.
 
 ---
 

@@ -17,7 +17,7 @@
 L’alchimiste concentre dans sa potion l’énergie d’un Élément. La personne qui la consomme ajoute cette énergie à la sienne jusqu’à ce qu’elle se dissipe. Elle augmente ainsi de 1 niveau l’[[_🪷Aspects]] choisi par l’alchimiste lors de la création de la potion.
 
 Les valeurs de Chi et de Souffle vital ne sont pas affectées, mais les autres effets qui y sont liés tiennent compte de cette augmentation : 
-    [_☯️Taos](_☯️Taos)
+    [[_☯️Taos]]
 , techniques magiques, dommages, etc.
 
 Il faut être prudent en consommant cette potion, car elle peut provoquer un grave déséquilibre de l’énergie vitale. Il est impossible de cumuler les effets de deux potions augmentant le même [[_🪷Aspects]]. En revanche, plusieurs potions concernant des [[_🪷Aspects]] différents peuvent être prises simultanément.

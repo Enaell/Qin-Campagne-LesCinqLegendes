@@ -1,10 +1,10 @@
-### [\_🪷Aspects](_🪷Aspects) :
+### [[_🪷Aspects]] :
 
-- [⚙️Métal](⚙️Métal) : **4**
-- [💧Eau](💧Eau) : **3**
-- [🌳Bois](🌳Bois) : **3**
-- [🔥Feu](🔥Feu) : **2**
-- [🪨Terre](🪨Terre) : **3**
+- [[⚙️Métal]] : **4**
+- [[💧Eau]] : **3**
+- [[🌳Bois]] : **3**
+- [[🔥Feu]] : **2**
+- [[🪨Terre]] : **3**
 
 ---
 
@@ -20,11 +20,11 @@
 ### 🎭 Don & Faiblesse :
 
 - **Don :** —
-- **Faiblesse :** Loyauté du chien — envers [Hua Mingyue](<Hua Mingyue>).
+- **Faiblesse :** Loyauté du chien — envers [[🎭Hua Mingyue|Hua Mingyue]].
 
 ---
 
-### [\_📚Talents](_📚Talents) :
+### [[_📚Talents]] :
 
 - Perception : **3**
 - Éloquence : **2**
@@ -38,17 +38,17 @@
 
 ---
 
-### [\_⚔️Manœuvres](_⚔️Manœuvres) :
+### [[_⚔️Manœuvres]] :
 
-- Qiangshù — [⚔️Repousser](⚔️Repousser)
-- Qiangshù — [⚔️Combat monté](<⚔️Combat monté>)
-- Qiangshù — [⚔️Charger](⚔️Charger)
-- Qiangshù — [⚔️Double parade](<⚔️Double parade>)
-- Nushù — [⚔️Embuscade](⚔️Embuscade)
+- Qiangshù — [[⚔️Repousser]]
+- Qiangshù — [[⚔️Combat monté]]
+- Qiangshù — [[⚔️Charger]]
+- Qiangshù — [[⚔️Double parade]]
+- Nushù — [[⚔️Embuscade]]
 
 ---
 
-### [\_☯️Taos](_☯️Taos) :
+### [[_☯️Taos]] :
 
 - Tao des Six Directions : **2**
 - Tao de la Foudre soudaine : **2**

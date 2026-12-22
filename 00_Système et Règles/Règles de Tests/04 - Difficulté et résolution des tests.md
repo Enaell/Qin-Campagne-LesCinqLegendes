@@ -140,7 +140,7 @@ La difficulté finale est donc :
 
 Le score du personnage atteint la difficulté finale. L'action réussit.
 
-Le personnage [[💧Escalade]] le mur.
+Le personnage escalade le mur.
 
 ---
 

@@ -29,7 +29,7 @@ Cette structure laisse environ **17 à 19 ans** entre le one-shot de jeunesse et
 - ☄️Fu Hao finit par trahir la maison Zhao pour 🦋Shen Tai.
 - 🦋Shen Tai l'abandonne lorsque le Qin se retire.
 - 🏹Wei Song participe à la défaite et à l'exécution de ☄️Fu Hao.
-- ☄️Fu Hao devient un [[Jiang Shi]].
+- ☄️Fu Hao devient un [[_🧟 Jiang shi|Jiang shi]].
 - 🍶Sima Zian accomplit les rites destinés à contenir son ancienne camarade.
 
 ### Éléments volontairement libres pendant le one-shot

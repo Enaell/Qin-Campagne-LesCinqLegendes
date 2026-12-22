@@ -64,7 +64,7 @@ Les dépenses de Chi, [[_☯️Taos]], techniques, alchimie, magie et pouvoirs g
 
 ## Main et récupération
 
-Chaque joueur commence normalement la journée avec 7 cartes. Autorise une récupération sans dépasser sa limite quotidienne : 1 carte pour une courte pause, 2 pour un repas ou des soins, 3 pour un repos significatif. Une nuit complète reforme le deck PJ et rend une main complète ; le mulligan réduit la limite de main de la journée.
+Chaque joueur commence normalement la journée avec 7 cartes. Autorise une récupération sans dépasser sa limite quotidienne : 1 carte pour une courte pause ou une dépense de 5 Chi, 2 pour un repas ou des soins, 3 pour un repos significatif. Une nuit complète reforme le deck PJ et rend une main complète ; le mulligan réduit la limite de main de la journée.
 
 ## Deck de Risque et conséquences
 

@@ -65,7 +65,7 @@ Le scénario commence immédiatement après [[01 - De Jinyan à la forêt maudit
 ### Éléments normalement présents
 
 - [[🎭Hua Mingyue]] ;
-- [[Jin Hang]], ouvertement ou après avoir révélé qu'il suivait le convoi ;
+- [[👤Jin Hang]], ouvertement ou après avoir révélé qu'il suivait le convoi ;
 - quelques serviteurs ou gardes loyaux ayant survécu ;
 - tout prisonnier capturé pendant l'embuscade ;
 - les documents et présents diplomatiques qui ont pu être sauvés ;
@@ -158,14 +158,14 @@ Cette chronologie se modifie naturellement si les PJ attaquent le camp, fuient p
 
 ### PNJ
 
-- [[🎭Hua Mingyue]] — [statistiques](<📊Hua Mingyue>)
-- [[Jin Hang]] — [statistiques](<Jin Hang - Stat Bloc>)
-- [[🎭Sargaï]] — [statistiques](<📊Sargaï>)
+- [[🎭Hua Mingyue]] — [[📊Hua Mingyue|statistiques]]
+- [[👤Jin Hang]] — [[Jin Hang - Stat Bloc|statistiques]]
+- [[🎭Sargaï]] — [[📊Sargaï|statistiques]]
 - [[👤Djarga|Djarga]]
-- [[👑Chagok]] — [statistiques](<📊Chagok>)
+- [[👑Chagok]] — [[📊Chagok|statistiques]]
 - [[👑Cheng Jiao]]
 - [[🐒Sun WuKong]]
-- [[☄️Fu Hao (Démone)]] — [statistiques](<📊Fu Hao (Démone)>)
+- [[☄️Fu Hao (Démone)]] — [[📊Fu Hao (Démone)|statistiques]]
 
 ### Factions et adversaires
 
@@ -173,14 +173,14 @@ Cette chronologie se modifie naturellement si les PJ attaquent le camp, fuient p
 - [[🏯Qin]]
 - [[🏯Xiongnu]]
 - [[🏮Cheng Jiao et Quzhi]]
-- [[Clan de la griffe brisée]]
-- [[Chef de la Griffe Brisée]] — [statistiques](<Chef de la Griffe Brisée - Stat Bloc>)
-- [[Brigand épéiste]] — [statistiques](<Brigand épéiste - Stat Bloc>)
-- [[Brigand archer]] — [statistiques](<Brigand archer - Stat Bloc>)
-- [[Brigand d’élite de la Griffe Brisée]] — [statistiques](<Brigand d’élite de la Griffe Brisée - Stat Bloc>)
-- [[Guerrier xiongnu]] — [statistiques](<Guerrier xiongnu - Stat Bloc>)
-- [[👻 Fantôme de Soldat]] — [statistiques](<Fantôme de soldat - Stat Bloc>)
-- [[Épouse de Fu Hao - Revenante nuptiale]] — [statistiques](<Épouse de Fu Hao - Revenante nuptiale - Stat Bloc>)
+- [[Clan de la griffe brisée|Clan de la Griffe Brisée]]
+- [[Chef de la Griffe Brisée]] — [[Chef de la Griffe Brisée - Stat Bloc|statistiques]]
+- [[Brigand épéiste]] — [[Brigand épéiste - Stat Bloc|statistiques]]
+- [[Brigand archer]] — [[Brigand archer - Stat Bloc|statistiques]]
+- [[Brigand d’élite de la Griffe Brisée]] — [[Brigand d’élite de la Griffe Brisée - Stat Bloc|statistiques]]
+- [[Guerrier xiongnu]] — [[Guerrier xiongnu - Stat Bloc|statistiques]]
+- [[👻 Fantôme de Soldat]] — [[Fantôme de soldat - Stat Bloc|statistiques]]
+- [[Épouse de Fu Hao - Revenante nuptiale]] — [[Épouse de Fu Hao - Revenante nuptiale - Stat Bloc|statistiques]]
 
 ### Règles utiles
 
@@ -1428,7 +1428,7 @@ La mort de Djarga fait de Sargaï l'héritier. Pour Chagok, le mariage doit suiv
 
 Hua Mingyue et Sargaï peuvent demander à parler avant d'accepter publiquement. Aucun des deux n'est heureux de substituer un mariage à un deuil, mais tous deux comprennent les conséquences d'un refus. Sargaï peut demander que les rites funéraires de son frère précèdent toute annonce officielle.
 
-Si [[Jin Hang]] assiste à l'audience, il ne conteste pas la décision devant le conseil. Sa maîtrise apparente masque le fait qu'il comprend que la mort de Djarga n'a pas libéré Hua Mingyue : elle a seulement changé le nom de l'homme qu'elle doit épouser.
+Si [[👤Jin Hang]] assiste à l'audience, il ne conteste pas la décision devant le conseil. Sa maîtrise apparente masque le fait qu'il comprend que la mort de Djarga n'a pas libéré Hua Mingyue : elle a seulement changé le nom de l'homme qu'elle doit épouser.
 
 ### 2. L'absence d'otage princier
 

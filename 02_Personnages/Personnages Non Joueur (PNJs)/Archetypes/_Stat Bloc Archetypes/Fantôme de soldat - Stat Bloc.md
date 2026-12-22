@@ -1,10 +1,10 @@
-### [\_🪷Aspects](_🪷Aspects) :
+### [[_🪷Aspects]] :
 
-- [⚙️Métal](⚙️Métal) : **4**
-- [💧Eau](💧Eau) : **3**
-- [🌳Bois](🌳Bois) : **2**
-- [🔥Feu](🔥Feu) : **2**
-- [🪨Terre](🪨Terre) : **2**
+- [[⚙️Métal]] : **4**
+- [[💧Eau]] : **3**
+- [[🌳Bois]] : **2**
+- [[🔥Feu]] : **2**
+- [[🪨Terre]] : **2**
 
 ---
 
@@ -24,7 +24,7 @@
 
 ---
 
-### [\_📚Talents](_📚Talents) :
+### [[_📚Talents]] :
 
 - Intimidation : **2**
 - Qiangshù (Armes d’hast) : **2**
@@ -34,13 +34,13 @@
 
 ---
 
-### [\_⚔️Manœuvres](_⚔️Manœuvres) :
+### [[_⚔️Manœuvres]] :
 
 - —
 
 ---
 
-### [\_☯️Taos](_☯️Taos) :
+### [[_☯️Taos]] :
 
 - —
 
@@ -48,9 +48,9 @@
 
 ### 🌑 Pouvoirs occultes :
 
-- [🌑Immatérialité](<🌑Immatérialité>)
-- [🌑Terreur](<🌑Terreur>) : **9**
-- [🌑Possession](<🌑Possession>) : **5**
+- [[🌑Immatérialité]]
+- [[🌑Terreur]] : **9**
+- [[🌑Possession]] : **5**
 - **Insensible aux malus de blessures**
 
 ---

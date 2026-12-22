@@ -11,7 +11,7 @@ Forgée au sommet de la **montagne sacrée Heng Shan**, Cœur-de-Montagne est un
 ---
 ### 📍 Localisation
 
-Portée et utilisé par [[☄️Fu Hao]] devenu [[_🧟 Jiang shi]], la Masse Cœur-de-Montagne est toujours auprès de sa maîtresse le [[🛕Mausolée de Fu Hao]]
+Portée et utilisé par [[☄️Fu Hao]] devenu [[_🧟 Jiang shi|Jiang shi]], la Masse Cœur-de-Montagne est toujours auprès de sa maîtresse le [[Mausolée de Fu Hao]]
 Pour obtenir l'arme, les PJs devront **tuer ou exorciser** [[☄️Fu Hao]].
 
 ---

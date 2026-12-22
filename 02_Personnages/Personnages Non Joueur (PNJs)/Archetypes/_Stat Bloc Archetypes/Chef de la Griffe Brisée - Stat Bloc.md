@@ -1,10 +1,10 @@
-### [\_🪷Aspects](_🪷Aspects) :
+### [[_🪷Aspects]] :
 
-- [⚙️Métal](⚙️Métal) : **4**
-- [💧Eau](💧Eau) : **4**
-- [🌳Bois](🌳Bois) : **2**
-- [🔥Feu](🔥Feu) : **2**
-- [🪨Terre](🪨Terre) : **3**
+- [[⚙️Métal]] : **4**
+- [[💧Eau]] : **4**
+- [[🌳Bois]] : **2**
+- [[🔥Feu]] : **2**
+- [[🪨Terre]] : **3**
 
 ---
 
@@ -24,7 +24,7 @@
 
 ---
 
-### [\_📚Talents](_📚Talents) :
+### [[_📚Talents]] :
 
 - Perception : **2**
 - Intimidation : **3**
@@ -38,20 +38,20 @@
 
 ---
 
-### [\_⚔️Manœuvres](_⚔️Manœuvres) :
+### [[_⚔️Manœuvres]] :
 
-- Bianshù — [⚔️Mise à distance](<⚔️Mise à distance>)
-- Bianshù — [⚔️Étranglement](⚔️Étranglement)
-- Bianshù — [⚔️Bloquer](⚔️Bloquer)
-- Bianshù — [⚔️Désarmer](⚔️Désarmer)
-- Bianshù — [⚔️Harcèlement](⚔️Harcèlement)
-- Bianshù — [⚔️Coup précis](<⚔️Coup précis>)
-- Gongshù — [⚔️Tir rapide](<⚔️Tir rapide>)
-- Gongshù — [⚔️Double trait](<⚔️Double trait>)
+- Bianshù — [[⚔️Mise à distance]]
+- Bianshù — [[⚔️Étranglement]]
+- Bianshù — [[⚔️Bloquer]]
+- Bianshù — [[⚔️Désarmer]]
+- Bianshù — [[⚔️Harcèlement]]
+- Bianshù — [[⚔️Coup précis]]
+- Gongshù — [[⚔️Tir rapide]]
+- Gongshù — [[⚔️Double trait]]
 
 ---
 
-### [\_☯️Taos](_☯️Taos) :
+### [[_☯️Taos]] :
 
 - Tao des Six Directions : **3**
 - Tao du Corps renforcé : **1**

@@ -8,7 +8,7 @@ actes: [Acte I]
 # 🐍 Mok Shi Min
 
 ## 📌 Résumé
-Conseiller chargé de [[Yanshan]] en l'absence de son commandant, Mok Shi Min est secrètement compromis avec les intérêts du [[Qin]] et participe au dispositif qui doit conduire l'escorte de [[🎭Hua Mingyue]] dans une embuscade.
+Conseiller chargé de [[Yanshan]] en l'absence de son commandant, Mok Shi Min est secrètement compromis avec les intérêts du [[🏯Qin]] et participe au dispositif qui doit conduire l'escorte de [[🎭Hua Mingyue]] dans une embuscade.
 
 En façade, il se montre parfaitement coopératif.
 
@@ -39,7 +39,7 @@ Le brouillon indique qu'il est **corrompu par le Qin**, sans préciser pourquoi.
 ## 📖 Rôle dans l'Acte I
 Il affirme que le commandant de Yanshan est parti vers NaoHan avec une grande partie des forces pour répondre à une possible attaque du Qin.
 
-Il fournit les habits d'apparat, une carriole et l'escorte ; il présente aussi [[Jin Hang]]. L'escorte est dirigée par [[Wan Yei]]. Une seconde partie du groupe doit rejoindre le convoi plus tard : ce sont en réalité des brigands déjà croisés au village de pêcheurs.
+Il fournit les habits d'apparat, une carriole et l'escorte ; il présente aussi [[👤Jin Hang]]. L'escorte est dirigée par [[Wan Yei]]. Une seconde partie du groupe doit rejoindre le convoi plus tard : ce sont en réalité des brigands déjà croisés au village de pêcheurs.
 
 ## 🔒 Secrets
 > [!danger] 🔒 MJ uniquement

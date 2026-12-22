@@ -2,7 +2,7 @@
 
 ## 📌 Résumé
 
-Le camp des Faucons du Désert est le vaste campement dirigé par le Chanyu [[Chagok]].
+Le camp des Faucons du Désert est le vaste campement dirigé par le Chanyu [[👑Chagok]].
 
 Présenté au départ comme le camp d'un clan xiongnu relativement secondaire, il se révèle être une **véritable ville nomade de plusieurs milliers de tentes**, démontrant que la puissance politique et militaire de Chagok a été largement sous-estimée par le Zhao.
 
@@ -15,7 +15,7 @@ Présenté au départ comme le camp d'un clan xiongnu relativement secondaire, i
 ## 🧭 Situation
 
 - **Peuple :** [[🏯Xiongnu]]
-- **Chef :** [[Chagok]]
+- **Chef :** [[👑Chagok]]
 - **Type :** immense campement nomade.
 - **Taille :** plusieurs milliers de tentes.
 - **Environnement :** cuvette naturelle entourée de grands massifs rocheux, aux abords des steppes.
@@ -32,10 +32,10 @@ Présenté au départ comme le camp d'un clan xiongnu relativement secondaire, i
 
 Des patrouilles montées surveillent les abords.
 
-Lorsque [[Sargaï]] est reconnu :
+Lorsque [[🎭Sargaï]] est reconnu :
 
 - les cavaliers s'inclinent ;
-- la dépouille de [[Djarga]] est prise en charge avec respect ;
+- la dépouille de [[👤Djarga]] est prise en charge avec respect ;
 - les PJ sont escortés jusqu'au camp.
 
 ## 🏕️ Organisation du camp
@@ -113,20 +113,20 @@ Au centre du camp se dresse une yourte beaucoup plus vaste que les autres.
 ## 👑 Audience auprès de Chagok
 
 > **À lire aux PJ :**  
-> Derrière les lourdes tentures brodées s'ouvre une immense salle circulaire. Face à l'entrée, [[Chagok]] siège sur une estrade basse, vêtu d'une tenue richement travaillée et portant à son côté un magnifique sabre de cavalier.  
+> Derrière les lourdes tentures brodées s'ouvre une immense salle circulaire. Face à l'entrée, [[👑Chagok]] siège sur une estrade basse, vêtu d'une tenue richement travaillée et portant à son côté un magnifique sabre de cavalier.  
 >  
 > Tout autour de lui se tiennent les représentants de plusieurs clans. Hommes et femmes participent aux discussions avec la même assurance, leurs vêtements et ornements permettant de distinguer leurs appartenances. Une vieille chamane demeure près du Chanyu, silencieuse, attentive.  
 >  
 > Une vingtaine de guerriers occupent les côtés de la tente. Des armes, étoffes, présents et trophées décorent l'intérieur. Pourtant, un objet attire davantage le regard que tous les autres : derrière Chagok est exposé un arc ancien dont la présence semble presque incongrue au milieu de ces richesses.
 
-Cet arc est [[🔥Brasier des Steppes]], ancienne arme de [[🏹Wei Song]].
+Cet arc est [[🔱Brasier des Steppes]], ancienne arme de [[🏹Wei Song]].
 
 ## 👥 Personnages
 
-- [[Chagok]] — Chanyu et autorité principale.
-- [[Sargaï]] — fils cadet, devenu héritier après la mort de Djarga.
-- [[Djarga]] — fils aîné défunt, dont le corps est ramené au camp.
-- [[Hua Mingyue]] — princesse destinée à l'alliance matrimoniale.
+- [[👑Chagok]] — Chanyu et autorité principale.
+- [[🎭Sargaï]] — fils cadet, devenu héritier après la mort de Djarga.
+- [[👤Djarga]] — fils aîné défunt, dont le corps est ramené au camp.
+- [[🎭Hua Mingyue]] — princesse destinée à l'alliance matrimoniale.
 - Chamane de Chagok — conseillère spirituelle.
 - Chefs et représentants de clans alliés.
 
@@ -203,12 +203,12 @@ Après la mort de Djarga, Chagok modifie les termes de l'alliance.
 
 Ses exigences principales peuvent comprendre :
 
-- [[Sargaï]] devient le nouvel héritier et le futur époux de [[Hua Mingyue]] ;
+- [[🎭Sargaï]] devient le nouvel héritier et le futur époux de [[🎭Hua Mingyue]] ;
 - les présents initialement promis doivent être remis ;
 - les responsables de l'embuscade doivent être livrés, morts ou vivants ;
 - les terres maudites doivent être purifiées ;
 - l'envoi d'un membre du clan comme hôte/otage au Zhao devient négociable ;
-- [[🔥Brasier des Steppes]] peut éventuellement être mis en jeu lors d'épreuves du Naadam ou offert en récompense d'un service exceptionnel.
+- [[🔱Brasier des Steppes]] peut éventuellement être mis en jeu lors d'épreuves du Naadam ou offert en récompense d'un service exceptionnel.
 
 ## 🎭 Rôle dans la campagne
 
@@ -220,7 +220,7 @@ Les PJ ne sont plus simplement des escortes : ils deviennent les intermédiaires
 
 ### Acte II
 
-Le clan offre des contacts à [[Quzhi]], notamment autour de l'auberge [[Hospitalité des Steppes]].
+Le clan offre des contacts à [[🏰Quzhi]], notamment autour de l'auberge [[Hospitalité des Steppes]].
 
 ## 🧭 Interprétation MJ proposée
 

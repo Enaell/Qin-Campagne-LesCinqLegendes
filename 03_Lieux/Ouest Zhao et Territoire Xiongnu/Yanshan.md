@@ -86,9 +86,9 @@ La proximité des terres dangereuses encourage les habitants à multiplier petit
 ## 👥 Personnages
 
 - [[Mok Shi Min]] — responsable temporaire de la ville.
-- [[Jin Hang]] — officier présent avant le passage de la princesse.
+- [[👤Jin Hang]] — officier présent avant le passage de la princesse.
 - [[Wan Yei]] — chef de la future escorte traîtresse.
-- [[Hua Mingyue]] — passe une nuit à Yanshan avec les PJ.
+- [[🎭Hua Mingyue]] — passe une nuit à Yanshan avec les PJ.
 
 ## 💰 Ressources et services
 
@@ -129,7 +129,7 @@ Les produits de luxe sont rares et chers.
 ## 🔒 Secrets
 > [!danger] 🔒 MJ uniquement
 >- [[Mok Shi Min]] participe à la préparation de l'embuscade.
->- L'escorte remise aux PJ est infiltrée par des hommes liés au [[Clan de la Griffe Brisée]].
+>- L'escorte remise aux PJ est infiltrée par des hommes liés au [[Clan de la griffe brisée|Clan de la Griffe Brisée]].
 >- Les disparitions liées aux futurs mariages ont pour origine la malédiction de [[☄️Fu Hao]].
 >- Une tentative d'alliance semblable a déjà été frappée par la malédiction environ quarante ans auparavant.
 > - Le commandant de Yanshan n'est pas impliqué dans le complot. Quelques jours avant l'arrivée des PJ, plusieurs rapports concordants lui ont signalé des mouvements inquiétants du Qin en direction de NaoHan. Ces renseignements ont été fabriqués ou déformés par les agents de Cheng Jiao.
@@ -141,7 +141,7 @@ Les produits de luxe sont rares et chers.
 
 Yanshan doit donner aux PJ l'impression qu'ils ont atteint leur **dernier point sûr**, alors qu'ils viennent précisément d'entrer dans le dispositif préparé contre eux.
 
-Le soir permet également de développer la relation secrète entre [[Hua Mingyue]] et [[Jin Hang]].
+Le soir permet également de développer la relation secrète entre [[🎭Hua Mingyue]] et [[👤Jin Hang]].
 
 ## 🧭 Interprétation MJ proposée
 > [!note] Proposition d'interprétation

@@ -15,11 +15,11 @@ tags:
 # 🐒 One-shot — La libération de Sun Wu Kong
 
 > [!summary] Idée générale
-> Environ **15 à 20 ans avant la campagne des Cinq [[🪨Légendes]]**, quatre jeunes aventuriers encore presque inconnus — [[Fu Hao]], [[Shen Tai]], [[Wei Song]] et [[Sima Zian]] — sont conduits, pour des raisons différentes, vers un ancien sanctuaire ou une forteresse oubliée située aux marges du monde chinois.
+> Environ **15 à 20 ans avant la campagne des Cinq [[🪨Légendes]]**, quatre jeunes aventuriers encore presque inconnus — [[☄️Fu Hao]], [[🦋Shen Tai]], [[🏹Wei Song]] et [[🍶Sima Zian]] — sont conduits, pour des raisons différentes, vers un ancien sanctuaire ou une forteresse oubliée située aux marges du monde chinois.
 >
-> Ils y découvrent qu’un être extraordinairement puissant est retenu prisonnier depuis longtemps : **[[Sun Wu Kong]]**.
+> Ils y découvrent qu’un être extraordinairement puissant est retenu prisonnier depuis longtemps : **[[🐒Sun WuKong]]**.
 >
-> Leur décision de le libérer — volontairement, par nécessité ou comme conséquence de leurs actes — devient l’un des événements qui permettront, près de vingt ans plus tard, la formation des **Cinq [[🪨Légendes]]** et leur affrontement contre [[Huò Shé]].
+> Leur décision de le libérer — volontairement, par nécessité ou comme conséquence de leurs actes — devient l’un des événements qui permettront, près de vingt ans plus tard, la formation des **Cinq [[🪨Légendes]]** et leur affrontement contre [[🐍Huò shé]].
 
 ---
 
@@ -40,7 +40,7 @@ Voir :
 - les peuples cavaliers des steppes du Nord entretiennent avec les États chinois des relations mêlant commerce, alliances et raids ;
 - les quatre futurs héros ne sont encore ni des légendes ni nécessairement liés aux royaumes qu’ils serviront plus tard.
 
-La campagne contre [[Huò Shé]] pourrait ensuite avoir lieu vers **−483 / −481**, laissant environ **17 à 19 années** aux personnages pour voyager, progresser, acquérir leurs réputations et nouer les relations que les légendes leur attribueront plus tard.
+La campagne contre [[🐍Huò shé]] pourrait ensuite avoir lieu vers **−483 / −481**, laissant environ **17 à 19 années** aux personnages pour voyager, progresser, acquérir leurs réputations et nouer les relations que les légendes leur attribueront plus tard.
 
 ---
 
@@ -148,7 +148,7 @@ C’est **une prison**.
 
 # 🐒 Le prisonnier
 
-Au plus profond du complexe est retenu [[Sun Wu Kong]].
+Au plus profond du complexe est retenu [[🐒Sun WuKong]].
 
 Il est enfermé depuis suffisamment longtemps pour que les véritables raisons de son emprisonnement aient été oubliées, déformées ou volontairement dissimulées.
 
@@ -184,7 +184,7 @@ La prison de Sun Wu Kong n’est pas le seul secret du lieu.
 Une faction humaine ou surnaturelle cherche à exploiter les forces enfermées sous le sanctuaire.
 
 Cette faction peut être :
-- un ancien culte lié à [[Huò Shé]] ;
+- un ancien culte lié à [[🐍Huò shé]] ;
 - des exorcistes ayant progressivement corrompu leur mission ;
 - des serviteurs d’un autre esprit ;
 - une secte cherchant à détourner l’énergie de la prison ;
@@ -296,7 +296,7 @@ La libération déclenche une catastrophe.
 
 Le mécanisme qui emprisonnait Sun Wu Kong participait également, volontairement ou non, à contenir quelque chose d’autre.
 
-Une manifestation liée à [[Huò Shé]] apparaît :
+Une manifestation liée à [[🐍Huò shé]] apparaît :
 - serpent gigantesque incomplet ;
 - yao monstrueux ;
 - esprit composé de centaines de serpents ;
@@ -348,7 +348,7 @@ Puis Sun Wu Kong disparaît.
 
 # 🔮 Conséquence à long terme
 
-Près de vingt ans plus tard, lorsque [[Huò Shé]] devient une véritable menace, Sun Wu Kong se souvient des quatre jeunes mortels rencontrés lors de sa libération.
+Près de vingt ans plus tard, lorsque [[🐍Huò shé]] devient une véritable menace, Sun Wu Kong se souvient des quatre jeunes mortels rencontrés lors de sa libération.
 
 Il sait désormais :
 - ce dont ils sont capables ;

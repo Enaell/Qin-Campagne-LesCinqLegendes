@@ -4,7 +4,7 @@
 
 Petit hameau d'une trentaine d'habitants situé sur la route entre [[Jinyan]] et [[Yanshan]], le village vit principalement de la pêche et de quelques activités agricoles.
 
-Les PJ y rencontrent pour la première fois directement le [[Clan de la Griffe Brisée]], ainsi que [[Xiao Mei]] et le mystérieux **Singe Ivre**.
+Les PJ y rencontrent pour la première fois directement le [[Clan de la griffe brisée|Clan de la Griffe Brisée]], ainsi que [[Xiao Mei]] et le mystérieux **Singe Ivre**.
 
 ## 🎭 Fonction narrative
 
@@ -40,7 +40,7 @@ Le village est très simple :
 
 ### Place du village
 
-C'est ici que les hommes du [[Clan de la Griffe Brisée]] réclament leur « donation » en échange de leur prétendue protection.
+C'est ici que les hommes du [[Clan de la griffe brisée|Clan de la Griffe Brisée]] réclament leur « donation » en échange de leur prétendue protection.
 
 Les habitants y apportent nourriture, biens ou petites sommes.
 
@@ -69,7 +69,7 @@ C'est ici que le **Singe Ivre**, en réalité [[🐒Sun WuKong]], vient rencontr
 ## 👥 Personnages
 
 - [[Xiao Mei]] — enfant recueillie par les habitants après la disparition de sa mère.
-- Membres du [[Clan de la Griffe Brisée]] — extorquent le village.
+- Membres du [[Clan de la griffe brisée|Clan de la Griffe Brisée]] — extorquent le village.
 - [[🐒Sun WuKong]] — apparaît sous l'identité du Singe Ivre.
 
 ## 💰 Ressources et services
@@ -91,7 +91,7 @@ Il est impossible d'y acheter de l'équipement sophistiqué.
 
 - Les brigands réclament régulièrement des ressources.
 - Le village n'a pas les moyens de leur résister.
-- Le [[Clan de la Griffe Brisée]] est bien plus nombreux que les hommes présents.
+- Le [[Clan de la griffe brisée|Clan de la Griffe Brisée]] est bien plus nombreux que les hommes présents.
 
 ### En discutant avec les habitants
 

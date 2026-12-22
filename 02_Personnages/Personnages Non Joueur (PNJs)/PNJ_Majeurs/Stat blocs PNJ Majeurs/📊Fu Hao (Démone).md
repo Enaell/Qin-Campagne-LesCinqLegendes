@@ -1,10 +1,10 @@
-### [\_🪷Aspects](_🪷Aspects) :
+### [[_🪷Aspects]] :
 
-- [⚙️Métal](⚙️Métal) : **6**
-- [💧Eau](💧Eau) : **4**
-- [🌳Bois](🌳Bois) : **4**
-- [🔥Feu](🔥Feu) : **5**
-- [🪨Terre](🪨Terre) : **3**
+- [[⚙️Métal]] : **6**
+- [[💧Eau]] : **4**
+- [[🌳Bois]] : **4**
+- [[🔥Feu]] : **5**
+- [[🪨Terre]] : **3**
 
 ---
 
@@ -20,11 +20,11 @@
 ### 🎭 Don & Faiblesse :
 
 - **Don :** —
-- **Faiblesse :** Haine obsessionnelle envers [Shen Tai](<Shen Tai>) et tout ce qui évoque sa trahison.
+- **Faiblesse :** Haine obsessionnelle envers [[🦋Shen Tai|Shen Tai]] et tout ce qui évoque sa trahison.
 
 ---
 
-### [\_📚Talents](_📚Talents) :
+### [[_📚Talents]] :
 
 - ChuiShù (Masse d’arme) : **5**
 - Lancer : **4**
@@ -35,20 +35,20 @@
 
 ---
 
-### [\_⚔️Manœuvres](_⚔️Manœuvres) :
+### [[_⚔️Manœuvres]] :
 
-- ChuiShù — [⚔️Assommer](⚔️Assommer)
-- ChuiShù — [⚔️Mise à distance](<⚔️Mise à distance>)
-- ChuiShù — [⚔️Parade totale](<⚔️Parade totale>)
-- ChuiShù — [⚔️Charger](⚔️Charger)
-- ChuiShù — [⚔️Repousser](⚔️Repousser)
-- ChuiShù — [⚔️Combinaison](⚔️Combinaison)
-- ChuiShù — [⚔️Double parade](<⚔️Double parade>)
-- ChuiShù — [⚔️Coup double](<⚔️Coup double>)
+- ChuiShù — [[⚔️Assommer]]
+- ChuiShù — [[⚔️Mise à distance]]
+- ChuiShù — [[⚔️Parade totale]]
+- ChuiShù — [[⚔️Charger]]
+- ChuiShù — [[⚔️Repousser]]
+- ChuiShù — [[⚔️Combinaison]]
+- ChuiShù — [[⚔️Double parade]]
+- ChuiShù — [[⚔️Coup double]]
 
 ---
 
-### [\_☯️Taos](_☯️Taos) :
+### [[_☯️Taos]] :
 
 - Tao des Six Directions : **4**
 - Tao du Pas léger : **3**
@@ -59,11 +59,11 @@
 
 ### 🌑 Pouvoirs occultes :
 
-- [🌑Terreur](<🌑Terreur>) : **11**
-- [🌑Possession](<🌑Possession>) : **8**
-- [🌑Vampirisme](<🌑Vampirisme>) : **7**
-- [🌑Arme naturelle](<🌑Arme naturelle>) : **2**
-- [🌑Armure naturelle](<🌑Armure naturelle>) : **2**
+- [[🌑Terreur]] : **11**
+- [[🌑Possession]] : **8**
+- [[🌑Vampirisme]] : **7**
+- [[🌑Arme naturelle]] : **2**
+- [[🌑Armure naturelle]] : **2**
 
 > [!warning] Combat spécial
 > L’invulnérabilité, la régénération, le lien au mausolée, les conditions de défaite et les phases du combat doivent être conçus dans une fiche dédiée au combat contre Fu Hao. Ne pas figer son Souffle vital avant cette étape.
@@ -72,5 +72,5 @@
 
 ### 🧾 Équipement  :
 
-- [Cœur-de-Montagne](<Cœur-de-Montagne>)
+- [[🔱Cœur-de-Montagne|Cœur-de-Montagne]]
 - Toutes les techniques débloquées de l’arme légendaire pendant sa confrontation avec les PJ

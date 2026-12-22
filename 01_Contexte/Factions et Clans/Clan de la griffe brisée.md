@@ -11,13 +11,13 @@ Le clan n’est pas dirigé par une grande figure politique connue. Son chef act
 
 Le **Clan de la Griffe Brisée** est une importante organisation de brigands implantée sur les routes du nord-ouest du [[🏯Zhao]]. Ses membres vivent de racket, de pillage, de contrebande et d’attaques de convois, mais acceptent également des **contrats clandestins** pour le compte de marchands, fonctionnaires ou intermédiaires désireux de faire disparaître une cargaison, un témoin ou un rival sans être directement impliqués.
 
-Le clan existe depuis plusieurs décennies. Une vingtaine d’années avant la campagne, certains de ses membres furent engagés par [[Qiao Wen]], un facteur marchand lié au réseau commercial dont [[👑Sung Cho-Kuan]] allait progressivement prendre le contrôle. Ils reçurent pour mission d’éliminer la troupe itinérante dans laquelle grandissait [[Espionne]] et de récupérer un registre compromettant. L’attaque fut maquillée en simple massacre de grand chemin.
+Le clan existe depuis plusieurs décennies. Une vingtaine d’années avant la campagne, certains de ses membres furent engagés par [[Qiao Wen]], un facteur marchand lié au réseau commercial dont [[👑Sung Cho-Kuan]] allait progressivement prendre le contrôle. Ils reçurent pour mission d’éliminer la troupe itinérante dans laquelle grandissait [[👤 Espionne]] et de récupérer un registre compromettant. L’attaque fut maquillée en simple massacre de grand chemin.
 
 [[👑Sung Cho-Kuan]] ne connaissait pas personnellement les victimes, mais avait autorisé [[Qiao Wen]] à faire disparaître le problème susceptible de compromettre leurs activités. Le clan constitue ainsi **l’un des premiers liens invisibles entre l’histoire personnelle de l’Espionne et le véritable antagoniste de la campagne**.
 
 Aujourd’hui encore, la Griffe Brisée travaille ponctuellement pour les mêmes réseaux d’intermédiaires, sans nécessairement savoir qui se trouve au sommet de la chaîne de commandement.
 
-Au début de la campagne, certains de ses membres participent au racket du [[Village de pêcheurs]], puis le clan est employé dans l’opération destinée à empêcher l’alliance entre le [[🏯Zhao]] et les [[🏯Xiongnu]]. Une partie de ses hommes infiltre notamment l’escorte fournie à [[Yanshan]], tandis que son camp principal reçoit des instructions liées à [[Cheng Jiao]].
+Au début de la campagne, certains de ses membres participent au racket du [[Village de pêcheurs]], puis le clan est employé dans l’opération destinée à empêcher l’alliance entre le [[🏯Zhao]] et les [[🏯Xiongnu]]. Une partie de ses hommes infiltre notamment l’escorte fournie à [[Yanshan]], tandis que son camp principal reçoit des instructions liées à [[👑Cheng Jiao]].
 
 ---
 
@@ -34,10 +34,10 @@ Au début de la campagne, certains de ses membres participent au racket du [[Vil
 
 **PNJ liés :**
 
-- [[Espionne]] — sa famille fut massacrée par une bande appartenant au clan ; elle en traque les responsables depuis son enfance.
+- [[👤 Espionne]] — sa famille fut massacrée par une bande appartenant au clan ; elle en traque les responsables depuis son enfance.
 - Qiao Wen — ancien facteur marchand ayant commandité le massacre de la famille de l’Espionne.
 - [[👑Sung Cho-Kuan]] — responsable indirect du massacre et bénéficiaire actuel d’un réseau d’intermédiaires utilisant encore ponctuellement la Griffe Brisée.
-- [[Cheng Jiao]] — utilise le clan au début de la campagne afin de perturber l’alliance entre Zhao et Xiongnu tout en évitant d’exposer directement ses propres soldats.
+- [[👑Cheng Jiao]] — utilise le clan au début de la campagne afin de perturber l’alliance entre Zhao et Xiongnu tout en évitant d’exposer directement ses propres soldats.
 - [[Wan Yei]] — dirige l’escorte traîtresse remise aux PJ à [[Yanshan]].
 - [[Xiao Mei]] — enfant du [[Village de pêcheurs]] confrontée aux exactions du clan.
 
@@ -69,7 +69,7 @@ Cette marque peut apparaître sous différentes formes :
 
 Ce symbole n’est **pas associé publiquement à la [[🏮Guilde des marchands du Zhao]]**, ni à [[👑Sung Cho-Kuan]].
 
-C’est ce signe que l’[[Espionne]] a conservé dans ses souvenirs et qu’elle peut reconnaître sur certains brigands rencontrés au début de la campagne.
+C’est ce signe que l’[[👤 Espionne]] a conservé dans ses souvenirs et qu’elle peut reconnaître sur certains brigands rencontrés au début de la campagne.
 
 #### Relations avec les commanditaires
 
@@ -99,8 +99,8 @@ Le [[Camp de la Griffe Brisée]] utilisé durant l’Acte I accueille environ **
 
 Ils constituent la majorité des effectifs.
 Deux profils dominent 
-- **[[Brigand épéiste]]** — combattants de mêlée utilisant principalement le [[⚔️Jianshù]].
-- **[[Brigand archer]]** — tireurs utilisant principalement le [[🏹Gongshù]] mais capables de se défendre au contact.
+- **[[Brigand épéiste]]** — combattants de mêlée utilisant principalement le [[⚙️Jiànshù (Escrime)]].
+- **[[Brigand archer]]** — tireurs utilisant principalement le [[⚙️Gongshù (tir à l’arc)]] mais capables de se défendre au contact.
 
 Ils sont dangereux en groupe mais ne possèdent généralement ni entraînement martial exceptionnel ni discipline comparable à celle d’une armée régulière.
 
@@ -149,7 +149,7 @@ Il est volontairement installé suffisamment loin de [[Jinyan]] pour rendre diff
 
 ### Avant la campagne
 
-Une vingtaine d’années auparavant, [[Qiao Wen]] fait appel à la Griffe Brisée pour récupérer un registre compromettant détenu par le père de l’[[Espionne]].
+Une vingtaine d’années auparavant, [[Qiao Wen]] fait appel à la Griffe Brisée pour récupérer un registre compromettant détenu par le père de l’[[👤 Espionne]].
 Le clan attaque la troupe itinérante et massacre ses membres afin de faire passer l’opération pour une attaque de grand chemin.
 L’Espionne survit et est recueillie par un assassin lié à la [[🛕Montagne du Tambour]].
 Durant les années suivantes, elle retrouve plusieurs membres de la bande impliquée dans le massacre, mais n’apprend qu’une seule chose essentielle :
@@ -162,9 +162,9 @@ La Griffe Brisée réapparaît progressivement :
 1. certains membres rackettent le [[Village de pêcheurs]] ;
 2. l’Espionne peut reconnaître leur ancien symbole ;
 3. certains brigands sont ensuite retrouvés parmi l’escorte fournie à [[Yanshan]] ;
-4. cette escorte participe à l'embuscade destinée à empêcher le mariage de [[Hua Mingyue]] ;
+4. cette escorte participe à l'embuscade destinée à empêcher le mariage de [[🎭Hua Mingyue]] ;
 5. l’enquête mène finalement au [[Camp de la Griffe Brisée]] ;
-6. les PJ peuvent y découvrir des documents révélant l'implication de [[Cheng Jiao]] dans l’opération.
+6. les PJ peuvent y découvrir des documents révélant l'implication de [[👑Cheng Jiao]] dans l’opération.
 
 Pour l’Espionne, cette partie de la campagne transforme donc une vieille vengeance personnelle en **première piste vers une organisation beaucoup plus vaste**.
 

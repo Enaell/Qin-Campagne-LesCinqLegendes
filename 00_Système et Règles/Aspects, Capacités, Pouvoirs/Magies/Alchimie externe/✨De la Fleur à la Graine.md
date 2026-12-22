@@ -17,7 +17,7 @@
 Cette potion permet d’insuffler à la personne qui la consomme une quantité phénoménale d’énergie élémentaire, tout en évitant un grave déséquilibre des énergies. Elle augmente de 2 niveaux l’un de ses [[_🪷Aspects]].
 
 Les valeurs de Chi et de Souffle vital ne changent pas. En revanche, les effets qui en dépendent tiennent compte de cette augmentation : 
-    [_☯️Taos](_☯️Taos)
+    [[_☯️Taos]]
 , techniques magiques, dommages, etc.
 
 Il est impossible de cumuler deux potions influant sur le même [[_🪷Aspects]], mais il est possible d’utiliser plusieurs potions qui augmentent des [[_🪷Aspects]] différents. Cela reste dangereux : la personne qui en boit plusieurs doit effectuer un Test de Résistance contre le SR suivant.

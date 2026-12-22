@@ -27,7 +27,7 @@
 - [[🌳Bureaucratie]] 4
 - [[🌳Calligraphie]] 3
 - [[🌳Histoire]] 3
-- [[⛰️Empathie]] 3
+- [[🪨Empathie]] 3
 - [[🌳Perception]] 3
 - [[💧Esquive]] 1
 - [[⚙️Jiànshù (Escrime)]] 1 (épée, défense sommaire)
@@ -40,7 +40,7 @@
 
 ---
 ### 🌌 
-    [_☯️Taos](_☯️Taos)
+    [[_☯️Taos]]
  :
 
 - [[☯️Tao de la Présence sereine]] 6

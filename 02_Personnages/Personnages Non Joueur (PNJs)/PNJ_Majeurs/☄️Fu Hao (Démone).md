@@ -1,10 +1,10 @@
 # ☄️ Fu Hao — Démone
 
-[Stat Bloc](<📊Fu Hao (Démone).md>)
+[[📊Fu Hao (Démone)|Stat Bloc]]
 
 ## 📌 Résumé
 
-Ancienne membre des [Cinq Légendes](<_Héros de la légende>) et héroïne devenue morte-vivante, Fu Hao hante désormais son mausolée et les terres alentour. Sa haine de [Shen Tai](<Shen Tai>) a déformé l’amour qu’elle portait autrefois en une malédiction qui frappe particulièrement les femmes promises à des mariages politiques.
+Ancienne membre des [[_Héros de la légende|Cinq Légendes]] et héroïne devenue morte-vivante, Fu Hao hante désormais son mausolée et les terres alentour. Sa haine de [[🦋Shen Tai|Shen Tai]] a déformé l’amour qu’elle portait autrefois en une malédiction qui frappe particulièrement les femmes promises à des mariages politiques.
 
 ## 🎭 Situation
 
@@ -27,10 +27,10 @@ Ses mouvements et sa posture rappellent encore la générale qu’elle fut. Lors
 
 ## 🤝 Relations
 
-- [Shen Tai](<Shen Tai>) — ancien amant devenu objet central de sa haine.
-- [Cheng Jiao](<Cheng Jiao>) — descendant de Shen Tai et cible potentielle de sa vengeance.
-- [Épouse de Fu Hao - Revenante nuptiale](<Épouse de Fu Hao - Revenante nuptiale.md>) — femmes qu’elle croit avoir sauvées.
-- [Huò shé](<Huò shé>) — une part de son existence est liée au sceau du Roi Démon.
+- [[🦋Shen Tai|Shen Tai]] — ancien amant devenu objet central de sa haine.
+- [[👑Cheng Jiao|Cheng Jiao]] — descendant de Shen Tai et cible potentielle de sa vengeance.
+- [[Épouse de Fu Hao - Revenante nuptiale]] — femmes qu’elle croit avoir sauvées.
+- [[🐍Huò shé|Huò shé]] — une part de son existence est liée au sceau du Roi Démon.
 
 ## 📖 Rôle dans la campagne
 

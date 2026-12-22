@@ -1,6 +1,6 @@
 # 🐎 Guerrier xiongnu
 
-[Stat Bloc](<Guerrier xiongnu - Stat Bloc.md>)
+[[Guerrier xiongnu - Stat Bloc|Stat Bloc]]
 
 ## 📌 Résumé
 
@@ -10,7 +10,7 @@ Cavalier et combattant standard des clans Xiongnu. Polyvalent, il sait combattre
 
 - **Origine :** steppes du Nord
 - **Fonction :** guerrier et cavalier
-- **Faction :** [Xiongnu](Xiongnu)
+- **Faction :** [[🏯Xiongnu|Xiongnu]]
 - **Statut :** sbire / combattant générique
 
 ### 👁️ Apparence et comportement visible
@@ -25,8 +25,8 @@ Cavalier et combattant standard des clans Xiongnu. Polyvalent, il sait combattre
 
 ## 🤝 Relations
 
-- [Xiongnu](Xiongnu) — peuple et faction.
-- [Chagok](Chagok) — Chanyu auquel les guerriers du clan obéissent.
+- [[🏯Xiongnu|Xiongnu]] — peuple et faction.
+- [[👑Chagok|Chagok]] — Chanyu auquel les guerriers du clan obéissent.
 
 ## 📖 Rôle dans la campagne
 

@@ -1,5 +1,5 @@
 ## Que sont les 
-    [_☯️Taos](_☯️Taos)
+    [[_☯️Taos]]
  ?
 
 Les [[_☯️Taos]] sont les décrets célestes qui gouvernent le fonctionnement de l’univers et plus particulièrement le monde des mortels. Ils concernent l’espace, le temps, la force, l’esprit, l’inspiration que le Chi dissémine à travers le cosmos. Piliers de la création, il n’est pas à la portée de n’importe quel humain de les comprendre et de les maîtriser afin de plier les lois du monde à sa volonté.

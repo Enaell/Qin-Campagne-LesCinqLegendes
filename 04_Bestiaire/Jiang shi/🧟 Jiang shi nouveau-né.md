@@ -1,6 +1,6 @@
 # 🧟 Jiang shi nouveau-né
 
-**Type / espèce :** [[_🧟 Jiang shi]]
+**Type / espèce :** [[_🧟 Jiang shi|Jiang shi]]
 
 ## Description
 

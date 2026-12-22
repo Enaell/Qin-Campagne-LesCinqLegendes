@@ -1,16 +1,16 @@
 # 🗡️ Chef de la Griffe Brisée
 
-[Stat Bloc](<Chef de la Griffe Brisée - Stat Bloc.md>)
+[[Chef de la Griffe Brisée - Stat Bloc|Stat Bloc]]
 
 ## 📌 Résumé
 
-Chef opérationnel du [Clan de la Griffe Brisée](<Clan de la Griffe Brisée>), il dirige des brigands mieux organisés qu’une simple bande de pillards. Lui et ses meilleurs hommes se distinguent par l’usage de [Bianshù (Armes Flexibles)](<Bianshù (Armes Flexibles)>), notamment de la guillotine volante.
+Chef opérationnel du [[Clan de la griffe brisée|Clan de la Griffe Brisée]], il dirige des brigands mieux organisés qu’une simple bande de pillards. Lui et ses meilleurs hommes se distinguent par l’usage de [[⚙️Bianshù (Armes Flexibles)|Bianshù (Armes Flexibles)]], notamment de la guillotine volante.
 
 ## 🎭 Situation
 
 - **Origine :** région frontalière Zhao–Qin
 - **Fonction :** chef brigand
-- **Faction :** [Clan de la Griffe Brisée](<Clan de la Griffe Brisée>)
+- **Faction :** [[Clan de la griffe brisée|Clan de la Griffe Brisée]]
 - **Statut :** chef de bande et combattant d’élite
 
 ### 👁️ Apparence et comportement visible
@@ -27,8 +27,8 @@ Il dégage davantage l’impression d’un **mercenaire expérimenté** que d’
 
 ## 🤝 Relations
 
-- [Clan de la Griffe Brisée](<Clan de la Griffe Brisée>) — hommes qu’il dirige par peur, réputation et compétence.
-- [Cheng Jiao](<Cheng Jiao>) — commanditaire ou allié indirect selon l’organisation définitive du complot.
+- [[Clan de la griffe brisée|Clan de la Griffe Brisée]] — hommes qu’il dirige par peur, réputation et compétence.
+- [[👑Cheng Jiao|Cheng Jiao]] — commanditaire ou allié indirect selon l’organisation définitive du complot.
 
 ## 📖 Rôle dans la campagne
 

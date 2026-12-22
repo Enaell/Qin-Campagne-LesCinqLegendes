@@ -1,6 +1,6 @@
 # 🗡️ Brigand épéiste
 
-[Stat Bloc](<Brigand épéiste - Stat Bloc.md>)
+[[Brigand épéiste - Stat Bloc|Stat Bloc]]
 
 ## 📌 Résumé
 
@@ -10,7 +10,7 @@ Brigand ordinaire de la Griffe Brisée spécialisé dans le combat au contact, m
 
 - **Origine :** variable
 - **Fonction :** homme de main
-- **Faction :** [Clan de la Griffe Brisée](<Clan de la Griffe Brisée>)
+- **Faction :** [[Clan de la griffe brisée|Clan de la Griffe Brisée]]
 - **Statut :** sbire
 
 ### 👁️ Apparence et comportement visible
@@ -25,7 +25,7 @@ Brigand ordinaire de la Griffe Brisée spécialisé dans le combat au contact, m
 
 ## 🤝 Relations
 
-- [Clan de la Griffe Brisée](<Clan de la Griffe Brisée>) — faction.
+- [[Clan de la griffe brisée|Clan de la Griffe Brisée]] — faction.
 
 ## 📖 Rôle dans la campagne
 

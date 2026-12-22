@@ -1,5 +1,5 @@
 # Techniques, 
-    [_☯️Taos](_☯️Taos)
+    [[_☯️Taos]]
  et actions gratuites
 
 Les techniques martiales, [[_☯️Taos]], manœuvres, sorts, alchimie et pouvoirs conservent leurs coûts et effets habituels.

@@ -4,7 +4,7 @@
 
 La résidence de [[Yuan Shu]] constitue à la fois sa demeure, le siège administratif de la commanderie et le lieu où sont reçues les délégations importantes.
 
-Les PJ y sont convoqués au début de la campagne afin d'apprendre la véritable nature de leur mission : escorter [[Hua Mingyue]] jusqu'aux [[🏯Xiongnu]].
+Les PJ y sont convoqués au début de la campagne afin d'apprendre la véritable nature de leur mission : escorter [[🎭Hua Mingyue]] jusqu'aux [[🏯Xiongnu]].
 
 ## 🎭 Fonction narrative
 
@@ -50,7 +50,7 @@ Les PJ n'ont normalement aucune raison de les explorer, mais peuvent y chercher 
 
 ### Quartiers des invités
 
-Quelques chambres et petites cours sont réservées aux personnages de haut rang. [[Hua Mingyue]] et sa suite peuvent y être logées discrètement avant le départ.
+Quelques chambres et petites cours sont réservées aux personnages de haut rang. [[🎭Hua Mingyue]] et sa suite peuvent y être logées discrètement avant le départ.
 
 ### Dépendances et écuries
 

@@ -23,7 +23,7 @@
 
 - **Capacités :** Force surhumaine, techniques destructrices (séisme, coups assommants, lancer de masse).
 
-- **[[🌳Histoire]] :** Héroïne du futur [[🏯Zhao]], générale redoutée, elle tomba amoureuse de [[🦋Shen Tai]] et trahit son royaume pour lui. Abandonnée lors d’une bataille, elle mourut dans un bain de sang. Refusant la mort, sa haine la transforma en **[[👹Jiang Shi]]** (zombie), corrompant la région de son mausolée.
+- **[[🌳Histoire]] :** Héroïne du futur [[🏯Zhao]], générale redoutée, elle tomba amoureuse de [[🦋Shen Tai]] et trahit son royaume pour lui. Abandonnée lors d’une bataille, elle mourut dans un bain de sang. Refusant la mort, sa haine la transforma en **[[_🧟 Jiang shi|Jiang shi]]** (zombie), corrompant la région de son mausolée.
 
 ---
 ### [[🦋Shen Tai]] – L’Assassin

@@ -212,7 +212,7 @@ Il rend visite à ses anciens compagnons malgré leurs nouvelles allégeances et
 - ☄️Fu Hao est laissée seule avec ses fidèles.
 - [[🏹Wei Song]], restée fidèle à Zhao, participe à la reprise du territoire.
 - La ville de ☄️Fu Hao est détruite et ☄️Fu Hao est exécutée pour trahison.
-- Sa haine envers 🦋Shen Tai l'empêche d'accepter la mort et elle devient un puissant [[_🧟 Jiang shi]].
+- Sa haine envers 🦋Shen Tai l'empêche d'accepter la mort et elle devient un puissant [[_🧟 Jiang shi|Jiang shi]].
 - [[🍶Sima Zian]] accomplit les rites destinés à contenir son ancienne camarade dans son mausolée.
 
 Cette tragédie explique :

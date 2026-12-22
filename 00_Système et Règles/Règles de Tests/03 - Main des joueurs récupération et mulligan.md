@@ -70,7 +70,7 @@ Il ne peut jamais dépasser sa limite de main quotidienne.
 
 | Situation                                          |                     Cartes récupérées |
 | -------------------------------------------------- | ------------------------------------: |
-| Dépense de 5 Chi                                   |                               1 carte |
+| Courte pause, ou dépense de 5 Chi                  |                               1 carte |
 | Repas, soins, discussion calme                     |                              2 cartes |
 | Repos significatif, [[🪨Méditation]], halte longue |                              3 cartes |
 | Nuit complète                                      | Retour à la main quotidienne complète |

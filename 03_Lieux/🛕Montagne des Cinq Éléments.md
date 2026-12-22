@@ -404,7 +404,7 @@ Au moment de la préquelle, plusieurs événements troublants affectent la monta
 - sources dont le débit change sans raison ;
 - animaux qui désertent certains versants ;
 - cauchemars récurrents chez les habitants ;
-- apparitions ou comportements inhabituels d’[[🕯️ Esprits divers|esprits]] locaux ;
+- apparitions ou comportements inhabituels d’[[_🕯️ Esprits divers|esprits]] locaux ;
 - talismans de protection qui se consument prématurément ;
 - sensation de Chi lourd dans certaines zones ;
 - disciples affirmant entendre parfois des coups sourds sous la montagne.

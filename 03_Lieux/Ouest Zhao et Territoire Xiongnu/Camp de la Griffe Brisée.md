@@ -2,13 +2,13 @@
 
 ## 📌 Résumé
 
-Principal camp du [[Clan de la Griffe Brisée]] dans la région, cette base dissimulée abrite environ une centaine d'hommes.
+Principal camp du [[Clan de la griffe brisée|Clan de la Griffe Brisée]] dans la région, cette base dissimulée abrite environ une centaine d'hommes.
 
 Le lieu permet aux brigands de surveiller les routes entre [[Yanshan]], l'[[Avant-poste abandonné]] et les steppes, tout en restant suffisamment éloignés des forces importantes de [[Jinyan]].
 
 ## 🎭 Fonction narrative
 
-- **Rôle :** infiltration, combat, enquête et obtention de la preuve contre [[Cheng Jiao]].
+- **Rôle :** infiltration, combat, enquête et obtention de la preuve contre [[👑Cheng Jiao]].
 - **Temps prévu :** une grande scène ou une demi-séance.
 - **Importance :** intermédiaire.
 
@@ -76,13 +76,13 @@ On y trouve :
 - promesses de terres ;
 - talisman de jade représentant un dragon ;
 - documents ;
-- une lettre portant l'autorité de [[Cheng Jiao]].
+- une lettre portant l'autorité de [[👑Cheng Jiao]].
 
 ### La preuve
 
 La lettre ordonne notamment :
 
-- de capturer [[Hua Mingyue]] ;
+- de capturer [[🎭Hua Mingyue]] ;
 - d'empêcher l'alliance entre [[🏯Zhao]] et [[🏯Xiongnu]] ;
 - de faire croire si possible à une responsabilité du Zhao dans l'attaque contre les Xiongnu.
 
@@ -90,7 +90,7 @@ Cette lettre constitue l'une des preuves les plus importantes de l'Acte I.
 
 ## 👥 Personnages et groupes
 
-- Chef du [[Clan de la Griffe Brisée]].
+- Chef du [[Clan de la griffe brisée|Clan de la Griffe Brisée]].
 - Brigands d'élite spécialisés en [[⚙️Bianshù (Armes Flexibles)]] et guillotines volantes.
 - Brigands épéistes.
 - Brigands archers.
@@ -130,6 +130,6 @@ Incendie, chevaux affolés, fausse alerte ou attaque sur un poste extérieur peu
 
 🔒 **MJ uniquement**
 
-[[Cheng Jiao]] utilise le clan comme intermédiaire afin d'éviter que ses propres soldats soient immédiatement identifiés.
+[[👑Cheng Jiao]] utilise le clan comme intermédiaire afin d'éviter que ses propres soldats soient immédiatement identifiés.
 
 Le camp n'est toutefois pas une unité du Qin : la majorité de ses membres se bat pour l'argent, le butin et les promesses de récompenses.

@@ -27,7 +27,7 @@
 - [[⚙️Boxe]] : 4
 - [[⚙️Jiànshù (Escrime)]] 3
 - [[🔥Intimidation]] 3
-- [[🌳Survie]] (steppes) 3
+- [[💧Survie]] (steppes) 3
 - [[💧Esquive]] 2
 - [[🌳Perception]] 2
 - [[🔥Etiquette]] (tribale) 2

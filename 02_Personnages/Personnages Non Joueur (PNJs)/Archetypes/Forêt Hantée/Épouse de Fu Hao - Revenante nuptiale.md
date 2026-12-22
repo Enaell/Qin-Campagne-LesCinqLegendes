@@ -1,6 +1,6 @@
 # 👰 Épouse de Fu Hao — Revenante nuptiale
 
-[Stat Bloc](<Épouse de Fu Hao - Revenante nuptiale - Stat Bloc.md>)
+[[Épouse de Fu Hao - Revenante nuptiale - Stat Bloc|Stat Bloc]]
 
 ## 📌 Résumé
 
@@ -20,14 +20,14 @@ Au repos, elles sont calmes, gracieuses et presque irréelles. Lorsqu’elles co
 
 ## 🎯 Motivations
 
-1. Capturer vivante [Hua Mingyue](<Hua Mingyue>) et la ramener à Fu Hao.
+1. Capturer vivante [[🎭Hua Mingyue|Hua Mingyue]] et la ramener à Fu Hao.
 2. Empêcher les futures épouses d’atteindre leur mariage.
 3. Éliminer sans remords les hommes qui se dressent entre elles et leur cible.
 
 ## 🤝 Relations
 
-- [Fu Hao](<Fu Hao>) — maîtresse et « protectrice » auxquelles elles sont entièrement liées.
-- [Hua Mingyue](<Hua Mingyue>) — cible à capturer vivante.
+- [[☄️Fu Hao|Fu Hao]] — maîtresse et « protectrice » auxquelles elles sont entièrement liées.
+- [[🎭Hua Mingyue|Hua Mingyue]] — cible à capturer vivante.
 - Les hommes — peuvent être charmés, attirés à l’écart puis tués s’ils représentent un obstacle.
 
 ## 📖 Rôle dans la campagne

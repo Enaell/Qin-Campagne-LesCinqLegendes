@@ -1,0 +1,35 @@
+---
+type: convention
+statut: a-relire
+public: mj
+---
+# Canon de la campagne
+
+Référence courte. En cas de doute sur les dates : [[🗓️ Chronologie des Cinq Légendes (−500 → −453 av. J.-C.)]] et [[🗓️ Chronologie condensée (−260 → −221 av. J.-C.)]].
+
+## Orthographes (proposées d'après l'usage majoritaire)
+
+| Retenir | Ne pas écrire |
+|---|---|
+| Sun WuKong | Sun Wu Kong, Sun Wukong |
+| Huò shé | Huò Shé |
+| Jiang shi | jiang Shi, Fang Shi |
+| Sung Cho-Kuan | Sung Cho-kuan |
+| Hua Mingyue | Hua MingYue |
+| Zhongguo, Xiongnu, Daji | DaJi |
+
+## Faits fixés
+
+- Vers −500 : première aventure des quatre jeunes héros (le one-shot).
+- Vers −483 à −481 : les Cinq Légendes vainquent Huò shé sans le détruire ; chacun porte une partie du sceau.
+- Fu Hao trahit la maison Zhao pour Shen Tai, qui l'abandonne. Wei Song participe à sa chute. Fu Hao devient un jiang shi ; Sima Zian accomplit les rites pour la contenir.
+- Campagne principale : autour de −239.
+- Commanditaire caché : Sung Cho-Kuan. Antagoniste apparent de l'Acte I : Cheng Jiao.
+
+## Points à trancher
+
+> [!question]
+> - Fu Hao est notée « Fang Shi » dans sa fiche de héros : à remplacer par « jiang shi » ?
+> - Fiches à écrire : Huò shé, Daji, Quzhi, Handan, Lü Buwei, Qiao Wen.
+> - Identité du chef actuel de la Griffe Brisée.
+> - Contenu des Actes II et III.

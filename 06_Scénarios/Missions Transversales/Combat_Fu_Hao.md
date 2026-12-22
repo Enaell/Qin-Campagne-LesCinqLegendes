@@ -37,12 +37,12 @@ En revanche, **vaincre sa manifestation** et **exorciser son esprit** sont deux 
 
 - [[Mission - Le Mausolée de Fu Hao]]
 - [[Mausolée de Fu Hao]]
-- [[☄️Fu Hao (Démone)]] — [statistiques](<📊Fu Hao (Démone)>)
+- [[☄️Fu Hao (Démone)]] — [[📊Fu Hao (Démone)|statistiques]]
 - [[☄️Fu Hao]]
 - [[🦋Shen Tai]]
-- [[👑Cheng Jiao]] — [statistiques](<📊Cheng Jiao>)
-- [[🔱Cœur-de-Montagne]] — [statistiques](<📊Stats Cœur-de-Montagne>)
-- [[Épouse de Fu Hao - Revenante nuptiale]] — [statistiques](<Épouse de Fu Hao - Revenante nuptiale - Stat Bloc>)
+- [[👑Cheng Jiao]] — [[📊Cheng Jiao|statistiques]]
+- [[🔱Cœur-de-Montagne]] — [[📊Stats Cœur-de-Montagne|statistiques]]
+- [[Épouse de Fu Hao - Revenante nuptiale]] — [[Épouse de Fu Hao - Revenante nuptiale - Stat Bloc|statistiques]]
 - [[🪨Exorcisme]]
 
 ---

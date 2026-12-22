@@ -1,10 +1,10 @@
-### [\_🪷Aspects](_🪷Aspects) :
+### [[_🪷Aspects]] :
 
-- [⚙️Métal](⚙️Métal) : **4**
-- [💧Eau](💧Eau) : **4**
-- [🌳Bois](🌳Bois) : **2**
-- [🔥Feu](🔥Feu) : **2**
-- [🪨Terre](🪨Terre) : **3**
+- [[⚙️Métal]] : **4**
+- [[💧Eau]] : **4**
+- [[🌳Bois]] : **2**
+- [[🔥Feu]] : **2**
+- [[🪨Terre]] : **3**
 
 ---
 
@@ -24,7 +24,7 @@
 
 ---
 
-### [\_📚Talents](_📚Talents) :
+### [[_📚Talents]] :
 
 - Perception : **2**
 - Intimidation : **2**
@@ -36,18 +36,18 @@
 
 ---
 
-### [\_⚔️Manœuvres](_⚔️Manœuvres) :
+### [[_⚔️Manœuvres]] :
 
-- Bianshù — [⚔️Mise à distance](<⚔️Mise à distance>)
-- Bianshù — [⚔️Étranglement](⚔️Étranglement)
-- Bianshù — [⚔️Désarmer](⚔️Désarmer)
-- Bianshù — [⚔️Bloquer](⚔️Bloquer)
-- Bianshù — [⚔️Harcèlement](⚔️Harcèlement)
-- Bianshù — [⚔️Coup précis](<⚔️Coup précis>)
+- Bianshù — [[⚔️Mise à distance]]
+- Bianshù — [[⚔️Étranglement]]
+- Bianshù — [[⚔️Désarmer]]
+- Bianshù — [[⚔️Bloquer]]
+- Bianshù — [[⚔️Harcèlement]]
+- Bianshù — [[⚔️Coup précis]]
 
 ---
 
-### [\_☯️Taos](_☯️Taos) :
+### [[_☯️Taos]] :
 
 - —
 

@@ -1,16 +1,16 @@
 # ⛓️ Brigand d’élite de la Griffe Brisée
 
-[Stat Bloc](<Brigand d’élite de la Griffe Brisée - Stat Bloc.md>)
+[[Brigand d’élite de la Griffe Brisée - Stat Bloc|Stat Bloc]]
 
 ## 📌 Résumé
 
-Combattant expérimenté du [Clan de la Griffe Brisée](<Clan de la Griffe Brisée>), reconnaissable à sa maîtrise de Bianshù et de la guillotine volante. Ces hommes constituent la garde et les exécutants privilégiés du chef du clan.
+Combattant expérimenté du [[Clan de la griffe brisée|Clan de la Griffe Brisée]], reconnaissable à sa maîtrise de Bianshù et de la guillotine volante. Ces hommes constituent la garde et les exécutants privilégiés du chef du clan.
 
 ## 🎭 Situation
 
 - **Origine :** variable
 - **Fonction :** homme de main d’élite
-- **Faction :** [Clan de la Griffe Brisée](<Clan de la Griffe Brisée>)
+- **Faction :** [[Clan de la griffe brisée|Clan de la Griffe Brisée]]
 - **Statut :** vétéran et spécialiste des armes flexibles
 
 ### 👁️ Apparence et comportement visible
@@ -27,8 +27,8 @@ La guillotine volante est le signe le plus évident que les PJ ont affaire à **
 
 ## 🤝 Relations
 
-- [Chef de la Griffe Brisée](<Chef de la Griffe Brisée>) — supérieur direct.
-- [Clan de la Griffe Brisée](<Clan de la Griffe Brisée>) — faction.
+- [[Chef de la Griffe Brisée]] — supérieur direct.
+- [[Clan de la griffe brisée|Clan de la Griffe Brisée]] — faction.
 
 ## 📖 Rôle dans la campagne
 

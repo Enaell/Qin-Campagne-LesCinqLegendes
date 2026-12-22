@@ -159,7 +159,7 @@ Trois tertres furent construits dans la région et le corps de Fu Hao fut enferm
 
 Au fil des générations, son ressentiment corrompit lentement la forêt.
 
-Les anciennes tentatives d'alliance par mariage traversant cette région provoquèrent plusieurs disparitions. Après la destruction d'un convoi environ quarante ans avant la campagne, la pratique fut abandonnée jusqu'à la mission de [[Hua Mingyue]].
+Les anciennes tentatives d'alliance par mariage traversant cette région provoquèrent plusieurs disparitions. Après la destruction d'un convoi environ quarante ans avant la campagne, la pratique fut abandonnée jusqu'à la mission de [[🎭Hua Mingyue]].
 
 ## 🔎 Informations et indices
 

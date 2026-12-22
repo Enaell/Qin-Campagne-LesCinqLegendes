@@ -3,13 +3,13 @@ tags:
   - qin
   - règles
   - chi
-  - [[☯️Taos]]
+  - taos
   - magie
   - alchimie
 ---
 
 # Chi, 
-    [_☯️Taos](_☯️Taos)
+    [[_☯️Taos]]
 , techniques martiales, alchimie et magie
 
 Les règles officielles d'utilisation du Chi sont conservées.

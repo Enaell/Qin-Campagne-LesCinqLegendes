@@ -17,7 +17,7 @@ Le voyage révèle progressivement que la région n'est plus aussi sûre que les
 
 Dans la [[Forêt maudite de Fu Hao]], les traîtres passent à l'action. Leur embuscade est presque aussitôt bouleversée par l'arrivée de [[👻 Fantôme de Soldat|fantômes de soldats]] et d'[[Épouse de Fu Hao - Revenante nuptiale|épouses revenantes]] envoyés par [[☄️Fu Hao (Démone)|Fu Hao]]. Les deux forces ne sont pas alliées : les mercenaires veulent faire échouer l'alliance, tandis que les revenantes veulent enlever la princesse.
 
-Le scénario s'achève lorsque les survivants rompent l'encerclement et se dirigent vers l'[[Avant-poste abandonné]], guidés ou rejoints par [[Jin Hang]].
+Le scénario s'achève lorsque les survivants rompent l'encerclement et se dirigent vers l'[[Avant-poste abandonné]], guidés ou rejoints par [[👤Jin Hang]].
 
 ---
 
@@ -32,7 +32,7 @@ Ce scénario doit permettre de :
 - transmettre les premières clefs liées au Yin, au Yang, au Yi Jing et aux Bagua ;
 - installer des indices convergents contre l'escorte fournie à [[Yanshan]] ;
 - révéler que [[Mok Shi Min]] dissimule volontairement la dégradation de la situation ;
-- faire découvrir la relation secrète entre [[🎭Hua Mingyue]] et [[Jin Hang]], si les PJ s'y intéressent ;
+- faire découvrir la relation secrète entre [[🎭Hua Mingyue]] et [[👤Jin Hang]], si les PJ s'y intéressent ;
 - confronter le groupe à deux menaces indépendantes au cours de la même embuscade ;
 - conduire naturellement les survivants vers l'[[Avant-poste abandonné]].
 
@@ -97,24 +97,24 @@ La composition exacte du premier convoi dépend des demandes formulées pendant 
 
 ### PNJ
 
-- [[🎭Hua Mingyue]] — [statistiques](<📊Hua Mingyue>)
+- [[🎭Hua Mingyue]] — [[📊Hua Mingyue|statistiques]]
 - [[Xiao Mei]]
 - [[🐒Sun WuKong]]
 - [[Mok Shi Min]]
 - [[Wan Yei]]
-- [[Jin Hang]] — [statistiques](<Jin Hang - Stat Bloc>)
+- [[👤Jin Hang]] — [[Jin Hang - Stat Bloc|statistiques]]
 
 ### Factions, créatures et adversaires
 
 - [[🏯Zhao]]
 - [[🏯Xiongnu]]
 - [[🏮Cheng Jiao et Quzhi]]
-- [[Clan de la griffe brisée]]
-- [[Brigand épéiste]] — [statistiques](<Brigand épéiste - Stat Bloc>)
-- [[Brigand archer]] — [statistiques](<Brigand archer - Stat Bloc>)
-- [[Brigand d’élite de la Griffe Brisée]] — [statistiques](<Brigand d’élite de la Griffe Brisée - Stat Bloc>)
-- [[👻 Fantôme de Soldat]] — [statistiques](<Fantôme de soldat - Stat Bloc>)
-- [[Épouse de Fu Hao - Revenante nuptiale]] — [statistiques](<Épouse de Fu Hao - Revenante nuptiale - Stat Bloc>)
+- [[Clan de la griffe brisée|Clan de la Griffe Brisée]]
+- [[Brigand épéiste]] — [[Brigand épéiste - Stat Bloc|statistiques]]
+- [[Brigand archer]] — [[Brigand archer - Stat Bloc|statistiques]]
+- [[Brigand d’élite de la Griffe Brisée]] — [[Brigand d’élite de la Griffe Brisée - Stat Bloc|statistiques]]
+- [[👻 Fantôme de Soldat]] — [[Fantôme de soldat - Stat Bloc|statistiques]]
+- [[Épouse de Fu Hao - Revenante nuptiale]] — [[Épouse de Fu Hao - Revenante nuptiale - Stat Bloc|statistiques]]
 - [[☄️Fu Hao (Démone)]]
 
 ### Règles fréquemment utiles
@@ -139,7 +139,7 @@ La composition exacte du premier convoi dépend des demandes formulées pendant 
 > - Mok Shi Min a étouffé les rapports sur la brume et les disparitions. Il a constitué l'escorte avec des mercenaires présentés comme des soldats ou des auxiliaires locaux.
 > - [[Wan Yei]] doit attendre que le convoi soit isolé dans la forêt, tuer la princesse si possible et faire passer l'attaque pour une conséquence du brigandage ou de la malédiction locale.
 > - [[☄️Fu Hao (Démone)|Fu Hao]] n'est alliée ni à Cheng Jiao, ni à Mok Shi Min, ni aux brigands. Elle perçoit en Hua Mingyue une femme sacrifiée à un mariage politique et veut la soustraire à cette union en la conservant auprès d'elle.
-> - [[Jin Hang]] part officiellement vers Jinyan, mais son inquiétude et les incohérences observées dans l'escorte le poussent à revenir sur ses pas et à suivre le convoi à distance.
+> - [[👤Jin Hang]] part officiellement vers Jinyan, mais son inquiétude et les incohérences observées dans l'escorte le poussent à revenir sur ses pas et à suivre le convoi à distance.
 
 ### 🎭 Motivation proposée pour [[Wan Yei]]
 
@@ -186,7 +186,7 @@ Ces réponses doivent être réutilisées plus tard, notamment pendant l'embusca
 - **Attitude :** digne, attentive et plus accessible qu'à l'audience.
 - **Objectif immédiat :** comprendre à qui sa sécurité vient d'être confiée.
 - **Ce qu'elle montre :** sa détermination à remplir son devoir.
-- **Ce qu'elle cache :** son attachement à [[Jin Hang]] et la peur de ne jamais revoir sa vie d'avant.
+- **Ce qu'elle cache :** son attachement à [[👤Jin Hang]] et la peur de ne jamais revoir sa vie d'avant.
 - **Ce qu'elle refuse :** être traitée comme une marchandise fragile ou comme une enfant.
 
 Quelques questions qu'elle peut poser aux PJ :
@@ -561,7 +561,7 @@ Les PJs sont très vite dirigés vers la [[Yanshan#Maison administrative|Maison 
 
 - [[Mok Shi Min]] — conseiller chargé de la ville pendant l'absence du commandant.
 - [[Wan Yei]] — chef de l'escorte préparée pour les PJ.
-- [[Jin Hang]] — jeune capitaine arrivé en avance pour annoncer la venue de la princesse.
+- [[👤Jin Hang]] — jeune capitaine arrivé en avance pour annoncer la venue de la princesse.
 - des fonctionnaires et soldats loyaux, mais mal informés ou placés sous l'autorité de Mok Shi Min.
 
 ### 🎭 Interprétation de [[Mok Shi Min]]
@@ -670,7 +670,7 @@ Lorsque les préparatifs sont achevés, les PJ disposent d'une soirée et d'une 
 Cette partie doit permettre de :
 
 - donner au groupe un lieu sûr, identifiable et directement exploitable pendant son séjour ;
-- présenter [[Jin Hang]] et expliquer précisément sa présence à Yanshan ;
+- présenter [[👤Jin Hang]] et expliquer précisément sa présence à Yanshan ;
 - montrer la transformation de l'expédition discrète en véritable convoi royal ;
 - laisser aux PJ une soirée d'enquête et de préparation ;
 - permettre, si les PJ s'en aperçoivent, la découverte de la relation entre Jin Hang et [[🎭Hua Mingyue]].
@@ -720,7 +720,7 @@ Les PJ peuvent modifier les tours de garde, placer l'un des leurs près de la pr
 > [!tip] 💡 Aide au MJ  
 > Cette auberge n'est pas un piège et aucune attaque n'y est prévue. Elle sert de base sûre et de petit espace d'enquête. La conspiration attend la forêt, où la disparition du convoi pourra être attribuée aux brigands ou à la malédiction.
 
-### 🎭 Présentation de [[Jin Hang]]
+### 🎭 Présentation de [[👤Jin Hang]]
 
 Jin Hang attend les PJ dans la salle commune ou dans la cour, au milieu des registres et du matériel qu'il vient de faire vérifier. Mok Shi Min le présente comme le jeune capitaine envoyé en avant de l'expédition.
 
@@ -800,7 +800,7 @@ Après la présentation, les PJ disposent de la soirée pour se reposer, inspect
 
 ### 🎭 Hua Mingyue et Jin Hang
 
-Hua Mingyue quitte discrètement le deuxième étage pour retrouver [[Jin Hang]] dans la galerie arrière ou dans la cour de l'auberge. Elle ne prend pas ce risque par caprice : elle pense qu'il s'agit peut-être de leur dernière rencontre avant son mariage.
+Hua Mingyue quitte discrètement le deuxième étage pour retrouver [[👤Jin Hang]] dans la galerie arrière ou dans la cour de l'auberge. Elle ne prend pas ce risque par caprice : elle pense qu'il s'agit peut-être de leur dernière rencontre avant son mariage.
 
 Une suivante déverrouille l'escalier de service et détourne brièvement l'attention d'un garde. Jin Hang quitte sa chambre du premier étage quelques instants plus tard.
 
@@ -1086,7 +1086,7 @@ Elles :
 - cherchent à l'emporter vers les profondeurs de la forêt ;
 - se replient si leur propre destruction devient probable.
 
-### Phase 4 — L'arrivée de [[Jin Hang]]
+### Phase 4 — L'arrivée de [[👤Jin Hang]]
 
 Jin Hang surgit depuis l'arrière du convoi ou par un chemin latéral. Il n'arrive pas pour gagner la bataille à la place des PJ, mais pour :
 

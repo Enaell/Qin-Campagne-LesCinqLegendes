@@ -1,3 +1,8 @@
+---
+type: pnj
+statut: brouillon
+public: mj
+---
 **Chef de XXX**
 **Stat bloc :**  lien vers le bloc de stat 
 

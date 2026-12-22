@@ -5,7 +5,7 @@
 
 ### Résumé :
 
-Ancien roi démon serpent, maître des **[[🦊Yao]], [[👹Gui]] et [[🧌Monstres]] corrompus**, [[🐍Huò shé]] fut scellé par cinq [[_Héros de la légende]] à la fin du règne des Zhou. Trop puissant pour être détruit, il fut emprisonné dans les corps et lignées de ses geôliers.
+Ancien roi démon serpent, maître des **[[_🦊 Yao]], [[👹Gui]] et [[_🧌 Monstres]] corrompus**, [[🐍Huò shé]] fut scellé par cinq [[_Héros de la légende]] à la fin du règne des Zhou. Trop puissant pour être détruit, il fut emprisonné dans les corps et lignées de ses geôliers.
 
 Aujourd’hui, les sceaux s’affaiblissent. Manipulant les héritiers humains et corrompant leurs cœurs, Huò shé attise leurs peurs, leurs désirs ou leur haine. Sa voix empoisonnée hante les rêves et les esprits faibles. Dans l’ombre, il rassemble ses légions de spectres, de démons et de monstres surnaturels pour préparer son retour.
 
@@ -36,7 +36,7 @@ Il agit rarement directement, préférant séduire ou asservir les ambitieux (co
     
 - **[[👑Sung Cho-Kuan]]** – Chef de la guilde des marchands, marionnette corrompue du serpent.
     
-- Légions de **[[👹Gui]] (esprits vengeurs)**, **[[🦊Yao]] (démons-animaux)**, **[[👻Fantômes et âmes tourmentées]]**, et **[[🧌Monstres surnaturels]]** (jiang shi, bêtes corrompues, etc.).
+- Légions de **[[👹Gui]] (esprits vengeurs)**, **[[_🦊 Yao]] (démons-animaux)**, **[[👻Fantômes et âmes tourmentées]]**, et **[[🧌Monstres surnaturels]]** (jiang shi, bêtes corrompues, etc.).
     
 
 ---
@@ -62,11 +62,11 @@ Les “légions” du Roi Démon ne sont pas une armée régulière, mais une nu
 
 - **Fantômes et revenants ([[👻Youlíng]])** – âmes mortes sur les champs de bataille, liées à [[🐍Huò shé]].
 
-- **[[👹Jiang Shi]] (cadavres animés)** – morts-vivants voraces qui bondissent et se nourrissent du sang.
+- **[[_🧟 Jiang shi|Jiang shi]] (cadavres animés)** – morts-vivants voraces qui bondissent et se nourrissent du sang.
 
-- **[[🦊Yao]] (esprits - animaux)** – renards, serpents, tigres ou corbeaux démoniaques.
+- **[[_🦊 Yao]] (esprits - animaux)** – renards, serpents, tigres ou corbeaux démoniaques.
 
-- **[[🧌Monstres]] corrompus** – araignées géantes, bêtes de cauchemar, aberrations des forêts.
+- **[[_🧌 Monstres]] corrompus** – araignées géantes, bêtes de cauchemar, aberrations des forêts.
 
 - **Serviteurs humains dévoyés** – sectes occultes, bandits ou généraux pervertis, utilisés comme chair à canon.
 

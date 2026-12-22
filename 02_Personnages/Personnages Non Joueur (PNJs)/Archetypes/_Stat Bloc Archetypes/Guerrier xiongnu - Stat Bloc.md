@@ -1,10 +1,10 @@
-### [\_🪷Aspects](_🪷Aspects) :
+### [[_🪷Aspects]] :
 
-- [⚙️Métal](⚙️Métal) : **3**
-- [💧Eau](💧Eau) : **3**
-- [🌳Bois](🌳Bois) : **1**
-- [🔥Feu](🔥Feu) : **2**
-- [🪨Terre](🪨Terre) : **1**
+- [[⚙️Métal]] : **3**
+- [[💧Eau]] : **3**
+- [[🌳Bois]] : **1**
+- [[🔥Feu]] : **2**
+- [[🪨Terre]] : **1**
 
 ---
 
@@ -24,7 +24,7 @@
 
 ---
 
-### [\_📚Talents](_📚Talents) :
+### [[_📚Talents]] :
 
 - Jiànshù (Escrime) : **2**
 - Équitation : **1**
@@ -32,14 +32,14 @@
 
 ---
 
-### [\_⚔️Manœuvres](_⚔️Manœuvres) :
+### [[_⚔️Manœuvres]] :
 
-- Jiànshù — [⚔️Combat monté](<⚔️Combat monté>)
-- Gongshù — [⚔️Embuscade](⚔️Embuscade)
+- Jiànshù — [[⚔️Combat monté]]
+- Gongshù — [[⚔️Embuscade]]
 
 ---
 
-### [\_☯️Taos](_☯️Taos) :
+### [[_☯️Taos]] :
 
 - —
 

@@ -121,9 +121,9 @@ L'un des lieux les plus importants économiquement. La qualité des montures ven
 ## 👥 Personnages
 
 - [[Yuan Shu]] — gouverneur de la commanderie.
-- [[Hua Mingyue]] — séjourne à Jinyan avant son départ vers les Xiongnu.
-- [[Sung Cho-Kuan]] — a personnellement escorté la princesse jusqu'à la ville.
-- [[Jin Hang]] — officier lié à la mission de la princesse.
+- [[🎭Hua Mingyue]] — séjourne à Jinyan avant son départ vers les Xiongnu.
+- [[👑Sung Cho-Kuan]] — a personnellement escorté la princesse jusqu'à la ville.
+- [[👤Jin Hang]] — officier lié à la mission de la princesse.
 
 ## 🏴 Factions et influences
 
@@ -146,7 +146,7 @@ Jinyan permet d'obtenir sans difficulté la plupart des biens et services couran
 - scribes et traducteurs ;
 - gardes et mercenaires.
 
-Les produits rares restent plus chers qu'à [[Handan]], mais les biens provenant des steppes peuvent au contraire être plus faciles à trouver.
+Les produits rares restent plus chers qu'à [[🏰Handan]], mais les biens provenant des steppes peuvent au contraire être plus faciles à trouver.
 
 ## 📖 Histoire et importance
 
@@ -163,7 +163,7 @@ Après les pertes militaires subies par le Zhao, les autorités ont encore davan
 - Le Zhao cherche activement à renforcer ses liens avec les peuples des steppes.
 - De nombreux soldats et mercenaires sont recrutés depuis quelques années.
 - [[Yanshan]] est la dernière véritable ville du Zhao avant une zone beaucoup moins sûre.
-- Le [[Clan de la Griffe Brisée]] opère dans la région mais évite généralement de s'approcher trop près de Jinyan.
+- Le [[Clan de la griffe brisée|Clan de la Griffe Brisée]] opère dans la région mais évite généralement de s'approcher trop près de Jinyan.
 
 ### En se renseignant
 
@@ -176,7 +176,7 @@ Après les pertes militaires subies par le Zhao, les autorités ont encore davan
 
 🔒 **MJ uniquement**
 
-- [[Sung Cho-Kuan]] a conçu la mission d'escorte comme une pièce de son plan visant les porteurs des sceaux.
+- [[👑Sung Cho-Kuan]] a conçu la mission d'escorte comme une pièce de son plan visant les porteurs des sceaux.
 - [[Yuan Shu]] soupçonne l'existence d'une fuite ou d'un traître, sans connaître l'identité du véritable manipulateur.
 - La discrétion demandée aux PJ jusqu'à Yanshan ne suffit pas : leurs adversaires connaissent déjà l'existence du convoi.
 

@@ -1,6 +1,8 @@
 ---
 aliases: []
-type: PNJ
+type: pnj
+statut: brouillon
+public: mj
 importance: mineur
 faction: []
 actes: []

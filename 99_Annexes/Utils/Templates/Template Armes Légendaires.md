@@ -1,3 +1,8 @@
+---
+type: arme-legendaire
+statut: brouillon
+public: mj
+---
 ### ⚔️ Résumé
 
  xxx

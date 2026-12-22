@@ -4,7 +4,7 @@
 
 Les PJ ont été convoqués à [[Jinyan]] par [[Yuan Shu]], gouverneur de la commanderie, sans connaître la véritable nature de leur mission.
 
-Lors d'une audience privée, ils découvrent qu'ils devront escorter [[🎭Hua Mingyue]], fille cadette du roi [[Zhao Daoxiangwang]], jusqu'au camp du Chanyu [[Chagok]] afin qu'elle épouse son fils aîné [[Djarga]].
+Lors d'une audience privée, ils découvrent qu'ils devront escorter [[🎭Hua Mingyue]], fille cadette du roi [[👑Zhao Daoxiangwang]], jusqu'au camp du Chanyu [[👑Chagok]] afin qu'elle épouse son fils aîné [[👤Djarga]].
 
 La mission dépasse cependant largement une simple escorte : les PJ devront également représenter les intérêts du Zhao et contribuer à conclure définitivement une alliance avec les [[🏯Xiongnu]].
 
@@ -21,7 +21,7 @@ Cette ouverture doit permettre de :
 - donner aux PJ leurs premières responsabilités diplomatiques ;
 - établir [[Yanshan]] et la forêt comme les dernières étapes avant les territoires xiongnu ;
 - introduire discrètement l'idée que certaines informations circulent anormalement vite ;
-- définir les marges de négociation dont disposeront les PJ face à [[Chagok]] ;
+- définir les marges de négociation dont disposeront les PJ face à [[👑Chagok]] ;
 - placer [[🎭Hua Mingyue]] sous la responsabilité directe du groupe.
 
 ---
@@ -45,11 +45,11 @@ La nature exacte de la mission, l'identité de [[🎭Hua Mingyue]] et leur desti
 
 Pendant cette ouverture, le MJ peut accéder directement aux descriptions suivantes :
 
-- [📖 Jinyan — Première impression](<Jinyan#👁️ Première impression>)
-- [📖 Résidence du gouverneur — Extérieur](<Résidence du gouverneur de Jinyan#👁️ Extérieur>)
-- [📖 Salle d'audience](<Résidence du gouverneur de Jinyan#Salle d'audience>)
-- [📖 Yuan Shu — Apparence et comportement](<Yuan Shu#👁️ Apparence et comportement visible>)
-- [📖 Hua Mingyue — Apparence et comportement](<🎭Hua Mingyue#👁️ Apparence et comportement visible>)
+- [[Jinyan#👁️ Première impression|📖 Jinyan — Première impression]]
+- [[Résidence du gouverneur de Jinyan#👁️ Extérieur|📖 Résidence du gouverneur — Extérieur]]
+- [[Résidence du gouverneur de Jinyan#Salle d'audience|📖 Salle d'audience]]
+- [[Yuan Shu#👁️ Apparence et comportement visible|📖 Yuan Shu — Apparence et comportement]]
+- [[🎭Hua Mingyue#👁️ Apparence et comportement visible|📖 Hua Mingyue — Apparence et comportement]]
 
 ---
 
@@ -59,13 +59,13 @@ Pendant cette ouverture, le MJ peut accéder directement aux descriptions suivan
 
 Les PJ arrivent à :
 
-[📖 Jinyan — Première impression](<Jinyan#👁️ Première impression>)
+[[Jinyan#👁️ Première impression|📖 Jinyan — Première impression]]
 
 Leur présence est attendue.
 
 Dès qu'ils se présentent aux autorités, ils sont dirigés vers la :
 
-[📖 Résidence du gouverneur — Extérieur](<Résidence du gouverneur de Jinyan#👁️ Extérieur>)
+[[Résidence du gouverneur de Jinyan#👁️ Extérieur|📖 Résidence du gouverneur — Extérieur]]
 
 Ils peuvent laisser leurs chevaux et une partie de leurs affaires dans la cour extérieure avant d'être conduits jusqu'à la salle d'audience.
 
@@ -90,7 +90,7 @@ L'alliance avec les Xiongnu doit ainsi apparaître immédiatement comme autre ch
 
 ## Entrée dans la salle
 
-Utiliser : [📖 Salle d'audience](<Résidence du gouverneur de Jinyan#Salle d'audience>)
+Utiliser : [[Résidence du gouverneur de Jinyan#Salle d'audience|📖 Salle d'audience]]
 
 Puis compléter avec :
 
@@ -108,7 +108,7 @@ Puis compléter avec :
 
 Présenter ensuite :
 
-[📖 Hua Mingyue — Apparence et comportement](<🎭Hua Mingyue#👁️ Apparence et comportement visible>)
+[[🎭Hua Mingyue#👁️ Apparence et comportement visible|📖 Hua Mingyue — Apparence et comportement]]
 
 Yuan Shu laisse quelques instants aux PJ pour observer la jeune femme ou éventuellement reconnaître la princesse avant de commencer.
 
@@ -198,7 +198,7 @@ Cette prudence doit sembler raisonnable sans pousser immédiatement les PJ à ch
 - suivants supplémentaires ;
 - une escorte connaissant les routes frontalières.
 
-À l'[[Avant-poste abandonné]], ils doivent retrouver une petite délégation xiongnu chargée de les conduire jusqu'au camp de [[Chagok]].
+À l'[[Avant-poste abandonné]], ils doivent retrouver une petite délégation xiongnu chargée de les conduire jusqu'au camp de [[👑Chagok]].
 
 
 ---
@@ -234,7 +234,7 @@ Il conseille néanmoins aux PJ capables de traiter avec les esprits de ne pas co
 
 Yuan Shu ne demande pas aux PJ de construire un traité entièrement nouveau.
 
-L'essentiel a déjà été négocié avec les représentants de [[Chagok]].
+L'essentiel a déjà été négocié avec les représentants de [[👑Chagok]].
 
 En revanche, plusieurs éléments doivent encore être finalisés.
 
@@ -450,11 +450,11 @@ Les PJ peuvent interroger Yuan Shu ou Hua Mingyue.
 
 ## Sujets probables
 
-- [[Chagok]]
+- [[👑Chagok]]
 - les [[🏯Xiongnu]]
 - [[Yanshan]]
 - la forêt
-- [[Djarga]]
+- [[👤Djarga]]
 - le mariage
 - les termes de l'alliance
 - la concession territoriale
@@ -549,7 +549,7 @@ Les PJ sont libres de :
 > - [[Yuan Shu]] agit sincèrement pour protéger la commanderie ;
 > - [[🎭Hua Mingyue]] ignore le véritable complot ;
 >- [[👑Sung Cho-Kuan]] connaît l'existence de l'expédition et son itinéraire général ;
->- Sung Cho-Kuan a manipulé [[Cheng Jiao]] afin qu'il cherche à saboter l'alliance entre le Zhao et les Xiongnu ;
+>- Sung Cho-Kuan a manipulé [[👑Cheng Jiao]] afin qu'il cherche à saboter l'alliance entre le Zhao et les Xiongnu ;
 >- [[Mok Shi Min]] participe au complot à [[Yanshan]] ;
 >- le commandant de Yanshan est loyal au Zhao mais a été éloigné de la ville par une fausse menace militaire ;
 >- [[Wan Yei]] et les hommes qui constitueront l'escorte traîtresse sont déjà en place ;
@@ -571,7 +571,7 @@ Les PJ sont libres de :
 - les PJ connaissent leur destination ;
 - ils comprennent l'objectif politique et économique de leur mission ;
 - ils possèdent les documents et présents diplomatiques ;
-- ils connaissent leur marge de négociation avec [[Chagok]] ;
+- ils connaissent leur marge de négociation avec [[👑Chagok]] ;
 - ils savent que la route entre [[Yanshan]] et les steppes est dangereuse ;
 - ils ont été avertis que certaines informations semblent circuler anormalement vite ;
 - ils peuvent avoir découvert des anomalies supplémentaires dans les rapports venant de Yanshan ;

@@ -36,7 +36,7 @@ Cet index regroupe les animaux, esprits, morts-vivants, démons et créatures fa
 
 ## Jiang shi
 
-- [[_🧟 Jiang shi]]
+- [[_🧟 Jiang shi|Jiang shi]]
 - [[🧟 Jiang shi nouveau-né]]
 - [[🧟 Jiang shi moyen]]
 - [[🧟 Puissant jiang shi]]

@@ -1,10 +1,10 @@
-### [\_🪷Aspects](_🪷Aspects) :
+### [[_🪷Aspects]] :
 
-- [⚙️Métal](⚙️Métal) : **4**
-- [💧Eau](💧Eau) : **3**
-- [🌳Bois](🌳Bois) : **2**
-- [🔥Feu](🔥Feu) : **3**
-- [🪨Terre](🪨Terre) : **3**
+- [[⚙️Métal]] : **4**
+- [[💧Eau]] : **3**
+- [[🌳Bois]] : **2**
+- [[🔥Feu]] : **3**
+- [[🪨Terre]] : **3**
 
 ---
 
@@ -24,7 +24,7 @@
 
 ---
 
-### [\_📚Talents](_📚Talents) :
+### [[_📚Talents]] :
 
 - Herboristerie : **1**
 - Perception : **3**
@@ -40,20 +40,20 @@
 
 ---
 
-### [\_⚔️Manœuvres](_⚔️Manœuvres) :
+### [[_⚔️Manœuvres]] :
 
-- Gongshù — [⚔️Tir rapide](<⚔️Tir rapide>)
-- Gongshù — [⚔️Tir lointain](<⚔️Tir lointain>)
-- Jiànshù — [⚔️Bloquer](⚔️Bloquer)
-- Jiànshù — [⚔️Double parade](<⚔️Double parade>)
-- Jiànshù — [⚔️Feinte](⚔️Feinte)
-- Jiànshù — [⚔️Désarmer](⚔️Désarmer)
-- Jiànshù — [⚔️Attaque suicide](<⚔️Attaque suicide>)
-- Jiànshù — [⚔️Combat monté](<⚔️Combat monté>)
+- Gongshù — [[⚔️Tir rapide]]
+- Gongshù — [[⚔️Tir lointain]]
+- Jiànshù — [[⚔️Bloquer]]
+- Jiànshù — [[⚔️Double parade]]
+- Jiànshù — [[⚔️Feinte]]
+- Jiànshù — [[⚔️Désarmer]]
+- Jiànshù — [[⚔️Attaque suicide]]
+- Jiànshù — [[⚔️Combat monté]]
 
 ---
 
-### [\_☯️Taos](_☯️Taos) :
+### [[_☯️Taos]] :
 
 - Tao du Souffle destructeur : **2**
 - Tao du Corps renforcé : **2**

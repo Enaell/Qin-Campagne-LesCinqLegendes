@@ -113,21 +113,21 @@ Les PJ peuvent désormais tenter un exorcisme complet. Cheng Jiao offre des levi
 
 ### Personnages et histoire
 
-- [[☄️Fu Hao (Démone)]] — [statistiques](<📊Fu Hao (Démone)>)
+- [[☄️Fu Hao (Démone)]] — [[📊Fu Hao (Démone)|statistiques]]
 - [[☄️Fu Hao]]
 - [[🦋Shen Tai]]
-- [[👑Cheng Jiao]] — [statistiques](<📊Cheng Jiao>)
-- [[🎭Hua Mingyue]] — [statistiques](<📊Hua Mingyue>)
-- [[Jin Hang]] — [statistiques](<Jin Hang - Stat Bloc>)
+- [[👑Cheng Jiao]] — [[📊Cheng Jiao|statistiques]]
+- [[🎭Hua Mingyue]] — [[📊Hua Mingyue|statistiques]]
+- [[👤Jin Hang]] — [[Jin Hang - Stat Bloc|statistiques]]
 - [[🌟 Les Cinq Légendes — repères historiques et narratifs]]
 - [[🗓️ Chronologie des Cinq Légendes (−500 → −453 av. J.-C.)]]
 
 ### Adversaires et objets
 
 - [[Combat_Fu_Hao]]
-- [[Épouse de Fu Hao - Revenante nuptiale]] — [statistiques](<Épouse de Fu Hao - Revenante nuptiale - Stat Bloc>)
-- [[👻 Fantôme de Soldat]] — [statistiques](<Fantôme de soldat - Stat Bloc>)
-- [[🔱Cœur-de-Montagne]] — [statistiques](<📊Stats Cœur-de-Montagne>)
+- [[Épouse de Fu Hao - Revenante nuptiale]] — [[Épouse de Fu Hao - Revenante nuptiale - Stat Bloc|statistiques]]
+- [[👻 Fantôme de Soldat]] — [[Fantôme de soldat - Stat Bloc|statistiques]]
+- [[🔱Cœur-de-Montagne]] — [[📊Stats Cœur-de-Montagne|statistiques]]
 
 ---
 

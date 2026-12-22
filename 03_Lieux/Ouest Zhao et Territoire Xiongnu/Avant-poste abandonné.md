@@ -4,7 +4,7 @@
 
 Ancien fortin du [[🏯Zhao]] situé à la sortie de la [[Forêt maudite de Fu Hao]], l'avant-poste devait servir de point de rencontre entre la délégation du Zhao et les éclaireurs [[🏯Xiongnu]].
 
-Lorsque les PJ y arrivent, la délégation xiongnu a été massacrée. Seul [[🎭Sargaï]], grièvement blessé, a survécu et s'est réfugié dans l'ancien temple avec le corps de [[Djarga]].
+Lorsque les PJ y arrivent, la délégation xiongnu a été massacrée. Seul [[🎭Sargaï]], grièvement blessé, a survécu et s'est réfugié dans l'ancien temple avec le corps de [[👤Djarga]].
 
 ## 🎭 Fonction narrative
 
@@ -19,7 +19,7 @@ Lorsque les PJ y arrivent, la délégation xiongnu a été massacrée. Seul [[�
 - **Position :** petite colline au-delà de la forêt.
 - **Dimensions :** quelques dizaines de mètres de côté.
 - **État :** vétuste mais encore défendable.
-- **Occupants au début :** [[Sargaï]], [[Djarga]] mort, traces des assaillants.
+- **Occupants au début :** [[🎭Sargaï]], [[👤Djarga]] mort, traces des assaillants.
 
 ### 👁️ Approche du fort
 
@@ -114,7 +114,7 @@ Il est suffisamment important pour servir d'abri et de dernier refuge.
 > **À lire aux PJ :**  
 > Le temple contraste avec le reste du fort. Ses boiseries ont souffert du temps mais sa structure demeure solide. À l'intérieur, l'air est froid et chargé de poussière. Des statues anciennes observent la salle depuis l'ombre, tandis qu'un large pilier central soutient l'étage. Sur l'un des murs s'étend une immense fresque aux couleurs ternies.
 
-C'est ici que [[Sargaï]] s'est barricadé avec le corps de [[Djarga]].
+C'est ici que [[🎭Sargaï]] s'est barricadé avec le corps de [[👤Djarga]].
 
 ## 🖼️ Fresque des Cinq Légendes
 
@@ -185,8 +185,8 @@ Au cours de la nuit, la brume de la [[Forêt maudite de Fu Hao]] peut atteindre 
 
 Sans protection, elle peut amener :
 
-- [[Fantôme de soldat]] ;
-- [[Épouse de Fu Hao — Revenante nuptiale]] ;
+- [[👻 Fantôme de Soldat]] ;
+- [[Épouse de Fu Hao - Revenante nuptiale]] ;
 - manifestations surnaturelles.
 
 Des talismans ou protections d'exorcisme placés dans le temple bénéficient de la nature spirituelle du bâtiment : la brume semble alors contourner la zone protégée.
@@ -198,7 +198,7 @@ Au coucher du soleil, une dizaine d'hommes liés au [[🏯Qin]] tentent de s'inf
 Leurs objectifs :
 
 1. éliminer les Xiongnu survivants ;
-2. tuer ou capturer [[Hua Mingyue]] ;
+2. tuer ou capturer [[🎭Hua Mingyue]] ;
 3. achever les témoins de l'embuscade.
 
 Le fort offre de nombreuses possibilités tactiques :
