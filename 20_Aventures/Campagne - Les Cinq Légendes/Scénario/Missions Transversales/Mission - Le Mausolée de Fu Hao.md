@@ -113,7 +113,7 @@ Les PJ peuvent désormais tenter un exorcisme complet. Cheng Jiao offre des levi
 
 ### Personnages et histoire
 
-- [[☄️Fu Hao — Démone|☄️Fu Hao (Démone)]] — [[📊Fu Hao (Démone)|statistiques]]
+- [[☄️Fu Hao — Démone|☄️Fu Hao]] — [[📊Fu Hao — Démone|statistiques]]
 - [[☄️Fu Hao]]
 - [[🦋Shen Tai]]
 - [[👑Cheng Jiao]] — [[📊Cheng Jiao|statistiques]]

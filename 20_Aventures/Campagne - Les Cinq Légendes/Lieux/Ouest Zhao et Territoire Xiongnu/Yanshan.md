@@ -130,7 +130,7 @@ Les produits de luxe sont rares et chers.
 > [!danger] 🔒 MJ uniquement
 >- [[Mok Shi Min]] participe à la préparation de l'embuscade.
 >- L'escorte remise aux PJ est infiltrée par des hommes liés au [[Clan de la griffe brisée|Clan de la Griffe Brisée]].
->- Les disparitions liées aux futurs mariages ont pour origine la malédiction de [[☄️Fu Hao]].
+>- Les disparitions liées aux futurs mariages ont pour origine la malédiction de [[☄️Fu Hao — Démone|☄️Fu Hao]].
 >- Une tentative d'alliance semblable a déjà été frappée par la malédiction environ quarante ans auparavant.
 > - Le commandant de Yanshan n'est pas impliqué dans le complot. Quelques jours avant l'arrivée des PJ, plusieurs rapports concordants lui ont signalé des mouvements inquiétants du Qin en direction de NaoHan. Ces renseignements ont été fabriqués ou déformés par les agents de Cheng Jiao.
 > - Mok Shi Min a encouragé le commandant à prendre la menace au sérieux et à partir avec l'essentiel des forces disponibles. Son objectif était de laisser Yanshan sous son autorité au moment précis où la délégation de Hua Mingyue traverserait la ville

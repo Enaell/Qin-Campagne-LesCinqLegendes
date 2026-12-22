@@ -384,7 +384,7 @@ Avant Quzhi, les PJ peuvent entrevoir ou atteindre cette chambre après une vict
 
 | Présence                                  | Zone habituelle                     | Intention                                                              |
 | ----------------------------------------- | ----------------------------------- | ---------------------------------------------------------------------- |
-| [[☄️Fu Hao — Démone\|☄️Fu Hao (Démone)]]                     | Sanctuaire intérieur                | Retrouver et punir Shen Tai ; protéger son domaine                     |
+| [[☄️Fu Hao — Démone\|☄️Fu Hao]]                     | Sanctuaire intérieur                | Retrouver et punir Shen Tai ; protéger son domaine                     |
 | [[Épouse de Fu Hao - Revenante nuptiale]] | Ailes et galeries                   | Capturer les futures mariées ; défendre Fu Hao                         |
 | Fantômes de soldats                       | Abords et grande caverne            | Rejouer les derniers combats ; parfois attaquer les uniformes reconnus |
 | Victime récente                           | Chambre de préparation              | Survivre et être libérée                                               |

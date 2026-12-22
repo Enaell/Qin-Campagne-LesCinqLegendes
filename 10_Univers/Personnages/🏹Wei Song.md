@@ -1,18 +1,24 @@
-**Héroïne – Archère des steppes Xiongnu**
-
 ---
-### 📍 Localisation
-
-- L’arc de Wei Song est conservé par les Xiongnu, transmis de **Chanyu en Chanyu**.
-- Il est exposé au-dessus du trône de la grande tribu, symbole de pouvoir et de protection.
-
+type: personnage
+statut: pret
+public: mj
+aventure: commun
 ---
-### ⚔️ Arme légendaire : **L’Arc des Vipères Noires**
+# 🏹 Wei Song
 
-Arc indestructible qui ne nécessite pas de flèches ordinaires : il en génère de lui-même. Ses tirs peuvent embraser l’air, frapper avec la force d’une ruade de destrier céleste ou cribler ses ennemis d’une nuée meurtrière.
+Héroïne – Archère des steppes Xiongnu. Une des [[_Héros de la légende|Cinq Légendes]].
 
----
-### 📚 [[🌳Histoire]]
+## Versions
+
+| Époque | Note |
+|---|---|
+| Jeunesse (préquelle, personnage joueur) | [[🏹Wei Song — Préquelle]] |
+| Deux siècles plus tard (campagne, héritage) | [[🏹Wei Song — Héritage]] |
+
+## Ce qui s'est passé
+
+> [!danger] MJ uniquement
+> Ce récit est postérieur à la préquelle : ses joueurs ne doivent pas le connaître.
 
 Fille du Chanyu des Xiongnu, **Wei Song** fut une cavalière et archère incomparable. La légende raconte même que personne ne l'avait jamais vue manquer une cible.
 
@@ -22,8 +28,12 @@ Restée proche de Fu Hao, elle mena pourtant l’armée qui écrasa la rébellio
 
 Sa vie entière fut marquée par cette soif de vengeance, qu’elle ne put jamais assouvir.
 
----
-### 🔮 Héritier & Sceau du Démon
+## Arme légendaire
 
-- **Héritier :** Le roi du Zhao, dernier descendant de Wei Song, vieilli, malade et sans héritier.
-- **Lien au sceau :** Porteur d’un fragment scellé de Huò Shé. La corruption du Serpent nourrit sa maladie et affaiblit le sceau. À la mort du roi, quasiment inéluctable, le sceau cédera et Huò Shé retrouvera presque toute sa puissance.
+L’arc [[🔱Brasier des Steppes]]
+
+Arc indestructible qui ne nécessite pas de flèches ordinaires : il en génère de lui-même. Ses tirs peuvent embraser l’air, frapper avec la force d’une ruade de destrier céleste ou cribler ses ennemis d’une nuée meurtrière.
+
+## Points à trancher
+
+- Ce que la légende raconte dans le monde, par opposition à ce qui s'est passé, reste à écrire.

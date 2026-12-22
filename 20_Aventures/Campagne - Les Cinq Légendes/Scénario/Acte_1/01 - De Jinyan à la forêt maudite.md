@@ -115,7 +115,7 @@ La composition exacte du premier convoi dépend des demandes formulées pendant 
 - [[Brigand d’élite de la Griffe Brisée]] — [[Brigand d’élite de la Griffe Brisée - Stat Bloc|statistiques]]
 - [[👻 Fantôme de Soldat]] — [[Fantôme de soldat - Stat Bloc|statistiques]]
 - [[Épouse de Fu Hao - Revenante nuptiale]] — [[Épouse de Fu Hao - Revenante nuptiale - Stat Bloc|statistiques]]
-- [[☄️Fu Hao — Démone|☄️Fu Hao (Démone)]]
+- [[☄️Fu Hao — Démone|☄️Fu Hao]]
 
 ### Règles fréquemment utiles
 

@@ -48,4 +48,4 @@ La scène permet :
 
 ## 🔮 Développement possible
 > [!tip] Piste à décider plus tard
-> Le brouillon ne précise pas le sort de sa mère. Il serait possible de relier sa disparition à [[☄️Fu Hao]] ou aux femmes enlevées dans la forêt, mais ce lien n'est pas encore établi.
+> Le brouillon ne précise pas le sort de sa mère. Il serait possible de relier sa disparition à [[☄️Fu Hao — Démone|☄️Fu Hao]] ou aux femmes enlevées dans la forêt, mais ce lien n'est pas encore établi.

@@ -1,6 +1,12 @@
+---
+type: pj
+statut: pret
+public: joueurs
+aventure: prequelle
+---
 # 🦋 Shen Tai — La lame invisible
 
-Liens : [[🦋Shen Tai — Préquelle|🦋Shen Tai]] · futur [[🔱Ailes Ecarlates]]
+Liens : futur [[🔱Ailes Ecarlates]]
 
 ## 🎭 Résumé
 

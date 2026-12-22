@@ -60,7 +60,7 @@ Elle retrouve secrètement [[👤Jin Hang]] pendant la nuit. Leur relation peut 
 #### La forêt
 Elle est la cible de deux menaces distinctes :
 - les mercenaires liés au complot de [[👑Cheng Jiao]] ;
-- les mariées surnaturelles de [[☄️Fu Hao]].
+- les mariées surnaturelles de [[☄️Fu Hao — Démone|☄️Fu Hao]].
 
 #### Avant-poste Xiongnu
 La découverte de la mort de [[👤Djarga]] remet en cause les termes du mariage.

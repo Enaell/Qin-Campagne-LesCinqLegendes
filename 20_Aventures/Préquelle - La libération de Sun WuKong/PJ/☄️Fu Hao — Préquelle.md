@@ -1,6 +1,12 @@
+---
+type: pj
+statut: pret
+public: joueurs
+aventure: prequelle
+---
 # ☄️ Fu Hao — La montagne immobile
 
-Liens : [[☄️Fu Hao — Préquelle|☄️Fu Hao]] · future [[🔱Cœur-de-Montagne]]
+Liens : future [[🔱Cœur-de-Montagne]]
 
 ## 🎭 Résumé
 

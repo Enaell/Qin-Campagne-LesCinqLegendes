@@ -1,6 +1,12 @@
+---
+type: pj
+statut: pret
+public: joueurs
+aventure: prequelle
+---
 # 🍶 Sima Zian — L'apprenti qui voit l'invisible
 
-Liens : [[🍶Sima Zian — Préquelle|🍶Sima Zian]] · future [[🔱Cape des Brumes]]
+Liens : future [[🔱Cape des Brumes]]
 
 ## 🎭 Résumé
 

@@ -37,11 +37,11 @@ Le matériau actuel ne précise pas sa motivation personnelle. Il participe tout
 ## 📖 Rôle dans l'Acte I
 Wan Yei prend la tête du premier groupe de gardes remis aux PJ. La seconde moitié de l'escorte rejoint le convoi plus tard et comprend des hommes déjà rencontrés comme brigands au village de pêcheurs.
 
-Une fois le groupe engagé dans la forêt et la brume levée, les traîtres attaquent. La trahison coïncide avec l'intervention des fantômes et des mariées surnaturelles de [[☄️Fu Hao]], transformant l'embuscade en chaos.
+Une fois le groupe engagé dans la forêt et la brume levée, les traîtres attaquent. La trahison coïncide avec l'intervention des fantômes et des mariées surnaturelles de [[☄️Fu Hao — Démone|☄️Fu Hao]], transformant l'embuscade en chaos.
 
 ## 🔒 Secrets
 > [!danger] 🔒 MJ uniquement
-> Wan Yei et ses hommes ne sont pas loyaux. Leur attaque n'est pas coordonnée avec [[☄️Fu Hao]] : **les deux menaces se déclenchent au même moment mais poursuivent des objectifs différents**.
+> Wan Yei et ses hommes ne sont pas loyaux. Leur attaque n'est pas coordonnée avec [[☄️Fu Hao — Démone|☄️Fu Hao]] : **les deux menaces se déclenchent au même moment mais poursuivent des objectifs différents**.
 
 ## ⚠️ Points à trancher
 > [!question] Motivation personnelle

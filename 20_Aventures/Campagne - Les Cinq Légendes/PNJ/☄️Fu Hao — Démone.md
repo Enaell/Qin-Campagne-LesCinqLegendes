@@ -1,6 +1,12 @@
+---
+type: pnj
+statut: pret
+public: mj
+aventure: cinq-legendes
+---
 # ☄️ Fu Hao — Démone
 
-[[📊Fu Hao (Démone)|Stat Bloc]]
+[[📊Fu Hao — Démone|Stat Bloc]] · Son histoire : [[☄️Fu Hao]]
 
 ## 📌 Résumé
 
@@ -18,6 +24,17 @@ Ancienne membre des [[_Héros de la légende|Cinq Légendes]] et héroïne deven
 > Même dans la mort, Fu Hao conserve l’allure d’une guerrière faite pour commander. Sa présence semble remplir l’espace autour d’elle et la masse gigantesque qu’elle manie paraît presque naturelle entre ses mains. Sa colère n’a rien d’une rage désordonnée : elle ressemble davantage à une haine ancienne devenue la seule chose capable de la maintenir dans le monde des vivants.
 
 Ses mouvements et sa posture rappellent encore la générale qu’elle fut. Lorsque sa malédiction prend le dessus, toute trace d’humanité semble disparaître derrière une violence froide et surnaturelle.
+
+## 📍 Localisation
+
+- Hante son ancien mausolée, au nord-ouest du Zhao : [[Mausolée de Fu Hao]].
+- Sa colère corrompt les terres alentour ([[Forêt maudite de Fu Hao]]), infestées de spectres et de ses concubines mortes-vivantes.
+
+## 🔮 Sceau du démon
+
+- Elle existe toujours sous forme de morte-vivante.
+- **Sa destruction ou son exorcisme** brise un sceau du démon.
+- Elle est donc une cible majeure des PJ et de [[🐍Huò shé]].
 
 ## 🎯 Motivations
 

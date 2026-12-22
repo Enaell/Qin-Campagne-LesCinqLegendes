@@ -26,7 +26,7 @@ Au repos, elles sont calmes, gracieuses et presque irréelles. Lorsqu’elles co
 
 ## 🤝 Relations
 
-- [[☄️Fu Hao|Fu Hao]] — maîtresse et « protectrice » auxquelles elles sont entièrement liées.
+- [[☄️Fu Hao — Démone|Fu Hao]] — maîtresse et « protectrice » auxquelles elles sont entièrement liées.
 - [[🎭Hua Mingyue|Hua Mingyue]] — cible à capturer vivante.
 - Les hommes — peuvent être charmés, attirés à l’écart puis tués s’ils représentent un obstacle.
 

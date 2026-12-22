@@ -165,7 +165,7 @@ Cette chronologie se modifie naturellement si les PJ attaquent le camp, fuient p
 - [[👑Chagok]] — [[📊Chagok|statistiques]]
 - [[👑Cheng Jiao]]
 - [[🐒Sun WuKong]]
-- [[☄️Fu Hao — Démone|☄️Fu Hao (Démone)]] — [[📊Fu Hao (Démone)|statistiques]]
+- [[☄️Fu Hao — Démone|☄️Fu Hao]] — [[📊Fu Hao — Démone|statistiques]]
 
 ### Factions et adversaires
 

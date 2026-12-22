@@ -159,7 +159,7 @@ L’Exorciste perçoit correctement qu’il existe un phénomène commun mais ne
 
 Il l’intègre donc à la mission pour une raison précise.
 
-Les terres promises aux Xiongnu ont été choisies parce qu’elles sont contaminées par [[☄️Fu Hao]]. Une fois le groupe confronté à cette corruption, [[👑Sung Cho-Kuan]] parie que l’Exorciste **refusera moralement de repartir sans tenter de purifier les lieux**.
+Les terres promises aux Xiongnu ont été choisies parce qu’elles sont contaminées par [[☄️Fu Hao — Démone|☄️Fu Hao]]. Une fois le groupe confronté à cette corruption, [[👑Sung Cho-Kuan]] parie que l’Exorciste **refusera moralement de repartir sans tenter de purifier les lieux**.
 
 C’est exactement ce dont il a besoin.
 

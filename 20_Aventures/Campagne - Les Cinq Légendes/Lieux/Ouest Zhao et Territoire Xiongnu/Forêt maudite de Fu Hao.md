@@ -2,7 +2,7 @@
 
 ## 📌 Résumé
 
-Vaste forêt située entre les dernières terres réellement contrôlées depuis [[Yanshan]] et les zones menant aux steppes, cette région est lentement corrompue par la présence de [[☄️Fu Hao]].
+Vaste forêt située entre les dernières terres réellement contrôlées depuis [[Yanshan]] et les zones menant aux steppes, cette région est lentement corrompue par la présence de [[☄️Fu Hao — Démone|☄️Fu Hao]].
 
 La brume, les fantômes et les disparitions ont fait de la forêt un endroit redouté. Son influence vise particulièrement les **futures épouses traversant ces terres**, que Fu Hao cherche dans sa folie à « protéger » du mariage en les ramenant auprès d'elle.
 
@@ -16,7 +16,7 @@ La brume, les fantômes et les disparitions ont fait de la forêt un endroit red
 
 - **Type :** forêt ancienne et maudite.
 - **Région :** marge septentrionale du Zhao.
-- **Influence surnaturelle :** [[☄️Fu Hao]].
+- **Influence surnaturelle :** [[☄️Fu Hao — Démone|☄️Fu Hao]].
 - **Accès principaux :**
   - depuis [[Yanshan]] ;
   - depuis l'[[Avant-poste abandonné]] ;

@@ -8,7 +8,7 @@ Lorsque les PJ y arrivent, la délégation xiongnu a été massacrée. Seul [[�
 
 ## 🎭 Fonction narrative
 
-- **Rôle :** exploration, enquête, siège nocturne, première grande révélation sur [[☄️Fu Hao]].
+- **Rôle :** exploration, enquête, siège nocturne, première grande révélation sur [[☄️Fu Hao — Démone|☄️Fu Hao]].
 - **Temps prévu :** une longue scène à une demi-séance.
 - **Importance :** élevée.
 - **Type :** lieu d'exploration détaillé.
@@ -145,7 +145,7 @@ En activant successivement l'homme et la femme se tenant la main, une dalle secr
 Elle contient :
 
 - une carapace de tortue gravée ;
-- des inscriptions identifiant la femme comme [[☄️Fu Hao]] ;
+- des inscriptions identifiant la femme comme [[☄️Fu Hao — Démone|☄️Fu Hao]] ;
 - des informations sur son jugement, son exécution et les précautions prises pour empêcher son retour ;
 - les restes d'un exemplaire de **La Chute des Cinq Légendes**, qui tombe en poussière lorsqu'on tente de le manipuler.
 
@@ -225,7 +225,7 @@ Le fort offre de nombreuses possibilités tactiques :
 
 ### Révélation majeure
 
-La fresque lie directement les événements actuels à [[☄️Fu Hao]] et à un récit beaucoup plus ancien.
+La fresque lie directement les événements actuels à [[☄️Fu Hao — Démone|☄️Fu Hao]] et à un récit beaucoup plus ancien.
 
 
 ## 🔒 Secrets

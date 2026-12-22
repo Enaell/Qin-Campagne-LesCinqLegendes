@@ -1,3 +1,9 @@
+---
+type: stat-bloc
+statut: pret
+public: mj
+aventure: cinq-legendes
+---
 ### [[_🪷Aspects]] :
 
 - [[⚙️Métal]] : **6**

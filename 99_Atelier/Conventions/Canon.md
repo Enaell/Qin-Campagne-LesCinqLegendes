@@ -29,7 +29,6 @@ Référence courte. En cas de doute sur les dates : [[🗓️ Chronologie des Ci
 ## Points à trancher
 
 > [!question]
-> - Fu Hao est notée « Fang Shi » dans sa fiche de héros : à remplacer par « jiang shi » ?
 > - Fiches à écrire : Huò shé, Daji, Quzhi, Handan, Lü Buwei, Qiao Wen.
 > - Identité du chef actuel de la Griffe Brisée.
 > - Contenu des Actes II et III.

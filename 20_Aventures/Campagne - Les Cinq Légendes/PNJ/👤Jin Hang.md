@@ -40,7 +40,7 @@ Arrivé en avance pour annoncer la venue de la princesse, il est présenté aux 
 Pendant la nuit, il retrouve secrètement Hua Mingyue. Si les PJ les découvrent, il leur demande de les aider à trouver une solution pour éviter le mariage, tout en admettant que leur devoir peut exiger leur séparation.
 
 #### Forêt
-Lors de l'attaque combinée des mercenaires et des créatures de [[☄️Fu Hao]], il rejoint les PJ pour sauver la princesse et propose de fuir vers l'ancien avant-poste.
+Lors de l'attaque combinée des mercenaires et des créatures de [[☄️Fu Hao — Démone|☄️Fu Hao]], il rejoint les PJ pour sauver la princesse et propose de fuir vers l'ancien avant-poste.
 
 ## 🔒 Secrets
 > [!danger] 🔒 MJ uniquement

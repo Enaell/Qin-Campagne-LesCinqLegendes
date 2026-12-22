@@ -1,6 +1,12 @@
+---
+type: pj
+statut: pret
+public: joueurs
+aventure: prequelle
+---
 # 🏹 Wei Song — Le feu des steppes
 
-Liens : [[🏹Wei Song — Préquelle|🏹Wei Song]] · futur [[🔱Brasier des Steppes]]
+Liens : futur [[🔱Brasier des Steppes]]
 
 ## 🎭 Résumé
 

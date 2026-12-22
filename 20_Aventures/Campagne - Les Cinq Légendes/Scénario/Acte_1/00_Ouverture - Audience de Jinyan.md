@@ -295,7 +295,7 @@ Yuan Shu montre directement sur la grande carte de la commanderie la région qu'
 >- est associée depuis longtemps à des disparitions et phénomènes étranges ;
 >- contient notamment la zone où se trouve l'ancien [[Mausolée de Fu Hao]].
 >
->Yuan Shu ignore la véritable nature de [[☄️Fu Hao]], mais il sait que cette terre est considérée comme maudite et pratiquement inexploitable.
+>Yuan Shu ignore la véritable nature de [[☄️Fu Hao — Démone|☄️Fu Hao]], mais il sait que cette terre est considérée comme maudite et pratiquement inexploitable.
 >
 >Il cherche donc à présenter comme une concession diplomatique importante un territoire dont le Zhao tire en réalité très peu de bénéfices.
 
@@ -553,7 +553,7 @@ Les PJ sont libres de :
 >- [[Mok Shi Min]] participe au complot à [[Yanshan]] ;
 >- le commandant de Yanshan est loyal au Zhao mais a été éloigné de la ville par une fausse menace militaire ;
 >- [[Wan Yei]] et les hommes qui constitueront l'escorte traîtresse sont déjà en place ;
->- l'itinéraire choisi rapproche également les PJ de [[☄️Fu Hao]] ;
+>- l'itinéraire choisi rapproche également les PJ de [[☄️Fu Hao — Démone|☄️Fu Hao]] ;
 >- Sung Cho-Kuan espère ainsi pousser les PJ à provoquer successivement la chute de Cheng Jiao et celle de Fu Hao ;
 >- Yuan Shu ne soupçonne rien de cette manipulation et n'a identifié aucun responsable précis.
 >

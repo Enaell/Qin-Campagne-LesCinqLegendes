@@ -1,17 +1,24 @@
-**Héros - Maitre assassin**
-
---- 
-### 📍 Localisation
-
-- Le corps de Shen Tai est enterré dans une chambre mortuaire au plus profond du [[🛕Palais de Quzhi]]. Seuls ses descendants ont connaissances de sa position exacte et du moyen de déjouer les pièges qui la protège
-
 ---
-### ⚔️ Arme légendaire : les [[🔱Ailes Ecarlates]]
-
-Éventails d’acier indestructibles, légers et meurtriers, dont chaque mouvement laisse derrière lui l’illusion de papillons d’acier virevoltant dans l’air.
-
+type: personnage
+statut: pret
+public: mj
+aventure: commun
 ---
-### 📚 [[🌳Histoire]]
+# 🦋 Shen Tai
+
+Héros - Maitre assassin. Un des [[_Héros de la légende|Cinq Légendes]].
+
+## Versions
+
+| Époque | Note |
+|---|---|
+| Jeunesse (préquelle, personnage joueur) | [[🦋Shen Tai — Préquelle]] |
+| Deux siècles plus tard (campagne, héritage) | [[🦋Shen Tai — Héritage]] |
+
+## Ce qui s'est passé
+
+> [!danger] MJ uniquement
+> Ce récit est postérieur à la préquelle : ses joueurs ne doivent pas le connaître.
 
 Shen Tai fut formé au monastère de la **Montagne du Tambour**, au [[🏯Qin]]. Assassin redoutable, il perfectionna des techniques de rapidité, discrétion et efficacité.  
 
@@ -21,8 +28,12 @@ Au début des Royaumes Combattants, il servit le Qin, trahissant [[☄️Fu Hao]
 
 Récompensé par son roi, Shen Tai reçut titres, terres et une place à la cour. Ses descendants héritèrent de son prestige, auréolés par ses exploits.
 
----
-### 🔮 Héritier & Sceau du Démon
+## Arme légendaire
 
-- **Héritier :** **[[👑Cheng Jiao]]**, fils du précédent roi de [[🏯Qin]] et d’une concubine, dernier descendant de Shen Tai.
-- **Lien au sceau :** Porteur d’un fragment du sceau de Huò Shé. Manipulé par [[👑Sung Cho-Kuan]] et corrompu par le Démon Serpent, [[👑Cheng Jiao]] cherche à étendre son pouvoir depuis [[🏰Quzhi]]. Sa mort, de la main des PJs, des [[🏯Xiongnu]] ou de [[☄️Fu Hao]], entraînera la rupture du sceau.
+Les [[🔱Ailes Ecarlates]]
+
+Éventails d’acier indestructibles, légers et meurtriers, dont chaque mouvement laisse derrière lui l’illusion de papillons d’acier virevoltant dans l’air.
+
+## Points à trancher
+
+- Ce que la légende raconte dans le monde, par opposition à ce qui s'est passé, reste à écrire.
