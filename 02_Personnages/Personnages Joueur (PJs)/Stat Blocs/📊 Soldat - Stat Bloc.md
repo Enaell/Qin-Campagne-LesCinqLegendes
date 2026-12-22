@@ -1,0 +1,86 @@
+# 📊 Soldat — Stat Bloc
+
+### ⚖️ [[_🪷Aspects]] :
+
+- [[⚙️Métal]] : **5**
+- [[💧Eau]] : **3**
+- [[🌳Bois]] : **2**
+- [[🔥Feu]] : **4**
+- [[🪨Terre]] : **2**
+
+---
+
+### ✨ [[_🪷Aspects]] secondaires :
+
+- **Chi :** 24
+- **Souffle vital :** 27 — 11 / 7 / 6 / 2 / 1
+- **Défense passive :** 7
+- **Renommée :** non indiquée
+- **Résistance :** 7
+- **Protection :** 4
+- **Corps :** 8
+- **Esprit :** 6
+
+---
+
+### 🎭 Don & Faiblesse :
+
+- **Don : Force du Buffle** — peut relancer un dé de force ([[⚙️Métal]]) et choisir le meilleur des deux.
+- **Faiblesse : Loyauté du Chien** — extrêmement fidèle au groupe ; ne peut pas trahir un engagement.
+
+---
+
+### 📚 _📚Talents :
+
+- [[⚙️Qiangshù (Armes d’hast)]] **4**
+- [[⚙️Jiànshù (Escrime)]] **3**
+- [[🔥Intimidation]] **3**
+- [[⚙️Art de la Guerre]] **2**
+- [[💧Survie]] **2**
+- [[🔥Éloquence]] **2**
+- [[🌳Perception]] **1**
+- [[⚙️Boxe]] **1**
+- [[💧Équitation]] **1**
+
+---
+
+### ⚔️ Manœuvres :
+
+**[[⚙️Qiangshù (Armes d’hast)|Qiangshù]]**
+- [[⚔️Mise à distance]]
+- [[⚔️Coup double]]
+- [[⚔️Harcèlement]]
+
+**[[⚙️Jiànshù (Escrime)|Jiànshù]]**
+- [[⚔️Bloquer]]
+- [[⚔️Désarmer]]
+
+---
+
+### [[_☯️Taos]] :
+
+- [[☯️Tao du Corps renforcé]] **4**
+- [[☯️Tao du Souffle destructeur]] **3**
+- [[☯️Tao du Pas léger]] **2**
+- [[☯️Tao des Six Directions]] **1**
+
+---
+
+### 🧾 Équipement :
+
+- **Protection 4**
+- Armes exactes non précisées.
+- Profil prévu pour une arme d'hast et une épée.
+
+---
+
+### ⚔️ Repères de combat
+
+- **Initiative :** 3 + Carte
+- **Attaque — Qiangshù :** 9 + Carte
+- **Attaque — Jiànshù :** 8 + Carte
+- **Attaque — autre :** 5 + Carte
+- **Défense active — Qiangshù :** 7 + Carte
+- **Défense active — Jiànshù :** 6 + Carte
+- **Esquive :** 3 + Carte
+- **Dégâts de base :** 5 + dégâts de l'arme

@@ -1,0 +1,92 @@
+Voie	Nom	Niveau	Rang	Sous-type
+Alchimie externe	Purifier le Champ de Cinabre	Apprenti	1	Potion
+Alchimie externe	Le Silence du Lac	Apprenti	1	Potion
+Alchimie externe	Réconcilier Tigre et Dragon	Apprenti	1	Potion
+Alchimie externe	Du Bourgeon à la Fleur	Confirmé	2	Potion
+Alchimie externe	Faire se lever les Vents de la Terre et du Ciel	Confirmé	2	Potion
+Alchimie externe	Geler la Rivière	Confirmé	2	Potion
+Alchimie externe	Nourrir le Guerrier d'Argile	Confirmé	2	Potion
+Alchimie externe	Supplice des Mille Aiguilles de Fer	Confirmé	2	Potion
+Alchimie externe	Dissoudre le Venin	Expert	3	Potion
+Alchimie externe	Rendre sa Sève à l'Arbre mort	Expert	3	Potion
+Alchimie externe	L'Eau dévorante	Expert	3	Potion
+Alchimie externe	Corrompre le Vent	Expert	3	Préparation
+Alchimie externe	De la Fleur à la Graine	Maître	4	Potion
+Alchimie externe	Renouveler le Souffle	Maître	4	Potion
+Alchimie externe	Poudre de Tonnerre	Maître	4	Poudre
+Alchimie externe	Élixir	Expert	3	Élixir
+Alchimie externe	Fleur d'Élixir	Maître	4	Élixir
+Alchimie externe	La Fourrure du Lièvre	Apprenti	1	Onguent
+Alchimie externe	Repousser la Vermine	Apprenti	1	Onguent
+Alchimie externe	Garder la Rivière pure	Apprenti	1	Onguent
+Alchimie externe	Le Cuir du Bœuf	Confirmé	2	Onguent
+Alchimie externe	Maîtriser le Chien sauvage	Confirmé	2	Onguent
+Alchimie externe	Réparer le Seau percé	Confirmé	2	Onguent
+Alchimie externe	Le Parfum du Lotus	Expert	3	Onguent
+Alchimie externe	La Peau de la Fiancée	Expert	3	Onguent
+Alchimie externe	La Chair de la Montagne	Maître	4	Onguent
+Alchimie externe	Apaiser la Fureur du Monde	Maître	4	Onguent
+Alchimie externe	Respirer l'Haleine du Dragon	Maître	4	Onguent
+Alchimie interne	Sommeil éveillé	Apprenti	1	Pratique
+Alchimie interne	Le Chi est le Souffle de la Vie	Apprenti	1	Pratique
+Alchimie interne	Élixir de guérison	Apprenti	1	Pratique
+Alchimie interne	Nourriture spirituelle	Apprenti	1	Pratique
+Alchimie interne	Union du Yin et du Yang	Apprenti	1	Pratique
+Alchimie interne	Couper le Souffle	Confirmé	2	Technique
+Alchimie interne	Respiration intérieure	Confirmé	2	Pratique
+Alchimie interne	Transmettre le Souffle	Confirmé	2	Technique
+Alchimie interne	Ranimer la Flamme de la Vie	Confirmé	2	Technique
+Alchimie interne	Auscultation par les Souffles	Confirmé	2	Pratique
+Alchimie interne	Souplesse du Bois	Confirmé	2	Harmonisation
+Alchimie interne	Inamovibilité du Métal	Confirmé	2	Harmonisation
+Alchimie interne	Sceller l'Énergie interne	Expert	3	Technique
+Alchimie interne	Explorer les Univers	Expert	3	Pratique
+Alchimie interne	Voyager au-delà du Corps	Expert	3	Pratique
+Alchimie interne	Transparence de l'Eau	Expert	3	Harmonisation
+Alchimie interne	Harmonie avec les Éléments	Expert	3	Harmonisation
+Alchimie interne	Évanescence du Feu	Maître	4	Harmonisation
+Alchimie interne	Fusion avec la Terre	Maître	4	Harmonisation
+Alchimie interne	Canaliser la Fureur des Éléments	Maître	4	Technique
+Alchimie interne	Se placer sous la Protection des Éléments	Maître	4	Technique
+Alchimie interne	Synthétiser le Principe de Vie	Maître	4	Pratique
+Divination	Funestes Présages	Apprenti	1	Oracle
+Divination	Divine Craquelure	Confirmé	2	Oracle
+Divination	Thème astral	Confirmé	2	Astrologie
+Divination	Oracle des Mutations	Expert	3	Oracle
+Divination	La Voix des Songes	Expert	3	Oniromancie
+Divination	Miroir de l'Eau	Maître	4	Oracle
+Divination	Miroir du Sang	Maître	4	Oracle
+Divination	Lecture astrale	Apprenti	1	Géomancie
+Divination	Rythme du Taiji	Apprenti	1	Géomancie
+Divination	Sentir le Monde	Apprenti	1	Géomancie
+Divination	Sentir les Remous du Fleuve	Confirmé	2	Géomancie
+Divination	Protection des Cinq Gardiens	Confirmé	2	Géomancie
+Divination	Les Yeux du Ciel et de la Terre	Expert	3	Géomancie
+Divination	Sur la Piste du Dragon	Maître	4	Géomancie
+Divination	Organiser les Flux	Maître	4	Fengshui
+Divination	À l'Écoute de la Nature	Apprenti	1	Communication spirituelle
+Divination	Sur le Chemin des Sources jaunes	Confirmé	2	Communication spirituelle
+Divination	Demeure des Ancêtres	Confirmé	2	Communication spirituelle
+Divination	Parler aux Divinités intermédiaires	Expert	3	Communication spirituelle
+Divination	Communier avec les Êtres célestes	Maître	4	Communication spirituelle
+Divination	Ouvrir les Portes de son Corps	Maître	4	Communication spirituelle
+Exorcisme	Bénédiction du Bois	Apprenti	1	Bénédiction
+Exorcisme	Tenir le Soleil dans sa Main	Apprenti	1	Bénédiction
+Exorcisme	Boussole à Esprits	Apprenti	1	Détection
+Exorcisme	Reflet de la Vérité	Apprenti	1	Révélation
+Exorcisme	Sens du Yin	Apprenti	1	Détection
+Exorcisme	Voir au-delà du Voile	Confirmé	2	Révélation
+Exorcisme	Musique céleste	Confirmé	2	Bénédiction
+Exorcisme	Protéger l'Âme et le Corps	Confirmé	2	Protection
+Exorcisme	Talisman de contrôle des Esprits égarés	Confirmé	2	Talisman
+Exorcisme	Dissiper les Âmes spectrales	Confirmé	2	Bénédiction
+Exorcisme	L'Eau qui devient Feu	Expert	3	Bénédiction
+Exorcisme	Courroux des Dieux vengeurs	Expert	3	Bénédiction
+Exorcisme	Malédiction abjecte	Expert	3	Malédiction
+Exorcisme	Amulette de Préservation	Expert	3	Protection
+Exorcisme	Talisman de protection contre les Âmes pécheresses	Expert	3	Talisman
+Exorcisme	Enfermer les Mauvais Esprits	Maître	4	Rituel
+Exorcisme	Combattre les Mauvais Sorts	Maître	4	Rituel
+Exorcisme	Sceau entre la Terre et le Ciel	Maître	4	Rituel
+Exorcisme	Questionner l'Au-delà	Maître	4	Rituel
+Exorcisme	Rituel d'Exorcisme	Maître	4	Rituel

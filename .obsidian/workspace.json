@@ -1,0 +1,328 @@
+{
+  "main": {
+    "id": "b08ba63bd74baa1a",
+    "type": "split",
+    "children": [
+      {
+        "id": "2c9681f2c1b7c586",
+        "type": "split",
+        "children": [
+          {
+            "id": "9aa832d5e3bc243f",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "aa685d8fd4729da4",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "00_Système et Règles/Blessures et Soins - Perte et Récupération de Chi/Récupération de Chi/Méditation.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "Méditation"
+                }
+              },
+              {
+                "id": "52be11e17f797ad9",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "00_Système et Règles/Blessures et Soins - Perte et Récupération de Chi/Récupérer son Chi.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "Récupérer son Chi"
+                }
+              },
+              {
+                "id": "2d9e23609e50497e",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "06_Scénarios/Prequelle - One shot/Scénario/03 - Le Sanctuaire perdu.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "03 - Le Sanctuaire perdu"
+                }
+              },
+              {
+                "id": "dbe1d793bee75c64",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "04_Bestiaire/Démons/👹 Taotiè entier.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "👹 Taotiè entier"
+                }
+              }
+            ],
+            "currentTab": 3
+          },
+          {
+            "id": "e886dc8d92570202",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "592003064ebd4d84",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "04_Bestiaire/Démons/👹 Taotiè tête volante.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "👹 Taotiè tête volante"
+                }
+              }
+            ]
+          }
+        ],
+        "direction": "horizontal"
+      },
+      {
+        "id": "99d3ff64f1ab7969",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f74c2080607ba61b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "00_Système et Règles/Règles de Combat/14 - Résumé rapide du combat.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "14 - Résumé rapide du combat"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "896b83abb365a2a1",
+    "type": "split",
+    "children": [
+      {
+        "id": "45b34cab39f67f2c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "8432d0cd6380403a",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorateur de fichiers"
+            }
+          },
+          {
+            "id": "d8239c05ba9e2597",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Rechercher"
+            }
+          },
+          {
+            "id": "22deaa36c6333ed2",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Signets"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 340.5
+  },
+  "right": {
+    "id": "604499cee525a83d",
+    "type": "split",
+    "children": [
+      {
+        "id": "d55d3e45b85b2716",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "86a2e72ca43016e4",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "00_Système et Règles/Règles de Combat/14 - Résumé rapide du combat.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Rétrolien pour 14 - Résumé rapide du combat"
+            }
+          },
+          {
+            "id": "350d6f5806b1670a",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "00_Système et Règles/Règles de Combat/14 - Résumé rapide du combat.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Liens sortants de 14 - Résumé rapide du combat"
+            }
+          },
+          {
+            "id": "f146b6d849ffde22",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Mots-clés"
+            }
+          },
+          {
+            "id": "2144d8197241b056",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Toutes les propriétés"
+            }
+          },
+          {
+            "id": "28f7989981cb282c",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "00_Système et Règles/Règles de Combat/14 - Résumé rapide du combat.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Plan de 14 - Résumé rapide du combat"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "canvas:Créer un nouveau canvas": false,
+      "switcher:Ouvrir le sélecteur rapide": false,
+      "graph:Ouvrir la vue graphique": false,
+      "daily-notes:Ouvrir la note quotidienne": false,
+      "templates:Insérer le modèle": false,
+      "command-palette:Ouvrir la palette de commandes": false,
+      "bases:Créer une nouvelle base": false,
+      "obsidian-excalidraw-plugin:New drawing": false
+    }
+  },
+  "active": "f74c2080607ba61b",
+  "lastOpenFiles": [
+    "06_Scénarios/Prequelle - One shot/PJs/🦋 Shen Tai.md",
+    "06_Scénarios/Prequelle - One shot/PJs/🏹 Wei Song.md",
+    "06_Scénarios/Prequelle - One shot/PJs/🍶 Sima Zian.md",
+    "06_Scénarios/Prequelle - One shot/PJs/☄️ Fu Hao.md",
+    "06_Scénarios/Missions Transversales/Mission - Le Mausolée de Fu Hao.md",
+    "06_Scénarios/Acte_1/02 - L'avant-poste et les Faucons du Désert.md",
+    "06_Scénarios/Acte_1/01 - De Jinyan à la forêt maudite.md",
+    "06_Scénarios/Acte_1/00_Ouverture - Audience de Jinyan.md",
+    "06_Scénarios/Acte_1/_Acte 1 - L'Escorte de la princesse.md",
+    "03_Lieux/Jinyan/Jinyan.md",
+    "06_Scénarios/Prequelle - One shot/PNJs/📊Stats Guo Yun possédé.md",
+    "02_Personnages/_Personnages.md",
+    "01_Contexte/Les Cinq Légendes/_Héros de la légende.md",
+    "01_Contexte/Chronologie/🌟 Les Cinq Légendes — repères historiques et narratifs.md",
+    "04_Bestiaire/Démons/👹 Taotiè entier.md",
+    "04_Bestiaire/Démons/👹 Taotiè tête volante.md",
+    "02_Personnages/Personnages Non Joueur (PNJs)/Archetypes/_Stat Bloc Archetypes/Brigand épéiste - Stat Bloc.md",
+    "06_Scénarios/Prequelle - One shot/Scénario/05 - Combat dans la prison de Sun WuKong.md",
+    "00_Système et Règles/Aspects, Capacités, Pouvoirs/Taos/☯️Tao du Bouclier invisible.md",
+    "06_Scénarios/Prequelle - One shot/Scénario/04 - Retour à la Montagne des Cinq Éléments.md",
+    "00_Système et Règles/Aspects, Capacités, Pouvoirs/Manœuvres/⚔️Bloquer.md",
+    "06_Scénarios/Prequelle - One shot/Scénario/03 - Le Sanctuaire perdu.md",
+    "06_Scénarios/Prequelle - One shot/Scénario/02 - Voyage vers le sanctuaire perdu.md",
+    "06_Scénarios/Prequelle - One shot/Scénario/Enigmes/Le sanctuaire/Les Épreuves du Refuge.md",
+    "02_Personnages/Personnages Non Joueur (PNJs)/Archetypes/_Stat Bloc Archetypes/Brigand d’élite de la Griffe Brisée - Stat Bloc.md",
+    "00_Système et Règles/Aspects, Capacités, Pouvoirs/Manœuvres/⚔️Parade totale.md",
+    "06_Scénarios/Prequelle - One shot/Scénario/Enigmes/La Carte du Sanctuaire/1 Carte ancienne du delta brumeux.png",
+    "06_Scénarios/Prequelle - One shot/Scénario/Enigmes/La Carte du Sanctuaire/1 Carte paysagère chinoise ancienne en forêt mystérieuse.png",
+    "06_Scénarios/Prequelle - One shot/Scénario/Enigmes/La Carte du Sanctuaire/1 Carte antique des montagnes volcaniques.png",
+    "06_Scénarios/Prequelle - One shot/Scénario/Enigmes/La Carte du Sanctuaire/1 Carte ancienne des montagnes et du fleuve.png",
+    "06_Scénarios/Prequelle - One shot/Scénario/Enigmes/La Carte du Sanctuaire/1 Carte ancienne des Hautes Terres Septentrionales.png",
+    "06_Scénarios/Prequelle - One shot/Stats Armes Légendaires",
+    "06_Scénarios/Prequelle - One shot/Nouveau dossier",
+    "06_Scénarios/Prequelle - One shot/Scénario/Enigmes/La Carte du Sanctuaire/Carte ancienne des Hautes Terres Septentrionales.png",
+    "06_Scénarios/Prequelle - One shot/Scénario/Enigmes/Le sanctuaire",
+    "06_Scénarios/Prequelle - One shot/Scénario/Enigmes/La Carte du Sanctuaire",
+    "06_Scénarios/Prequelle - One shot/Scénario/Enigmes/La Carte du Sanctuaire/Carte paysagère chinoise ancienne en forêt mystérieuse.png",
+    "06_Scénarios/Prequelle - One shot/Scénario/Enigmes/La Carte du Sanctuaire/Carte antique des montagnes volcaniques.png",
+    "06_Scénarios/Prequelle - One shot/Scénario/Enigmes/La Carte du Sanctuaire/Carte ancienne du delta brumeux.png",
+    "06_Scénarios/Prequelle - One shot/Scénario/Enigmes/La Carte du Sanctuaire/Carte ancienne des montagnes et du fleuve.png",
+    "06_Scénarios/Prequelle - One shot/Scénario/Enigmes",
+    "06_Scénarios/Prequelle - One shot/Scénario",
+    "06_Scénarios/Prequelle - One shot/PNJs",
+    "06_Scénarios/Prequelle - One shot/PJs",
+    "06_Scénarios/Missions Transversales",
+    "03_Lieux/Zhao"
+  ]
+}

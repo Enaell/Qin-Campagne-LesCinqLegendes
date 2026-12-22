@@ -1,0 +1,57 @@
+### ⚖️ Aspects :
+
+- [[⚙️Métal]] **2**
+- [[💧Eau]] **3**
+- [[🌳Bois]] **5**
+- [[🔥Feu]] **5**
+- [[🌑Terreur]] **5**
+---
+### ✨ Aspects secondaires :
+
+- **Chi :** 60
+- **Souffle vital :** 15 (5/4/3/2/1)
+- **Défense passive :** 10
+- **Renommée :** 250
+---
+### 🎭 Don & Faiblesse :
+
+- **Don :** _Langue de Serpent_ – bonus pour manipuler, convaincre et corrompre.
+- **Faiblesse :** _Aveuglé par l’Ambition_ – persuadé de pouvoir contrôler le Serpent.
+---
+### 📚 Talents :
+
+- [[🔥Éloquence]] 5
+- [[🔥Etiquette]] 5
+- [[🔥Diplomatie]] 5
+- [[🔥Commerce]] 5
+- [[🌳Bureaucratie]] 4
+- [[🌳Calligraphie]] 3
+- [[🌳Histoire]] 3
+- [[⛰️Empathie]] 3
+- [[🌳Perception]] 3
+- [[💧Esquive]] 1
+- [[⚙️Jiànshù (Escrime)]] 1 (épée, défense sommaire)
+
+---
+### ⚔️ Manœuvres :
+
+- **Jiànshù :** Parade partielle
+- **Manipulation sociale :** Discours, Rumeur, [[🔥Intimidation]], [[🔥Séduction]] (impro MJ, bonus liés à [[🔥Éloquence]]/Politique).
+
+---
+### 🌌 
+    [_☯️Taos](_☯️Taos)
+ :
+
+- [[☯️Tao de la Présence sereine]] 6
+- [[☯️Tao de l'Ombre dissimulée]] 6
+- [[☯️Tao de l'Œil intérieur]]
+- [[☯️Tao du Bouclier invisible]] 4
+
+---
+### 🧾 Équipement officiel :
+
+- Tenue de dignitaire de la [[🏮Guilde des marchands du Zhao]]
+- Sceau de la [[🏮Guilde des marchands du Zhao]]
+- Serviteurs / gardes privés
+- Épée courte richement décorée (usage symbolique)
