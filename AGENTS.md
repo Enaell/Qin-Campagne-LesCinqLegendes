@@ -6,11 +6,26 @@ Vault Obsidian d'une campagne du jeu de rôle **Qin** : règles adaptées, lore,
 
 | Pour | Lire |
 |---|---|
-| Nommer un fichier, poser un lien | `99_Annexes/Conventions/Nommage et liens.md` |
-| Rédiger ou mettre en forme | `99_Annexes/Conventions/Charte éditoriale.md` |
-| Parler du monde, des personnages, des dates | `99_Annexes/Conventions/Canon.md` |
-| Toucher à une règle ou à des chiffres | `99_Annexes/Conventions/Sources des règles.md` |
-| Créer une fiche | le gabarit adapté dans `99_Annexes/Utils/Templates/` |
+| Nommer un fichier, poser un lien | `99_Atelier/Conventions/Nommage et liens.md` |
+| Rédiger ou mettre en forme | `99_Atelier/Conventions/Charte éditoriale.md` |
+| Parler du monde, des personnages, des dates | `99_Atelier/Conventions/Canon.md` |
+| Toucher à une règle ou à des chiffres | `99_Atelier/Conventions/Sources des règles.md` |
+| Créer une fiche | le gabarit adapté dans `99_Atelier/Utils/Templates/` |
+
+## Organisation
+
+| Dossier | Contenu |
+|---|---|
+| `00_Système` | règles et capacités |
+| `01_Encyclopédie` | bestiaire, équipement, archétypes réutilisables |
+| `10_Univers` | le monde, hors de toute partie |
+| `20_Aventures/<aventure>` | tout ce qui est propre à une préquelle, campagne ou one-shot |
+| `99_Atelier` | conventions, gabarits, scripts, rapports |
+
+- **Tri** : si la note reste vraie dans une autre aventure, elle est commune ; sinon elle appartient à une aventure.
+- **Versions** : `☄️Fu Hao` porte l'identité, `☄️Fu Hao — Préquelle` et `☄️Fu Hao — Démone` portent l'histoire et les stats d'une époque. Une aventure lie vers sa version.
+- **Trois niveaux à ne pas confondre** : ce qui s'est passé (MJ), ce que la légende raconte, ce que les PJ ont découvert.
+- Nouvelle aventure : copier `20_Aventures/_Modèle d'aventure`.
 
 ## Priorités en cas de conflit
 
@@ -23,13 +38,13 @@ Vault Obsidian d'une campagne du jeu de rôle **Qin** : règles adaptées, lore,
 
 - **Ne rien inventer en silence.** Ce qui manque va dans une section « Points à trancher ». Une proposition est marquée « Proposition ».
 - **Une information, une seule note.** Ailleurs, on lie au lieu de recopier.
-- **Vérifier avant de rendre** : `python3 "99_Annexes/Utils/Scripts/verifier_vault.py"`, et ne pas ajouter d'erreur.
+- **Vérifier avant de rendre** : `python3 "99_Atelier/Utils/Scripts/verifier_vault.py"`, et ne pas ajouter d'erreur.
 - **Travailler par petits lots** (un dossier ou un sujet), pour que le diff git reste lisible.
 - **Laisser l'auteur valider** : pas de commit ni de push sans demande.
 
 ## Jamais
 
-- Lancer les scripts de `99_Annexes/Utils/Commandes liens Obsidian.md` : ils posent des liens sur des mots ordinaires et abîment le texte.
+- Lancer les scripts de `99_Atelier/Utils/Commandes liens Obsidian.md` : ils posent des liens sur des mots ordinaires et abîment le texte.
 - Supprimer ou renommer une note sans accord. Un renommage impose de mettre à jour tous les liens.
 - Recopier des passages du livre de base ou ajouter son PDF au dépôt. On reformule et on cite la page.
 - Placer un secret de MJ dans une note destinée aux joueurs.
