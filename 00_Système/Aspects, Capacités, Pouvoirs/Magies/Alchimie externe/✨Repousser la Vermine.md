@@ -1,3 +1,8 @@
+---
+type: regle
+statut: actif
+source: "LdB p. 220"
+---
 # Repousser la Vermine
 
 > [!abstract] Résumé
@@ -11,7 +16,7 @@
 | Temps de préparation | Trois heures pleines |
 | SR de préparation | 2 + Carte MJ |
 | Coût en Chi | 2 |
-| Amélioration | Pour chaque tranche de 2 points de Chi dépensée en plus, l’effet de l’onguent se prolonge. |
+| Amélioration | Pour chaque tranche de 2 points de Chi dépensée en plus, l’effet de l’onguent se prolonge d’une journée. |
 
 Cette pâte gorgée d’éléments végétaux dégage une senteur insupportable pour les animaux de petite taille : fourmis, moustiques, araignées, rats et serpents. Ces bestioles ne peuvent se résoudre à approcher une personne enduite de ce baume.
 

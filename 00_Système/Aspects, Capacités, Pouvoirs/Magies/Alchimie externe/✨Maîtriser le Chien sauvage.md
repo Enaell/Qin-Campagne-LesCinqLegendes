@@ -1,3 +1,7 @@
+---
+type: regle
+statut: actif
+---
 # Maîtriser le Chien sauvage
 
 > [!abstract] Résumé

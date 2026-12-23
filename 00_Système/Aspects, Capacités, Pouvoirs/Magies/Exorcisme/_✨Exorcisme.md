@@ -1,8 +1,20 @@
+---
+type: index
+statut: actif
+source: "LdB p. 233-234"
+---
 # [[🪨Exorcisme]]
 
-**20 sorts**
+**26 sorts**
 
 [[_✨Magie|Retour à l’index général]]
+
+## Règles de la voie
+
+**Prérequis** : [[🪨Taoïsme|Taoïsme]], [[🪨Exorcisme|Exorcisme]], ainsi que [[🌳Calligraphie|Calligraphie]], [[🪨Théologie|Théologie]] et [[🪨Légendes|Légendes]] au niveau Apprenti au moins. Sans Calligraphie, seuls les sorts qui ne demandent ni de tracer ni de lire des idéogrammes restent utilisables.
+
+L'exorciste protège les vivants contre fantômes, morts-vivants et démons. Il ne se déplace pas sans ses accessoires (épée en bois, miroir, clochette, planchettes de bambou, masques rituels…), qu'il bénit pour en faire des armes.
+
 
 ## Apprenti (1)
 
@@ -35,3 +47,15 @@
 - [[✨Sceau entre la Terre et le Ciel|Sceau entre la Terre et le Ciel]] - Trace un piège qui emprisonne les créatures surnaturelles dans une zone et permet d’appeler sur elles un éclair céleste.
 - [[✨Questionner l'Au-delà|Questionner l'Au-delà]] - Force une créature captive à répondre sincèrement à une question, au risque d’un violent contrecoup spirituel.
 - [[✨Rituel d'Exorcisme|Rituel d'Exorcisme]] - Affronte l’essence d’une créature incorporelle par des attaques spirituelles répétées jusqu’à sa destruction définitive ou son évasion.
+
+## Légendaire (5)
+
+- [[✨Lumière éblouissante du Yang ultime|Lumière éblouissante du Yang ultime]] - Emmagasine la lumière du soleil pour aveugler les créatures surnaturelles.
+- [[✨Manteau de la Lune|Manteau de la Lune]] - Voile l'énergie Yang de l'exorciste et le rend imperceptible aux créatures surnaturelles.
+- [[✨Destruction de l'âme Po|Destruction de l'âme Po]] - Frappe directement l'âme terrestre d'un mort-vivant.
+
+## Divin (6)
+
+- [[✨Annihiler la puissance du Yin|Annihiler la puissance du Yin]] - Prive une créature surnaturelle de certains de ses pouvoirs.
+- [[✨Jugement des Dix Rois des Enfers|Jugement des Dix Rois des Enfers]] - Renvoie définitivement un démon au Feng Du.
+- [[✨Jugement du Ciel|Jugement du Ciel]] - Soumet un fantôme ou un Yao au jugement de la Cour céleste.

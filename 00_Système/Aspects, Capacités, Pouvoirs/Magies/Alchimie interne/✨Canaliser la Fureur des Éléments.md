@@ -1,3 +1,7 @@
+---
+type: regle
+statut: actif
+---
 # Canaliser la Fureur des Éléments
 
 > [!abstract] Résumé

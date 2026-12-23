@@ -1,3 +1,7 @@
+---
+type: regle
+statut: actif
+---
 # La Voix des Songes
 
 > [!abstract] Résumé

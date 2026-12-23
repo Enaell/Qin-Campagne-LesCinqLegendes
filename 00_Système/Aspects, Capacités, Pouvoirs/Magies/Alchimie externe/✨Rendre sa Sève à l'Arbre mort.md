@@ -1,3 +1,7 @@
+---
+type: regle
+statut: actif
+---
 # Rendre sa Sève à l'Arbre mort
 
 > [!abstract] Résumé

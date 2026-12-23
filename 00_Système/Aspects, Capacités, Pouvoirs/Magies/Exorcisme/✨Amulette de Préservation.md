@@ -1,3 +1,7 @@
+---
+type: regle
+statut: actif
+---
 # Amulette de Préservation
 
 > [!abstract] Résumé

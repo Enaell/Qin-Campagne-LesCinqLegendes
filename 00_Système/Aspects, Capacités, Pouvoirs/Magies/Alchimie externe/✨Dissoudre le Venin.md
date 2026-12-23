@@ -1,3 +1,7 @@
+---
+type: regle
+statut: actif
+---
 # Dissoudre le Venin
 
 > [!abstract] Résumé

@@ -1,3 +1,7 @@
+---
+type: regle
+statut: actif
+---
 # Renouveler le Souffle
 
 > [!abstract] Résumé

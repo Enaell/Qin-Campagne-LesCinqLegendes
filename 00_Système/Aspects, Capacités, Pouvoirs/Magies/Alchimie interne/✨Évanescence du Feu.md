@@ -1,3 +1,7 @@
+---
+type: regle
+statut: actif
+---
 # Évanescence du [[🔥Feu]]
 
 > [!abstract] Résumé

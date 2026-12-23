@@ -1,6 +1,6 @@
 ---
 type: regle
-statut: relu
+statut: actif
 ---
 # Du Bourgeon à la Fleur
 

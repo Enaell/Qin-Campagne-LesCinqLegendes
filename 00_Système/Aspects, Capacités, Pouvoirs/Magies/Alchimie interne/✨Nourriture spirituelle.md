@@ -1,3 +1,7 @@
+---
+type: regle
+statut: actif
+---
 # Nourriture spirituelle
 
 > [!abstract] Résumé

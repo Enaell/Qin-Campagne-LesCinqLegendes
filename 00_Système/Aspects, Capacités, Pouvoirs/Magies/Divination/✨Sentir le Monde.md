@@ -1,3 +1,7 @@
+---
+type: regle
+statut: actif
+---
 # Sentir le Monde
 
 > [!abstract] Résumé

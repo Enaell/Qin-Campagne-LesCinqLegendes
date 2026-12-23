@@ -1,6 +1,6 @@
 ---
 type: regle
-statut: relu
+statut: actif
 ---
 # Protéger l'Âme et le Corps
 

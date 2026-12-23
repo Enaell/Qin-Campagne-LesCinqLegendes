@@ -1,6 +1,6 @@
 ---
 type: regle
-statut: relu
+statut: actif
 ---
 # Harmonie avec les Éléments
 

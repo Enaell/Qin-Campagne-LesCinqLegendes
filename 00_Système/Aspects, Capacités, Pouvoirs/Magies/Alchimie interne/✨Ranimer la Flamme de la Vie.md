@@ -1,3 +1,7 @@
+---
+type: regle
+statut: actif
+---
 # Ranimer la Flamme de la Vie
 
 > [!abstract] Résumé

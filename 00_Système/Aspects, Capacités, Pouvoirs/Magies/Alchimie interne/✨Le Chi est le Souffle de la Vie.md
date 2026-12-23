@@ -1,3 +1,7 @@
+---
+type: regle
+statut: actif
+---
 # Le Chi est le Souffle de la Vie
 
 > [!abstract] Résumé

@@ -1,3 +1,7 @@
+---
+type: regle
+statut: actif
+---
 # Talisman de contrôle des Esprits égarés
 
 > [!abstract] Résumé

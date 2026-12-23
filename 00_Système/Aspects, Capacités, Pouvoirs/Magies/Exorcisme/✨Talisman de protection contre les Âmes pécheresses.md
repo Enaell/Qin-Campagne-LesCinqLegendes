@@ -1,3 +1,7 @@
+---
+type: regle
+statut: actif
+---
 # Talisman de protection contre les Âmes pécheresses
 
 > [!abstract] Résumé

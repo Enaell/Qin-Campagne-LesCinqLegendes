@@ -1,3 +1,7 @@
+---
+type: regle
+statut: actif
+---
 # Miroir de l'Eau
 
 > [!abstract] Résumé

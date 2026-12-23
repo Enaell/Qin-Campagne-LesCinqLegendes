@@ -1,3 +1,7 @@
+---
+type: regle
+statut: actif
+---
 # Voir au-delà du Voile
 
 > [!abstract] Résumé

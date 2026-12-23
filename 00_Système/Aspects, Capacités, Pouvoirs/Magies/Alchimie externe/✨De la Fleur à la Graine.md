@@ -1,6 +1,6 @@
 ---
 type: regle
-statut: relu
+statut: actif
 ---
 # De la Fleur à la Graine
 

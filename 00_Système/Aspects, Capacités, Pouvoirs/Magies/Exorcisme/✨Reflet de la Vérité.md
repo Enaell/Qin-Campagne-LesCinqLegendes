@@ -1,3 +1,7 @@
+---
+type: regle
+statut: actif
+---
 # Reflet de la Vérité
 
 > [!abstract] Résumé

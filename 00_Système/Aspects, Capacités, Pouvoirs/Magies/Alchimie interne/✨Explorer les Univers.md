@@ -1,3 +1,7 @@
+---
+type: regle
+statut: actif
+---
 # Explorer les Univers
 
 > [!abstract] Résumé

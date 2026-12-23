@@ -1,3 +1,7 @@
+---
+type: regle
+statut: actif
+---
 # Apaiser la Fureur du Monde
 
 > [!abstract] Résumé

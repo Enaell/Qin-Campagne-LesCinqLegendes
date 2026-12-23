@@ -1,3 +1,7 @@
+---
+type: regle
+statut: actif
+---
 # Garder la Rivière pure
 
 > [!abstract] Résumé

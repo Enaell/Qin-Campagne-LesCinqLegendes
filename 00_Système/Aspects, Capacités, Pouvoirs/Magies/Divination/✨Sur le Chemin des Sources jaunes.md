@@ -1,3 +1,7 @@
+---
+type: regle
+statut: actif
+---
 # Sur le Chemin des Sources jaunes
 
 > [!abstract] Résumé

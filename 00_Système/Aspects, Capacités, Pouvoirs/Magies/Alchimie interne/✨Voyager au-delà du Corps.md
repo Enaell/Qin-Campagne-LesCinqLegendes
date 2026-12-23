@@ -1,3 +1,7 @@
+---
+type: regle
+statut: actif
+---
 # Voyager au-delà du Corps
 
 > [!abstract] Résumé

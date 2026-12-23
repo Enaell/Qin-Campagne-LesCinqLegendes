@@ -1,3 +1,7 @@
+---
+type: regle
+statut: actif
+---
 # Réconcilier Tigre et Dragon
 
 > [!abstract] Résumé

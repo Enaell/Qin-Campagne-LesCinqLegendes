@@ -1,3 +1,7 @@
+---
+type: regle
+statut: actif
+---
 # À l'Écoute de la Nature
 
 > [!abstract] Résumé

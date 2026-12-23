@@ -1,3 +1,7 @@
+---
+type: regle
+statut: actif
+---
 # Se placer sous la Protection des Éléments
 
 > [!abstract] Résumé

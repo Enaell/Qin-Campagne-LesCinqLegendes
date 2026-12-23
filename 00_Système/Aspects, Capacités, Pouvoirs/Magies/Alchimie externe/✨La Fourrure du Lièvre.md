@@ -1,3 +1,8 @@
+---
+type: regle
+statut: actif
+source: "LdB p. 219"
+---
 # La Fourrure du Lièvre
 
 > [!abstract] Résumé
@@ -10,7 +15,7 @@
 | Sous-type | Onguent |
 | Temps de préparation | Trois heures pleines |
 | SR de préparation | 2 + Carte MJ |
-| Coût en Chi | / |
+| Coût en Chi | 1 |
 | Amélioration | Pour chaque point de Chi dépensé en plus, le bonus aux Tests de Résistance de l’utilisateur augmente de 1. |
 
 Ce baume coupe l’utilisateur du monde extérieur et maintient son corps à température constante. La personne qui s’en enduit supporte donc beaucoup mieux les températures extrêmes.

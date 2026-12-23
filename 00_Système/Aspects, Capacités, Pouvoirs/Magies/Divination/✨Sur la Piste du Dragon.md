@@ -1,3 +1,7 @@
+---
+type: regle
+statut: actif
+---
 # Sur la Piste du Dragon
 
 > [!abstract] Résumé

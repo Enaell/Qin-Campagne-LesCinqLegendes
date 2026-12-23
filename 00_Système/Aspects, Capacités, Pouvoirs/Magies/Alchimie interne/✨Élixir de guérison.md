@@ -1,3 +1,7 @@
+---
+type: regle
+statut: actif
+---
 # Élixir de guérison
 
 > [!abstract] Résumé

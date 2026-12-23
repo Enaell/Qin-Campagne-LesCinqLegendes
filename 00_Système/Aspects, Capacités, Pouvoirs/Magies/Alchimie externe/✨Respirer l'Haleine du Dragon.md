@@ -1,3 +1,7 @@
+---
+type: regle
+statut: actif
+---
 # Respirer l'Haleine du Dragon
 
 > [!abstract] Résumé

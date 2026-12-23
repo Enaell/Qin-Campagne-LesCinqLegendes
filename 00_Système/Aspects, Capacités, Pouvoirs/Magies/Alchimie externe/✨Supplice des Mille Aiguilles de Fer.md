@@ -1,6 +1,6 @@
 ---
 type: regle
-statut: relu
+statut: actif
 ---
 # Supplice des Mille Aiguilles de Fer
 

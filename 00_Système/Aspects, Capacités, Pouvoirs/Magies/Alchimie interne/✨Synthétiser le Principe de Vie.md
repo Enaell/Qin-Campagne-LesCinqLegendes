@@ -1,3 +1,7 @@
+---
+type: regle
+statut: actif
+---
 # Synthétiser le Principe de Vie
 
 > [!abstract] Résumé

@@ -1,3 +1,7 @@
+---
+type: regle
+statut: actif
+---
 # Transmettre le Souffle
 
 > [!abstract] Résumé

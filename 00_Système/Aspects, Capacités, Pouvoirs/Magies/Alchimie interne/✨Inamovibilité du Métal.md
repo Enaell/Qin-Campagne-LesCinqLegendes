@@ -1,3 +1,7 @@
+---
+type: regle
+statut: actif
+---
 # Inamovibilité du [[⚙️Métal]]
 
 > [!abstract] Résumé

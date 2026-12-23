@@ -1,3 +1,7 @@
+---
+type: regle
+statut: actif
+---
 # Musique céleste
 
 > [!abstract] Résumé

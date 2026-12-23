@@ -1,3 +1,7 @@
+---
+type: regle
+statut: actif
+---
 # Ouvrir les Portes de son Corps
 
 > [!abstract] Résumé

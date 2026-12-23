@@ -1,3 +1,7 @@
+---
+type: regle
+statut: actif
+---
 # Nourrir le Guerrier d'Argile
 
 > [!abstract] Résumé

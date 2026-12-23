@@ -1,3 +1,7 @@
+---
+type: regle
+statut: actif
+---
 # Fusion avec la [[🪨Terre]]
 
 > [!abstract] Résumé

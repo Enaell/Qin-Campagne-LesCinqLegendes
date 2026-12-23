@@ -1,3 +1,7 @@
+---
+type: regle
+statut: actif
+---
 # Sceau entre la Terre et le Ciel
 
 > [!abstract] Résumé

@@ -1,3 +1,7 @@
+---
+type: regle
+statut: actif
+---
 # Geler la Rivière
 
 > [!abstract] Résumé

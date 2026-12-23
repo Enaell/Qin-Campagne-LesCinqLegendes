@@ -1,3 +1,7 @@
+---
+type: regle
+statut: actif
+---
 # Le Silence du Lac
 
 > [!abstract] Résumé

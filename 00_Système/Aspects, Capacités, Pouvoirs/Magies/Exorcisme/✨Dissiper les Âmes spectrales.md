@@ -1,3 +1,7 @@
+---
+type: regle
+statut: actif
+---
 # Dissiper les Âmes spectrales
 
 > [!abstract] Résumé

@@ -1,3 +1,7 @@
+---
+type: regle
+statut: actif
+---
 # Sens du Yin
 
 > [!abstract] Résumé

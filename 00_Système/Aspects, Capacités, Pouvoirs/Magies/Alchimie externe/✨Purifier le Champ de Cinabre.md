@@ -1,3 +1,7 @@
+---
+type: regle
+statut: actif
+---
 # Purifier le Champ de Cinabre
 
 > [!abstract] Résumé

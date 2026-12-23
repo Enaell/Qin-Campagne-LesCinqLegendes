@@ -1,3 +1,7 @@
+---
+type: regle
+statut: actif
+---
 # Couper le Souffle
 
 > [!abstract] Résumé

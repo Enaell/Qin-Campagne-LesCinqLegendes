@@ -1,3 +1,7 @@
+---
+type: regle
+statut: actif
+---
 # Rythme du Taiji
 
 > [!abstract] Résumé

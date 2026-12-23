@@ -1,3 +1,7 @@
+---
+type: regle
+statut: actif
+---
 # Transparence de l'Eau
 
 > [!abstract] Résumé

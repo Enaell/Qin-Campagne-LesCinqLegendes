@@ -1,3 +1,7 @@
+---
+type: regle
+statut: actif
+---
 # Boussole à Esprits
 
 > [!abstract] Résumé

@@ -1,3 +1,7 @@
+---
+type: regle
+statut: actif
+---
 # La Chair de la Montagne
 
 > [!abstract] Résumé

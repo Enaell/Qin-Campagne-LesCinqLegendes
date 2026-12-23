@@ -1,3 +1,7 @@
+---
+type: regle
+statut: actif
+---
 # L'Eau qui devient Feu
 
 > [!abstract] Résumé

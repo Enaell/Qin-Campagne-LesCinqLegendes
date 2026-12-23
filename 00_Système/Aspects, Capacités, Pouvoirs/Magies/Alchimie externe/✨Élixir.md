@@ -1,3 +1,7 @@
+---
+type: regle
+statut: actif
+---
 # Élixir
 
 > [!abstract] Résumé

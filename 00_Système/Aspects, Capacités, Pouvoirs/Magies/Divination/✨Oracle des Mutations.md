@@ -1,3 +1,7 @@
+---
+type: regle
+statut: actif
+---
 # Oracle des Mutations
 
 > [!abstract] Résumé

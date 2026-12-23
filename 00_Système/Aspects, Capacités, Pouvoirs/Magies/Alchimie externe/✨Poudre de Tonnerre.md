@@ -1,3 +1,7 @@
+---
+type: regle
+statut: actif
+---
 # Poudre de Tonnerre
 
 > [!abstract] Résumé

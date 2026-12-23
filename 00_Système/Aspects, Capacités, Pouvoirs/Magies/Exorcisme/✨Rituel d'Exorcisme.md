@@ -1,3 +1,7 @@
+---
+type: regle
+statut: actif
+---
 # Rituel d'Exorcisme
 
 > [!abstract] Résumé

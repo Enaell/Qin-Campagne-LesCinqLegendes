@@ -1,3 +1,7 @@
+---
+type: regle
+statut: actif
+---
 # Sentir les Remous du Fleuve
 
 > [!abstract] Résumé

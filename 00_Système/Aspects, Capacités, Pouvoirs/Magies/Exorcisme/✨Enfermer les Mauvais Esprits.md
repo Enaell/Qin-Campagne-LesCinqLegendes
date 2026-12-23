@@ -1,3 +1,8 @@
+---
+type: regle
+statut: actif
+source: "LdB p. 239"
+---
 # Enfermer les Mauvais Esprits
 
 > [!abstract] Résumé
@@ -22,7 +27,8 @@ La créature peut effectuer un Test de [[🪨Terre]] contre un SR dépendant de 
 
 | Type de réceptacle | SR du Test de [[🪨Terre]] de la créature |
 | --- | --- |
-| Parapluie ou ombrelle | 4 + Carte MJ |
-| Tube de bambou | 6 + Carte MJ |
-| Pot en terre cuite | 8 + Carte MJ |
-| Boîte de jade | 10 + Carte MJ |
+| Parapluie ou ombrelle | 0 + Carte MJ |
+| Bourse en cuir | 2 + Carte MJ |
+| Tube de bambou | 4 + Carte MJ |
+| Pot en terre cuite | 6 + Carte MJ |
+| Boîte de jade | 8 + Carte MJ |

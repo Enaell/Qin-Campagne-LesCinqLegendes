@@ -1,3 +1,7 @@
+---
+type: regle
+statut: actif
+---
 # L'Eau dévorante
 
 > [!abstract] Résumé

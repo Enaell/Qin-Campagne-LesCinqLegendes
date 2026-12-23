@@ -1,3 +1,7 @@
+---
+type: regle
+statut: actif
+---
 # Les Yeux du Ciel et de la [[🪨Terre]]
 
 > [!abstract] Résumé

@@ -1,3 +1,7 @@
+---
+type: regle
+statut: actif
+---
 # Miroir du Sang
 
 > [!abstract] Résumé

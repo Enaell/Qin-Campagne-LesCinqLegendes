@@ -1,3 +1,7 @@
+---
+type: regle
+statut: actif
+---
 # Questionner l'Au-delà
 
 > [!abstract] Résumé

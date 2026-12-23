@@ -1,3 +1,7 @@
+---
+type: regle
+statut: actif
+---
 # Fleur d'Élixir
 
 > [!abstract] Résumé

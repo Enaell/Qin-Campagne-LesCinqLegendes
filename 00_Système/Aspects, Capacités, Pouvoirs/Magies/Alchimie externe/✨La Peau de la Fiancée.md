@@ -1,3 +1,7 @@
+---
+type: regle
+statut: actif
+---
 # La Peau de la Fiancée
 
 > [!abstract] Résumé

@@ -1,3 +1,7 @@
+---
+type: regle
+statut: actif
+---
 # Le Parfum du Lotus
 
 > [!abstract] Résumé

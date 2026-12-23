@@ -1,3 +1,7 @@
+---
+type: regle
+statut: actif
+---
 # Souplesse du Bois
 
 > [!abstract] Résumé

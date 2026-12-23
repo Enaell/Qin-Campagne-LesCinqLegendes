@@ -1,3 +1,7 @@
+---
+type: regle
+statut: actif
+---
 # Organiser les Flux
 
 > [!abstract] Résumé

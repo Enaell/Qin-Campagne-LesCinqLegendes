@@ -1,3 +1,7 @@
+---
+type: regle
+statut: actif
+---
 # Auscultation par les Souffles
 
 > [!abstract] Résumé

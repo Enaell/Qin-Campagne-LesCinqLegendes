@@ -1,3 +1,7 @@
+---
+type: regle
+statut: actif
+---
 # Combattre les Mauvais Sorts
 
 > [!abstract] Résumé

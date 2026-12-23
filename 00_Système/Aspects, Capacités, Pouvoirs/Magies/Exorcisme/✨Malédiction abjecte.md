@@ -1,3 +1,7 @@
+---
+type: regle
+statut: actif
+---
 # Malédiction abjecte
 
 > [!abstract] Résumé

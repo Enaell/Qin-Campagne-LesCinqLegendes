@@ -1,3 +1,7 @@
+---
+type: regle
+statut: actif
+---
 # Communier avec les Êtres célestes
 
 > [!abstract] Résumé
