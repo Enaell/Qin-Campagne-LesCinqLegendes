@@ -23,6 +23,11 @@ Référence courte. En cas de doute sur les dates : [[🗓️ Chronologie des Ci
 - Vers −500 : première aventure des quatre jeunes héros (le one-shot).
 - Vers −483 à −481 : les Cinq Légendes vainquent Huò shé sans le détruire ; chacun porte une partie du sceau.
 - Fu Hao trahit la maison Zhao pour Shen Tai, qui l'abandonne. Wei Song participe à sa chute. Fu Hao devient un jiang shi ; Sima Zian accomplit les rites pour la contenir.
+- Huò shé est dans le monde démoniaque pour des raisons que personne ne connaît (légende). En −481 les héros l'empêchent de traverser et le scellent sans pouvoir le tuer.
+- La préquelle repousse de quelques années une tentative de venue, sans l'empêcher (brèche, Sun WuKong).
+- Fu Hao est un démon indépendant : elle ne sert ni Huò shé ni personne.
+- Huò shé a besoin d'au moins 4 sceaux brisés sur 5 pour s'incarner ; à 4, il est affaibli.
+- Les sceaux sont des verrous ; ils rendent leurs porteurs plus faciles à atteindre pour Huò shé.
 - Campagne principale : autour de −239.
 - Commanditaire caché : Sung Cho-Kuan. Antagoniste apparent de l'Acte I : Cheng Jiao.
 

@@ -25,6 +25,13 @@ Ancienne membre des [[_Héros de la légende|Cinq Légendes]] et héroïne deven
 
 Ses mouvements et sa posture rappellent encore la générale qu’elle fut. Lorsque sa malédiction prend le dessus, toute trace d’humanité semble disparaître derrière une violence froide et surnaturelle.
 
+## 🧟 Nature
+
+- Démon de l'espèce des jiang shi : sa haine et sa colère la lient à cette terre et l'empêchent de trouver le repos.
+- Le sceau et sa condition d'héroïne légendaire la distinguent des autres jiang shi et lui laissent des caractéristiques bien à elle.
+- Elle n'est soumise ni à [[🐍Huò shé]] ni à aucune autre force : elle n'existe que par la force de ses émotions.
+- Elle est la cible de Huò shé, pour le sceau qu'elle porte, et du reste du monde, pour son influence néfaste sur la région.
+
 ## 📍 Localisation
 
 - Hante son ancien mausolée, au nord-ouest du Zhao : [[Mausolée de Fu Hao]].

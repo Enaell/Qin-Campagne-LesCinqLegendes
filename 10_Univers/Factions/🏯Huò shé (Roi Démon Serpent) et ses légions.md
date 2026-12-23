@@ -30,8 +30,6 @@ Il agit rarement directement, préférant séduire ou asservir les ambitieux (co
 
 - **[[🐍Huò shé]] (祸蛇)** – Roi Démon Serpent, incarnation du mal.
     
-- **[[☄️Fu Hao]]** – Ancienne héroïne du Zhao, trahie et devenue **Jiang Shi** (zombie/guerrière morte-vivante).
-    
 - **[[🦊Daji]]** – Démone renarde séductrice, alliée de Sung Cho-Kuan.
     
 - **[[👑Sung Cho-Kuan]]** – Chef de la guilde des marchands, marionnette corrompue du serpent.
@@ -47,7 +45,7 @@ Huò shé ne connaît ni hiérarchie ni bureaucratie humaine. Sa “cour” est 
 
 - **Humains pactisés** : ambitieux qui croient pouvoir le contrôler mais deviennent ses marionnettes (ex. Sung Cho-Kuan).
     
-- **Démons majeurs** (Fu Hao, Daji) : anciens héros ou entités spirituelles perverties, chargées de semer le chaos.
+- **Démons majeurs** (Daji) : entités spirituelles perverties, chargées de semer le chaos.
     
 - **Esprits inférieurs** : fantômes, âmes en peine, démons mineurs, regroupés en meutes anarchiques.
     
