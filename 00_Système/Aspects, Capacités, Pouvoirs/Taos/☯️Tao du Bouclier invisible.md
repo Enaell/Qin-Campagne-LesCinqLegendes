@@ -1,3 +1,9 @@
+---
+type: regle
+statut: actif
+public: joueurs
+source: "LdB p. 191-202 ; Livret écran p. 6-9"
+---
 
 Le personnage perçoit par son Chi les trajectoires des coups et maîtrise les rythmes du [[_Combat]]. Il devient très difficile à atteindre.
 
@@ -7,7 +13,7 @@ En adoptant une posture adaptée, le personnage peut dépenser du Chi pour rédu
 
 ## Niveau 2 — Défense Chi
 
-En se concentrant, le personnage dépense du Chi pour augmenter sa Défense passive d'un bonus plafonné par son niveau dans ce [[_☯️Taos]]. L'effet dure aussi longtemps que la posture est maintenue.
+En concentrant son énergie sur sa garde, le personnage dépense du Chi pour augmenter sa Défense passive d'un bonus plafonné par son niveau dans ce [[_☯️Taos]]. L'effet ne dure que la passe d'armes où il est activé.
 
 ## Niveau 3 — Parade renforcée
 
@@ -15,7 +21,7 @@ Le personnage reçoit un bonus égal à son niveau de [[🌳Bois]] au résultat 
 
 ## Niveau 4 — Parade Chi
 
-En dépensant du Chi et en recourant à ce [[_☯️Taos]], le personnage peut effectuer immédiatement une Défense active afin de se protéger d'un coup, même s'il n'a plus d'action pendant la passe d'armes. Il peut y associer d'autres [[_☯️Taos]] ou une Manœuvre de défense.
+En dépensant du Chi et en recourant à ce [[_☯️Taos]], le personnage peut effectuer immédiatement une Défense active afin de se protéger d'un coup, même s'il n'a plus d'action pour le tour, ou s'il souhaite la conserver pour la passe d'armes suivante. Il peut y associer d'autres [[_☯️Taos]] ou une Manœuvre de défense.
 
 ## Niveau 5 — Bouclier multiple
 

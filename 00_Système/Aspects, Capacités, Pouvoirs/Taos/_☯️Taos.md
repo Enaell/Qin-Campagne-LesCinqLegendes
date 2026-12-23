@@ -1,10 +1,8 @@
 ---
 type: index
-statut: relu
+statut: actif
 ---
-## Que sont les 
-    [[_☯️Taos]]
- ?
+## Que sont les Taos ?
 
 Les [[_☯️Taos]] sont les décrets célestes qui gouvernent le fonctionnement de l’univers et plus particulièrement le monde des mortels. Ils concernent l’espace, le temps, la force, l’esprit, l’inspiration que le Chi dissémine à travers le cosmos. Piliers de la création, il n’est pas à la portée de n’importe quel humain de les comprendre et de les maîtriser afin de plier les lois du monde à sa volonté.
 
@@ -16,7 +14,9 @@ Lorsqu’il accomplit une action, le personnage peut parfaitement décider d’a
 
 Lorsqu’un personnage souhaite donc utiliser un [[_☯️Taos]] dans le cadre de son action, il lui suffit de l’annoncer et de dépenser le nombre de points de Chi requis, puis d’appliquer les effets désirés au résultat de son action.
 
-Rappelons que pour utiliser un [[_☯️Taos]], le personnage doit dépenser un nombre de points de Chi égal au niveau de l’effet appliqué. En cas d’utilisation de plusieurs effets, leurs coûts se cumulent.
+Rappelons que pour utiliser un [[_☯️Taos]], le personnage doit dépenser un nombre de points de Chi égal au niveau de l’effet appliqué. En cas d’utilisation de plusieurs effets, leurs coûts se cumulent. Un même niveau d'effet ne s'utilise qu'une fois par action.
+
+Les niveaux 5 et 6 s'achètent respectivement **20** et **24** points d'Apprentissage (Livret écran p. 6).
 
 ## Index des [[_☯️Taos]]
 

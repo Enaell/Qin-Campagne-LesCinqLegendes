@@ -1,5 +1,11 @@
+---
+type: regle
+statut: actif
+public: joueurs
+source: "LdB p. 191-202 ; Livret écran p. 6-9"
+---
 
-Ce [[_☯️Taos]] permet de comprendre et de modifier l'équilibre entre Yin et Yang. Il ne permet ni d'éviter un échec critique, ni de transformer un résultat en réussite critique.
+Ce [[_☯️Taos]] permet de comprendre et de modifier l'équilibre entre Yin et Yang. Il ne permet pas d'éviter un échec critique et, avant le niveau 6, ne transforme pas un résultat en réussite critique.
 
 ## Niveau 1 — Coup de chance
 
@@ -23,4 +29,4 @@ Après avoir joué une carte PJ pour un [[_Tests]], le personnage peut piocher u
 
 ## Niveau 6 — Maîtrise des flux
 
-Le personnage accroît la puissance des précédents effets. Il peut utiliser conjointement, avec l'un de ces effets, celui du niveau 2 afin d'obtenir le résultat qui lui convient le mieux. Il ne peut toutefois pas créer une réussite critique en utilisant l'un des effets de ce [[_☯️Taos]].
+Cet effet s'emploie avec l'un des précédents, dont le coût en Chi s'ajoute. La restriction tombe : le résultat obtenu grâce à l'effet peut désormais constituer une **Réussite Critique**.

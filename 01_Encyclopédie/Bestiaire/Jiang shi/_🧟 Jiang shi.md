@@ -17,7 +17,7 @@ Les jiang shi sont des cadavres animés lorsqu’une âme Pò prend possession d
 - **Virulence pathogène :** 9
 - **Période :** une journée
 - **Effet :** 4 cases de Souffle vital perdues à chaque échec au Test de Résistance. À 0, le malade devient un jiang shi.
-- La médecine ordinaire est impuissante ; un taoïste peut accomplir chaque jour un rituel et réussir **Terre + Exorcisme, SR 9** pour ajouter sa Marge de Réussite au Test de Résistance du malade.
+- La médecine ordinaire est impuissante ; un taoïste peut accomplir chaque jour un rituel et réussir **Terre + Exorcisme, SR 6 + Carte MJ** pour ajouter sa Marge de Réussite au Test de Résistance du malade.
 
 ## Profils
 

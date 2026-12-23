@@ -152,7 +152,7 @@ Cette forme peut tenir à distance plusieurs PJ, mais Huò Shé a toujours besoi
 
 ## [[🌑Terreur]] — 7, puis 9, puis 11
 
-Appliquer la règle de Qin : **Test de Résistance (Métal + Terre)** contre le SR indiqué. En cas d'échec, la différence entre le niveau de Terreur et le résultat obtenu devient le malus aux actions tant que le personnage reste confronté à Guo Yun.
+Appliquer la règle de Qin : **Test de Résistance (Métal + Terre)** contre un **SR (niveau de Terreur − 3) + Carte MJ**, soit **4**, puis **6**, puis **8** + Carte MJ selon la forme. En cas d'échec, la différence entre ce SR et le résultat obtenu devient le malus aux actions tant que le personnage reste confronté à Guo Yun.
 
 Lorsqu'une nouvelle forme apparaît, refaire le Test contre le **nouveau** niveau ; remplacer l'ancien malus, **ne pas les additionner**. Une brève description de Guo Yun encore présent peut aider les PJ à comprendre que cette peur vient de l'influence démoniaque et qu'ils peuvent la combattre par des actions concrètes.
 

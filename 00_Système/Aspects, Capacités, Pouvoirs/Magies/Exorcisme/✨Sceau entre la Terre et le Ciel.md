@@ -16,7 +16,7 @@
 
 En traçant à un endroit précis un idéogramme de piège et en y versant son sang, l'exorciste crée une zone où toute créature surnaturelle qui passe se retrouve prisonnière et est horriblement torturée. Il trace l'idéogramme avec de la poussière ou des pigments en appelant le courroux des Cieux, y verse son sang et dépense 8 points de Chi. Le rayon du piège est égal à son niveau de [[🌳Bois]] en mètres, plus la distance éventuelle résultant d'un investissement supplémentaire de Chi.
 
-Toute créature surnaturelle qui passe dans le périmètre du piège, même si elle dispose du pouvoir d’Immatérialité, s’y trouve prise. Elle ne peut en sortir qu’en réussissant un Test de [[🪨Terre]] contre un SR égal à ([[🪨Terre]] + [[🪨Exorcisme]]) de l’exorciste, plus les éventuelles augmentations dues à un investissement supplémentaire de Chi. Ce Test ne peut être renouvelé qu’une fois toutes les heures.
+Toute créature surnaturelle qui passe dans le périmètre du piège, même si elle dispose du pouvoir d’Immatérialité, s’y trouve prise. Elle ne peut en sortir qu’en réussissant un Test de [[🪨Terre]] contre un SR égal à ([[🪨Terre]] + [[🪨Exorcisme]]) de l’exorciste (voir [[07 - Tests en opposition#Test contre la valeur d'un personnage]]), plus les éventuelles augmentations dues à un investissement supplémentaire de Chi. Ce Test ne peut être renouvelé qu’une fois toutes les heures.
 
 Les mouvements de la créature restent libres dans le périmètre défini par le piège, mais elle ne peut en sortir, se heurtant à une barrière invisible tant qu’elle n’a pas réussi son Test.
 

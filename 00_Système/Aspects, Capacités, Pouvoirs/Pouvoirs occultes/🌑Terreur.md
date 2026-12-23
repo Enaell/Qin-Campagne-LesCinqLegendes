@@ -15,9 +15,9 @@ Certains monstres sont si effrayants qu’ils peuvent paralyser de peur ceux qui
 
 ## Règle
 
-Le niveau de **Terreur** d’une créature représente le **SR du Test de Résistance ([[⚙️Métal]] + [[🪨Terre]])** qu’un personnage doit réussir pour pouvoir agir normalement en présence de la créature.
+Pour agir normalement en présence de la créature, un personnage doit réussir un **Test de Résistance ([[⚙️Métal]] + [[🪨Terre]])** contre un **SR (niveau de Terreur − 3) + Carte MJ**.
 
-En cas d’échec, la différence entre le niveau de Terreur et le résultat de son Test devient le malus appliqué à toutes les actions du personnage tant qu’il est confronté à la créature.
+En cas d’échec, la différence entre ce SR et le résultat de son Test devient le malus appliqué à toutes les actions du personnage tant qu’il est confronté à la créature.
 
 ---
 

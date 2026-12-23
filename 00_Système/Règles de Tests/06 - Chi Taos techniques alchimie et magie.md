@@ -81,31 +81,23 @@ Voir [[04 - Difficulté et résolution des tests]].
 
 ---
 
-## Cas 2 : l'effet demande d'atteindre un SR fixe
+## Cas 2 : la règle indique un SR chiffré
 
-Lorsqu'une règle officielle indique un SR fixe à atteindre, sans qu'il s'agisse d'un événement extérieur ou d'une opposition dynamique, on conserve ce SR fixe.
-
-Dans ce cas, le MJ n'ajoute pas de carte MJ.
-
-La formule devient simplement :
+Un **PJ n'affronte jamais un SR fixe** : la carte MJ s'ajoute toujours. Les cartes étant tirées à l'avance, un seuil fixe pourrait être hors d'atteinte et condamner le joueur à perdre ses actions. La carte MJ lui laisse une chance.
 
 ```text
-[[_🪷Aspects]] + Compétence + carte PJ contre SR fixe
+SR du livre − 3 + Carte MJ
 ```
 
-Ce cas s'applique lorsque la règle décrit une difficulté stable, prévue par le texte du pouvoir, du [[_☯️Taos]], du sort ou de la technique.
+```text
+[[_🪷Aspects]] + Compétence + carte PJ contre (SR du livre − 3) + Carte MJ
+```
 
-Exemples :
+Exemples : un « SR 9 » du livre devient **6 + Carte MJ** ; une **Terreur 9** devient **6 + Carte MJ**.
 
-- un effet qui indique précisément « SR 9 » ;
-- une difficulté rituelle fixe ;
-- une formule d'alchimie avec seuil défini ;
-- une technique dont le texte donne un seuil stable ;
-- une règle spéciale qui demande explicitement d'atteindre un nombre donné.
+Les valeurs déjà écrites « X + Carte MJ » dans le vault, ainsi que les difficultés apparentes (Moyen, Difficile, etc.), sont déjà converties : ne pas retirer 3 une seconde fois.
 
-Le MJ peut autoriser le joueur à ne jouer aucune carte si son score fixe suffit.
-
-Voir [[04 - Difficulté et résolution des tests#Réussite automatique]].
+Quand le SR est la valeur d'un personnage, voir [[07 - Tests en opposition#Test contre la valeur d'un personnage]].
 
 ---
 
@@ -135,8 +127,8 @@ devient :
 |---|---|
 | [[_Tests]] contre une difficulté incertaine ou dynamique | Difficulté apparente + carte MJ |
 | [[_Tests]] contre un adversaire ou une cible résistante | Opposition ou difficulté + carte MJ |
-| [[_Tests]] contre un SR fixe indiqué par la règle | SR fixe, sans carte MJ |
+| [[_Tests]] d'un PJ contre un SR chiffré par la règle | (SR du livre − 3) + carte MJ |
 | Effet qui utilise la valeur du dé | Utiliser la valeur de la carte PJ |
 | Aucune carte jouée | Valeur de carte PJ = 0 |
 
-Cette distinction permet de conserver l'équilibre des règles officielles lorsque le jeu donne déjà un seuil précis, tout en utilisant le système de cartes dès qu'il faut remplacer un vrai lancé de dés.
+La carte MJ est ainsi présente dans tous les tests d'un PJ, tout en gardant l'équilibre des seuils officiels.

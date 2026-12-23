@@ -16,7 +16,7 @@
 
 Lorsqu’il est atteint d’un mal quelconque, le pratiquant est capable de l’identifier et de créer en lui, à l’aide de son Chi, un remède efficace pour le guérir et annuler les effets de l’affliction.
 
-Malade ou empoisonné, il peut établir un diagnostic en méditant sur le désordre qui frappe son harmonie interne. Il doit réussir un Test de [[🌳Bois]] + [[🪨Alchimie interne]] contre un SR dépendant de la rareté du mal qui le touche. Ses éventuels niveaux dans les _📚Talents [[🌳Médecine]] ou [[🌳Herboristerie]] peuvent être ajoutés en bonus au résultat du Test, au bon vouloir du Meneur de Jeu. En cas de réussite, il identifie au moins partiellement ce dont il souffre.
+Malade ou empoisonné, il peut établir un diagnostic en méditant sur le désordre qui frappe son harmonie interne. Il doit réussir un Test de [[🌳Bois]] + [[🪨Alchimie interne]] contre un SR dépendant de la rareté du mal qui le touche, **+ Carte MJ**. Ses éventuels niveaux dans les _📚Talents [[🌳Médecine]] ou [[🌳Herboristerie]] peuvent être ajoutés en bonus au résultat du Test, au bon vouloir du Meneur de Jeu. En cas de réussite, il identifie au moins partiellement ce dont il souffre.
 
 Il peut alors en guérir rapidement en méditant, grâce aux informations obtenues ou après avoir été ausculté par un médecin. Il doit réussir un Test de l’[[_🪷Aspects]] approprié + [[🪨Alchimie interne]] contre un SR égal à la Virulence pathogène de la maladie ou du poison à éliminer  + Carte MJ, et dépenser un nombre de points de Chi égal à cette Virulence.
 

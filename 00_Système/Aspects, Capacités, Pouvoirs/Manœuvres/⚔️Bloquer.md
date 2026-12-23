@@ -40,5 +40,5 @@ De plus, tant que cette Manœuvre est maintenue et dès la passe d’armes suiva
 Le personnage, quant à lui, peut :
 - soit maintenir automatiquement le blocage (une action),
 - soit ne plus maintenir le blocage et arrêter d’utiliser cette Manœuvre (une action),
-- soit tenter de briser l’arme adverse en réussissant un Test de Métal contre un **SR (solidité de l’arme − 3) + Carte MJ**, ce qui nécessite la dépense d’une action. En cas d’échec à ce Test, l’adversaire parvient aussitôt à se libérer de cette étreinte,
+- soit tenter de briser l’arme adverse en réussissant un Test de Métal contre la solidité de l’arme (**(solidité − 3) + Carte MJ** pour un PJ face à un PNJ, la **solidité seule** pour un PNJ face à un PJ), ce qui nécessite la dépense d’une action. En cas d’échec à ce Test, l’adversaire parvient aussitôt à se libérer de cette étreinte,
 - soit tenter une autre action dont le SR sera alors augmenté de la Marge de Réussite du Test du blocage.

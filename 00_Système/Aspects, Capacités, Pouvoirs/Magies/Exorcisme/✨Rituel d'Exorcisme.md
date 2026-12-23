@@ -18,7 +18,7 @@ Ce rituel suprême est l’apanage des plus grands exorcistes. Il permet de dét
 
 Sur un autel, l’exorciste dispose de l’encens, des talismans, du sang et des œufs. La créature est alors amenée devant lui. Si elle se trouve dans un corps ou un objet, on les amène devant l’autel ; si elle hante une demeure, l’exorciste amène son autel jusqu’à elle.
 
-L’exorciste se lance dans une longue litanie faite de prières et d’imprécations afin d’opposer sa volonté à celle de l’être à exorciser et de le vaincre sur un plan spirituel. Il effectue un Test de [[🪨Terre]] + [[🪨Exorcisme]] contre un SR égal au Niveau de Résistance de la créature et dépense 5 points de Chi.
+L’exorciste se lance dans une longue litanie faite de prières et d’imprécations afin d’opposer sa volonté à celle de l’être à exorciser et de le vaincre sur un plan spirituel. Il effectue un Test de [[🪨Terre]] + [[🪨Exorcisme]] contre le Niveau de Résistance de la créature (voir [[07 - Tests en opposition#Test contre la valeur d'un personnage]]) et dépense 5 points de Chi.
 
 En cas de réussite, la créature subit des dommages égaux à la Marge de Réussite du Test, plus les dommages éventuels découlant d’un investissement supplémentaire de Chi. En cas d’échec, l’exorciste est frappé par la puissance de la créature et subit des dommages égaux à la différence entre le résultat de son Test et le SR fixé, moins la protection éventuelle due à un investissement supplémentaire de Chi.
 

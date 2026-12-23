@@ -1,3 +1,9 @@
+---
+type: regle
+statut: actif
+public: joueurs
+source: "LdB p. 191-202 ; Livret écran p. 6-9"
+---
 
 Le personnage apprend à percevoir son environnement au-delà de son seul champ visuel, en [[_Combat]] comme hors [[_Combat]].
 
@@ -7,7 +13,7 @@ Le personnage reçoit un bonus égal à son niveau de [[🪨Terre]] à ses [[_Te
 
 ## Niveau 2 — Sens aiguisés
 
-Le personnage choisit précisément les informations que ses cinq sens doivent lui fournir. Il peut dépenser du Chi pour obtenir un bonus, plafonné par son niveau dans ce [[_☯️Taos]], à un [[_Tests]] faisant appel à ces sens.
+Le personnage se concentre sur **l'un** de ses cinq sens, qu'il précise. Il peut dépenser du Chi pour obtenir un bonus, plafonné par son niveau dans ce [[_☯️Taos]], à un [[_Tests]] faisant appel à ce mode de perception.
 
 ## Niveau 3 — L'Œil extérieur
 
@@ -19,8 +25,8 @@ Un personnage privé d'un ou plusieurs sens peut les remplacer grâce aux autres
 
 ## Niveau 5 — L'Œil lointain
 
-Le personnage peut projeter l'un de ses sens sur un point situé à une distance maximale de **[[🪨Terre]] × 8 mètres**. Il perçoit alors ce lieu comme s'il s'y trouvait pendant un bref instant, environ trois à cinq secondes, et peut y recueillir des informations ou déceler des obstacles.
+Le personnage projette l'un de ses sens sur un point situé à **[[🪨Terre]] × 100 mètres** au plus, pendant un tour de combat (trois à cinq secondes). Il peut percevoir au-delà des obstacles (murs, collines) ou dans des lieux clos.
 
 ## Niveau 6 — L'Œil absolu
 
-En se concentrant, le personnage perçoit tout son environnement dans une sphère d'un diamètre égal à **[[🪨Terre]] × 4 mètres**. Il peut notamment repérer une source de chaleur, un individu caché dans les airs ou des traces au sol, et reçoit un bonus de **+3** à son [[_Tests]] de [[🌳Perception]] durant l'action où il déclenche ce pouvoir.
+En se concentrant, le personnage perçoit le moindre détail dans une sphère d'un diamètre de **[[🪨Terre]] × 5 mètres** : sources de chaleur, individu caché dans le noir, traces récentes, bruit infime, odeur. Aucun indice ne lui échappe pendant l'action où il déclenche l'effet, et il ne retient que ce qui lui est utile.

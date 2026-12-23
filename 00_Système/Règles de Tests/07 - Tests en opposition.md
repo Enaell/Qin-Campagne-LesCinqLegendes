@@ -52,6 +52,21 @@ Difficulté finale = difficulté apparente + carte MJ
 
 ---
 
+## Test contre la valeur d'un personnage
+
+Quand une règle prend pour SR une **valeur d'un personnage** (Résistance, solidité de son arme, somme d'un Aspect et d'un niveau, etc.), on suit la même logique que pour la Défense passive en combat :
+
+| Qui fait le test | Score | SR à atteindre |
+|---|---|---|
+| Un PJ contre la valeur d'un PNJ | Valeur du PJ + carte PJ | **(valeur du PNJ − 3) + Carte MJ** |
+| Un PNJ contre la valeur d'un PJ | Valeur du PNJ + carte MJ | **Valeur du PJ**, sans carte ni réduction |
+
+Si ce test ne coûte pas d'action au PJ, il **pioche d'abord une carte**, l'ajoute à sa main, puis joue la carte de son choix (voir [[12 - Techniques Taos et actions gratuites]]).
+
+Cela ne change pas les tests en opposition, où les deux camps jouent une carte.
+
+---
+
 ## Quand utiliser chaque méthode ?
 
 Utiliser l'opposition directe lorsque :

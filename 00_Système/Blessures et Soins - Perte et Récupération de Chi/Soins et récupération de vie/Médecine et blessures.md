@@ -26,6 +26,6 @@ Le médecin effectue un **Test de [[🌳Bois]] + [[🌳Médecine]]** contre le S
 - **[[Réussite Critique]] :** la récupération est doublée ; le patient récupère **2 + 2 × Marge de Réussite** cases de Souffle vital.
 - **Échec critique :** l’état du patient s’aggrave et il perd **1 case de Souffle vital supplémentaire**.
 
-Un médecin ne peut tenter sur un même patient qu’**un seul Test de [[🌳Médecine]] par jour**.
+Un médecin ne peut tenter sur un même patient qu’**un seul Test de [[🌳Médecine]] par jour**. Exception : le niveau 3 du [[☯️Tao de la Création inspirée]] en permet deux.
 
 Voir aussi : [[Premiers soins]], [[Récupérer son Souffle vital]], [[Acupuncture]] et [[Pharmacopée]].
