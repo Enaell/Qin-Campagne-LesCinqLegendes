@@ -1,3 +1,9 @@
+---
+type: regle
+statut: actif
+public: joueurs
+source: "LdB p. 205-209 ; Livret écran p. 10-12"
+---
 # ⚔️Coup précis
 
 *l’épine acérée*
@@ -6,15 +12,16 @@
 
 ## Armes / Talents pouvant l’utiliser
 
-### Accès explicitement indiqué
-- [[⚙️Bianshù (Armes Flexibles)]] — Niveau 3
+- [[⚙️Bàngshù (Bâton)]] — **Niveau 6**
 - [[⚙️Boxe]] — **Niveau 3**
 - [[⚙️Daoshù (Poignard)]] — **Niveau 1**
 - [[⚙️Jiànshù (Escrime)]] — **Niveau 1**
 - [[⚙️Qiangshù (Armes d’hast)]] — **Niveau 3**
+- [[⚙️Bianshù (Armes Flexibles)]] — **Niveau 3**
 
-### Accès attribué par cohérence avec la description
-> Niveau de déblocage non précisé : aucun niveau n’est inventé pour ces associations.
+> [!note] Proposition
+> Le livre ne liste pas cette association.
+
 - [[⚙️Armes improvisées]] — si l’objet permet une frappe suffisamment contrôlée
 
 ## Règles

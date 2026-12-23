@@ -1,3 +1,9 @@
+---
+type: regle
+statut: actif
+public: joueurs
+source: "LdB p. 205-209 ; Livret écran p. 10-12"
+---
 # ⚔️Repousser
 
 *l’ouragan déchaîné*
@@ -6,13 +12,17 @@
 
 ## Armes / Talents pouvant l’utiliser
 
-### Accès explicitement indiqué
+- [[⚙️Bàngshù (Bâton)]] — **Niveau 5**
+- [[⚙️Boxe]] — **Niveau 6**
 - [[⚙️ChuiShù (Masse d'arme)]] — **Niveau 4**
 - [[⚙️Dùnshù (Bouclier)]] — **Niveau 2**
+- [[⚙️Jiànshù (Escrime)]] — **Niveau 5**
 - [[⚙️Qiangshù (Armes d’hast)]] — **Niveau 1**
+- [[⚙️Bianshù (Armes Flexibles)]] — **Niveau 5**
 
-### Accès attribué par cohérence avec la description
-> Niveau de déblocage non précisé : aucun niveau n’est inventé pour ces associations.
+> [!note] Proposition
+> Le livre ne liste pas cette association.
+
 - [[⚙️Armes improvisées]] — si l’objet permet une poussée ou une frappe d’impact
 
 ## Règles

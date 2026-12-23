@@ -1,3 +1,9 @@
+---
+type: regle
+statut: actif
+public: joueurs
+source: "LdB p. 205-209 ; Livret écran p. 10-12"
+---
 # ⚔️Étranglement
 
 *le boa constricteur*
@@ -6,14 +12,16 @@
 
 ## Armes / Talents pouvant l’utiliser
 
-### Accès explicitement indiqué
 - [[⚙️Bàngshù (Bâton)]] — **Niveau 4**
-- [[⚙️Bianshù (Armes Flexibles)]] — Niveau 1
 - [[⚙️Boxe]] — **Niveau 2**
+- [[⚙️Daoshù (Poignard)]] — **Niveau 6**
+- [[⚙️Jiànshù (Escrime)]] — **Niveau 6**
 - [[⚙️Qiangshù (Armes d’hast)]] — **Niveau 4**
+- [[⚙️Bianshù (Armes Flexibles)]] — **Niveau 1**
 
-### Accès attribué par cohérence avec la description
-> Niveau de déblocage non précisé : aucun niveau n’est inventé pour ces associations.
+> [!note] Proposition
+> Le livre ne liste pas cette association.
+
 - [[⚙️Armes improvisées]] — si l’objet est long, flexible ou permet de comprimer la gorge
 
 ## Règles

@@ -1,6 +1,8 @@
 ---
 type: regle
-statut: relu
+statut: actif
+public: joueurs
+source: "LdB p. 205-209 ; Livret écran p. 10-12"
 ---
 # ⚔️Combinaison
 
@@ -10,7 +12,6 @@ statut: relu
 
 ## Armes / Talents pouvant l’utiliser
 
-### Accès explicitement indiqué
 - [[⚙️Bàngshù (Bâton)]] — **Niveau 3**
 - [[⚙️Boxe]] — **Niveau 4**
 - [[⚙️ChuiShù (Masse d'arme)]] — **Niveau 4**
@@ -22,8 +23,9 @@ statut: relu
 - [[⚙️Lancer]] — **Niveau 3** (poignard, dague, hachette, dard)
 - [[⚙️Lancer]] — **Niveau 2** (javelot, javeline, lance)
 
-### Accès attribué par cohérence avec la description
-> Niveau de déblocage non précisé : aucun niveau n’est inventé pour ces associations.
+> [!note] Proposition
+> Le livre ne liste pas cette association.
+
 - [[⚙️Armes improvisées]] — si l’objet permet les deux Manœuvres choisies
 
 ## Règles

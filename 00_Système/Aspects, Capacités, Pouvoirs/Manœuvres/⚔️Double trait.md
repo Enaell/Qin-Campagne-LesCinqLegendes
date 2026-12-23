@@ -1,6 +1,8 @@
 ---
 type: regle
-statut: relu
+statut: actif
+public: joueurs
+source: "LdB p. 205-209 ; Livret écran p. 10-12"
 ---
 # ⚔️Double trait
 
@@ -10,9 +12,9 @@ statut: relu
 
 ## Armes / Talents pouvant l’utiliser
 
-### Accès explicitement indiqué
 - [[⚙️Gongshù (tir à l’arc)]] — **Niveau 2**
 - [[⚙️Lancer]] — **Niveau 4** (poignard, dague, hachette, dard)
+- [[⚙️Lancer]] — **Niveau 5** (javelot, javeline, lance)
 
 ## Règles
 

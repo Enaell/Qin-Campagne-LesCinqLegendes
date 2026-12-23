@@ -1,3 +1,9 @@
+---
+type: regle
+statut: actif
+public: joueurs
+source: "LdB p. 205-209 ; Livret écran p. 10-12"
+---
 # ⚔️Parade tournoyante
 
 *le cyclone sanglant*
@@ -6,15 +12,15 @@
 
 ## Armes / Talents pouvant l’utiliser
 
-### Accès explicitement indiqué
 - [[⚙️Bàngshù (Bâton)]] — **Niveau 2**
-- [[⚙️Bianshù (Armes Flexibles)]] — Niveau 4
 - [[⚙️Boxe]] — **Niveau 4**
 - [[⚙️Jiànshù (Escrime)]] — **Niveau 3**
 - [[⚙️Qiangshù (Armes d’hast)]] — **Niveau 3**
+- [[⚙️Bianshù (Armes Flexibles)]] — **Niveau 4**
 
-### Accès attribué par cohérence avec la description
-> Niveau de déblocage non précisé : aucun niveau n’est inventé pour ces associations.
+> [!note] Proposition
+> Le livre ne liste pas cette association.
+
 - [[⚙️Armes improvisées]] — si l’objet peut raisonnablement servir à parer puis riposter
 
 ## Règles

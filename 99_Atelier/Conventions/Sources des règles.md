@@ -13,9 +13,9 @@ Pour chaque sujet, une note fait foi. Les autres la résument et doivent s'align
 | **Combat** | **`14 - Résumé rapide du combat`**, dernier ajout de l'auteur ; puis notes 02 à 13 | p. 175-184 |
 | Blessures et soins | `Blessures et Soins…/` | p. 185-190 |
 | Taos | `Taos/` | p. 191-203 |
-| Manœuvres | `Manœuvres/` | p. 204-211 |
+| Manœuvres | `Manœuvres/` | p. 204-209 ; Livret écran p. 10-12 (niveaux par arme, fait foi) |
 | Magie | `Magies/` | p. 212-240 |
-| Bestiaire | `01_Encyclopédie/Bestiaire/` | p. 241-248 |
+| Bestiaire | `01_Encyclopédie/Bestiaire/` | p. 241-248 ; supplément *Mythes et animaux fantastiques* |
 | Expérience | `Règles Attributions de l'Expérience/` | p. 249-257 |
 | Équipement | `01_Encyclopédie/Équipement/` | p. 258-265 |
 | Création, stats dérivées | LdB | p. 146-167 |

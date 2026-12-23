@@ -1,3 +1,9 @@
+---
+type: regle
+statut: actif
+public: joueurs
+source: "LdB p. 205-209 ; Livret écran p. 10-12"
+---
 # ⚔️Double parade
 
 *stopper la pluie de lames*
@@ -6,15 +12,15 @@
 
 ## Armes / Talents pouvant l’utiliser
 
-### Accès explicitement indiqué
 - [[⚙️Bàngshù (Bâton)]] — **Niveau 3**
 - [[⚙️Daoshù (Poignard)]] — **Niveau 2**
 - [[⚙️Dùnshù (Bouclier)]] — **Niveau 3**
 - [[⚙️Jiànshù (Escrime)]] — **Niveau 2**
 - [[⚙️Qiangshù (Armes d’hast)]] — **Niveau 2**
 
-### Accès attribué par cohérence avec la description
-> Niveau de déblocage non précisé : aucun niveau n’est inventé pour ces associations.
+> [!note] Proposition
+> Le livre ne liste pas cette association.
+
 - [[⚙️Armes improvisées]] — si l’objet permet de parer efficacement deux attaques
 
 ## Règles

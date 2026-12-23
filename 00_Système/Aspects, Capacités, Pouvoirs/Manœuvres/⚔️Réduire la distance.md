@@ -1,3 +1,9 @@
+---
+type: regle
+statut: actif
+public: joueurs
+source: "LdB p. 205-209 ; Livret écran p. 10-12"
+---
 # ⚔️Réduire la distance
 
 *le pas du boxeur*
@@ -6,10 +12,9 @@
 
 ## Armes / Talents pouvant l’utiliser
 
-### Accès attribué par cohérence avec la description
-> Niveau de déblocage non précisé : aucun niveau n’est inventé pour ces associations.
-- [[⚙️Boxe]] — explicitement cité dans la description
-- [[⚙️Daoshù (Poignard)]] — explicitement cité dans la description
+- [[⚙️Boxe]] — **Niveau 1**
+- [[⚙️Daoshù (Poignard)]] — **Niveau 3**
+- [[⚙️Jiànshù (Escrime)]] — **Niveau 6**
 
 ## Règles
 
