@@ -149,8 +149,8 @@ Le personnage escalade le mur.
 Certains dons et pouvoirs permettent de refaire un test et de garder le résultat préféré. Avec les cartes :
 
 1. le joueur pioche une nouvelle carte ;
-2. il joue une carte, dont le résultat remplace le précédent ;
-3. ou il en défausse une et garde le score précédent.
+2. il joue la carte de son choix (déjà en main ou nouvellement piochée), dont le résultat remplace le précédent ;
+3. ou il défausse une carte et garde le score précédent.
 
 La taille de la main ne change donc pas.
 

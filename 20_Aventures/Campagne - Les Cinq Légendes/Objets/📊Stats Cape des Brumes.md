@@ -7,6 +7,10 @@
 
 > Les niveaux de Talent sont des **minimums** et la réserve de Chi est indépendante de celle du porteur. Voir [[_🔱 Armes Légendaires]].
 
+## 🌫️ Style insaisissable
+
+Tant qu'il porte la cape, le porteur utilise **[[💧Eau]] à la place de [[⚙️Métal]]** pour ses attaques de [[⚙️Boxe]] et à mains nues, au Test comme aux dégâts.
+
 ## ✨ Pouvoirs de la Cape des Brumes
 
 ### ✋ La Paume ardente — 5 Chi — Attaque

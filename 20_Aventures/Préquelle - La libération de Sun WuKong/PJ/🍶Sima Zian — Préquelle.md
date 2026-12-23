@@ -79,7 +79,6 @@ Pour ce scénario en particulier, c'est presque une invitation naturelle à desc
 - [[🌳Histoire]] : **1**
 - [[🌳Littérature]] : **1**
 
-Cette répartition résout le problème de Littérature : il ne gaspille pas un Talent à 3 dedans, mais **Bois 4 + Littérature 1 = 5**, ce qui suffit déjà à montrer qu'il est un véritable jeune lettré.
 
 Ses grandes spécialités sont **6 en Taoïsme**, **6 en Exorcisme**, **6 en Investigation** et **6 en Boxe**.
 
@@ -97,39 +96,19 @@ Cela lui donne quelques options même lorsque son adversaire n'est pas surnature
 - [[☯️Tao de l'Esprit clair]] : **2**
 - [[☯️Tao des Six Directions]] : **1**
 - [[☯️Tao du Pas léger]] : **1**
+- [[☯️Tao des Mille Abeilles]] : **1**
 
 Son Chi doit surtout rester disponible pour l'Exorcisme ; ses Taos sont donc volontairement moins développés que ceux de Shen Tai.
 
 ## ✨ Exorcisme
 
 - [[✨Sens du Yin]]
-- [[✨Voir au-delà du Voile]]
-- [[✨Talisman de contrôle des Esprits égarés]]
-- [[✨Bénédiction du Bois]]
-
-Ces techniques existent toutes déjà sous ces noms exacts dans ton vault.
+- [[✨Talisman de contrôle — Préquelle|✨Talisman de contrôle des Esprits égarés]]
+- [[✨Musique céleste — Préquelle|✨Musique céleste]]
 
 ### 🧿 Talisman de contrôle des Esprits égarés
 
-C'est sa technique signature pour le one-shot.
-
-Pour fixer le talisman au front de la créature, Sima utilise **Eau + Boxe**, soit ici :
-
-**4 + 2 = 6**
-
-Il est donc mécaniquement encouragé à entrer au contact du surnaturel plutôt qu'à laisser systématiquement les trois autres faire le travail.
-
-### 🌳 Bénédiction du Bois — règle du one-shot
-
-La technique officielle est normalement prévue pour une **épée en bois de saule**. Pour éviter d'imposer Jiànshù à l'un des quatre héros uniquement pour cette technique, je fixerais définitivement la variante suivante :
-
-**Sima peut appliquer [[✨Bénédiction du Bois]] à une arme principalement constituée de bois, ou à un nombre de flèches égal à sa Terre.**
-
-Dans le cas présent : **3 flèches** maximum.
-
-L'arme continue d'utiliser son Talent martial habituel. Une flèche bénie reste donc utilisée avec [[⚙️Gongshù (tir à l’arc)|Gongshù]] par Wei Song.
-
-Cela crée une vraie interaction de groupe : Sima rend possible l'attaque, mais **c'est ensuite Wei Song qui doit réussir le tir**.
+C'est sa technique signature : une attaque d'**[[💧Eau]] + [[⚙️Boxe]]** pour le fixer au front, au contact ou en le lançant grâce au [[☯️Tao des Mille Abeilles]]. Voir [[✨Talisman de contrôle — Préquelle]].
 
 ## 🎒 Équipement
 

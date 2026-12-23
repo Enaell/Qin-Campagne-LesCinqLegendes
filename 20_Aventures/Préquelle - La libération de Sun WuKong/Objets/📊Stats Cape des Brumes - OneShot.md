@@ -6,14 +6,18 @@
 
 > Le bonus de Talent s'ajoute au niveau naturel du porteur. La réserve de Chi est indépendante de celle du porteur. Cette fiche est spécifique au One-Shot.
 
+## 🌫️ Style insaisissable
+
+Tant qu'il porte la cape, le porteur utilise **[[💧Eau]] à la place de [[⚙️Métal]]** pour ses attaques de [[⚙️Boxe]] et à mains nues, au Test comme aux dégâts.
+
 ## ✨ Pouvoir de la Cape des Brumes
 
-### 😴 Scellement des Deux Méridiens — 9 Chi — Attaque
+### ✋ La Paume ardente — 5 Chi — Attaque
 
-Le porteur exerce simultanément une pression sur deux points vitaux afin d'interrompre momentanément les flux du corps.
+Le porteur frappe les méridiens de son adversaire et perturbe brutalement la circulation de son Chi.
 
 - Effectuer une attaque normale de [[⚙️Boxe]].
-- Si l'attaque touche, la cible doit effectuer un **[[Test de Résistance]] SR 6 + Carte MJ**.
-  - **Échec :** elle sombre dans l'inconscience pendant **10 + Alchimie Interne minutes**.
-  - **Réussite :** elle demeure consciente mais subit un **malus de –3 à toutes ses actions jusqu'à la fin de son prochain tour**.
-- Une victime réveillée avant la fin de l'inconscience conserve un **malus de –3** jusqu'à réussir un Test de Résistance contre un **SR égal à 1 + nombre de minutes restantes**.
+- Si elle touche, la cible subit les dégâts normaux et perd en plus un nombre de points de Chi égal à **[[🌳Bois]] + Alchimie Interne + carte PJ**.
+- Si la cible ne possède pas ou plus de Chi, chaque tranche de 2 points de Chi qui aurait dû être perdue inflige 1 dégât à la place.
+
+_Effet secondaire : la marque de la paume reste imprimée quelque temps sur le corps de l'adversaire._

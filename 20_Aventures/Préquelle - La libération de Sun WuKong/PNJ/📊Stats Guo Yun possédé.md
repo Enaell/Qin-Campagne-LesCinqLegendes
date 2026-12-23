@@ -2,7 +2,7 @@
 
 ## 📌 Résumé
 
-[[☯️Guo Yun]] sert de corps à [[🐍Huò shé]] pendant le combat de [[05 - Combat dans la prison de Sun WuKong]]. Sa transformation comporte **trois formes successives** : le gardien corrompu, la mue inachevée et le serpent démoniaque. Son visage reste reconnaissable jusqu'au bout ; son corps et ses capacités changent, tandis que les blessures déjà subies sont conservées.
+[[☯️Guo Yun]] sert de corps à [[🐍Huò shé]] pendant le combat de [[05 - Combat dans la prison de Sun WuKong]]. Sa transformation comporte **trois formes successives** : le gardien corrompu, la mue inachevée et le serpent démoniaque. Son visage reste reconnaissable jusqu'au bout ; son corps et ses capacités changent, et chaque mue lui rend un corps intact.
 
 **Point de départ :** Guo Yun humain possède **75 Chi**, mais **dès la possession complète, les trois formes ci-dessous n'ont plus de réserve de Chi**. Il ne peut plus employer ses Taos ni ses magies humaines, même si sa mémoire des rites et son équipement restent exploitables. Ses capacités démoniaques tirent leur puissance de Huò Shé et des sceaux de la prison ; leurs effets ci-dessous sont des **règles propres à ce combat**, distinctes des pouvoirs officiels de Qin.
 
@@ -26,14 +26,15 @@
 | Armure naturelle          |                **0** |               **1** |                    **2** |
 | Terreur                   |                **7** |               **9** |                   **11** |
 | Possession brève          |                **4** |               **6** |                    **8** |
-| Nombre d'action par round |                    1 |                   2 |                        2 |
+| Passes d'armes par tour  |                    4 |                   5 |                        5 |
+| Actions par passe d'armes |                    1 |                   2 |                        2 |
 
 > [!note] 📐 Calculs
 > Corps = Métal + Eau ; Esprit = Bois + Feu ; Équilibre = écart entre les deux ; Résistance = Métal + Terre ; Défense passive = Eau + Bois + 2. Le **Souffle vital des formes démoniaques** est calibré pour ce boss et ne découle pas de la table de création des humains. Aucun Aspect ne dépasse 6 ; la Terre reste à 5, y compris sous la forme finale.
 
 ## 🩸 Blessures et passage d'une forme à l'autre
 
-Compter **les dégâts réellement subis sur une seule feuille**, après Armure naturelle. La transformation efface toutes les blessures et n'annule aucun effet que les PJ ont imposé au Cercle, aux ancrages ou au portail. Lorsque le maximum passe de 21 à 28, puis à 34, les nouvelles cases deviennent disponibles : il guérit totalement.
+Compter les dégâts subis après Armure naturelle. À chaque mue, le Souffle vital de la nouvelle forme **remplace** celui de l'ancienne et repart à 100 % : toutes les blessures sont effacées. La mue n'annule aucun effet que les PJ ont imposé au Cercle, aux ancrages ou au portail.
 
 Utiliser le maximum de la **forme actuelle** pour savoir quand Guo Yun est vaincu. Si une blessure le met hors de combat avant sa prochaine mue, il ne change pas de forme pour annuler la réussite des PJ. Le sauver, l'exorciser ou détruire le sceau de commandement peut mettre fin à la possession à n'importe quel stade.
 
@@ -69,7 +70,7 @@ La voix ancienne prend la place de celle de Guo Yun au milieu d'une phrase. De f
 - **Souffle vital :** **21** — **7 / 5 / 4 / 3 / 2**.
 - **Talents utiles :** Taoïsme **5** et Calligraphie **4** pour reconnaître ou interpréter ses propres rites ; **Canalisation corrompue 5**, **Griffer 1**, **Esquive 1** pour les actions de ce combat. Les deux derniers talents sont conférés par la possession.
 - **Pouvoirs :** [[🌑Terreur]] **7** ; [[🌑Arme naturelle]] **1** (ongles devenus griffes) ; **Possession brève 4**. **Armure naturelle : 0.**
-- **Nombre d'action** : 4 par round
+- **Passes d'armes :** 4 par tour, **1 action** par passe.
 
 ### 🎭 Comportement
 
@@ -95,11 +96,11 @@ Son dos se cambre. Les coutures de la robe cèdent ; le bas du vêtement se déc
 
 - **Aspects :** ⚙️ Métal **4** · 💧 Eau **4** · 🌳 Bois **5** · 🔥 Feu **2** · 🪨 Terre **5**.
 - **Secondaires :** Corps **8** · Esprit **7** · Équilibre **1** · Résistance **9** · Défense passive **11** · Chi **aucun**.
-- **Souffle vital maximal :** **28** — **10 / 6 / 6 / 4 / 2**. Les dégâts antérieurs restent cochés.
+- **Souffle vital maximal :** **28** — **10 / 6 / 6 / 4 / 2**. Il repart intact.
 - **Talents utiles :** **Canalisation corrompue 5**, **Constriction 3**, **Mordre 2**, **Griffer 2**, **Esquive 2**. La mémoire de Taoïsme **5** et de Calligraphie **4** subsiste pour l'interprétation des inscriptions, sans accès à la magie humaine.
 - **Pouvoirs :** [[🌑Terreur]] 
 - **9** ; [[🌑Arme naturelle]] **2** (crocs ou griffes) ; [[🌑Armure naturelle]] **1** (écailles du tronc et de la queue) ; **Possession brève 6**.
-- **Nombre d'action** : 5 par round * 2
+- **Passes d'armes :** 5 par tour, **2 actions** par passe, dont une seule attaque directe.
 
 ### 🎭 Comportement
 
@@ -127,9 +128,11 @@ Les écailles remontent jusqu'à son cou et gagnent ses épaules. Le haut de son
 
 - **Aspects :** ⚙️ Métal **6** · 💧 Eau **6** · 🌳 Bois **4** · 🔥 Feu **1** · 🪨 Terre **5**.
 - **Secondaires :** Corps **12** · Esprit **5** · Équilibre **7** · Résistance **11** · Défense passive **12** · Chi **aucun**.
-- **Souffle vital maximal :** **34** — **12 / 8 / 7 / 5 / 2**. Les dégâts antérieurs restent cochés.
+- **Souffle vital maximal :** **34** — **12 / 8 / 7 / 5 / 2**. Il repart intact.
 - **Talents utiles :** **Canalisation corrompue 6**, **Constriction 4**, **Mordre 4**, **Griffer 3**, **Esquive 3**. Ses connaissances humaines restent disponibles comme mémoire, pas comme pouvoirs à Chi.
 - **Pouvoirs :** [[🌑Terreur]] **11** ; [[🌑Arme naturelle]] **4** (crochets lors d'une morsure ; griffes **3** si elles sont utilisées à la place) ; [[🌑Armure naturelle]] **2** (écailles) ; **Possession brève 8**.
+
+- **Passes d'armes :** 5 par tour, **2 actions** par passe, dont une seule attaque directe.
 
 ### 🎭 Comportement
 
@@ -190,7 +193,7 @@ L'épée, la clochette, le miroir et les talismans donnent des prises pour **att
 
 ## ➡️ Usage pendant le combat
 
-1. Choisir la forme actuelle et noter les **dégâts cumulés** ; appliquer Défense, protection et Terreur de cette forme.
+1. Choisir la forme actuelle et noter les **dégâts subis par cette forme** ; appliquer Défense, protection et Terreur de cette forme.
 2. Suivre séparément les **étapes du rituel**, le **Cercle**, les **ancrages** et le **portail** dans [[05 - Combat dans la prison de Sun WuKong]]. Guo Yun ne fait progresser la canalisation que lorsqu'il y consacre son action.
 3. Annoncer chaque mue ; laisser tomber les objets pendant la deuxième et leur donner une place réelle sur la rive de Sun.
 4. Si les PJ arrêtent la possession ou mettent Guo Yun hors de combat, conserver les résultats qu'ils ont obtenus. Les autres menaces encore actives restent à résoudre selon leurs propres règles.

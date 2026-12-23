@@ -122,6 +122,12 @@ Il faut encore **placer le Cercle physiquement** sur la tête de Sun ; Guo Yun d
 
 ---
 
+### 🧿 Talisman et clochette de Sima
+
+- **Talisman sur Guo Yun :** −3 à ses actions, sans Chi supplémentaire ni prise de contrôle. Un seul à la fois.
+- **L'arracher** lui coûte une action et détruit le talisman.
+- **Clochette :** −2 à la prochaine action de chaque démon, cumulable avec le talisman. Voir [[✨Musique céleste — Préquelle]].
+
 ## 3. Cibles du dispositif — accès et effets
 
 > [!note] 🎲 Mesures proposées
@@ -148,7 +154,7 @@ Il faut encore **placer le Cercle physiquement** sur la tête de Sun ; Guo Yun d
 
 Un PJ peut tenter un **Exorcisme au contact** de Guo Yun ou en suivant la ligne du sceau : **2 réussites, Terre + Exorcisme, SR 5 + carte MJ**, chacune demandant une action. La première fait ressortir la voix et les gestes du vrai Guo Yun pendant un instant ; la seconde chasse l'emprise **si le sceau de commandement ou l'Ancrage du Gardien est déjà neutralisé**. Si les PJ n'ont pas encore coupé l'un de ces relais, la seconde réussite le contraint à perdre sa prochaine action de canalisation, mais l'emprise reprend ensuite. Un talisman réparé peut servir de première réussite s'il est appliqué à Guo Yun. Pour la seconde, un PJ sans Exorcisme peut employer **Terre + Taoïsme ou Bois + Calligraphie, SR 5 + carte MJ**, s'il applique sur le relais coupé un contre-sceau préparé avec les inscriptions étudiées au monastère ; une méthode d'Alchimie externe explicitement liée aux encres et aux talismans peut remplir le même rôle.
 
-La réussite libère **l'homme dans l'état de blessures qu'il a réellement subi**. Sa forme démoniaque se défait, sans annuler les dégâts cumulés. Si ceux-ci dépassent ce qu'un corps humain peut survivre, Guo Yun a besoin de soins immédiats et son sort peut rester grave. Un groupe qui privilégie son sauvetage peut le maîtriser, l'écarter de la rive, détruire le sceau et traiter la possession avant de lui infliger des dommages massifs.
+La réussite libère **l'homme dans l'état de blessures qu'il a réellement subi**. Sa forme démoniaque se défait, mais il garde les dégâts subis depuis la dernière mue. Si ceux-ci dépassent ce qu'un corps humain peut survivre, Guo Yun a besoin de soins immédiats et son sort peut rester grave. Un groupe qui privilégie son sauvetage peut le maîtriser, l'écarter de la rive, détruire le sceau et traiter la possession avant de lui infliger des dommages massifs.
 
 > [!tip] 💡 Exorcisme des autres démons
 > Les Taotiè sont vulnérables à l'[[🪨Exorcisme]]. Appliquer les techniques que les PJ possèdent réellement. Une initiative rituelle non couverte par un sort précis peut repousser un Taotiè fragile pour un tour avec **Terre + Exorcisme, SR 4 + carte MJ**, ou une élite avec **SR 5 + carte MJ** ; le démon revient tant que le portail subsiste, sauf s'il a été détruit ou banni par un effet approprié.
@@ -271,7 +277,7 @@ S'il est sauvé, ses blessures sont réelles. S'il est vaincu par des coups mort
 
 | Repère                       | À noter en cours de jeu                                                                  |
 | ---------------------------- | ---------------------------------------------------------------------------------------- |
-| **Guo Yun**                  | Forme I / II / III ; dégâts **cumulés** ; possédé / libéré / vaincu ; action de ce tour. |
+| **Guo Yun**                  | Forme I / II / III ; dégâts **de la forme en cours** ; possédé / libéré / vaincu ; action de ce tour. |
 | **Bâton**                    | Loin / assez proche : réveil irréversible de Sun **oui/non**.                            |
 | **Cercle**                   | Libre / sur le front / retiré / brisé.                                                   |
 | **Rituel**                   | R **0 / 1 / 2 / 3** ; prochaine action de canalisation ou ordre.                         |
