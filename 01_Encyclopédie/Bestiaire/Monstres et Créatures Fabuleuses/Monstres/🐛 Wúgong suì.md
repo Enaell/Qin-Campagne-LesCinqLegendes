@@ -12,7 +12,7 @@ Il ressemble à un mille-pattes à face humaine, doté de quatre yeux et de mand
 ## Caractéristiques
 
 - **Aspects :** Métal 5, Eau 4, Bois 3, Feu 1, Terre 2
-- **Aspects secondaires :** Chi 18, Défense passive 9
+- **Aspects secondaires :** Chi 18, Défense passive 6 + carte (base 9)
 - **Talents :** Griffer et mordre 3, Esquive 2, Discrétion 3
 - **Souffle vital :** 32 (13 / 0, 9 / 0, 6 / -1, 3 / -3, 1 / -5)
 - **Pouvoirs :** Armes naturelles 3 (mandibules et griffes), [[🌑Armure naturelle]] 2 (chitine), [[🌑Terreur]] 15, [[🌑Vampirisme]] 4

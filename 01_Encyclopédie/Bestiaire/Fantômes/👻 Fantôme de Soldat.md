@@ -9,7 +9,7 @@
 ## Caractéristiques
 
 - **Aspects :** Métal 4, Eau 3, Bois 2, Feu 2, Terre 2
-- **Aspects secondaires :** Chi 0, Défense passive 8
+- **Aspects secondaires :** Chi 0, Défense passive 5 + carte (base 8)
 - **Talents :** Jiànshù 3, Qiangshù 2, Intimidation 2, Héraldique 2, Esquive 1
 - **Souffle vital :** 20 / 0
 - **Pouvoirs :** [[🌑Immatérialité]], [[🌑Terreur]] 9, [[🌑Possession]] 5

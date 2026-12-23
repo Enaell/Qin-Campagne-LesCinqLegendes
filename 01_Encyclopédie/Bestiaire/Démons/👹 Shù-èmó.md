@@ -9,7 +9,7 @@ Arbre devenu démoniaque dans une forêt marquée par un grand massacre. Il capt
 ## Caractéristiques
 
 - **Aspects :** Métal 5, Eau 0, Bois 3, Feu 1, Terre 4
-- **Aspects secondaires :** Chi 25, Défense passive 5
+- **Aspects secondaires :** Chi 25, Défense passive 2 + carte (base 5)
 - **Talents :** Boxe 4 (Bloquer, Étrangler avec les branches et racines)
 - **Souffle vital :** 80 / 0
 - **Pouvoirs :** Armes naturelles 2 (branches et racines), [[🌑Armure naturelle]] 4 (écorce), [[🌑Terreur]] 11, [[🌑Vampirisme]] 3

@@ -12,7 +12,7 @@
 
 - **Chi :** 27
 - **Souffle vital :** 19 — 7 / 5 / 4 / 2 / 1
-- **Défense passive :** 8
+- **Défense passive :** 5 + carte (base 8)
 - **Renommée :** 45
 
 ---

@@ -9,7 +9,7 @@ Monstre antique incarnant la mort de l’année écoulée. Il s’éveille à l�
 ## Caractéristiques
 
 - **Aspects :** Métal 5, Eau 5, Bois 4, Feu 2, Terre 4
-- **Aspects secondaires :** Chi 26, Défense passive 10
+- **Aspects secondaires :** Chi 26, Défense passive 7 + carte (base 10)
 - **Talents :** Griffer et mordre 4, Esquive 3, Discrétion 3, Perception 3
 - **Souffle vital :** 65 (30 / 0, 20 / 0, 8 / -1, 5 / -3, 2 / -5)
 - **Pouvoirs :** Armes naturelles 4 (crocs, griffes, corne), [[🌑Armure naturelle]] 3, [[🌑Terreur]] 13

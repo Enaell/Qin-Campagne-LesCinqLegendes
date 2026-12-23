@@ -9,7 +9,7 @@ Servantes des Rois-Dragons et des divinités marines. Elles ont l’apparence de
 ## Caractéristiques
 
 - **Aspects :** Métal 4, Eau 6, Bois 3, Feu 3, Terre 4
-- **Aspects secondaires :** Chi 25, Défense passive 11
+- **Aspects secondaires :** Chi 25, Défense passive 8 + carte (base 11)
 - **Talents :** Perception 3, Griffer et mordre 3, Discrétion 3, Esquive 3, Natation 6
 - **Souffle vital :** 22 (8 / 0, 6 / 0, 4 / -1, 3 / -3, 1 / -5)
 - **Pouvoirs :** Armes naturelles 3 (griffes et dents), [[🌑Illusion]] 7, [[🌑Terreur]] 9

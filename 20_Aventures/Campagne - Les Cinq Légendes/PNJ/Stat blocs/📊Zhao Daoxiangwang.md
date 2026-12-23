@@ -10,7 +10,7 @@
 
 - **Chi :** 6
 - **Souffle vital :** 15
-- **Défense passive :** 6
+- **Défense passive :** 3 + carte (base 6)
 - **Renommée :** 8 (Roi d’un grand royaume, descendant de Wei Song)
 ---
 

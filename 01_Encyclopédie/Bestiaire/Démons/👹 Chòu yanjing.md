@@ -9,7 +9,7 @@ Surnommé « démon puant », le Chòu yanjing ressemble à une volute de gaz ve
 ## Forme naturelle
 
 - **Aspects :** Métal /, Eau 4, Bois 2, Feu 1, Terre 2
-- **Aspects secondaires :** Chi 6, Défense passive 8
+- **Aspects secondaires :** Chi 6, Défense passive 5 + carte (base 8)
 - **Talents :** Esquive 3
 - **Souffle vital :** 12 / 0
 - **Pouvoirs :** [[🌑Invulnérabilité]] sous sa forme naturelle (sauf Exorcisme), [[🌑Possession]] de cadavre, [[🌑Vol]]
@@ -17,6 +17,6 @@ Surnommé « démon puant », le Chòu yanjing ressemble à une volute de gaz ve
 ## Cadavre possédé
 
 - **Aspects :** Métal 3, Eau 2, Bois 1, Feu 0, Terre 2
-- **Aspects secondaires :** Chi 0, Défense passive 5
+- **Aspects secondaires :** Chi 0, Défense passive 2 + carte (base 5)
 - **Talents :** Talent martial 2, Boxe 2, Esquive 2
 - **Souffle vital :** 15 / 0

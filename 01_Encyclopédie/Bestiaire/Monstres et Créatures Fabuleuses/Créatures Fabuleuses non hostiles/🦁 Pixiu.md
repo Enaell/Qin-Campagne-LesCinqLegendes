@@ -9,7 +9,7 @@ Fauve céleste puni, au corps de lion, à la tête de dragon, aux sabots de Kili
 ## Caractéristiques
 
 - **Aspects :** Métal 5, Eau 6, Bois 4, Feu 4, Terre 4
-- **Aspects secondaires :** Chi 26, Défense passive 12
+- **Aspects secondaires :** Chi 26, Défense passive 9 + carte (base 12)
 - **Talents :** Mordre 4, Ruade 3, Esquive 4, Perception 5
 - **Souffle vital :** 65 (30 / 0, 20 / 0, 8 / -1, 5 / -3, 2 / -5)
 - **Pouvoirs :** Armes naturelles 3 (crocs et sabot), [[🌑Terreur]] 9, [[🌑Vampirisme]] 5, [[🌑Vol]]

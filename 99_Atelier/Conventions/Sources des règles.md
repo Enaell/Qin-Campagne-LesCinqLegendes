@@ -30,6 +30,7 @@ Pour chaque sujet, une note fait foi. Les autres la résument et doivent s'align
 ## Stats dérivées (LdB p. 161-163)
 
 - **Défense passive** = Eau + Bois + 2.
+- Dans les fiches de PNJ et de créatures, la Défense passive est écrite telle que les PJ l'affrontent : « (valeur − 3) + carte (base valeur) ». La « base » est la valeur de la formule. Les fiches de PJ gardent la valeur seule.
 - **Résistance** = Métal + Terre.
 - **Équilibre** = écart entre (Métal + Eau) et (Bois + Feu).
 - **Chi** = base × Terre × plus haut niveau de Talent. Base selon l'Équilibre : 0 → 4 ; 1-2 → 3 ; 3-5 → 2 ; 6-8 → 1.

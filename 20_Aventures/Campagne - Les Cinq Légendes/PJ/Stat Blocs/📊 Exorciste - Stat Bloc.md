@@ -80,9 +80,8 @@ aventure: cinq-legendes
 ### 🧾 Équipement :
 
 - **Protection 1**
-- Armes exactes non précisées.
-- La fiche prévoit l'usage de [[⚙️Jiànshù (Escrime)|Jiànshù]].
 - Les techniques d'Exorcisme supposent notamment épée en bois, éventail, talismans et matériel rituel selon le sort.
+- Épée en bois : arme d'exorcisme, maniée avec [[⚙️Jiànshù (Escrime)|Jiànshù]] ; aucun dégât propre (Métal 2 seul)
 
 ---
 

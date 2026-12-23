@@ -7,7 +7,7 @@ Ils sont généralement incorporels mais peuvent créer une manifestation physiq
 ## Caractéristiques
 
 - **Aspects :** Métal 2 (manifestation physique), Eau 2 (manifestation physique), Bois 3, Feu 2, Terre 3
-- **Aspects secondaires :** Chi 10, Défense passive 7 pour la manifestation physique
+- **Aspects secondaires :** Chi 10, Défense passive 4 + carte (base 7) pour la manifestation physique
 - **Talents :** Empathie 4, Perception 4
 - **Souffle vital :** 50 / 0 pour l’esprit ; 12 / 0 pour sa manifestation physique
 - **Pouvoirs :** [[🌑Illusion]], [[🌑Immatérialité]], [[🌑Invisibilité]] 7, capacité de créer une manifestation physique

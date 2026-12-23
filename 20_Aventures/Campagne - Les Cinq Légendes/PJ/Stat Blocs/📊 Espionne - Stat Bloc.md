@@ -70,8 +70,9 @@ aventure: cinq-legendes
 ### 🧾 Équipement :
 
 - **Protection 1**
-- Armes exactes non précisées dans la fiche.
-- Le profil prévoit l'usage d'[[⚙️Armes improvisées|armes improvisées]] et de DaoShu lancés.
+- 4 [[⚙️Dagues - Daoshu|Bishou]] à lancer : **3 dégâts** (Métal 2 + arme 1)
+- 1 [[⚙️Dagues - Daoshu|Lürong]] : **4 dégâts** (Métal 2 + arme 2)
+- [[⚙️Armes improvisées|Armes improvisées]] (épingle, éventail)
 
 ---
 

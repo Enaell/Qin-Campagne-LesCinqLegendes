@@ -9,7 +9,7 @@ Oiseau gigantesque à neuf têtes de faucon portées par de longs cous. Il vit d
 ## Caractéristiques
 
 - **Aspects :** Métal 6, Eau 5, Bois 2, Feu 1, Terre 2
-- **Aspects secondaires :** Chi 10, Défense passive 9
+- **Aspects secondaires :** Chi 10, Défense passive 6 + carte (base 9)
 - **Talents :** Griffer et mordre 4, Esquive 2, Perception 5
 - **Souffle vital :** 40 (16 / 0, 12 / 0, 6 / -1, 4 / -3, 2 / -5)
 - **Pouvoirs :** Armes naturelles 3 (becs et serres), [[🌑Armure naturelle]] 2 (plumes), [[🌑Terreur]] 11

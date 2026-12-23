@@ -10,7 +10,7 @@
 
 - **Chi :** 36
 - **Souffle vital :** 23 (11/5/4/2/1)
-- **Défense passive :** 9
+- **Défense passive :** 6 + carte (base 9)
 - **Renommée :** 85 (souverain des steppes, craint et respecté par ses ennemis comme par ses alliés).
 ---
 ### 🎭 Don & Faiblesse :

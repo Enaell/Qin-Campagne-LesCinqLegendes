@@ -9,7 +9,7 @@ Renard géant à la fourrure argentée, féroce et anthropophage. Il parle la la
 ## Caractéristiques
 
 - **Aspects :** Métal 4, Eau 4, Bois 3, Feu 3, Terre 3
-- **Aspects secondaires :** Chi 16, Défense passive 9
+- **Aspects secondaires :** Chi 16, Défense passive 6 + carte (base 9)
 - **Talents :** Langues 2 (langue des hommes), Griffer et mordre 3, Esquive 3
 - **Souffle vital :** 28 (10 / 0, 8 / 0, 5 / -1, 3 / -3, 2 / -5)
 - **Pouvoirs :** Armes naturelles 2 (griffes et crocs), [[🌑Illusion]] 7, [[🌑Terreur]] 9

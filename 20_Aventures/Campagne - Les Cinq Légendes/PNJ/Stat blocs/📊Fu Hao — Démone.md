@@ -18,7 +18,7 @@ aventure: cinq-legendes
 
 - **Chi :** 60 — valeur volontairement surnaturelle
 - **Souffle vital :** **À définir avec les mécaniques du combat contre Fu Hao**
-- **Défense passive :** 10
+- **Défense passive :** 7 + carte (base 10)
 - **Renommée :** —
 
 ---

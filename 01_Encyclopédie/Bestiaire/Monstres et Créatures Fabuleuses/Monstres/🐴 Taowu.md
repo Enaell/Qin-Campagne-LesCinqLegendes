@@ -9,7 +9,7 @@ Monstre au corps de cheval, au groin de porc et aux dents de tigre. Vicieux mais
 ## Caractéristiques
 
 - **Aspects :** Métal 4, Eau 4, Bois 4, Feu 2, Terre 3
-- **Aspects secondaires :** Chi 26, Défense passive 10
+- **Aspects secondaires :** Chi 26, Défense passive 7 + carte (base 10)
 - **Talents :** Mordre 3, Ruade 2, Divination 4, Esquive 2
 - **Souffle vital :** 22 (8 / 0, 6 / 0, 4 / -1, 3 / -3, 1 / -5)
 - **Pouvoirs :** Armes naturelles 2 (crocs, sabots), [[🌑Terreur]] 7

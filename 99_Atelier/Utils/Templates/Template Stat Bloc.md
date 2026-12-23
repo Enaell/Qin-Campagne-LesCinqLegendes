@@ -15,7 +15,7 @@ public: mj
 
 - **Chi :** 
 - **Souffle vital :** total (normal / contusion / légère / grave / fatale)
-- **Défense passive :** 
+- **Défense passive :** <!-- PNJ et créatures : (valeur − 3) + carte (base valeur) ; PJ : valeur seule --> 
 - **Résistance :** 
 - **Renommée :** 
 

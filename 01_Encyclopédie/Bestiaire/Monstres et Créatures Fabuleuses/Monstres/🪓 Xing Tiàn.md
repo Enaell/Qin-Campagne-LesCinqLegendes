@@ -9,7 +9,7 @@ Géant sans tête maudit par le Ciel, haut d’environ quatre mètres. Son visag
 ## Caractéristiques
 
 - **Aspects :** Métal 6, Eau 4, Bois 3, Feu 2, Terre 3
-- **Aspects secondaires :** Chi 14, Défense passive 9
+- **Aspects secondaires :** Chi 14, Défense passive 6 + carte (base 9)
 - **Talents :** Art de la Guerre 2, Dùnshù 3 (Bloquer, Repousser), Qiangshù 4 (Charger, Mise à distance, Coup précis, Parade totale), Discrétion 2
 - **Souffle vital :** 60 (28 / 0, 18 / 0, 7 / -1, 5 / -3, 2 / -5)
 - **Pouvoirs :** [[🌑Armure naturelle]] 4, [[🌑Terreur]] 11, [[🌑Illusion]] 7

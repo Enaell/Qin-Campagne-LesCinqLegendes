@@ -9,7 +9,7 @@ Monstre énorme, proche d’un cochon géant, portant une tête à chaque extré
 ## Caractéristiques
 
 - **Aspects :** Métal 5, Eau 4, Bois 4, Feu 1, Terre 2
-- **Aspects secondaires :** Chi 12, Défense passive 10
+- **Aspects secondaires :** Chi 12, Défense passive 7 + carte (base 10)
 - **Talents :** Mordre 3, Ruade 2, Perception 5
 - **Souffle vital :** 40 (15 / 0, 12 / 0, 7 / -1, 4 / -3, 2 / -5)
 - **Pouvoirs :** [[🌑Arme naturelle]] 2 (dents), [[🌑Terreur]] 9

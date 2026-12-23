@@ -66,7 +66,7 @@ La voix ancienne prend la place de celle de Guo Yun au milieu d'une phrase. De f
 ## ⚖️ Stat bloc I
 
 - **Aspects :** ⚙️ Métal **3** · 💧 Eau **3** · 🌳 Bois **5** · 🔥 Feu **3** · 🪨 Terre **5**.
-- **Secondaires :** Corps **6** · Esprit **8** · Équilibre **2** · Résistance **8** · Défense passive **10** · Chi **aucun**.
+- **Secondaires :** Corps **6** · Esprit **8** · Équilibre **2** · Résistance **8** · Défense passive **7 + carte** (base 10) · Chi **aucun**.
 - **Souffle vital :** **21** — **7 / 5 / 4 / 3 / 2**.
 - **Talents utiles :** Taoïsme **5** et Calligraphie **4** pour reconnaître ou interpréter ses propres rites ; **Canalisation corrompue 5**, **Griffer 1**, **Esquive 1** pour les actions de ce combat. Les deux derniers talents sont conférés par la possession.
 - **Pouvoirs :** [[🌑Terreur]] **7** ; [[🌑Arme naturelle]] **1** (ongles devenus griffes) ; **Possession brève 4**. **Armure naturelle : 0.**
@@ -95,7 +95,7 @@ Son dos se cambre. Les coutures de la robe cèdent ; le bas du vêtement se déc
 ## ⚖️ Stat bloc II
 
 - **Aspects :** ⚙️ Métal **4** · 💧 Eau **4** · 🌳 Bois **5** · 🔥 Feu **2** · 🪨 Terre **5**.
-- **Secondaires :** Corps **8** · Esprit **7** · Équilibre **1** · Résistance **9** · Défense passive **11** · Chi **aucun**.
+- **Secondaires :** Corps **8** · Esprit **7** · Équilibre **1** · Résistance **9** · Défense passive **8 + carte** (base 11) · Chi **aucun**.
 - **Souffle vital maximal :** **28** — **10 / 6 / 6 / 4 / 2**. Il repart intact.
 - **Talents utiles :** **Canalisation corrompue 5**, **Constriction 3**, **Mordre 2**, **Griffer 2**, **Esquive 2**. La mémoire de Taoïsme **5** et de Calligraphie **4** subsiste pour l'interprétation des inscriptions, sans accès à la magie humaine.
 - **Pouvoirs :** [[🌑Terreur]] 
@@ -127,7 +127,7 @@ Les écailles remontent jusqu'à son cou et gagnent ses épaules. Le haut de son
 ## ⚖️ Stat bloc III
 
 - **Aspects :** ⚙️ Métal **6** · 💧 Eau **6** · 🌳 Bois **4** · 🔥 Feu **1** · 🪨 Terre **5**.
-- **Secondaires :** Corps **12** · Esprit **5** · Équilibre **7** · Résistance **11** · Défense passive **12** · Chi **aucun**.
+- **Secondaires :** Corps **12** · Esprit **5** · Équilibre **7** · Résistance **11** · Défense passive **9 + carte** (base 12) · Chi **aucun**.
 - **Souffle vital maximal :** **34** — **12 / 8 / 7 / 5 / 2**. Il repart intact.
 - **Talents utiles :** **Canalisation corrompue 6**, **Constriction 4**, **Mordre 4**, **Griffer 3**, **Esquive 3**. Ses connaissances humaines restent disponibles comme mémoire, pas comme pouvoirs à Chi.
 - **Pouvoirs :** [[🌑Terreur]] **11** ; [[🌑Arme naturelle]] **4** (crochets lors d'une morsure ; griffes **3** si elles sont utilisées à la place) ; [[🌑Armure naturelle]] **2** (écailles) ; **Possession brève 8**.

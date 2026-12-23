@@ -74,8 +74,8 @@ aventure: cinq-legendes
 ### 🧾 Équipement :
 
 - **Protection 2**
-- Armes exactes non précisées.
-- Profil prévu pour un arc et une épée.
+- [[⚙️Tir à l’Arc - Gongshù|Gong]] (arc) : **7 dégâts** (Métal 4 + arme 3)
+- [[⚙️Escrime - Jiànshù|Jiàn]] (épée) : **7 dégâts** (Métal 4 + arme 3)
 
 ---
 

@@ -31,8 +31,8 @@ aventure: cinq-legendes
 
 ### 🎭 Don & Faiblesse :
 
-- **Don :** non indiqué dans la fiche.
-- **Faiblesse :** non indiquée dans la fiche.
+- **Don : Sens aiguisés** — 1 fois par jour peut changer sa carte pour un test de [[🌳Perception|Perception]] après révélation de la carte MJ.
+- **Faiblesse : Curieux comme le Rat** — ne peut s'empêcher de fureter et de se mêler de ce qui se passe, même en cas de danger probable.
 
 ---
 
@@ -101,7 +101,8 @@ aventure: cinq-legendes
 		- 1 dose à 12 dégâts
 		- les doses sont dans une boite en métal rembourrée et fermée par un cadenas pour éviter toute explosion non souhaitée
 	
--  [[⚙️Bâton - Bàngshù#Bàng|Bâton de marche]]
+- 2 [[⚙️Dagues - Daoshu|Bishou]] à lancer : **3 dégâts** (Métal 2 + arme 1)
+- Le bâton de marche ([[⚙️Bâton - Bàngshù|Bàng]]) : **4 dégâts** (Métal 2 + arme 2)
 
 ---
 

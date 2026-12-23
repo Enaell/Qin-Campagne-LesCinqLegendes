@@ -14,7 +14,7 @@ Le Gardien du [[03 - Le Sanctuaire perdu|Sanctuaire perdu]] applique les lois du
 ## ⚖️ Stat bloc
 
 - **Aspects :** ⚙️ Métal **5** · 💧 Eau **3** · 🌳 Bois **4** · 🔥 Feu **1** · 🪨 Terre **6**.
-- **Secondaires :** Défense passive **9** · Résistance **11** · Chi **aucun** · Souffle vital **aucun**.
+- **Secondaires :** Défense passive **6 + carte** (base 9) · Résistance **11** · Chi **aucun** · Souffle vital **aucun**.
 - **Talents :** Arme d'hast (Qiangshu) **4**, Perception **4**, Esquive **1**.
 - **Arme :** Yue (hallebarde).
 - **Passes d'armes par tour :** 4, **1 action** par passe.
@@ -30,7 +30,7 @@ Le Gardien du [[03 - Le Sanctuaire perdu|Sanctuaire perdu]] applique les lois du
 | **Saisie** | Métal 5 + Arme d'hast 4 + carte, contre la parade ou l'esquive | La cible est immobilisée ; se libérer coûte une action et une opposition. |
 | **Tranchant** | Métal 5 + Arme d'hast 4 + carte | **9 dégâts** + bonus Yang. Réservé aux démons. |
 
-Contre lui, les PJ suivent la règle normale : Défense passive − 3 + carte d'Adversité. Il peut se défendre activement (parade : Métal + Arme d'hast + carte).
+Contre lui, la difficulté des PJ est la Défense passive indiquée plus haut (6 + carte d'Adversité). Il peut se défendre activement (parade : Métal + Arme d'hast + carte).
 
 ## 🪨 L'ébranler
 

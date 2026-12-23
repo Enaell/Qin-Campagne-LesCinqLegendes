@@ -75,8 +75,8 @@ aventure: cinq-legendes
 ### 🧾 Équipement :
 
 - **Protection 4**
-- Armes exactes non précisées.
-- Profil prévu pour une arme d'hast et une épée.
+- [[⚙️Arme d'hast - Qiangshu|Qiang]] (lance) : **8 dégâts** (Métal 5 + arme 3)
+- [[⚙️Escrime - Jiànshù|Dao]] (sabre) : **8 dégâts** (Métal 5 + arme 3)
 
 ---
 

@@ -10,7 +10,7 @@
 
 - **Chi :** 36
 - **Souffle vital :** 19 (7/5/4/2/1)
-- **Défense passive :** 9
+- **Défense passive :** 6 + carte (base 9)
 - **Renommée :** 170
 ---
 ### 🎭 Don & Faiblesse :

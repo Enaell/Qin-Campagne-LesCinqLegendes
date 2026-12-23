@@ -12,7 +12,7 @@
 
 - **Chi :** 4
 - **Souffle vital :** — **Sbire : Résistance 4**
-- **Défense passive :** 6
+- **Défense passive :** 3 + carte (base 6)
 - **Renommée :** 2
 
 ---

@@ -200,7 +200,7 @@ Au temple, jouer une conséquence proportionnée : disciples contraints de barri
 ### 👹 Taotiè tête volante — élite
 
 - **Aspects :** Métal **3**, Eau **4**, Bois **2**, Feu **1**, Terre **3**.
-- **Chi :** **12** ; **Défense passive : 8**.
+- **Chi :** **12** ; **Défense passive : 5 + carte** (base 8).
 - **Talents :** Mordre **3**, Esquive **2**, Discrétion **2**.
 - **Souffle vital :** **12** — **3 / 3 / 3 / 2 / 1**.
 - **Pouvoirs :** [[🌑Arme naturelle]] **3** (dents), [[🌑Terreur]] **9**, [[🌑Vol]].
@@ -209,7 +209,7 @@ Au temple, jouer une conséquence proportionnée : disciples contraints de barri
 ### 👹 Taotiè entier — élite
 
 - **Aspects :** Métal **4**, Eau **3**, Bois **2**, Feu **1**, Terre **3**.
-- **Chi :** **16** ; **Défense passive : 7**.
+- **Chi :** **16** ; **Défense passive : 4 + carte** (base 7).
 - **Talents :** Griffer et mordre **3**, Esquive **2**.
 - **Souffle vital :** **20** — **8 / 6 / 3 / 2 / 1**.
 - **Pouvoirs :** [[🌑Arme naturelle]] **3** (griffes et crocs), [[🌑Terreur]] **7**.

@@ -27,7 +27,7 @@ L'Alchimiste est un personnage de **préparation, de soutien tactique et d'adapt
 - Moins efficace lorsqu'il ne connaît pas les dangers auxquels il va être confronté.
 - [[⚙️Métal]] **2** et **Protection 1** : peu adapté au combat frontal.
 - Ses compétences martiales lui permettent de se défendre, mais pas de rivaliser avec un combattant spécialisé.
-- Aucun **Don** ni **Faiblesse** personnel n'est encore défini.
+- **Curieux comme le Rat** : il ne peut s'empêcher de fureter, même quand c'est dangereux.
 
 ## Spécialités
 
@@ -54,6 +54,8 @@ Son principe de jeu peut se résumer ainsi :
 ## Éléments établis par la fiche
 
 - [[🪨Alchimie externe]] **4** est sa compétence principale.
+- Don : **Sens aiguisés**.
+- Faiblesse : **Curieux comme le Rat**.
 - [[💧Eau]] **4** et [[🪨Terre]] **4** sont ses Aspects dominants.
 - **Corps 6 / Esprit 6**.
 - **Chi 64**.

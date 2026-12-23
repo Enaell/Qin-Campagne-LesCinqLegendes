@@ -9,7 +9,7 @@ Race de lions ou de tigres ailés, plus massifs que les fauves normaux. Leurs ai
 ## Caractéristiques
 
 - **Aspects :** Métal 5, Eau 6, Bois 2, Feu 2, Terre 3
-- **Aspects secondaires :** Chi 14, Défense passive 10
+- **Aspects secondaires :** Chi 14, Défense passive 7 + carte (base 10)
 - **Talents :** Griffer et mordre 4, Perception 3, Esquive 3
 - **Souffle vital :** 30 (11 / 0, 9 / 0, 5 / -1, 3 / -3, 2 / -5)
 - **Pouvoirs :** Armes naturelles 3 (griffes et crocs), [[🌑Terreur]] 7, [[🌑Vol]]

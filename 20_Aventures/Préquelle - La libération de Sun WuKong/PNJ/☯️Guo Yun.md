@@ -238,7 +238,7 @@ Cela ne l’inquiète pas outre mesure : il est convaincu que le succès de son 
 - **Équilibre :** 2
 - **Résistance :** 8
 - **Chi :** **75**
-- **Défense passive :** **10**
+- **Défense passive :** **7 + carte** (base 10)
 - **Souffle vital :** **21** — 7 / 5 / 4 / 3 / 2
 
 Guo Yun est donc beaucoup plus dangereux par sa **maîtrise du Chi, ses connaissances et sa magie** que par ses capacités martiales.
