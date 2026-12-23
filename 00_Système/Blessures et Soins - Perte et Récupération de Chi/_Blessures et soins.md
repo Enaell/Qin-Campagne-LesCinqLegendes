@@ -1,3 +1,8 @@
+---
+type: index
+statut: actif
+public: joueurs
+---
 # Blessures et soins 
 
 ## Blessures et dangers

@@ -1,3 +1,9 @@
+---
+type: regle
+statut: actif
+public: joueurs
+source: "LdB p. 186"
+---
 # Test de Résistance
 
 Le Test de Résistance est notamment utilisé pour éviter d’être infecté, lutter contre une [[_Maladies|maladie]] ou résister à un [[_Poisons|poison]].

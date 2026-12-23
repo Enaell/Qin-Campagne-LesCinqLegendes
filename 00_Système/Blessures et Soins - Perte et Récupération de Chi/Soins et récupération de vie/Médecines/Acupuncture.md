@@ -1,3 +1,9 @@
+---
+type: regle
+statut: actif
+public: joueurs
+source: "LdB p. 189"
+---
 # Acupuncture
 
 Technique ancienne remontant aux premiers temps de l’histoire, l’acupuncture consiste à piquer avec des aiguilles de métal différents points du corps. Elle permet de réactiver ou de faciliter la circulation de l’énergie vitale dans le corps du patient.
@@ -6,7 +12,7 @@ Technique ancienne remontant aux premiers temps de l’histoire, l’acupuncture
 
 L’acupuncteur effectue un :
 
-**Test de [[🌳Bois]] + [[🌳Médecine]] contre SR 6
+**Test de [[🌳Bois]] + [[🌳Médecine]]** contre un **SR 6 + Carte MJ**.
 
 Le Meneur de Jeu peut ajuster ce SR en fonction des circonstances.
 

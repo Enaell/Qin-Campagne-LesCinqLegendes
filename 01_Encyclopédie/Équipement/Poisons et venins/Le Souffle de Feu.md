@@ -1,3 +1,9 @@
+---
+type: regle
+statut: pret
+public: joueurs
+source: "LdB p. 187-188"
+---
 # Le Souffle de [[🔥Feu]]
 
 Cette poudre est obtenue à partir d’une fleur rare, séchée et broyée. Elle connaît beaucoup de succès auprès des femmes qui en enduisent leur éventail ou un mouchoir de soie qu’elles agitent ou soufflent ensuite devant le nez de leur victime.

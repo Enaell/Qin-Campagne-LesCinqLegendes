@@ -1,3 +1,9 @@
+---
+type: regle
+statut: actif
+public: joueurs
+source: "LdB p. 185"
+---
 # Suffocation
 
 Qu’il se fasse étrangler, soit enfermé dans un lieu imperméable à l’air ou soit en train de [[Se noyer]], un personnage privé d’oxygène risque la mort.

@@ -1,3 +1,9 @@
+---
+type: regle
+statut: actif
+public: joueurs
+source: "LdB p. 189"
+---
 # Récupérer son Chi
 
 Au cours de ses aventures, un personnage peut puiser dans sa force intérieure et épuiser peu à peu sa réserve de Chi.

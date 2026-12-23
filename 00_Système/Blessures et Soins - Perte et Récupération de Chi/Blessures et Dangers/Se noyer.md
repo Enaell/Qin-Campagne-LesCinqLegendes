@@ -1,3 +1,9 @@
+---
+type: regle
+statut: actif
+public: joueurs
+source: "LdB p. 185"
+---
 # Se noyer
 
 Dès qu’un personnage échoue à un Test de [[💧Natation]] en pleine eau sans avoir pied, il risque de se noyer.

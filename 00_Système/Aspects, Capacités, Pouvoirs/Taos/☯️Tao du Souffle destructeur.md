@@ -1,5 +1,5 @@
 
-Le personnage canalise son Chi pour détruire les structures et les objets qui l'entourent. Les effets s'appliquent aux éléments correspondants ; lorsqu'une destruction est automatique, aucun jet de dégâts n'est nécessaire.
+Le personnage canalise son Chi pour détruire les structures et les objets qui l'entourent. Les effets s'appliquent aux éléments correspondants ; lorsqu'une destruction est automatique, aucun calcul de dégâts n'est nécessaire.
 
 ## Niveau 1 — Brise légère
 

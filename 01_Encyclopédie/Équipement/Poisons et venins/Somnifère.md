@@ -1,3 +1,9 @@
+---
+type: regle
+statut: pret
+public: joueurs
+source: "LdB p. 187"
+---
 # Somnifère
 
 D’origine végétale, il en existe de nombreuses variantes, mais toutes présentent les mêmes effets. La victime devient somnolente, sa vigilance baisse et une dose suffisante suffit à la plonger dans un sommeil profond.

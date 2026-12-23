@@ -1,3 +1,9 @@
+---
+type: regle
+statut: actif
+public: joueurs
+source: "LdB p. 186"
+---
 # Gangrène
 
 Infection des plaies, elle survient essentiellement dans des cas de manque d’hygiène ou de soins lors de blessures graves.

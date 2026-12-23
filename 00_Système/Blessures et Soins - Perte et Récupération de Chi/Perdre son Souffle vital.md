@@ -1,3 +1,9 @@
+---
+type: regle
+statut: actif
+public: joueurs
+source: "LdB p. 185"
+---
 # Perdre son Souffle vital
 
 Lorsqu’un personnage perd du Souffle vital, son corps s’affaiblit. Cela se traduit par les malus correspondant aux différents Niveaux de Souffle vital atteints.

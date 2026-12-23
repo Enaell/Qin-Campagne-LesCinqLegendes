@@ -1,3 +1,9 @@
+---
+type: regle
+statut: actif
+public: joueurs
+source: "LdB p. 188"
+---
 # [[🌳Médecine]] et blessures
 
 Un personnage possédant le _📚Talents [[🌳Médecine]] peut soigner les blessures dont souffre un personnage.

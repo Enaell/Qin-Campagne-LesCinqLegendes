@@ -1,3 +1,9 @@
+---
+type: regle
+statut: actif
+public: joueurs
+source: "LdB p. 189"
+---
 # Pharmacopée
 
 Il existe dans le Zhongguo une très abondante pharmacopée, décrite dans de nombreux ouvrages et herbiers. Médecins et pharmaciens savent fabriquer divers remèdes, pilules, potions ou pommades aux vertus curatives dûment identifiées.

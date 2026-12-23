@@ -1,3 +1,9 @@
+---
+type: regle
+statut: actif
+public: joueurs
+source: "LdB p. 185-186"
+---
 # Brûlure
 
 Brûlé, un personnage subit une perte de Souffle vital qui dépend de la taille du feu et de la durée de la brûlure.

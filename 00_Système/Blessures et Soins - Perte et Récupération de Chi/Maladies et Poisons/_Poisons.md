@@ -1,3 +1,9 @@
+---
+type: index
+statut: actif
+public: joueurs
+source: "LdB p. 187"
+---
 
 Les personnages peuvent être amenés à manipuler des poisons ou à résister à leurs effets. Les poisons sont des armes redoutables, discrètes et efficaces.
 

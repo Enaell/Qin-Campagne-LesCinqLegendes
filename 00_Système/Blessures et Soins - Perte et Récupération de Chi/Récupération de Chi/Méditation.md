@@ -1,13 +1,18 @@
 ---
 type: regle
-statut: relu
+statut: actif
+public: joueurs
+source: "LdB p. 189"
 ---
-# [[🪨Méditation]]
+# Méditation
 
-En se plongeant dans un état de profonde méditation, le personnage unit son esprit à l’univers et peut puiser à la source directe du 
-    [[_☯️Taos]]
- afin de récupérer son Chi.
+En se plongeant dans une méditation profonde, le personnage unit son esprit à l'univers et puise à la source du [[_☯️Taos|Tao]] pour reconstituer son Chi.
 
-Les modalités précises de cette récupération dépendent du _📚Talents [[🪨Méditation]].
+## Test
 
-Voir aussi : [[Récupérer son Chi]] et [[Réussite Critique]].
+[[🪨Terre]] + [[🪨Méditation]] contre un **SR 4 + Carte MJ**. La méditation prend en général une petite heure.
+
+- **Réussite :** le personnage récupère autant de points de Chi que sa Marge de Réussite, sans dépasser son maximum.
+- **[[Réussite Critique]] :** il récupère tout son Chi.
+
+Voir aussi : [[Récupérer son Chi]].

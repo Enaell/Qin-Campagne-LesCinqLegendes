@@ -1,3 +1,9 @@
+---
+type: regle
+statut: actif
+public: joueurs
+source: "LdB p. 188"
+---
 # Guérison naturelle
 
 Le corps d’un personnage blessé ou lésé se remet naturellement, dans certaines limites.

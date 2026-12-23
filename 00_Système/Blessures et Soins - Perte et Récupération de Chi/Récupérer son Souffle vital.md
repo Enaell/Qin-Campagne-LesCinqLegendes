@@ -1,3 +1,9 @@
+---
+type: regle
+statut: actif
+public: joueurs
+source: "LdB p. 188"
+---
 # Récupérer son Souffle vital
 
 Il existe plusieurs moyens de récupérer le Souffle vital perdu, qu’il s’agisse de la capacité naturelle du corps à se remettre ou de soins prodigués par des médecins.
