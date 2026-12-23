@@ -1,3 +1,7 @@
+---
+type: regle
+statut: relu
+---
 # ⚔️Tir rapide
 
 *l’éclair divin*

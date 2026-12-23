@@ -1,3 +1,7 @@
+---
+type: regle
+statut: relu
+---
 # ⚔️Tir indirect
 
 *la courbe meurtrière*

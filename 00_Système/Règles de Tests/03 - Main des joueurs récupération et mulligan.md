@@ -4,6 +4,8 @@ tags:
   - règles
   - cartes
   - repos
+statut: actif
+type: regle
 ---
 
 # Main des joueurs, récupération et mulligan

@@ -1,3 +1,7 @@
+---
+type: regle
+statut: relu
+---
 # Harmonie avec les Éléments
 
 > [!abstract] Résumé

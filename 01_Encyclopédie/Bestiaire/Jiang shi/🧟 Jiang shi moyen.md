@@ -1,3 +1,7 @@
+---
+type: creature
+statut: pret
+---
 # 🧟 Jiang shi moyen
 
 **Type / espèce :** [[_🧟 Jiang shi|Jiang shi]]

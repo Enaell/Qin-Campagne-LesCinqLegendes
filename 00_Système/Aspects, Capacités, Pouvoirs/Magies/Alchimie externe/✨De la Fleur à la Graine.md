@@ -1,3 +1,7 @@
+---
+type: regle
+statut: relu
+---
 # De la Fleur à la Graine
 
 > [!abstract] Résumé

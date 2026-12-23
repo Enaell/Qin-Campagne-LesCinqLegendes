@@ -1,3 +1,7 @@
+---
+type: creature
+statut: pret
+---
 # 👹 Pao Lian-mi
 
 **Type / espèce :** [[_👹 Âmes damnées]]

@@ -1,3 +1,7 @@
+---
+type: stat-bloc
+statut: pret
+---
 # 📊 Guo Yun possédé — Trois formes
 
 ## 📌 Résumé

@@ -1,3 +1,7 @@
+---
+type: regle
+statut: relu
+---
 # ⚔️Perforation
 
 *la fouisseuse*

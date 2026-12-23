@@ -3,7 +3,7 @@ type: scène-combat
 actes:
   - 1
   - 2
-statut: structure narrative prête — mécaniques à finaliser
+statut: relu
 ---
 
 # ⚔️ Combat / Rencontre — Fu Hao

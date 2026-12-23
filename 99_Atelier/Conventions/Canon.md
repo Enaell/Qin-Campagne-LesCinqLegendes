@@ -1,6 +1,6 @@
 ---
 type: convention
-statut: a-relire
+statut: actif
 public: mj
 ---
 # Canon de la campagne

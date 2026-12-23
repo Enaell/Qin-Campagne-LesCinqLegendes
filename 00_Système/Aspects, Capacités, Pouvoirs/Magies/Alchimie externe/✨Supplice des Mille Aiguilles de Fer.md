@@ -1,3 +1,7 @@
+---
+type: regle
+statut: relu
+---
 # Supplice des Mille Aiguilles de Fer
 
 > [!abstract] Résumé

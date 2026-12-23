@@ -1,3 +1,7 @@
+---
+type: arme-legendaire
+statut: pret
+---
 [[📊Stats Ailes Ecarlates]]
 Possesseur  [[🦋Shen Tai]]
 ### ⚔️ Résumé

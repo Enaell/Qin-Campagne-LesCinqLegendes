@@ -1,3 +1,7 @@
+---
+type: regle
+statut: relu
+---
 # Du Bourgeon à la Fleur
 
 > [!abstract] Résumé

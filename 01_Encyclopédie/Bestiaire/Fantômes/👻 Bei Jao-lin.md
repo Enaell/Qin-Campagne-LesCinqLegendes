@@ -1,3 +1,7 @@
+---
+type: creature
+statut: pret
+---
 # 👻 Bei Jao-lin
 
 **Type / espèce :** [[_👻 Fantômes]]

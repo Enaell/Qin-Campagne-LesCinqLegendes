@@ -1,3 +1,7 @@
+---
+type: regle
+statut: relu
+---
 # ⚔️Coup de maître
 
 *la frappe infaillible*

@@ -1,3 +1,7 @@
+---
+type: creature
+statut: pret
+---
 # 👻 Mei Sing-li
 
 **Type / espèce :** [[_👻 Fantômes]]

@@ -1,3 +1,7 @@
+---
+type: regle
+statut: relu
+---
 # Protéger l'Âme et le Corps
 
 > [!abstract] Résumé

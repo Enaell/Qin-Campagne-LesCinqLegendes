@@ -1,3 +1,7 @@
+---
+type: stat-bloc
+statut: pret
+---
 ## 💧 Statistiques Bonus
 
 - **Bonus de [[_📚Talents]] :** [[⚙️Boxe]] (+1)

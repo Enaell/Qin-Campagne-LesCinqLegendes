@@ -1,3 +1,7 @@
+---
+type: creature
+statut: pret
+---
 # 🦅 Faucon
 
 **Type / espèce :** [[_🐾 Faune du Zhongguo]]

@@ -4,6 +4,8 @@ tags:
   - règles
   - critique
   - risque
+statut: actif
+type: regle
 ---
 
 # Critiques et deck de Risque

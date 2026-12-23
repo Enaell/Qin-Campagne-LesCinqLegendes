@@ -1,3 +1,7 @@
+---
+type: index
+statut: relu
+---
 # Les _📚Talents
 
 ## Que sont les _📚Talents ?

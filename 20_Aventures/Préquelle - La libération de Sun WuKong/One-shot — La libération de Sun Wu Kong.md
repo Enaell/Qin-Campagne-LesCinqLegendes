@@ -5,7 +5,7 @@ aventure: prequelle
 public: mj
 periode: "vers −500 av. J.-C."
 duree: "4 à 8 heures"
-statut: a-relire
+statut: pret
 tags:
   - Qin
   - OneShot

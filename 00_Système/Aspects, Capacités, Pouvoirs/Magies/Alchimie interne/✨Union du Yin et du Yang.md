@@ -1,3 +1,7 @@
+---
+type: regle
+statut: relu
+---
 # Union du Yin et du Yang
 
 > [!abstract] Résumé

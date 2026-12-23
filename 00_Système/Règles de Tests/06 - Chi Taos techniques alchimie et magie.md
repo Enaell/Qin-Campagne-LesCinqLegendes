@@ -6,6 +6,8 @@ tags:
   - taos
   - magie
   - alchimie
+statut: actif
+type: regle
 ---
 
 # Chi, 

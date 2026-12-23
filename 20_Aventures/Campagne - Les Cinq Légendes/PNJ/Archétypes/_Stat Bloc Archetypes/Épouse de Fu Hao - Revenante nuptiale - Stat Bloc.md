@@ -1,3 +1,7 @@
+---
+type: stat-bloc
+statut: pret
+---
 ### [[_🪷Aspects]] :
 
 - [[⚙️Métal]] : **3**

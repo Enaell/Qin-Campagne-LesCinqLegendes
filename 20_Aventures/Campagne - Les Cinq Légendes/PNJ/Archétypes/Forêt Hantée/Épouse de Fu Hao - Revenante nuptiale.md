@@ -1,3 +1,7 @@
+---
+type: pnj
+statut: relu
+---
 # 👰 Épouse de Fu Hao — Revenante nuptiale
 
 [[Épouse de Fu Hao - Revenante nuptiale - Stat Bloc|Stat Bloc]]

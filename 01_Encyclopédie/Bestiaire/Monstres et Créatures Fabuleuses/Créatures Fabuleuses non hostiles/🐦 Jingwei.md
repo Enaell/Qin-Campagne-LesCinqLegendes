@@ -1,3 +1,7 @@
+---
+type: creature
+statut: pret
+---
 # 🐦 Jingwei
 
 **Type / espèce :** [[_🧌🦄 Monstres et Créatures Fabuleuses]]

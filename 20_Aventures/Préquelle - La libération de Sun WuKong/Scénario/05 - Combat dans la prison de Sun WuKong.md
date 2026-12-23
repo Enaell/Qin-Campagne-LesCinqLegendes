@@ -1,3 +1,7 @@
+---
+type: scenario
+statut: relu
+---
 # ⚔️ 05 — Combat dans la prison de Sun Wukong
 
 ## 📌 Résumé

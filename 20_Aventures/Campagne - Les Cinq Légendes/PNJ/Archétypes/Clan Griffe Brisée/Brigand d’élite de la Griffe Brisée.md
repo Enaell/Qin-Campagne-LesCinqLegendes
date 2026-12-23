@@ -1,3 +1,7 @@
+---
+type: pnj
+statut: relu
+---
 # ⛓️ Brigand d’élite de la Griffe Brisée
 
 [[Brigand d’élite de la Griffe Brisée - Stat Bloc|Stat Bloc]]

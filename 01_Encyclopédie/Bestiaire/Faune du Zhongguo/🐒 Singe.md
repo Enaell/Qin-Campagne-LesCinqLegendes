@@ -1,3 +1,7 @@
+---
+type: creature
+statut: pret
+---
 # 🐒 Singe
 
 **Type / espèce :** [[_🐾 Faune du Zhongguo]]

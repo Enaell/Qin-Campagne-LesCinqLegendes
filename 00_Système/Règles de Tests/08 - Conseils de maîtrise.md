@@ -4,6 +4,8 @@ tags:
   - règles
   - mj
   - conseils
+statut: actif
+type: regle
 ---
 
 # Conseils de maîtrise

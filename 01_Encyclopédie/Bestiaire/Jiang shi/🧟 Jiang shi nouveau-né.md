@@ -1,3 +1,7 @@
+---
+type: creature
+statut: pret
+---
 # 🧟 Jiang shi nouveau-né
 
 **Type / espèce :** [[_🧟 Jiang shi|Jiang shi]]

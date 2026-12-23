@@ -1,3 +1,7 @@
+---
+type: creature
+statut: pret
+---
 # 🦊 Renard
 
 **Type / espèce :** [[_🐾 Faune du Zhongguo]]

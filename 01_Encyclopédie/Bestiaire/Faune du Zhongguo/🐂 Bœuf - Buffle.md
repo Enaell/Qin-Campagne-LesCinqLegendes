@@ -1,3 +1,7 @@
+---
+type: creature
+statut: pret
+---
 # 🐂 Bœuf - Buffle
 
 **Type / espèce :** [[_🐾 Faune du Zhongguo]]

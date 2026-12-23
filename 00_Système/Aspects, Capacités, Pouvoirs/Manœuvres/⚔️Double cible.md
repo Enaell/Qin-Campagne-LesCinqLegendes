@@ -1,3 +1,7 @@
+---
+type: regle
+statut: relu
+---
 # ⚔️Double cible
 
 *la brise mortelle*

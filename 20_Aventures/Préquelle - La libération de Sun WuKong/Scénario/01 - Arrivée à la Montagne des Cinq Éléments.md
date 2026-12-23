@@ -1,3 +1,7 @@
+---
+type: scenario
+statut: pret
+---
 # 🎬 01 — Introduction et Montagne des Cinq Éléments
 
 ## 📌 Résumé

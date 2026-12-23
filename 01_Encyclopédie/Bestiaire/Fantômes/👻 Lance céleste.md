@@ -1,3 +1,7 @@
+---
+type: creature
+statut: pret
+---
 # 👻 Lance céleste
 
 **Type / espèce :** [[_👻 Fantômes]]

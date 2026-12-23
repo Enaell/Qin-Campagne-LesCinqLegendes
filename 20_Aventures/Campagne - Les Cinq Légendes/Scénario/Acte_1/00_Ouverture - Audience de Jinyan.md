@@ -1,3 +1,7 @@
+---
+type: scenario
+statut: pret
+---
 # 🎬 Ouverture — L'audience de Jinyan
 
 ## 📌 Résumé

@@ -2,7 +2,8 @@
 type: lieu
 region: "Marches septentrionales du Jin — terres sous influence de la maison Zhao"
 periode: "vers −500 av. J.-C."
-statut: "communauté taoïste / prison surnaturelle"
+etat: "communauté taoïste / prison surnaturelle"
+statut: pret
 aliases:
   - Montagne des Cinq Éléments
   - Wuxing Shan

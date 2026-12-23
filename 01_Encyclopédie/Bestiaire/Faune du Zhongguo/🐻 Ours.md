@@ -1,3 +1,7 @@
+---
+type: creature
+statut: pret
+---
 # 🐻 Ours
 
 **Type / espèce :** [[_🐾 Faune du Zhongguo]]

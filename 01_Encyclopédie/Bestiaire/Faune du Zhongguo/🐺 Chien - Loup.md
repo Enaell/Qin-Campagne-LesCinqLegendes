@@ -1,3 +1,7 @@
+---
+type: creature
+statut: pret
+---
 # 🐺 Chien - Loup
 
 **Type / espèce :** [[_🐾 Faune du Zhongguo]]

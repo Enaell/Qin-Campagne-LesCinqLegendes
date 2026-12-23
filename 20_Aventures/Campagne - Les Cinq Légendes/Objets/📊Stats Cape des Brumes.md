@@ -1,3 +1,7 @@
+---
+type: stat-bloc
+statut: pret
+---
 ## 💧 Statistiques Bonus
 
 - **Bonus d'[[_🪷Aspects]] :** [[💧Eau]] (+2), [[🌳Bois]] (+1)

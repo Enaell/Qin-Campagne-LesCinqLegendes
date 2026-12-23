@@ -4,6 +4,8 @@ tags:
   - règles
   - opposition
   - [[_Combat|règles de combat]]
+statut: actif
+type: regle
 ---
 
 # Tests en opposition

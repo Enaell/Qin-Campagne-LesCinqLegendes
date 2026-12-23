@@ -1,3 +1,7 @@
+---
+type: creature
+statut: pret
+---
 # 🐦‍⬛ Corbeau
 
 **Type / espèce :** [[_🐾 Faune du Zhongguo]]

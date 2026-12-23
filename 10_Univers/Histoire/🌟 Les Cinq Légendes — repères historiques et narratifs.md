@@ -1,3 +1,7 @@
+---
+type: chronologie
+statut: pret
+---
 
 Voir aussi : [[🗓️ Chronologie des Cinq Légendes (−500 → −453 av. J.-C.)]]
 

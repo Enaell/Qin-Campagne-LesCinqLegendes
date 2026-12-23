@@ -1,3 +1,7 @@
+---
+type: chronologie
+statut: pret
+---
 
 ## 🧭 Repères chronologiques
 

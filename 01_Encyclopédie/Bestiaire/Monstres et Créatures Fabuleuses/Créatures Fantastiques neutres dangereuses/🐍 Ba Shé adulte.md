@@ -1,3 +1,7 @@
+---
+type: creature
+statut: pret
+---
 # 🐍 Ba Shé adulte
 
 **Type / espèce :** [[🐍 Ba Shé]]

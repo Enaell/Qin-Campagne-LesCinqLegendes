@@ -1,3 +1,7 @@
+---
+type: creature
+statut: pret
+---
 # 🐟 Máo jingyú
 
 **Type / espèce :** [[_🧌🦄 Monstres et Créatures Fabuleuses]]

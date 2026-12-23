@@ -3,6 +3,8 @@ tags:
   - qin
   - règles
   - test
+statut: actif
+type: regle
 ---
 
 # Difficulté et résolution des tests

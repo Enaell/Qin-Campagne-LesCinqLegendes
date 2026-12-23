@@ -1,3 +1,7 @@
+---
+type: scenario
+statut: pret
+---
 # 🧩 Les Épreuves du Refuge
 
 ## 📌 Résumé

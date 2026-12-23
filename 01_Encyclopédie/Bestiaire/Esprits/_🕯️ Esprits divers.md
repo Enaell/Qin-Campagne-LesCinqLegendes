@@ -1,3 +1,7 @@
+---
+type: index
+statut: pret
+---
 # 🕯️ Esprits divers
 
 Ces esprits ne sont ni fantômes, ni morts-vivants, ni nécessairement démons. Ils sont souvent des résidus d’âmes ou des entités liées à un lieu naturel : rocher, arbre, rivière, clairière, etc. Ils peuvent guider les humains, les égarer ou exiger des offrandes.

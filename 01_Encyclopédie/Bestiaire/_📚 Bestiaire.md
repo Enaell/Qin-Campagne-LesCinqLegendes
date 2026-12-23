@@ -1,3 +1,7 @@
+---
+type: index
+statut: pret
+---
 # 📚 Index du bestiaire
 
 Cet index regroupe les animaux, esprits, morts-vivants, démons et créatures fabuleuses extraits du corpus. Les fichiers de type ou d’espèce rassemblent leurs règles communes et renvoient vers les profils individuels.

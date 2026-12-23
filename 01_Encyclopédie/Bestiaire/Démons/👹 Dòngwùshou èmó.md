@@ -1,3 +1,7 @@
+---
+type: creature
+statut: pret
+---
 # 👹 Dòngwùshou èmó
 
 **Type / espèce :** [[_👹 Démons - Èmó]]

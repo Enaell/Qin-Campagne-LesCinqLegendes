@@ -1,3 +1,7 @@
+---
+type: index
+statut: actif
+---
 
 
 > [!summary] Note d’index

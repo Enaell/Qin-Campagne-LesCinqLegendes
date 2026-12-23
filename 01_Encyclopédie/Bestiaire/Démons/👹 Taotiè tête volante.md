@@ -1,3 +1,7 @@
+---
+type: creature
+statut: pret
+---
 # 👹 Taotiè tête volante
 
 **Type / espèce :** [[_👹 Taotiè]]

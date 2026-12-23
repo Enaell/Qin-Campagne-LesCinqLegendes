@@ -1,3 +1,7 @@
+---
+type: arme-legendaire
+statut: pret
+---
 [[📊Stats Cape des Brumes]]
 Possesseur : [[🍶Sima Zian]]
 ### ⚔️ Résumé

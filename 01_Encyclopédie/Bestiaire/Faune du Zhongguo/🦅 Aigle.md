@@ -1,3 +1,7 @@
+---
+type: creature
+statut: pret
+---
 # 🦅 Aigle
 
 **Type / espèce :** [[_🐾 Faune du Zhongguo]]

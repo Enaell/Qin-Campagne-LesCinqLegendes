@@ -1,3 +1,7 @@
+---
+type: creature
+statut: pret
+---
 # 👻 Jeune fille éplorée
 
 **Type / espèce :** [[_👻 Fantômes]]

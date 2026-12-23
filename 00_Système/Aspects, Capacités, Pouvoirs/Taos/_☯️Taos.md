@@ -1,3 +1,7 @@
+---
+type: index
+statut: relu
+---
 ## Que sont les 
     [[_☯️Taos]]
  ?

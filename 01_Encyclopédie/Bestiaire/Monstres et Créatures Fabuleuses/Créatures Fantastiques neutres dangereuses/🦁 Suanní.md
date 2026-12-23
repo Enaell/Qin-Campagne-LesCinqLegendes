@@ -1,3 +1,7 @@
+---
+type: creature
+statut: pret
+---
 # 🦁 Suanní
 
 **Type / espèce :** [[_🧌🦄 Monstres et Créatures Fabuleuses]]

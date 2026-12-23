@@ -1,3 +1,7 @@
+---
+type: creature
+statut: pret
+---
 # 🦊 Yao serpent
 
 **Type / espèce :** [[_🦊 Yao]]

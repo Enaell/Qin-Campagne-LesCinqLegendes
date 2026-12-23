@@ -1,3 +1,7 @@
+---
+type: regle
+statut: relu
+---
 # Sceller l'Énergie interne
 
 > [!abstract] Résumé

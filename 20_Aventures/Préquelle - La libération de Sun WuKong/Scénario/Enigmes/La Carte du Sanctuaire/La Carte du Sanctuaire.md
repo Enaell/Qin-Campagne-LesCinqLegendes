@@ -1,3 +1,7 @@
+---
+type: scenario
+statut: pret
+---
 ## 🧩 L’énigme des Cinq Cartes — Le Croisement des Cinq Souffles
 
 ### 🎯 Fonction de l’énigme

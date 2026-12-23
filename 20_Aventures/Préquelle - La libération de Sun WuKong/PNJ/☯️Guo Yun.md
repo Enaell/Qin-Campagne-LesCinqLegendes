@@ -6,7 +6,8 @@ role: "Maître de la communauté des Cinq Éléments"
 faction: "Communauté de la Montagne des Cinq Éléments"
 lieu: "Montagne des Cinq Éléments"
 periode: "vers −500 av. J.-C."
-statut: "vivant"
+etat: "vivant"
+statut: pret
 tags:
   - Qin
   - PNJ

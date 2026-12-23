@@ -1,3 +1,7 @@
+---
+type: chronologie
+statut: pret
+---
 
 
 > [!tip] Période recommandée pour la campagne

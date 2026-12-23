@@ -1,3 +1,7 @@
+---
+type: creature
+statut: pret
+---
 # 🪓 Xing Tiàn
 
 **Type / espèce :** [[_🧌🦄 Monstres et Créatures Fabuleuses]]

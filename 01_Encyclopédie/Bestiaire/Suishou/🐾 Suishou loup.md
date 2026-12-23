@@ -1,3 +1,7 @@
+---
+type: creature
+statut: pret
+---
 # 🐾 Suishou loup
 
 **Type / espèce :** [[_🐾 Suishou]]

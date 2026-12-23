@@ -1,6 +1,6 @@
 ---
 type: regle-de-campagne
-statut: a-relire
+statut: pret
 public: mj
 aventure: cinq-legendes
 ---

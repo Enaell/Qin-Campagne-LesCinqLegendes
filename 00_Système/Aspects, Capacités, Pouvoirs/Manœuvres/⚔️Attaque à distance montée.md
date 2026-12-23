@@ -1,3 +1,7 @@
+---
+type: regle
+statut: relu
+---
 # ⚔️Attaque à distance montée
 
 *l’envol de la Kilin*

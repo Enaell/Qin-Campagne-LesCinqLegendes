@@ -1,3 +1,7 @@
+---
+type: creature
+statut: pret
+---
 # 🐇 Petit gibier
 
 **Type / espèce :** [[_🐾 Faune du Zhongguo]]

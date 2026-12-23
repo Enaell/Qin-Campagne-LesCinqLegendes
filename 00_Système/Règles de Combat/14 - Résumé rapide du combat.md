@@ -1,3 +1,7 @@
+---
+type: regle
+statut: actif
+---
 # Résumé rapide du combat
 
 > [!summary] Principe  

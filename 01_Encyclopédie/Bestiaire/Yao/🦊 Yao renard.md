@@ -1,3 +1,7 @@
+---
+type: creature
+statut: pret
+---
 # 🦊 Yao renard
 
 **Type / espèce :** [[_🦊 Yao]]

@@ -1,3 +1,7 @@
+---
+type: creature
+statut: pret
+---
 # 🐍 Jeune Ba Shé
 
 **Type / espèce :** [[🐍 Ba Shé]]

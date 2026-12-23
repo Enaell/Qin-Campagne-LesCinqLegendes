@@ -1,3 +1,7 @@
+---
+type: arme-legendaire
+statut: pret
+---
 [[📊Stats Brasier des Steppes]]
 Possesseur : [[🏹Wei Song]]
 ### ⚔️ Résumé

@@ -1,3 +1,7 @@
+---
+type: regle
+statut: relu
+---
 # ⚔️Embuscade
 
 *la patience du faucon*

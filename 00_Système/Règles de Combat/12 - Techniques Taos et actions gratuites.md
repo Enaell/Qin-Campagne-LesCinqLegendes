@@ -1,3 +1,7 @@
+---
+type: regle
+statut: actif
+---
 # Techniques, Taos et actions gratuites
 
 Les techniques martiales, [[_☯️Taos]], manœuvres, sorts, alchimie et pouvoirs conservent leurs coûts et effets habituels.

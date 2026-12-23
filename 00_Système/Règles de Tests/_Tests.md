@@ -4,6 +4,8 @@ tags:
   - règles
   - résumé
   - mj
+statut: actif
+type: index
 ---
 - [[00 - Qin - Règles alternatives Yi Jing]]
 - [[01 - Objectif de la variante]]

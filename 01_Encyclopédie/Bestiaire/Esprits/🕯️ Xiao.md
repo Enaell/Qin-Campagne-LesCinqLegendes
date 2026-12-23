@@ -1,3 +1,7 @@
+---
+type: creature
+statut: pret
+---
 # 🕯️ Xiao
 
 **Type / espèce :** [[_🕯️ Esprits divers]]

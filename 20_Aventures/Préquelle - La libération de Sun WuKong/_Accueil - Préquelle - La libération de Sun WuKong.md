@@ -1,6 +1,6 @@
 ---
 type: accueil
-statut: a-relire
+statut: relu
 public: mj
 ---
 # Préquelle - La libération de Sun WuKong

@@ -1,7 +1,7 @@
 ---
 type: acte
 acte: 1
-statut: retranscrit
+statut: pret
 ---
 # 🎭 Acte I — L'Escorte de la princesse
 

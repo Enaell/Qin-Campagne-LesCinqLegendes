@@ -3,7 +3,8 @@ type: lieu
 région: Ouest du Zhao et territoires xiongnu
 environnement: temple souterrain et complexe funéraire
 influence: Fu Hao
-statut: maudit
+etat: maudit
+statut: pret
 ---
 
 # 🏮 Mausolée de Fu Hao

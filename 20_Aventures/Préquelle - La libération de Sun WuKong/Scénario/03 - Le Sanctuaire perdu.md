@@ -1,3 +1,7 @@
+---
+type: scenario
+statut: relu
+---
 # 🏯 Le Sanctuaire perdu
 
 ## 📌 Résumé

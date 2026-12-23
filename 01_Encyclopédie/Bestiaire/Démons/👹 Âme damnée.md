@@ -1,3 +1,7 @@
+---
+type: creature
+statut: pret
+---
 # 👹 Âme damnée
 
 **Type / espèce :** [[_👹 Âmes damnées]]

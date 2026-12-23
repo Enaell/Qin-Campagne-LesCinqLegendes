@@ -1,3 +1,7 @@
+---
+type: scenario
+statut: pret
+---
 # 🗺️ Le voyage vers le sanctuaire
 
 ## 🎲 Fonctionnement des aventures de voyage

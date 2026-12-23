@@ -1,3 +1,7 @@
+---
+type: regle
+statut: relu
+---
 # ⚔️Rebond
 
 *le tueur aveugle*

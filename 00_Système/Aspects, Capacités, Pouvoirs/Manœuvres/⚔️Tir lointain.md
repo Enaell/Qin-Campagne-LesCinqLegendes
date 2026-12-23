@@ -1,3 +1,7 @@
+---
+type: regle
+statut: relu
+---
 # ⚔️Tir lointain
 
 *le cri du faucon*

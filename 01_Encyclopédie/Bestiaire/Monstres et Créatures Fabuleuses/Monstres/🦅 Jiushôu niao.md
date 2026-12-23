@@ -1,3 +1,7 @@
+---
+type: creature
+statut: pret
+---
 # 🦅 Jiushôu niao
 
 **Type / espèce :** [[_🧌🦄 Monstres et Créatures Fabuleuses]]

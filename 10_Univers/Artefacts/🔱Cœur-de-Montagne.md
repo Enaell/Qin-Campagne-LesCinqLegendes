@@ -1,3 +1,7 @@
+---
+type: arme-legendaire
+statut: pret
+---
 [[📊Stats Cœur-de-Montagne]]
 Possesseur : [[☄️Fu Hao]]
 ### ⚔️ Résumé

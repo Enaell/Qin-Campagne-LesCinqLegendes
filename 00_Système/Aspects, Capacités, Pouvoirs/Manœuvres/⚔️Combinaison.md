@@ -1,3 +1,7 @@
+---
+type: regle
+statut: relu
+---
 # ⚔️Combinaison
 
 *la voie des multiples possibles*

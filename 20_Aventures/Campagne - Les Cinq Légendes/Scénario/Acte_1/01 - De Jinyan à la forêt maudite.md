@@ -2,7 +2,7 @@
 type: scénario
 acte: 1
 numero: 1
-statut: prêt à jouer
+statut: pret
 ---
 
 # 🎭 Scénario 1 — De Jinyan à la forêt maudite

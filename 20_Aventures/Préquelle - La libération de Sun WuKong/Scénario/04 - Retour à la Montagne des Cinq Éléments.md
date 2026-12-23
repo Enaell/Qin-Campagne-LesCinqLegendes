@@ -1,3 +1,7 @@
+---
+type: scenario
+statut: relu
+---
 # 🎬 04 — Retour à la Montagne des Cinq Éléments
 
 ## 📌 Résumé

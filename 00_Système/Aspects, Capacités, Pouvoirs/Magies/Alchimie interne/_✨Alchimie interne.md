@@ -1,3 +1,7 @@
+---
+type: index
+statut: relu
+---
 # Alchimie interne
 
 **22 sorts**

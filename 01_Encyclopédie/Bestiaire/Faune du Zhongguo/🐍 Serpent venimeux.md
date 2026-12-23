@@ -1,3 +1,7 @@
+---
+type: creature
+statut: pret
+---
 # 🐍 Serpent venimeux
 
 **Type / espèce :** [[_🐾 Faune du Zhongguo]]

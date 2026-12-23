@@ -1,3 +1,7 @@
+---
+type: creature
+statut: pret
+---
 # 🐍 Serpent constricteur
 
 **Type / espèce :** [[_🐾 Faune du Zhongguo]]

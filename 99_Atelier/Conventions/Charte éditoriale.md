@@ -53,4 +53,6 @@ Clés sans accent (`region`, pas `région`).
 | `pret` | Validé et assez complet à ce jour |
 | `actif` | Convention ou règle de travail en vigueur |
 
+La situation d'un lieu ou d'un personnage dans la fiction (« maudit », « vivant ») va dans `etat`, pas dans `statut`.
+
 Une note `relu` passe à `pret` quand ses points ouverts sont réglés. Une modification de fond non validée la repasse à `a-relire`.

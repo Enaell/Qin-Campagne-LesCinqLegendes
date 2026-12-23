@@ -1,3 +1,7 @@
+---
+type: regle
+statut: relu
+---
 # ⚔️Double trait
 
 *les crocs du serpent*

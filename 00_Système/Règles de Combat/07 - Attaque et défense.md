@@ -1,3 +1,7 @@
+---
+type: regle
+statut: actif
+---
 # Attaque et défense
 
 ## Attaque

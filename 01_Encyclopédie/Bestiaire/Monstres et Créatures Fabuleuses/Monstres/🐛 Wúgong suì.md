@@ -1,3 +1,7 @@
+---
+type: creature
+statut: pret
+---
 # 🐛 Wúgong suì
 
 **Type / espèce :** [[🐛 Wúgong suì]]

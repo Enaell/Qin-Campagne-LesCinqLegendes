@@ -1,3 +1,7 @@
+---
+type: index
+statut: pret
+---
 
 ### [[🐒Sun WuKong]] – Le Roi Singe
 

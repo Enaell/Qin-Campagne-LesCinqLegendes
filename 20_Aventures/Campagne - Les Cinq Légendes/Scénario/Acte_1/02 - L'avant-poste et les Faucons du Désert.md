@@ -2,7 +2,7 @@
 type: scénario
 acte: 1
 numero: 2
-statut: prêt à jouer
+statut: pret
 ---
 
 # 🎭 Scénario 2 — L'avant-poste et les Faucons du Désert

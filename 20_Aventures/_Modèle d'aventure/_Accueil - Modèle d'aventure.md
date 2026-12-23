@@ -1,6 +1,6 @@
 ---
 type: accueil
-statut: a-relire
+statut: relu
 public: mj
 ---
 # Modèle d'aventure

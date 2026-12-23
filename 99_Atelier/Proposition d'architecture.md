@@ -1,6 +1,6 @@
 ---
 type: proposition
-statut: appliquee
+statut: pret
 public: mj
 ---
 # Proposition d'architecture

@@ -1,3 +1,7 @@
+---
+type: regle
+statut: actif
+---
 # Actions et dépenses de cartes
 
 Chaque action importante en [[_Combat]] dépense une carte.

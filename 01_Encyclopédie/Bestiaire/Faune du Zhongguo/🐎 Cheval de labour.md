@@ -1,3 +1,7 @@
+---
+type: creature
+statut: pret
+---
 # 🐎 Cheval de labour
 
 **Type / espèce :** [[_🐾 Faune du Zhongguo]]

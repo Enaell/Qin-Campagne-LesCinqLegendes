@@ -1,3 +1,7 @@
+---
+type: creature
+statut: pret
+---
 # 🐋 Kun
 
 **Type / espèce :** [[🐋 Kun et Peng]]

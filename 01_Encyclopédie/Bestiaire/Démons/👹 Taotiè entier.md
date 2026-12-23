@@ -1,3 +1,7 @@
+---
+type: creature
+statut: pret
+---
 # 👹 Taotiè entier
 
 **Type / espèce :** [[_👹 Taotiè]]
