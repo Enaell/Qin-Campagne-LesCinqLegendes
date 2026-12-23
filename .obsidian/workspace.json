@@ -103,12 +103,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "00_Système et Règles/Règles de Combat/14 - Résumé rapide du combat.md",
+                "file": "00_Système et Règles/Règles de Tests/04 - Difficulté et résolution des tests.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "14 - Résumé rapide du combat"
+              "title": "04 - Difficulté et résolution des tests"
             }
           }
         ]
@@ -278,6 +278,27 @@
   },
   "active": "f74c2080607ba61b",
   "lastOpenFiles": [
+    "01_Contexte/Chronologie/sedUW0HmV",
+    "99_Annexes/Proposition d'architecture.md",
+    "00_Système et Règles/Règles de Tests/sedpffVry",
+    "99_Annexes/Utils/Scripts/sedZiXSq4",
+    "99_Annexes/Conventions/sedoSVUsq",
+    "99_Annexes/Utils/Scripts/verifier_vault.py",
+    "99_Annexes/Utils/Templates/Template Règle.md",
+    "99_Annexes/Utils/Templates/Template Créature.md",
+    "99_Annexes/Utils/Templates/Template Lieu.md",
+    "99_Annexes/Conventions/Sources des règles.md",
+    "99_Annexes/Conventions/Canon.md",
+    "99_Annexes/Conventions/Charte éditoriale.md",
+    "CLAUDE.md",
+    "AGENTS.md",
+    "99_Annexes/Utils/Scripts",
+    "99_Annexes/Conventions/Nommage et liens.md",
+    "99_Annexes/Conventions",
+    "00_Système et Règles/Règles de Combat/14 - Résumé rapide du combat.md",
+    "99_Annexes/seddSrIup",
+    "99_Annexes/sed167Oe9",
+    "99_Annexes/Rapport d'harmonisation.md",
     "06_Scénarios/Prequelle - One shot/PJs/🦋 Shen Tai.md",
     "06_Scénarios/Prequelle - One shot/PJs/🏹 Wei Song.md",
     "06_Scénarios/Prequelle - One shot/PJs/🍶 Sima Zian.md",
@@ -291,19 +312,6 @@
     "06_Scénarios/Prequelle - One shot/PNJs/📊Stats Guo Yun possédé.md",
     "02_Personnages/_Personnages.md",
     "01_Contexte/Les Cinq Légendes/_Héros de la légende.md",
-    "01_Contexte/Chronologie/🌟 Les Cinq Légendes — repères historiques et narratifs.md",
-    "04_Bestiaire/Démons/👹 Taotiè entier.md",
-    "04_Bestiaire/Démons/👹 Taotiè tête volante.md",
-    "02_Personnages/Personnages Non Joueur (PNJs)/Archetypes/_Stat Bloc Archetypes/Brigand épéiste - Stat Bloc.md",
-    "06_Scénarios/Prequelle - One shot/Scénario/05 - Combat dans la prison de Sun WuKong.md",
-    "00_Système et Règles/Aspects, Capacités, Pouvoirs/Taos/☯️Tao du Bouclier invisible.md",
-    "06_Scénarios/Prequelle - One shot/Scénario/04 - Retour à la Montagne des Cinq Éléments.md",
-    "00_Système et Règles/Aspects, Capacités, Pouvoirs/Manœuvres/⚔️Bloquer.md",
-    "06_Scénarios/Prequelle - One shot/Scénario/03 - Le Sanctuaire perdu.md",
-    "06_Scénarios/Prequelle - One shot/Scénario/02 - Voyage vers le sanctuaire perdu.md",
-    "06_Scénarios/Prequelle - One shot/Scénario/Enigmes/Le sanctuaire/Les Épreuves du Refuge.md",
-    "02_Personnages/Personnages Non Joueur (PNJs)/Archetypes/_Stat Bloc Archetypes/Brigand d’élite de la Griffe Brisée - Stat Bloc.md",
-    "00_Système et Règles/Aspects, Capacités, Pouvoirs/Manœuvres/⚔️Parade totale.md",
     "06_Scénarios/Prequelle - One shot/Scénario/Enigmes/La Carte du Sanctuaire/1 Carte ancienne du delta brumeux.png",
     "06_Scénarios/Prequelle - One shot/Scénario/Enigmes/La Carte du Sanctuaire/1 Carte paysagère chinoise ancienne en forêt mystérieuse.png",
     "06_Scénarios/Prequelle - One shot/Scénario/Enigmes/La Carte du Sanctuaire/1 Carte antique des montagnes volcaniques.png",
@@ -312,17 +320,9 @@
     "06_Scénarios/Prequelle - One shot/Stats Armes Légendaires",
     "06_Scénarios/Prequelle - One shot/Nouveau dossier",
     "06_Scénarios/Prequelle - One shot/Scénario/Enigmes/La Carte du Sanctuaire/Carte ancienne des Hautes Terres Septentrionales.png",
-    "06_Scénarios/Prequelle - One shot/Scénario/Enigmes/Le sanctuaire",
-    "06_Scénarios/Prequelle - One shot/Scénario/Enigmes/La Carte du Sanctuaire",
     "06_Scénarios/Prequelle - One shot/Scénario/Enigmes/La Carte du Sanctuaire/Carte paysagère chinoise ancienne en forêt mystérieuse.png",
     "06_Scénarios/Prequelle - One shot/Scénario/Enigmes/La Carte du Sanctuaire/Carte antique des montagnes volcaniques.png",
     "06_Scénarios/Prequelle - One shot/Scénario/Enigmes/La Carte du Sanctuaire/Carte ancienne du delta brumeux.png",
-    "06_Scénarios/Prequelle - One shot/Scénario/Enigmes/La Carte du Sanctuaire/Carte ancienne des montagnes et du fleuve.png",
-    "06_Scénarios/Prequelle - One shot/Scénario/Enigmes",
-    "06_Scénarios/Prequelle - One shot/Scénario",
-    "06_Scénarios/Prequelle - One shot/PNJs",
-    "06_Scénarios/Prequelle - One shot/PJs",
-    "06_Scénarios/Missions Transversales",
-    "03_Lieux/Zhao"
+    "06_Scénarios/Prequelle - One shot/Scénario/Enigmes/La Carte du Sanctuaire/Carte ancienne des montagnes et du fleuve.png"
   ]
 }
