@@ -1,3 +1,9 @@
+---
+type: lieu
+statut: pret
+public: mj
+aventure: cinq-legendes
+---
 # 🦅 Camp des Faucons du Désert
 
 ## 📌 Résumé

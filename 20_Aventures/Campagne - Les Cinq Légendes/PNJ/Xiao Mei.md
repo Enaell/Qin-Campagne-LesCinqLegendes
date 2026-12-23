@@ -1,9 +1,12 @@
 ---
 aliases: [Xiao Mei]
-type: PNJ
+type: pnj
 importance: mineur
 faction: []
 actes: [Acte I]
+statut: relu
+public: mj
+aventure: cinq-legendes
 ---
 
 # 🧒 Xiao Mei

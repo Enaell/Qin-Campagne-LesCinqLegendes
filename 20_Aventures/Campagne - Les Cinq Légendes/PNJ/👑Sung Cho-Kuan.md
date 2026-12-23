@@ -1,3 +1,11 @@
+---
+type: pnj
+statut: pret
+public: mj
+aventure: cinq-legendes
+---
+# 👑 Sung Cho-Kuan
+
 **Chef de la [[🏮Guilde des marchands du Zhao]]**  
 **Stat bloc :** [[📊Sung Cho-Kuan (Lettré, manipulateur)]] / [[📊Sung Cho-Kuan (Corrompu, Avatar de Huò shé)]]
 
@@ -12,7 +20,7 @@
 
 Sung Cho-Kuan naquit dans une famille de petits marchands de Handan. Parti de rien, il commença par tenir un simple étal de marché, avant d’amasser une petite fortune qu’il réinvestit avec brio. Spécialisé dans le commerce de chevaux, il sut négocier directement avec les steppes du nord, devenant l’un des plus grands fournisseurs de l’armée du Zhao. Sa fortune colossale et son sens des affaires l’amenèrent à prendre la tête de la puissante **[[🏮Guilde des marchands du Zhao]]**, véritable État dans l’État.
 
-Riche, influent, habile manipulateur, il devint rapidement **l’homme le plus puissant du royaume après le roi [[👑Zhao Daoxiangwang]]**. Mais derrière le masque du négociant se cache une **âme corrompue par le Roi Démon Serpent**. Avide de richesse et de pouvoir, il a pactisé avec [[🐍Huò shé]], persuadé qu’il pourra utiliser sa puissance pour conquérir le [[🏯Zhao]] puis toute la Chine.
+Riche, influent, habile manipulateur, il devint rapidement **l’homme le plus puissant du royaume après le roi [[👑Zhao Daoxiangwang]]**. Mais derrière le masque du négociant se cache une **âme corrompue par le Roi Démon Serpent**. Avide de richesse et de pouvoir, il a pactisé avec [[🐍Huò shé]], persuadé qu’il pourra utiliser sa puissance pour conquérir le [[🏯Zhao]] puis tout le [[🌏Zhongguo]].
 
 Descendant lointain du poète légendaire [[🍶Sima Zian]], il ignore longtemps sa filiation héroïque. Mais, ironie du destin, il est lui-même porteur d’un des sceaux, qu’il compte briser lors d’un rituel pour libérer son maître démoniaque.
 

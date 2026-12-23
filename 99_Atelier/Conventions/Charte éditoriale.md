@@ -36,9 +36,21 @@ Pour les scénarios, le détail se trouve dans [[Template Scenario]]. Ce qui sui
 | Propriété | Valeurs |
 |---|---|
 | `type` | pj, pnj, stat-bloc, lieu, faction, creature, arme-legendaire, regle, scenario, acte, chronologie, index, convention |
-| `statut` | brouillon, a-relire, pret, actif |
+| `statut` | brouillon, a-relire, relu, pret, actif |
 | `public` | mj, joueurs |
 | `aliases`, `tags` | listes ; `tags` sans crochets |
 | `source` | « LdB p. N » si la note en dérive |
 
 Clés sans accent (`region`, pas `région`).
+
+## Statuts
+
+| Statut | Sens |
+|---|---|
+| `brouillon` | En cours d'écriture |
+| `a-relire` | Écrit ou modifié, pas encore validé par l'auteur |
+| `relu` | Validé, mais il reste des points à trancher ou à écrire |
+| `pret` | Validé et assez complet à ce jour |
+| `actif` | Convention ou règle de travail en vigueur |
+
+Une note `relu` passe à `pret` quand ses points ouverts sont réglés. Une modification de fond non validée la repasse à `a-relire`.

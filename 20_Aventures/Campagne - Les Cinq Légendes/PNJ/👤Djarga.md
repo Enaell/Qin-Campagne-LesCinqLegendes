@@ -1,9 +1,12 @@
 ---
 aliases: [Djarga]
-type: PNJ
+type: pnj
 importance: mineur
 faction: [Xiongnu]
 actes: [Acte I]
+statut: relu
+public: mj
+aventure: cinq-legendes
 ---
 # 🐎 Djarga
 
@@ -18,8 +21,6 @@ Il n'agit jamais directement : **sa mort fait basculer toute la négociation dip
 - **Statut :** fils aîné et héritier initial
 - **Fiancée prévue :** [[🎭Hua Mingyue]]
 - **Première apparition :** mort
-
-# 🐎 Djarga
 
 ### 👁️ Apparence et comportement visible
 

@@ -1,9 +1,12 @@
 ---
 aliases: [Hua Mingyue]
-type: PNJ
+type: pnj
 importance: majeur
 faction: [Zhao]
 actes: [Acte I]
+statut: relu
+public: mj
+aventure: cinq-legendes
 ---
 [[📊Hua Mingyue]]
 # 👸 Hua Mingyue

@@ -85,7 +85,7 @@ Son futur style de combat peut n'être encore qu'une intuition : esquives maladr
 
 Le Qin existe déjà comme État puissant à l'ouest.
 
-Le [[Monastère de la Montagne du Tambour]] peut donc être conservé sans modification majeure sur les terres du Qin.
+Le [[🛕Montagne du Tambour|Monastère de la Montagne du Tambour]] peut donc être conservé sans modification majeure sur les terres du Qin.
 
 ### [[🏹Wei Song]] — peuples des steppes du Nord
 

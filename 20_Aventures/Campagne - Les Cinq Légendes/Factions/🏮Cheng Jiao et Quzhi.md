@@ -1,3 +1,9 @@
+---
+type: faction
+statut: pret
+public: mj
+aventure: cinq-legendes
+---
 ### Dirigeant :
 
 - Prince [[👑Cheng Jiao]] – fils illégitime de l’ancien roi de [[🏯Qin]] et d’une concubine. Dernier descendant de l’ancien héros [[🦋Shen Tai]]. Manipulé par la corruption du Roi Démon Serpent [[🐍Huò shé]], il s’est autoproclamé maître de la commanderie de [[🏰Quzhi]].
@@ -61,4 +67,4 @@ La force de [[🏰Quzhi]] réside dans sa **garnison de vétérans**, issue des 
 - **Assassins et espions** : héritage du style du héros [[🦋Shen Tai]], ancêtre de [[👑Cheng Jiao]], utilisés pour les missions discrètes, sabotage et élimination ciblée.
 
 
-Quzhi est donc une **cité-militaire disciplinée**, mais marquée par une tension constante : d’un côté l’honneur et la fidélité que symbolise [[👤Fan Yuqi]], de l’autre l’ambition et la corruption qui poussent [[👑Cheng Jiao]]à manipuler cette force pour ses propres desseins.
+Quzhi est donc une **cité-militaire disciplinée**, mais marquée par une tension constante : d’un côté l’honneur et la fidélité que symbolise [[👤Fan Yuqi]], de l’autre l’ambition et la corruption qui poussent [[👑Cheng Jiao]] à manipuler cette force pour ses propres desseins.

@@ -1,3 +1,9 @@
+---
+type: lieu
+statut: pret
+public: mj
+aventure: cinq-legendes
+---
 # 🌫️ Forêt maudite de Fu Hao
 
 ## 📌 Résumé

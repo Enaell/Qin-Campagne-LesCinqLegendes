@@ -1,9 +1,12 @@
 ---
 aliases: [Jin Hang]
-type: PNJ
+type: pnj
 importance: mineur
 faction: [Zhao]
 actes: [Acte I]
+statut: pret
+public: mj
+aventure: cinq-legendes
 ---
 [[Jin Hang - Stat Bloc|Stat Bloc]]
 # ⚔️ Jin Hang
@@ -50,6 +53,6 @@ Lors de l'attaque combinée des mercenaires et des créatures de [[☄️Fu Hao 
 > [!note] Proposition d'interprétation
 > Le jouer comme un officier courageux mais encore jeune, sincèrement loyal au Zhao et incapable de considérer une fuite romantique comme une solution simple.
 
-## ⚠️ Points à trancher
-> [!warning] Déplacement
-> Le brouillon dit qu'il doit repartir vers Jinyan, puis le fait réapparaître dans la forêt. Il faudra préciser s'il suit secrètement le convoi, revient après une découverte, ou reste finalement avec l'escorte.
+## 🔁 Retour dans la forêt
+> [!info] MJ
+> Il part officiellement vers [[Jinyan]], mais son inquiétude et les incohérences de l'escorte le poussent à revenir sur ses pas et à suivre le convoi à distance.

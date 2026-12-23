@@ -20,7 +20,7 @@ La dynastie des **Zhou orientaux** règne toujours officiellement sur le Zhonggu
 - les frontières septentrionales sont en contact permanent avec différents peuples des steppes et groupes qualifiés de *Rong*, *Di* ou plus généralement de « barbares du Nord » par les chroniqueurs chinois.
 
 > [!note] Convention chronologique de la campagne
-> Le Livre de Base de **Qin** fait commencer les [[📜 Royaumes Combattants]] en **−481**, alors que les chronologies historiques modernes utilisent souvent **−475/−476**. Pour garder la cohérence avec le jeu, les notes de campagne utilisent **−481** comme date de transition conventionnelle.
+> Le Livre de Base de **Qin** fait commencer les Royaumes combattants en **−481**, alors que les chronologies historiques modernes utilisent souvent **−475/−476**. Pour garder la cohérence avec le jeu, les notes de campagne utilisent **−481** comme date de transition conventionnelle.
 
 ---
 
@@ -31,7 +31,7 @@ La dynastie des **Zhou orientaux** règne toujours officiellement sur le Zhonggu
 Environ vingt ans avant la lutte contre [[🐍Huò shé]], quatre jeunes héros encore peu connus peuvent être réunis pour la première fois :
 
 - [[☄️Fu Hao]], jeune guerrière originaire des terres du **Jin contrôlées par la maison Zhao** ;
-- [[🦋Shen Tai]], disciple du [[Monastère de la Montagne du Tambour]] sur les terres du [[🏯Qin]] ;
+- [[🦋Shen Tai]], disciple du [[🛕Montagne du Tambour|Monastère de la Montagne du Tambour]] sur les terres du [[🏯Qin]] ;
 - [[🏹Wei Song]], jeune cavalière et archère issue d'un puissant peuple des steppes du Nord ;
 - [[🍶Sima Zian]], poète, lettré et voyageur encore au début de ses pérégrinations.
 
@@ -78,7 +78,7 @@ La date exacte peut être placée selon les besoins de la campagne, tant qu'elle
 
 ### −481 : début conventionnel dans Qin
 
-Le Livre de Base de **Qin** retient **−481** comme début des [[📜 Royaumes Combattants]], notamment avec la prise de contrôle du Qi par la maison Tian.
+Le Livre de Base de **Qin** retient **−481** comme début des Royaumes combattants, notamment avec la prise de contrôle du Qi par la maison Tian.
 
 Cette date représente surtout un **changement d'époque** : la dynastie Zhou existe encore, mais son autorité ne structure pratiquement plus la politique du Zhongguo.
 

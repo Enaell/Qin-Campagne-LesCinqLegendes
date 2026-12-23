@@ -5,8 +5,8 @@ Cet index regroupe les animaux, esprits, morts-vivants, démons et créatures fa
 ## Faune du Zhongguo
 
 - [[_🐾 Faune du Zhongguo]]
-- [[🐎 Chevaux]]
-- [[🐍 Serpents]]
+- [[🐎 Cheval|Chevaux]]
+- [[🐍 Serpent venimeux|Serpents]]
 - [[🦅 Aigle]]
 - [[🐂 Bœuf - Buffle]]
 - [[🦌 Cerf]]

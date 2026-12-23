@@ -1,6 +1,6 @@
 ---
 type: pj
-statut: a-relire
+statut: pret
 public: joueurs
 aventure: cinq-legendes
 ---
