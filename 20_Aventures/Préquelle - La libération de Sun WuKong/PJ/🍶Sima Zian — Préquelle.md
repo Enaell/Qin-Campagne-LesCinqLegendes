@@ -50,7 +50,7 @@ La Défense passive de **10** est particulièrement importante : Sima n'encaisse
 
 **Don : Sens du Tao — Exorcisme**
 
-Une fois par séance, Sima peut refaire un Test d'Exorcisme et conserver le résultat qu'il préfère.
+Une fois par séance, Sima peut refaire un Test d'Exorcisme et conserver le résultat qu'il préfère. Voir [[04 - Difficulté et résolution des tests#Refaire un test]].
 
 **Faiblesse : Curieux comme le Rat**
 

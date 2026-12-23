@@ -43,7 +43,7 @@ Son Bois 1 constitue une vraie faiblesse. Elle n'est pas idiote : elle fonctionn
 
 **Don : Oreille des Chevaux**
 
-Une fois par séance, Wei Song peut refaire un Test d'Équitation et choisir le résultat qu'elle préfère.
+Une fois par séance, Wei Song peut refaire un Test d'Équitation et choisir le résultat qu'elle préfère. Voir [[04 - Difficulté et résolution des tests#Refaire un test]].
 
 **Faiblesse : Sang impur**
 

@@ -25,6 +25,9 @@ Référence courte. En cas de doute sur les dates : [[🗓️ Chronologie des Ci
 - Fu Hao trahit la maison Zhao pour Shen Tai, qui l'abandonne. Wei Song participe à sa chute. Fu Hao devient un jiang shi ; Sima Zian accomplit les rites pour la contenir.
 - Huò shé est dans le monde démoniaque pour des raisons que personne ne connaît (légende). En −481 les héros l'empêchent de traverser et le scellent sans pouvoir le tuer.
 - La préquelle repousse de quelques années une tentative de venue, sans l'empêcher (brèche, Sun WuKong).
+- Après la préquelle, la libération de Sun WuKong est certaine (le bâton est sorti du Refuge) ; seuls le moment et la manière varient.
+- Les récits sur l'origine des quatre armes sont la légende. En vérité, les héros les ont trouvées au Refuge pendant la préquelle.
+- La préquelle a déjà été jouée une fois.
 - Fu Hao est un démon indépendant : elle ne sert ni Huò shé ni personne.
 - Huò shé a besoin d'au moins 4 sceaux brisés sur 5 pour s'incarner ; à 4, il est affaibli.
 - Les sceaux sont des verrous ; ils rendent leurs porteurs plus faciles à atteindre pour Huò shé.

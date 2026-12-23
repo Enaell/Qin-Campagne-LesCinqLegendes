@@ -31,6 +31,9 @@ Les PJs ne pourront l’obtenir qu’en gage d’alliance entre le [[🏯Zhao]] 
 
 ### 📜 Légende du **Brasier des Steppes**
 
+> [!quote] Ce que raconte la légende
+> Ce récit est celui qui a survécu aux siècles. Les événements réels en diffèrent.
+
 Forgé pour [[🏹Wei Song]], fille du Chanyu et héroïne cavalière, l’arc fut brandi contre [[🐍Huò shé]], crachant des pluies de feu sur ses légions. Après la victoire, elle l’offrit à son père comme gage de fidélité entre [[🏯Zhao]] et [[🏯Xiongnu]].  
 Depuis, chaque Chanyu le conserve comme symbole de leur pouvoir et de leur indépendance. On dit que lorsqu’il est tendu, les plaines s’embrasent et l’horizon tremble sous les sabots des cavaliers.  
 Le peuple croit que tant que l’arc repose au-dessus du trône, aucune armée ne pourra soumettre les [[🏯Xiongnu]].

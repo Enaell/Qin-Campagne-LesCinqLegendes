@@ -36,6 +36,9 @@ Chaque geste semble tisser une danse silencieuse, où l’on croit deviner des p
 
 ### 📜 Légende des **Ailes Écarlates**
 
+> [!quote] Ce que raconte la légende
+> Ce récit est celui qui a survécu aux siècles. Les événements réels en diffèrent.
+
 Forgées dans les flammes secrètes du monastère de la Montagne du Tambour, les **Ailes Écarlates** furent offertes à [[🦋Shen Tai]] lorsqu’il devint le plus redoutable assassin de son ordre.  
 Elles auraient goûté le sang de généraux [[🏯Zhao]], de traîtres [[🏯Qin]] et même de princes, chacun succombant à une attaque si rapide qu’il ne vit jamais le coup porté.  
 Lors de sa trahison envers [[☄️Fu Hao]], ces éventails devinrent l’instrument de sa légende sombre : les témoins racontent qu’ils ne voyaient que des papillons de métal danser autour de leurs camarades avant qu’ils ne s’effondrent, vidés de leur sang.  

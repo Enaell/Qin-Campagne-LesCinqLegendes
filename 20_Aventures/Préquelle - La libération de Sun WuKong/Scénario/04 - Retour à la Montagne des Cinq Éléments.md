@@ -401,6 +401,9 @@ Reprendre ici une fois résolus le sort de Guo Yun, le Cercle et la brèche. Ne 
 | La brèche est-elle fermée, et des serviteurs ont-ils traversé ? | Le danger peut rester local ou s'étendre hors de la montagne. |
 | Le bâton s'est-il assez approché de Sun ? | Si oui, son réveil et sa séparation progressive de la roche sont irréversibles ; sinon, ne pas annoncer cette libération. |
 
+> [!danger] 🔒 MJ uniquement — la libération aura lieu
+> Quelle que soit l'issue de ce dernier acte, Sun Wukong a été redécouvert par les gens du monastère et le bâton est sorti du Refuge. Les deux finiront par se rencontrer et Sun Wukong sera libéré, d'une façon ou d'une autre : dans les jours, les semaines, les mois ou les années qui séparent ce combat de celui qui aboutira au scellement de Huò shé. Les choix des PJ changent le moment et la manière, pas le résultat.
+
 ### Si Sun a retrouvé son bâton
 
 Même lorsque les PJ ont démantelé le dispositif, Sun demeure partiellement prisonnier. Ses fissures ne se referment plus et son Chi travaille la pierre de l'intérieur. Sa sortie pourra prendre des semaines, des mois ou davantage. Si le Cercle fonctionne encore, il ne peut pas pour autant le transformer immédiatement en arme contre les protections : la fusion avec la montagne et sa résistance compliquent le plan de Huò Shé.

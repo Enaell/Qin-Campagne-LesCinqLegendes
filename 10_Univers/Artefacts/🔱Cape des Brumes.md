@@ -41,6 +41,9 @@ Lorsque vous le saisissez, l’étoffe est fraîche, presque vaporeuse, et gliss
 
 ### 📜 Légende de la **Cape des Brumes**
 
+> [!quote] Ce que raconte la légende
+> Ce récit est celui qui a survécu aux siècles. Les événements réels en diffèrent.
+
 On raconte que **Sima Zian**, poète errant et maître ivre, reçut ce manteau lors d’une nuit d’ivresse passée avec un immortel qui voulut récompenser son art et sa légèreté d’âme.  
 Dès lors, il le porta en toutes circonstances, défiant seigneurs et guerriers incapables de le toucher, leurs coups se perdant dans la brume qui l’enveloppait.
 

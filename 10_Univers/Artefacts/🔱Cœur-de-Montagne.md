@@ -43,6 +43,9 @@ D’une taille et d’un poids tels qu’aucun mortel ordinaire ne saurait la so
 ---
 ### 📜 Légende de **Cœur-de-Montagne**
 
+> [!quote] Ce que raconte la légende
+> Ce récit est celui qui a survécu aux siècles. Les événements réels en diffèrent.
+
 On raconte que, bien avant l’ère des Royaumes combattants, les maîtres forgerons du Zhao montèrent jusqu’aux sommets de la **montagne sacrée Heng Shan**, où le souffle du Ciel se mêle à celui de la [[🪨Terre]].  
 Dans une caverne profonde, au plus près du cœur de la montagne, ils découvrirent un bloc de roche volcanique veiné de feu pétrifié.
 
