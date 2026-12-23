@@ -27,7 +27,7 @@ Ne demande pas de [[_Tests]] pour une action triviale, sans conséquence intére
 
 ## Résolution courante
 
-1. Annonce la difficulté apparente : Facile 0, Moyen 3, Difficile 6, Héroïque 9 ou Légendaire 12.
+1. Annonce la difficulté apparente : Immanquable 0, Facile 2, Moyen 4, Difficile 6, Très difficile 8, Héroïque 10 ou Légendaire 12.
 2. Le joueur choisit une carte PJ de sa main, ou n'en joue aucune.
 3. Révèle une carte du deck MJ.
 4. Compare les scores.

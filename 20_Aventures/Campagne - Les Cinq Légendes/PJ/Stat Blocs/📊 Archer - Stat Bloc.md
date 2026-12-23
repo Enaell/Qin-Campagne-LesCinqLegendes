@@ -13,7 +13,7 @@
 ### [[_🪷Aspects]] secondaires :
 
 - **Chi :** 24
-- **Souffle vital :** 19 — 7 / 5 / 3 / 2 / 1
+- **Souffle vital :** 19 — 7 / 5 / 4 / 2 / 1
 - **Défense passive :** 10
 - **Renommée :** non indiquée
 - **Résistance :** 6

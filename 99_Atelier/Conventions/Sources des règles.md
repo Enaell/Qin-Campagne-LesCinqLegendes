@@ -24,6 +24,7 @@ Pour chaque sujet, une note fait foi. Les autres la résument et doivent s'align
 
 - **Difficultés** : 0 / 2 / 4 / 6 / 8 / 10 / 12 (immanquable à légendaire), plus la carte MJ.
 - **Combat** : la carte d'Adversité (Défense passive − 3 + carte) et l'Assaut concentré sont en vigueur.
+- **Parade** : Métal + maîtrise de l'arme + carte. Le LdB p. 178 écrit Eau dans la règle mais Métal dans son exemple ; l'auteur retient Métal.
 - **Récupérer 1 carte** : une courte pause **ou** une dépense de 5 Chi. Les deux restent en vigueur, à titre d'essai, jusqu'à ce que l'auteur ait éprouvé le système.
 
 ## Stats dérivées (LdB p. 161-163)
@@ -36,11 +37,3 @@ Pour chaque sujet, une note fait foi. Les autres la résument et doivent s'align
 - **Renommée à la création** = plus haut niveau de Talent.
 
 Ces formules valent pour les personnages créés normalement. Créatures, sbires et personnages d'exception peuvent s'en écarter.
-
-## À faire ou à trancher
-
-> [!question]
-> - Aligner `_Tests` (« Résolution courante » donne encore 0 / 3 / 6 / 9 / 12).
-> - Aligner les notes de combat 01 à 13 sur la note 14.
-> - Parade : `07` utilise Métal. Le LdB p. 178 écrit Eau dans la règle mais Métal dans son exemple. Métal est-il voulu ?
-> - Traces des dés : `⚔️Harcèlement`, `👤 Archer`.

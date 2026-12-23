@@ -3,7 +3,7 @@ tags:
   - qin
   - règles
   - opposition
-  - [[00 - Qin - Combat alternatif Yi Jing]]
+  - [[_Combat|règles de combat]]
 ---
 
 # Tests en opposition
@@ -35,10 +35,10 @@ Pour simplifier, le MJ peut remplacer le score du PNJ par une difficulté appare
 
 | Opposition | Difficulté apparente |
 |---|---:|
-| Adversaire faible | Facile, base 0 |
-| Adversaire compétent | Moyen, base 3 |
+| Adversaire faible | Facile, base 2 |
+| Adversaire compétent | Moyen, base 4 |
 | Adversaire dangereux | Difficile, base 6 |
-| Adversaire exceptionnel | Héroïque, base 9 |
+| Adversaire exceptionnel | Héroïque, base 10 |
 | Adversaire légendaire ou surnaturel | Légendaire, base 12 |
 
 Dans ce cas, on résout le [[_Tests]] normalement :

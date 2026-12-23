@@ -6,6 +6,7 @@ Il est utilisé :
 
 - par les PJ pour piocher leur [[04 - Main de combat]] ;
 - par le MJ pour tirer les cartes utilisées dans les [[_Tests]] des adversaires ;
+- pour la carte d’Adversité, voir [[07 - Attaque et défense#Carte d’Adversité|carte d’Adversité]] ;
 - pour représenter l’incertitude martiale, le rythme du duel, les ouvertures et les retournements.
 
 ## Composition du deck

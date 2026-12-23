@@ -29,6 +29,7 @@ Le [[_Combat]] utilise le même esprit que les [[_Tests]] courants :
 - le hasard reste présent grâce aux cartes ;
 - le [[_Combat]] est découpé en tours et en passes d’armes ;
 - la maîtrise de l’arme détermine le nombre de cartes disponibles ;
+- une carte d’Adversité fait varier la défense d’un PNJ, et l’Assaut concentré permet de sacrifier des cartes pour mieux frapper ;
 - la polarité Yin/Yang des cartes remplace l’ancien rapport entre Dé Yin et Dé Yang ;
 - les coups critiques reprennent l’esprit des règles officielles de Qin.
 

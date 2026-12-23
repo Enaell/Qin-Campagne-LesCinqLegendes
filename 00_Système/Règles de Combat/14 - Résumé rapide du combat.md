@@ -86,7 +86,7 @@ Elle :
 - ne coûte aucune action au défenseur ;
 - ne dépense aucune carte de sa main ;
 - n’est ni une parade ni une esquive ;
-- intervient avant une éventuelle [[Défense active]].
+- intervient avant une éventuelle [[07 - Attaque et défense#Défense active|Défense active]].
 
 > [!note]  
 > La valeur moyenne du deck étant proche de 3, la Défense finale reste en moyenne proche de la Défense passive originale.
@@ -167,7 +167,7 @@ Il a cependant consommé trois cartes pour une seule attaque et disposera de bea
 
 # 8. Défense active
 
-Si une attaque dépasse la Défense passive ou la Défense finale de la cible, celle-ci peut encore tenter une [[Défense active]], si elle possède une carte/action disponible.
+Si une attaque dépasse la Défense passive ou la Défense finale de la cible, celle-ci peut encore tenter une [[07 - Attaque et défense#Défense active|Défense active]], si elle possède une carte/action disponible.
 
 > **Défense active = Aspect défensif + Compétence appropriée + carte jouée**
 
@@ -261,7 +261,7 @@ Après avoir appris si son test réussit ou échoue, un joueur peut choisir de t
 | Réussite         | Réussite critique           | Réussite | Réussite avec effet négatif |
 | Échec            | Réussite avec effet négatif | Échec    | Échec critique              |
 
-Cette règle fonctionne aussi pour les [[Défense active|Défenses actives]].
+Cette règle fonctionne aussi pour les [[07 - Attaque et défense#Défense active|Défenses actives]].
 
 ---
 
