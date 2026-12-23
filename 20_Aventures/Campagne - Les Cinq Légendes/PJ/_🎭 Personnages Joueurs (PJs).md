@@ -1,3 +1,9 @@
+---
+type: index
+statut: a-relire
+public: joueurs
+aventure: cinq-legendes
+---
 
 ## Vue d'ensemble
 
@@ -7,7 +13,7 @@
 | [[👤 Soldat]]     | Combattant de première ligne        | [[⚙️Qiangshù (Armes d’hast)]] 4, [[⚙️Métal]] 5, Protection 4, Souffle vital 27 | Chi 24, Défense passive 7, faible souplesse mystique              |
 | [[👤 Exorciste]]  | Surnaturel, soutien, soins, magie   | [[🪨Alchimie interne]] 4, [[🪨Exorcisme]] 3, [[🪨Terre]] 5, Chi 80             | Combat physique secondaire, Protection 1, obsession de l'harmonie |
 | [[👤 Archer]]     | Tir, éclaireur, mobilité            | [[⚙️Gongshù (tir à l’arc)]] 4, Défense passive 10, mobilité exceptionnelle     | Chi 24, Souffle vital 19, [[🔥Feu]] 2 et [[🪨Terre]] 2            |
-| [[👤 Alchimiste]] | Alchimie, utilitaire                | [[🪨Alchimie externe]] 4, Défense passive 10, potions variées                  | [[⚙️Métal]] 2, Résistance 5, Protection 1                         |
+| [[👤 Alchimiste]] | Alchimie, utilitaire                | [[🪨Alchimie externe]] 4, Défense passive 9, potions variées                  | [[⚙️Métal]] 2, Résistance 6, Protection 1                         |
 
 ## Répartition fonctionnelle du groupe
 

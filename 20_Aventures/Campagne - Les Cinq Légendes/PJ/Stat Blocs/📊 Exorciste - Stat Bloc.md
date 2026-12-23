@@ -1,3 +1,9 @@
+---
+type: stat-bloc
+statut: a-relire
+public: joueurs
+aventure: cinq-legendes
+---
 # 📊 Exorciste — Stat Bloc
 
 ### ⚖️ [[_🪷Aspects]] :
@@ -14,7 +20,7 @@
 
 - **Chi :** 80
 - **Souffle vital :** 21 — 7 / 5 / 4 / 3 / 2
-- **Défense passive :** 9
+- **Défense passive :** 8
 - **Renommée :** non indiquée
 - **Résistance :** 7
 - **Protection :** 1
@@ -26,7 +32,7 @@
 ### 🎭 Don & Faiblesse :
 
 - **Don : Pondération de la Tortue** — régénération de Chi doublée lors de la [[🪨Méditation|méditation]] et du sommeil.
-- **Faiblesse : Obnubilé** — veut ramener l'harmonie dans les Royaumes ; doit relancer un dé à la demande du MJ.
+- **Faiblesse : Obnubilé** — veut ramener l'harmonie dans les Royaumes ; doit changer sa carte à la demande du MJ.
 
 ---
 
@@ -85,6 +91,6 @@
 - **Initiative :** 3 + Carte
 - **Attaque — Jiànshù :** 4 + Carte
 - **Attaque — autre :** 2 + Carte
-- **Défense active — Jiànshù :** 5 + Carte
+- **Défense active — Jiànshù :** 4 + Carte
 - **Esquive :** 3 + Carte
 - **Dégâts de base :** 2 + dégâts de l'arme

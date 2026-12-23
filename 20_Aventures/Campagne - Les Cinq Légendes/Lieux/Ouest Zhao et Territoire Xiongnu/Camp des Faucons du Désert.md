@@ -220,7 +220,7 @@ Les PJ ne sont plus simplement des escortes : ils deviennent les intermédiaires
 
 ### Acte II
 
-Le clan offre des contacts à [[🏰Quzhi]], notamment autour de l'auberge [[Hospitalité des Steppes]].
+Le clan offre des contacts à [[🏰Quzhi]], notamment autour de l'auberge Hospitalité des Steppes.
 
 ## 🧭 Interprétation MJ proposée
 

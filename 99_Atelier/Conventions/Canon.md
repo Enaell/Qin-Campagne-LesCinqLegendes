@@ -29,6 +29,7 @@ Référence courte. En cas de doute sur les dates : [[🗓️ Chronologie des Ci
 - Les récits sur l'origine des quatre armes sont la légende. En vérité, les héros les ont trouvées au Refuge pendant la préquelle.
 - La préquelle a déjà été jouée une fois.
 - Fu Hao est un démon indépendant : elle ne sert ni Huò shé ni personne.
+- Fu Hao n'est vaincue que si sa vengeance est accomplie (Cheng Jiao mort ou livré). L'apaiser demande Cheng Jiao présent pour qu'elle lui pardonne (plus difficile s'il est mort). Une victoire temporaire ne brise pas son sceau. (La fiche Combat_Fu_Hao, non traitée, dit encore le contraire.)
 - Huò shé a besoin d'au moins 4 sceaux brisés sur 5 pour s'incarner ; à 4, il est affaibli.
 - Les sceaux sont des verrous ; ils rendent leurs porteurs plus faciles à atteindre pour Huò shé.
 - Campagne principale : autour de −239.

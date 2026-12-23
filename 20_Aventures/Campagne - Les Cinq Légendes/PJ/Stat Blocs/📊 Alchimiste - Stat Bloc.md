@@ -1,3 +1,9 @@
+---
+type: stat-bloc
+statut: a-relire
+public: joueurs
+aventure: cinq-legendes
+---
 # 📊 Alchimiste — Stat Bloc
 
 ### ⚖️ [[_🪷Aspects]] :
@@ -79,9 +85,9 @@
 - Potions, baumes, poudre alchimiques : 
 	- [[✨Le Silence du Lac]] :
 		- **1 potions + 1 dose gazeuse**
-		- Test de Résistance **SR 7 + carte MJ**
+		- Test de Résistance **SR 6 + carte MJ**
 		- Endort pendant **10 heures**
-		- Pour réveiller la cible : test **SR 7 + carte MJ - nombre d'heures écoulées**
+		- Pour réveiller la cible : test **SR 6 + carte MJ - nombre d'heures écoulées**
 	- [[✨L'Eau dévorante]] :
 		- 1 potion + 1 dose gazeuse à 7 dégâts
 		- 1 potions à 10 dégâts
@@ -102,10 +108,10 @@
 ### ⚔️ Repères de combat
 
 - **Initiative :** 4 + Carte
-- **Attaque — Jiànshù :** 4 + Carte
+- **Attaque — Bàngshù :** 5 + Carte
 - **Attaque — Lancer DaoShu :** 5 + Carte
 - **Attaque — autre :** 3 + Carte
-- **Défense passive :** 10
-- **Défense active — Jiànshù :** 6 + Carte
+- **Défense passive :** 9
+- **Défense active — Bàngshù :** 5 + Carte
 - **Esquive :** 5 + Carte
 - **Dégâts de base :** 2 + dégâts de l'arme

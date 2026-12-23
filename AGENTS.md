@@ -20,6 +20,7 @@ Vault Obsidian d'une campagne du jeu de rôle **Qin** : règles adaptées, lore,
 | `01_Encyclopédie` | bestiaire, équipement, archétypes réutilisables |
 | `10_Univers` | le monde, hors de toute partie |
 | `20_Aventures/<aventure>` | tout ce qui est propre à une préquelle, campagne ou one-shot |
+| `90_Annexes` | fichiers non utilisés mais conservés (anciennes versions, images écartées) ; ne pas s'en servir comme source |
 | `99_Atelier` | conventions, gabarits, scripts, rapports |
 
 - **Tri** : si la note reste vraie dans une autre aventure, elle est commune ; sinon elle appartient à une aventure.

@@ -6,8 +6,6 @@ aventure: prequelle
 ---
 # 🍶 Sima Zian — L'apprenti qui voit l'invisible
 
-Liens : future [[🔱Cape des Brumes]]
-
 ## 🎭 Résumé
 
 Jeune poète vagabond ayant reçu les enseignements d'un exorciste taoïste.
@@ -32,9 +30,7 @@ Il n'est surtout **pas un mage restant derrière les guerriers** : son style d'e
 - [[🔥Feu]] : **1**
 - [[🪨Terre]] : **3**
 
-C'est volontairement la seconde répartition très polarisée du groupe.
-
-Son **Feu 1** explique notamment pourquoi ce futur poète célèbre n'est encore absolument pas une grande personnalité sociale.
+Son **Feu 1** explique notamment pourquoi ce jeune poète n'est pas encore une grande personnalité sociale.
 
 ## ✨ Aspects secondaires
 
@@ -44,7 +40,7 @@ Son **Feu 1** explique notamment pourquoi ce futur poète célèbre n'est encore
 - **Souffle vital : 19 — 7 / 5 / 4 / 2 / 1**
 - **Renommée : 3**
 
-La Défense passive de **10** est particulièrement importante : Sima n'encaisse pas comme Fu Hao, mais il est naturellement très difficile à atteindre. C'est déjà le premier germe de l'homme « intouchable » qu'il deviendra avec la Cape des Brumes.
+La Défense passive de **10** est particulièrement importante : Sima n'encaisse pas comme Fu Hao, mais il est naturellement très difficile à atteindre.
 
 ## 🎁 Don et Faiblesse
 
@@ -74,11 +70,10 @@ Pour ce scénario en particulier, c'est presque une invitation naturelle à desc
 - [[🪨Légendes]] : **1**
 - [[🪨Méditation]] : **1**
 
-### Culture et futur du personnage
+### Culture
 
 - [[🌳Histoire]] : **1**
 - [[🌳Littérature]] : **1**
-
 
 Ses grandes spécialités sont **6 en Taoïsme**, **6 en Exorcisme**, **6 en Investigation** et **6 en Boxe**.
 
@@ -98,7 +93,7 @@ Cela lui donne quelques options même lorsque son adversaire n'est pas surnature
 - [[☯️Tao du Pas léger]] : **1**
 - [[☯️Tao des Mille Abeilles]] : **1**
 
-Son Chi doit surtout rester disponible pour l'Exorcisme ; ses Taos sont donc volontairement moins développés que ceux de Shen Tai.
+Son Chi doit surtout rester disponible pour l'Exorcisme ; ses Taos sont donc moins développés que ceux de Shen Tai.
 
 ## ✨ Exorcisme
 

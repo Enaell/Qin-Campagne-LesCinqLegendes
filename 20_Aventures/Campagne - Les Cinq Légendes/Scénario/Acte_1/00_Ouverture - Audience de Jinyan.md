@@ -311,15 +311,15 @@ Il autorise néanmoins les PJ à en proposer un si les négociations risquent au
 
 ### Proposition de base
 
-**10 taels d'argent par an**, soit **10 000 pièces**, pendant **trois ans**, puis renégociation.
+**1 000 taels d'argent par an**, soit **1 000 000 de pièces**, pendant **trois ans**, puis renégociation.
 
 Le paiement peut éventuellement être effectué en marchandises d'une valeur équivalente.
 
 ### Marge de négociation
 
 - **0 tael :** résultat idéal pour Yuan Shu.
-- **10 taels/an pendant trois ans :** concession raisonnable.
-- **Jusqu'à 20 taels/an pendant trois ans :** acceptable si nécessaire pour sauver l'alliance.
+- **1 000 taels/an pendant trois ans :** concession raisonnable.
+- **Jusqu'à 2 000 taels/an pendant trois ans :** acceptable si nécessaire pour sauver l'alliance.
 - **Au-delà :** les PJ ne doivent pas refuser immédiatement mais promettre de soumettre la demande à Yuan Shu ou à la cour.
 
 ### 🧭 Conseil de négociation
@@ -525,9 +525,9 @@ Avant que les PJ quittent la salle :
 >
 > Ne cherchez pas à gagner chaque négociation.
 >
-> Si vous revenez en m'expliquant que vous avez économisé dix taels mais déclenché une guerre avec les Xiongnu, je ne serai pas impressionné par votre talent pour les affaires.
+> Si vous revenez en m'expliquant que vous avez économisé cent taels mais déclenché une guerre avec les Xiongnu, je ne serai pas impressionné par votre talent pour les affaires.
 >
-> Ramenez moi un traité.
+> Ramenez-moi un traité.
 >
 > Le reste, nous trouverons toujours un moyen de le payer. »
 
@@ -579,6 +579,6 @@ Les PJ sont libres de :
 
 ## ➡️ Suite
 
-[[01_Scenario - La route de Yanshan]]
+[[01 - De Jinyan à la forêt maudite]]
 
 Le premier scénario commence lorsque les PJ quittent [[Jinyan]] en compagnie de [[🎭Hua Mingyue]].

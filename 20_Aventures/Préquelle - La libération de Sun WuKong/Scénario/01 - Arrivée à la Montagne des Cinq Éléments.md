@@ -683,7 +683,7 @@ Guo Yun explique :
 >
 > Son regard revient vers Shen Tai.
 >
-> « Trouvez le. Ramenez ce qui y est conservé. Si les anciens disaient vrai, cet objet pourrait empêcher quelque chose que ma communauté garde depuis des siècles de s’éveiller. »
+> « Trouvez-le. Ramenez ce qui y est conservé. Si les anciens disaient vrai, cet objet pourrait empêcher quelque chose que ma communauté garde depuis des siècles de s’éveiller. »
 
 ---
 

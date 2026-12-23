@@ -93,7 +93,7 @@ Le Refuge attend autre chose.
 >
 > Seule la Fatigue demeure.
 >
-> **L'Épreuve de la Protection ne peut jamais infliger plus de 3 cartes de Fatigue à chaque personnage du groupe.**
+> **Aucune épreuve ne peut infliger plus de 2 cartes de Fatigue à un même personnage.**
 
 ---
 
@@ -112,7 +112,7 @@ Cette scène doit permettre de :
 ### ⏮️ Situation
 
 Le Gardien se tient devant la dernière porte donnant accès aux profondeurs du Refuge.
-Il ne demande pas aux PJ de déposer leurs armes. et attend simplement qu'ils s'approchent.
+Il ne demande pas aux PJ de déposer leurs armes et attend simplement qu'ils s'approchent.
 
 ### 📖 À lire aux PJ
 
@@ -130,7 +130,7 @@ Il ne demande pas aux PJ de déposer leurs armes. et attend simplement qu'ils s'
 >
 > « Venez-vous rétablir ce qui a perdu son **Équilibre** ? **Protéger** ce qui ne doit pas tomber entre de mauvaises mains ? Ou recherchez-vous l'**Harmonie** entre ce qui devrait agir de concert ? »
 > 
-> « Choisissez ce que vous prétendez servir. Puis prouvez le. »
+> « Choisissez ce que vous prétendez servir. Puis prouvez-le. »
 
 ### 🧭 Interprétation MJ proposée
 
@@ -639,13 +639,7 @@ Pour éviter qu'un combat volontairement difficile ne pénalise excessivement la
 
 - un PJ ayant subi au moins une attaque infligeant des dégâts peut recevoir **1 carte de Fatigue** ;
 - un PJ ayant atteint 0 Souffle peut recevoir **1 carte supplémentaire** ;
-- dès que **2 cartes de Fatigue** sur un joueur, aucun autre effet de l'épreuve ne peut en ajouter sur ce joueur.
-
-Si davantage de personnages devraient en recevoir, privilégier :
-
-1. ceux qui sont tombés au combat ;
-2. ceux ayant subi les blessures les plus importantes ;
-3. ceux ayant fourni les efforts les plus éprouvants pour maintenir la ligne.
+- dès qu'un personnage a reçu **2 cartes de Fatigue**, aucun autre effet de l'épreuve ne peut en ajouter sur ce joueur.
 
 > [!note] Proposition d'interprétation  
 > Les cartes représentent ici l'épuisement spirituel provoqué par l'expérience.
@@ -745,7 +739,7 @@ Les manifestations disparaissent alors et le passage retrouve son apparence init
 > - Ne pas révéler avant le combat que les blessures ne sont pas réelles.
 > - Ne pas faire dépendre la réussite de la victoire.
 > - Ne pas réduire artificiellement la puissance d'une menace simplement parce que les PJ l'ont choisie.
-> - Ne jamais dépasser **3 cartes de Fatigue pour l'ensemble du groupe**.
+> - Ne jamais dépasser **2 cartes de Fatigue par personnage**.
 > - Ne pas obliger les PJ à attaquer : barricader la porte, retenir une créature, détourner son attention, utiliser un rituel ou toute autre véritable tentative de protection doit être considérée comme valide.
 
 ---
@@ -800,7 +794,7 @@ Les PJ doivent se répartir entre ces trois espaces avant l'activation du mécan
 >
 > Le Gardien s'écarte et vous laisse face à lui. « Le Ciel, la Terre et les Hommes ne parlent pas d'une seule voix. Pourtant, aucun ne peut demeurer en harmonie sans les deux autres. »
 >
-> Il désigne le levier d'un léger mouvement de la tête. « Lorsque vous serez prêts, abaissez le. »
+> Il désigne le levier d'un léger mouvement de la tête. « Lorsque vous serez prêts, abaissez-le. »
 
 ## ⚙️ Fonctionnement du levier
 
@@ -810,7 +804,7 @@ Le personnage qui maintient le levier ne peut pas manipuler les pièces du plate
 
 Un autre PJ peut prendre sa place à tout moment. Le changement demande simplement que les deux personnages se trouvent momentanément auprès du levier ; tant que l'un d'eux maintient la pression, le mécanisme ne se referme pas.
 
-Son activation entraine l'apparition contenant le plateau du Ciel, un sous sol contenant le plateau de la Terre et un étage intermédiaire, au même niveau que le levier, contenant le plateau des Hommes
+Son activation entraîne l'apparition d'une plateforme contenant le plateau du Ciel, un sous sol contenant le plateau de la Terre et un étage intermédiaire, au même niveau que le levier, contenant le plateau des Hommes
 
 Si le levier est totalement relâché, la plateforme commence immédiatement à redescendre, les escaliers se rétractent et les trois plateaux deviennent inertes. Les pièces restent toutefois dans leur dernière position : reprendre le levier permet donc de poursuivre l'épreuve sans recommencer depuis le début.
 
@@ -830,20 +824,20 @@ Pour continuer, il effectue un **test de [[⚙️Métal]]**. Chaque nouvelle ten
 
 | Tentative du personnage | Difficulté |
 |---|---:|
-| 1re tentative | SR 5 |
-| 2e tentative | SR 7 |
-| 3e tentative | SR 9 |
-| Tentatives suivantes | SR +2 à chaque fois |
+| 1re tentative | Moyen (4) |
+| 2e tentative | Difficile (6) |
+| 3e tentative | Très difficile (8) |
+| Tentatives suivantes | +2 à chaque fois |
 
 Qu'il réussisse ou échoue, le personnage parvient à maintenir le levier et récupère une nouvelle période complète de **30 secondes × son score en Métal**.
 
 En cas d'échec, il reçoit cependant **1 carte de Fatigue**.
 
-La difficulté est suivie séparément pour chaque personnage. Lorsqu'un nouveau PJ prend le levier pour la première fois, sa première tentative éventuelle commence donc à SR 5. Si un personnage ayant déjà tenu le levier revient plus tard, il reprend en revanche au niveau de difficulté qu'il avait atteint précédemment.
+La difficulté est suivie séparément pour chaque personnage. Lorsqu'un nouveau PJ prend le levier pour la première fois, sa première tentative éventuelle commence donc à Moyen. Si un personnage ayant déjà tenu le levier revient plus tard, il reprend en revanche au niveau de difficulté qu'il avait atteint précédemment.
 
 Un changement de porteur doit se faire sans que le levier soit complètement relâché. Les deux personnages peuvent se relayer sans test particulier tant que l'un d'eux maintient constamment la pression sur le mécanisme.
 
-L'épreuve ne peut infliger plus de **2 cartes de Fatigue à chaque joueur**. Une fois cette limite atteinte, le joueur doit absolument relâcher le levier et un autre doit prendre le relais. Si tous les joueurs ont atteint leur limite, l'épreuve est échouée.
+L'épreuve ne peut infliger plus de **2 cartes de Fatigue à chaque personnage**. Une fois cette limite atteinte, le joueur doit absolument relâcher le levier et un autre doit prendre le relais. Si tous les joueurs ont atteint leur limite, l'épreuve est échouée.
 
 > [!note] Proposition d'interprétation
 > Le chronomètre doit réellement tourner pendant que les joueurs observent les plateaux, échangent leurs informations et réfléchissent aux déplacements. Il peut être momentanément interrompu lorsque le MJ doit lui-même expliquer une règle, répondre à une question technique ou manipuler le matériel.
@@ -858,7 +852,7 @@ L'épreuve ne peut infliger plus de **2 cartes de Fatigue à chaque joueur**. Un
 >
 > Entre ces deux niveaux, à la hauteur où vous vous trouvez encore, un troisième plateau émerge de la pierre. Cinq figurines de bronze y prennent place : un Empereur, une Impératrice, un Général, un Sage et un Cavalier.
 >
-> Le Gardien contemple les trois niveaux désormais révélés. « Le Ciel connaît montre la voie. La Terre impose ses limites. Aux Hommes appartient le chemin. »
+> Le Gardien contemple les trois niveaux désormais révélés. « Le Ciel montre la voie. La Terre impose ses limites. Aux Hommes appartient le chemin. »
 >
 > Puis il tourne son regard vers celui qui maintient le levier. « Mais l'harmonie ne se conserve jamais sans effort. »
 
@@ -955,8 +949,8 @@ En jeu, utiliser simplement :
 Les pièces commencent sur :
 
 - **A1 : Général / Tour**
-- **B1 : Cavalier**
-- **C1 : Sage / Fou**
+- **B1 : Sage / Fou**
+- **C1 : Cavalier**
 - **D1 : Impératrice / Dame**
 - **E1 : Empereur / Roi**
 
@@ -970,7 +964,7 @@ Les pièces commencent sur :
   4    ·   ·   ·   ·   ·   ·   ·   ·
   3    ·   ·   ·   ·   ·   ·   ·   ·
   2    ·   ·   ·   ·   ·   ·   ·   ·
-  1    T   C   F   D   R   ·   ·   ·
+  1    T   F   C   D   R   ·   ·   ·
 ```
 
 Les figurines utilisent uniquement le déplacement correspondant à leur pièce d'échecs :
@@ -1153,11 +1147,11 @@ L'énigme doit pouvoir être entièrement résolue par les joueurs. Les tests se
 
 |Action|Test|Difficulté|Résultat|
 |---|---|---|---|
-|Examiner la muraille de la Terre|[[🌳Bois]] + [[🌳Investigation]]|5|D4 est clairement l'unique passage permettant de franchir la quatrième ligne.|
-|Étudier l'enceinte autour de C7|[[🌳Bois]] + [[🌳Perception]]|5|Une pièce se déplaçant normalement ne peut atteindre C7 depuis aucune case adjacente.|
-|Réfléchir au sens de « fidèle à sa voie »|[[🌳Bois]] + [[🌳Sciences]]|7|L'inscription semble renvoyer à la manière propre au Sage de se déplacer plutôt qu'à une qualité morale.|
-|Étudier les cinq figurines|[[🌳Bois]] + [[🌳Investigation]]|5|Chacune semble liée à une manière différente de parcourir le plateau.|
-|Méditer sur l'organisation des trois espaces|[[🪨Terre]] + [[🪨Taoïsme]]|7|Aucun des trois Royaumes n'offre une solution complète : leurs informations doivent nécessairement être combinées.|
+|Examiner la muraille de la Terre|[[🌳Bois]] + [[🌳Investigation]]|Moyen|D4 est clairement l'unique passage permettant de franchir la quatrième ligne.|
+|Étudier l'enceinte autour de C7|[[🌳Bois]] + [[🌳Perception]]|Moyen|Une pièce se déplaçant normalement ne peut atteindre C7 depuis aucune case adjacente.|
+|Réfléchir au sens de « fidèle à sa voie »|[[🌳Bois]] + [[🌳Sciences]]|Difficile|L'inscription semble renvoyer à la manière propre au Sage de se déplacer plutôt qu'à une qualité morale.|
+|Étudier les cinq figurines|[[🌳Bois]] + [[🌳Investigation]]|Moyen|Chacune semble liée à une manière différente de parcourir le plateau.|
+|Méditer sur l'organisation des trois espaces|[[🪨Terre]] + [[🪨Taoïsme]]|Difficile|Aucun des trois Royaumes n'offre une solution complète : leurs informations doivent nécessairement être combinées.|
 
 > [!caution] 🚫 À éviter  
 > Ne jamais donner directement une destination complète sur un seul test.
@@ -1217,13 +1211,13 @@ Si les PJ finissent par relâcher le levier sans avoir achevé l'épreuve, la pl
 
 > « L'harmonie ne naît pas seulement de la compréhension. Elle exige aussi que chacun soutienne les autres assez longtemps pour que l'ensemble tienne. »
 
-L'épreuve est considérée comme échouée pour cette tentative, mais s'ils ont le médaillons, les PJ peuvent choisir de la recommencer après avoir récupéré ou s'être réorganisés, sinon le Gardien leur propose une autre épreuve.
+L'épreuve est considérée comme échouée pour cette tentative, mais s'ils ont le médaillon, les PJ peuvent choisir de la recommencer après avoir récupéré ou s'être réorganisés, sinon le Gardien leur propose une autre épreuve.
 
 ---
 ### ➡️ Sortie de l'épreuve
 
 L'Épreuve de l'Harmonie est réussie.
 
-Les cartes de Fatigue acquises en maintenant le mécanisme restent en jeu, dans la limite de trois pour l'ensemble du groupe.
+Les cartes de Fatigue acquises en maintenant le mécanisme restent en jeu, dans la limite de 2 par personnage.
 
 Si cette épreuve constitue la dernière demandée par le Refuge, le Gardien s'écarte enfin de la porte menant vers les profondeurs du sanctuaire. Sinon, il invite les PJ à démontrer le dernier principe qu'ils prétendent servir.

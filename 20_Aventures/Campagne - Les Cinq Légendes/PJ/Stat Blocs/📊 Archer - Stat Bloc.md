@@ -1,3 +1,9 @@
+---
+type: stat-bloc
+statut: a-relire
+public: joueurs
+aventure: cinq-legendes
+---
 # 📊 Archer — Stat Bloc
 
 ### [[_🪷Aspects]] :

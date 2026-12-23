@@ -1,3 +1,9 @@
+---
+type: pj
+statut: a-relire
+public: joueurs
+aventure: cinq-legendes
+---
 # 👤 Soldat
 
 **Stat Bloc :** [[📊 Soldat - Stat Bloc]]
@@ -9,8 +15,8 @@ Il est aussi une personne sociale, capable de convaincre, persuader afin de fair
 
 ## Forces
 
-- **Attaque Qiangshù : 9 + Dés**.
-- **Attaque Jiànshù : 8 + Dés**.
+- **Attaque Qiangshù : 9 + Carte**.
+- **Attaque Jiànshù : 8 + Carte**.
 - [[⚙️Métal]] **5** : dégâts physiques élevés et excellente puissance brute.
 - **Protection 4** et **Résistance 7**.
 - [[☯️Tao du Corps renforcé]] **4** : peut devenir extrêmement difficile à abattre.
@@ -23,7 +29,7 @@ Il est aussi une personne sociale, capable de convaincre, persuader afin de fair
 
 - **Chi 24** : réserve nettement plus limitée que celles des spécialistes mystiques.
 - **Défense passive 7** : il encaisse mieux qu'il n'évite.
-- **Esquive 3 + Dés** : il dépend de son arme, de son armure et de ses techniques pour se défendre.
+- **Esquive 3 + Carte** : il dépend de son arme, de son armure et de ses techniques pour se défendre.
 - [[🪨Terre]] **2** : moindre aptitude aux disciplines mystiques et à certaines résistances mentales selon les situations.
 - **Loyauté du Chien** : un engagement pris devient une contrainte réelle, même si les circonstances changent.
 

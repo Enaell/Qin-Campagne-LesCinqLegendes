@@ -24,7 +24,7 @@ L'Acte I doit faire passer les PJ par trois perceptions successives :
 - Installer [[👑Cheng Jiao]] comme antagoniste apparent.
 - Faire apparaître [[🐒Sun WuKong]] sous l'identité du **Singe Ivre**.
 - Introduire progressivement [[☄️Fu Hao — Démone|☄️Fu Hao]] avant une confrontation directe.
-- Faire découvrir qu'un événement ancien relie la forêt, les mariées disparues et [[Les Cinq Légendes]].
+- Faire découvrir qu'un événement ancien relie la forêt, les mariées disparues et les [[_Héros de la légende|Cinq Légendes]].
 - Donner aux PJ une raison politique et personnelle de partir vers [[🏰Quzhi]] à la fin de l'acte.
 
 ---
@@ -96,14 +96,7 @@ L'Acte I doit faire passer les PJ par trois perceptions successives :
 - [[👑Chagok]] exige que le commanditaire et le chef de l'embuscade lui soient remis morts ou vifs.
 - Les PJ savent qu'une puissance surnaturelle liée à une ancienne trahison hante la forêt.
 - Ils ont pu découvrir que cette puissance est [[☄️Fu Hao — Démone|☄️Fu Hao]] et qu'elle appartient à l'histoire des [[_Héros de la légende|Cinq Légendes]].
-- Ils disposent d'un contact Xiongnu à [[🏰Quzhi]] : **[[L'Hospitalité des Steppes]]**.
+- Ils disposent d'un contact Xiongnu à [[🏰Quzhi]] : **L'Hospitalité des Steppes**.
 - L'arc légendaire [[🔱Brasier des Steppes]] est introduit visuellement chez [[👑Chagok]], sans être nécessairement acquis.
 
 Le passage à l'Acte II doit donc paraître naturel : **les PJ ne se rendent pas à Quzhi parce que le scénario leur ordonne de le faire, mais parce que Cheng Jiao est désormais la piste politique la plus solide dont ils disposent.**
-
----
-
-## ⚠️ Points de continuité à conserver pour la révision
-
-1. Le synopsis indique que le **commandant de Yanshan** est corrompu, tandis que la scène nomme [[Mok Shi Min]] comme conseiller corrompu. Le scénario signale cette ambiguïté sans la supprimer.
-2. [[👤Jin Hang]] doit théoriquement repartir prévenir Jinyan, mais réapparaît lors de l'attaque dans la forêt. Une solution de continuité est proposée dans le Scénario 1, clairement marquée comme ajout MJ.

@@ -1,3 +1,9 @@
+---
+type: stat-bloc
+statut: a-relire
+public: joueurs
+aventure: cinq-legendes
+---
 # 📊 Espionne — Stat Bloc
 
 ### ⚖️ [[_🪷Aspects]] :
@@ -75,6 +81,6 @@
 - **Attaque — Armes improvisées :** 5 + Carte
 - **Attaque — Lancer DaoShu :** 4 + Carte
 - **Attaque — autre :** 3 + Carte
-- **Défense active — Armes improvisées :** 7 + Carte
+- **Défense active — Armes improvisées :** 5 + Carte
 - **Défense active — Esquive :** 5 + Carte
 - **Dégâts de base :** 2 + dégâts de l'arme

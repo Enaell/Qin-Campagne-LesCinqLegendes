@@ -6,7 +6,7 @@ Les cartes confiées aux PJ par [[☯️Guo Yun]] les conduisent jusqu'à une r�
 
 Ils découvrent cependant cinq petits piliers de pierre portant les caractères des [[_🪷Aspects|Cinq Éléments]]. En utilisant les connaissances acquises lors de l'énigme des cartes et en offrant à chacun une représentation de son élément, ils font apparaître le sanctuaire enfoui hors de la vue des hommes.
 
-Le médaillon découvert au [[#6. 🪨 Le Cairn des voyageurs|Cairn des voyageurs]] révèle alors sa véritable fonction : il s'agit d'un ancien signe accordant à son porteur le statut de **Refuge**, c'est-à-dire le droit de pénétrer dans le sanctuaire et d'être entendu par ses défenses avant d'être considéré comme un intrus.
+Le médaillon découvert au [[02 - Voyage vers le sanctuaire perdu#6. 🪨 Le Cairn des voyageurs|Cairn des voyageurs]] révèle alors sa véritable fonction : il s'agit d'un ancien signe accordant à son porteur le statut de **Refuge**, c'est-à-dire le droit de pénétrer dans le sanctuaire et d'être entendu par ses défenses avant d'être considéré comme un intrus.
 
 À l'intérieur, les PJ rencontrent un ancien Gardien céleste. Celui-ci leur révèle que de nombreux objets sont conservés dans le sanctuaire, mais les avertit qu'ils ne doivent emporter que ceux qui leur répondent.
 
@@ -39,7 +39,7 @@ Ils disposent normalement :
 - des cinq cartes originales ;
 - des informations données par [[☯️Guo Yun]] ;
 - de leurs montures et de leur équipement, sauf pertes subies durant le voyage ;
-- éventuellement du **Médaillon du Refuge** découvert au [[#6. 🪨 Le Cairn des voyageurs|Cairn des voyageurs]] ;
+- éventuellement du **Médaillon du Refuge** découvert au [[02 - Voyage vers le sanctuaire perdu#6. 🪨 Le Cairn des voyageurs|Cairn des voyageurs]] ;
 - éventuellement de connaissances sur les petites créatures démoniaques rôdant dans la région.
 
 Les conséquences physiques du voyage restent en vigueur :
@@ -63,7 +63,7 @@ En revanche, à leur arrivée sur le site, les PJ ont récupéré toutes les car
 >
 > Les cinq piliers constituent la seconde : ils permettent au sanctuaire de se manifester.
 >
-> Le [[Médaillon du Refuge]] constitue une ancienne autorisation d'accès utilisée autrefois par les serviteurs, gardiens ou voyageurs reconnus par le sanctuaire.
+> Le [[#Le Médaillon du Refuge|Médaillon du Refuge]] constitue une ancienne autorisation d'accès utilisée autrefois par les serviteurs, gardiens ou voyageurs reconnus par le sanctuaire.
 >
 > [[🐍Huò shé]] et ses créatures sont incapables de localiser précisément le sanctuaire tant qu'il reste soustrait au monde. Ils sont également incapables d'en franchir normalement les protections.
 >
@@ -116,9 +116,9 @@ Chaque pilier possède :
 Les caractères sont :
 - **木**
 - **火**
-- **土**
 - **金**
 - **水**
+- **土**
 
 Les quatre premiers sont identiques aux caractères utilisés pour marquer les points remarquables des cartes.
 
@@ -265,7 +265,7 @@ Sur celle-ci figure un motif circulaire composé de lignes évoquant les cinq é
 
 ## Le Médaillon du Refuge
 
-Cette scène ne se produit que si les PJ ont obtenu le médaillon au [[#6. 🪨 Le Cairn des voyageurs|Cairn des voyageurs]].
+Cette scène ne se produit que si les PJ ont obtenu le médaillon au [[02 - Voyage vers le sanctuaire perdu#6. 🪨 Le Cairn des voyageurs|Cairn des voyageurs]].
 
 ### 🌫️ Réaction du médaillon
 
@@ -403,7 +403,7 @@ Cette scène doit permettre de :
 - introduire le Gardien comme l'incarnation des anciennes lois du Refuge ; 
 - établir qu'il ne juge ni la puissance ni la valeur morale des PJ, mais la cohérence entre leurs intentions et leurs actes ; 
 - présenter naturellement les principes d'[[Les Épreuves du Refuge|Équilibre, de Protection et d'Harmonie]] ; 
-- donner une fonction concrète au [[Médaillon du Refuge]] sans lui permettre de contourner les épreuves ; 
+- donner une fonction concrète au [[#Le Médaillon du Refuge|Médaillon du Refuge]] sans lui permettre de contourner les épreuves ; 
 - faire comprendre que l'accès aux profondeurs du sanctuaire doit être obtenu ; 
 - préparer la règle fondamentale concernant les reliques : certains objets peuvent reconnaître un visiteur, tandis que les autres doivent demeurer dans le Refuge ; 
 - préparer discrètement le contraste entre les quatre artefacts qui répondront aux PJ et le [[🔱Bâton aux Dix Mille Formes|Pilier céleste]], qui ne leur est pas destiné. 
@@ -412,7 +412,7 @@ Cette scène doit permettre de :
 
 ### ⏮️ Situation 
 
-Le corridor du [[#4. Le Vestibule du Silence|Vestibule du Silence]] débouche sur une vaste salle circulaire. 
+Le corridor du [[#2. Le Vestibule du Silence|Vestibule du Silence]] débouche sur une vaste salle circulaire. 
 
 À l'opposé de l'entrée se dressent d'immenses battants de bronze qui constituent le dernier accès vers les profondeurs du Refuge et les dépôts célestes. 
 
@@ -441,6 +441,8 @@ Il n'est pas immédiatement hostile et ne demande pas aux PJ de déposer leurs a
 ---
 
 ### 👁️ Le Gardien
+
+📊 Fiche technique : [[📊Stats Gardien du Refuge]]
 
 Le Gardien n'a pas besoin d'un nom humain.
 
@@ -628,7 +630,7 @@ Lorsque le nombre d'épreuves souhaité a été accompli, le Gardien considère 
 >
 > Derrière lui, un mécanisme profond se met en mouvement et les deux immenses battants de bronze commencent lentement à s'écarter.
 >
-> « Vous pouvez poursuivre. Mais souvenez-vous de la loi du Refuge : seul ce qui vous à appelé peut être porté. Ce qui demeure silencieux doit rester ici. »
+> « Vous pouvez poursuivre. Mais souvenez-vous de la loi du Refuge : seul ce qui vous a appelé peut être porté. Ce qui demeure silencieux doit rester ici. »
 
 Au-delà de la porte commencent les véritables dépôts du sanctuaire.
 
@@ -750,7 +752,7 @@ Aucun Test ne doit être nécessaire.
 
 | Action                                | Test possible                           | Difficulté | Résultat                                                                                                        |
 | ------------------------------------- | --------------------------------------- | ---------- | --------------------------------------------------------------------------------------------------------------- |
-| Déchiffrer la terminologie ancienne   | [[🌳Calligraphie]], [[🌳Histoire]]      | Normale    | Le terme **saisi** désigne bien un objet retiré à son propriétaire.                                             |
+| Déchiffrer la terminologie ancienne   | [[🌳Calligraphie]], [[🌳Histoire]]      | Moyen      | Le terme **saisi** désigne bien un objet retiré à son propriétaire.                                             |
 | Identifier le titre de « Grand Sage » | [[🪨Légendes]], [[🌳Histoire]]          | Difficile  | Le titre paraît ancien et particulièrement prestigieux, sans permettre nécessairement d'identifier son porteur. |
 | Reconstituer les parties endommagées  | [[🌳Calligraphie]], [[🌳Investigation]] | Difficile  | Un fragment supplémentaire peut être lu : **« L'instrument ne reconnut aucun autre porteur. »**                 |
 
@@ -786,8 +788,8 @@ Plus étrange encore, les traces s'interrompent quelques mètres avant une porte
 
 |Action|Test possible|Difficulté|Résultat|
 |---|---|---|---|
-|Comprendre la forme de l'objet|[[🌳Investigation]], [[🌳Perception]]|Normale|L'objet était très long et cylindrique.|
-|Étudier les mécanismes du sol|[[🌳Architecture]], [[💧Forge]]|Normale|Certaines plaques appartiennent aux mécanismes mobiles du Refuge.|
+|Comprendre la forme de l'objet|[[🌳Investigation]], [[🌳Perception]]|Moyen|L'objet était très long et cylindrique.|
+|Étudier les mécanismes du sol|[[🌳Architecture]], [[💧Forge]]|Moyen|Certaines plaques appartiennent aux mécanismes mobiles du Refuge.|
 |Expliquer l'interruption des traces|[[🌳Investigation]], [[🌳Architecture]]|Difficile|Soit l'architecture a changé, soit **l'objet lui-même pouvait modifier ses dimensions**.|
 
 Le MJ ne doit pas confirmer laquelle de ces hypothèses est correcte.
@@ -1139,7 +1141,7 @@ Cette scène doit permettre de :
 
 ### ⏮️ Situation
 
-Les PJ viennent de traverser les [[Dépôts célestes]].
+Les PJ viennent de traverser les [[#3. Les Dépôts célestes|Dépôts célestes]].
 
 Selon leurs recherches, ils peuvent déjà avoir compris que :
 
@@ -1392,8 +1394,8 @@ Les Tests servent uniquement à approfondir le phénomène.
 
 |Action|Test possible|Difficulté|Résultat|
 |---|---|---|---|
-|Observer la circulation du Chi|[[🪨Taoïsme]], [[🪨Alchimie interne]]|Normale|L'artefact et son porteur commencent momentanément à harmoniser leurs flux.|
-|Examiner la nature spirituelle du phénomène|[[🪨Exorcisme]]|Normale|Aucune possession, corruption ou influence démoniaque n'est perceptible.|
+|Observer la circulation du Chi|[[🪨Taoïsme]], [[🪨Alchimie interne]]|Moyen|L'artefact et son porteur commencent momentanément à harmoniser leurs flux.|
+|Examiner la nature spirituelle du phénomène|[[🪨Exorcisme]]|Moyen|Aucune possession, corruption ou influence démoniaque n'est perceptible.|
 |Chercher une marque de prédestination|[[🪨Divination]], [[🪨Taoïsme]]|Difficile|Rien n'indique que ces objets étaient destinés depuis toujours à ces personnes. La compatibilité semble appartenir **au présent**.|
 |Comparer avec les reliques silencieuses des dépôts|Aucun Test nécessaire|—|La différence est évidente : celles-ci réagissent véritablement au contact de leur porteur compatible.|
 
@@ -1809,7 +1811,7 @@ Elles apparaissent directement dans les motifs de sa surface.
 
 Selon ce qu'ils ont découvert auparavant, les PJ peuvent faire immédiatement le rapprochement avec :
 
-- le **Grand Sage** mentionné dans les [[Dépôts célestes]] ;
+- le **Grand Sage** mentionné dans les [[#3. Les Dépôts célestes|Dépôts célestes]] ;
     
 - le prisonnier auquel une arme fut retirée ;
     
@@ -1898,13 +1900,13 @@ Et pour le Refuge, **le vol vient d'avoir lieu**.
 > - le Gardien reçoit l'ordre de récupérer le bâton.
 >     
 > 
-> Le [[Gardien du Refuge]] ne négocie désormais plus.
+> Le [[#Le Gardien du Refuge|Gardien du Refuge]] ne négocie désormais plus.
 > 
 > Son objectif unique est :
 > 
 > **empêcher le bâton de quitter le sanctuaire.**
 
-➡️ La **[[Fuite du Refuge]]** commence immédiatement.
+➡️ La **[[#6. 🏃 La Fuite du Refuge|Fuite du Refuge]]** commence immédiatement.
 
 ---
 
@@ -1953,11 +1955,14 @@ Un peu plus tard, l'un des PJ peut découvrir qu'il s'est glissé :
 
 ---
 
+> [!danger] 🔒 MJ uniquement — le bâton sort toujours
+> Quoi que fassent les PJ, le bâton quitte le Refuge : la suite de l'histoire en dépend. S'ils ne l'emportent pas (Pilier jamais réveillé, bâton rendu ou repris par le Gardien), il réduit sa taille à celle d'une aiguille et se glisse sur un PJ, qui ne le découvre qu'au retour.
+
 ### 🔀 Si les PJ repartent sans réveiller le Pilier
 
-S'ils ne découvrent pas son identité, ne prononcent jamais le nom de [[🐒Sun WuKong]] et décident finalement de partir, rien ne se produit.
+S'ils ne découvrent pas son identité, ne prononcent jamais le nom de [[🐒Sun WuKong]] et décident finalement de partir, rien ne se produit en apparence.
 
-Le Pilier reste dans le Refuge.
+Au moment où ils quittent la chambre, le Pilier se réduit à la taille d'une aiguille et se glisse sur l'un d'eux, sans que personne le remarque.
 
 Les défenses ne s'activent pas.
 
@@ -1992,7 +1997,7 @@ Le véritable jeu commence au moment où le Pilier cesse d'en être un.
 
 --- 
 
-# 6.# 🏃 La Fuite du Refuge
+# 6. 🏃 La Fuite du Refuge
 
 ## 📌 Résumé
 
@@ -2003,14 +2008,14 @@ Le sanctuaire commence immédiatement à se retirer du monde accessible.
 Les PJ doivent retraverser les lieux qu'ils connaissent déjà, en sens inverse, tandis que :
 
 - les protections du Refuge cherchent à les ralentir ou les enfermer ;
-- le [[Gardien du Refuge]] tente de récupérer le bâton ;
+- le [[#Le Gardien du Refuge|Gardien du Refuge]] tente de récupérer le bâton ;
 - [[🔱Bâton aux Dix Mille Formes]] cherche au contraire activement à sortir ;
 - les serviteurs de [[🐍Huò shé]] profitent progressivement de l'affaiblissement des protections extérieures pour pénétrer dans le sanctuaire.
 
 La fuite se déroule en trois parties :
 
 1. **Salle des Quatre Appels et partie profonde des Dépôts célestes** — le Refuge lui-même constitue la principale menace ;
-2. **entrée des Dépôts et salle des Épreuves** — le [[Gardien du Refuge]] devient l'adversaire principal ;
+2. **entrée des Dépôts et salle des Épreuves** — le [[#Le Gardien du Refuge|Gardien du Refuge]] devient l'adversaire principal ;
 3. **fin de la salle des Épreuves et vestibule** — les démons de [[🐍Huò shé]] pénètrent dans le Refuge et provoquent une confrontation à trois camps.
 
 Le but n'est jamais de vaincre définitivement le Gardien ou de neutraliser toutes les défenses.
@@ -2042,7 +2047,7 @@ Le Refuge réagit immédiatement.
 
 Le Gardien ne négocie plus.
 
-> [!danger] 🔒 MJ uniquement Le [[Gardien du Refuge]] possède désormais un objectif unique :
+> [!danger] 🔒 MJ uniquement Le [[#Le Gardien du Refuge|Gardien du Refuge]] possède désormais un objectif unique :
 > 
 > **récupérer le bâton avant qu'il ne quitte le Refuge.**
 > 
@@ -2101,8 +2106,8 @@ Chaque partie possède :
 
 Cette partie traverse :
 
-- la [[Salle des Quatre Appels]] ;
-- la partie profonde des [[Dépôts célestes]].
+- la [[#4. La Salle des Quatre Appels|Salle des Quatre Appels]] ;
+- la partie profonde des [[#3. Les Dépôts célestes|Dépôts célestes]].
 
 Le Gardien n'est pas encore la menace principale.
 
@@ -2305,9 +2310,9 @@ Cela peut suffire à permettre au Gardien de les rattraper plus tôt dans la par
 
 ## 🎬 Partie II — Le Gardien reprend le Pilier
 
-Lorsque les PJ atteignent l'entrée des [[Dépôts célestes]] puis la salle des [[Les Épreuves du Refuge|Épreuves du Refuge]], les mécanismes continuent de fonctionner.
+Lorsque les PJ atteignent l'entrée des [[#3. Les Dépôts célestes|Dépôts célestes]] puis la salle des [[Les Épreuves du Refuge|Épreuves du Refuge]], les mécanismes continuent de fonctionner.
 
-Mais la principale menace devient maintenant le [[Gardien du Refuge]].
+Mais la principale menace devient maintenant le [[#Le Gardien du Refuge|Gardien du Refuge]].
 
 Il connaît parfaitement les passages du sanctuaire et peut utiliser des accès que les PJ n'ont jamais vus.
 
@@ -2338,6 +2343,8 @@ Il n'y a plus de négociation.
 ---
 
 ## ⚔️ Comportement du Gardien
+
+📊 Fiche technique : [[📊Stats Gardien du Refuge]]
 
 Le Gardien cherche à :
 
@@ -2713,7 +2720,7 @@ Il cherche à sécuriser l'artefact puis à protéger le Refuge contre les démo
 
 Les PJ peuvent utiliser cette occasion pour fuir.
 
-Le bâton peut résister, mais le Gardien reste l'une des rares entités capables de le contenir.
+Pendant que le Gardien affronte les démons, le bâton lui échappe, rapetisse et se glisse sur l'un des PJ avant qu'ils franchissent la sortie.
 
 ---
 
@@ -2724,6 +2731,8 @@ Le Gardien cesse immédiatement de les considérer comme les responsables priori
 Le Refuge continue néanmoins son retrait.
 
 Les PJ doivent toujours sortir, mais ses protections ne cherchent plus spécifiquement à les retenir.
+
+Au dernier moment, le bâton rapetisse, échappe au Gardien et se glisse sur l'un des PJ.
 
 ---
 
@@ -2769,11 +2778,9 @@ La route vers la [[🛕Montagne des Cinq Éléments]] peut commencer.
 
 ---
 
-### ⚠️ Les PJ sortent sans le bâton
+### 🪡 Les PJ croient sortir sans le bâton
 
-Le Refuge disparaît avec lui.
-
-Les quatre artefacts reconnus restent aux PJ, mais la mission confiée par [[☯️Guo Yun]] n'est pas accomplie.
+Qu'ils l'aient rendu, perdu ou refusé, le bâton est parti avec eux sous la forme d'une aiguille. Ils le découvrent pendant le retour, ou en arrivant à la [[🛕Montagne des Cinq Éléments]].
 
 ---
 
@@ -2781,7 +2788,7 @@ Les quatre artefacts reconnus restent aux PJ, mais la mission confiée par [[☯
 
 Cette séquence n'a pas lieu.
 
-Les PJ quittent normalement le Refuge.
+Les PJ quittent normalement le Refuge, sans savoir que le Pilier s'est glissé sur l'un d'eux.
 
 Les serviteurs de [[🐍Huò shé]] peuvent néanmoins les attaquer à l'extérieur.
 

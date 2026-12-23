@@ -10,7 +10,7 @@ Le PJ ayant lancé le dé est celui qui remarque, subit ou provoque en premier l
 
 Un résultat correspondant à une aventure déjà jouée est relancé.
 
-Normalement, **quatre parmis six aventures sont jouées**, une par PJ.
+Normalement, **quatre parmi les six aventures sont jouées**, une par PJ.
 
 - [[#1. 🏔️ Le Passage de la Gorge Brisée]]
 - [[#2. 🐎 Le Cheval qui refuse d’avancer]]
@@ -308,7 +308,7 @@ Pendant ce temps, les autres prennent le chemin inférieur avec les montures.
 Cette solution est potentiellement la **plus rapide**, mais sépare temporairement le groupe.
 
 > [!warning] 🧨 Complication éventuelle  
-> Si tu souhaites ajouter un peu de tension, une pierre peut se détacher ou un cheval paniquer alors que le groupe est séparé.
+> Pour ajouter un peu de tension, une pierre peut se détacher ou un cheval paniquer alors que le groupe est séparé.
 > 
 > Ne pas ajouter d'ennemi dans cette scène : le terrain constitue déjà l'adversaire.
 
@@ -393,10 +393,10 @@ Ce n'est **pas le sanctuaire** qui provoque cela.
 
 | Action                             | Test                        | SR  | Information                                                  |
 | ---------------------------------- | --------------------------- | --- | ------------------------------------------------------------ |
-| Étudier les carcasses              | Bois + Médecine / Survie    | 5   | Elles ont été tuées, pas empoisonnées.                       |
-| Examiner les traces                | Eau + Survie                | 7   | Elles appartiennent à plusieurs petites créatures rampantes. |
-| Chercher une présence surnaturelle | Terre + Taoïsme / Exorcisme | 7   | Une faible empreinte démoniaque subsiste.                    |
-| Repérer l'observateur              | Bois + Perception           | 9   | Une silhouette reptilienne disparaît entre les rochers.      |
+| Étudier les carcasses              | Bois + Médecine / Survie    | Moyen   | Elles ont été tuées, pas empoisonnées.                       |
+| Examiner les traces                | Eau + Survie                | Difficile   | Elles appartiennent à plusieurs petites créatures rampantes. |
+| Chercher une présence surnaturelle | Terre + Taoïsme / Exorcisme | Difficile   | Une faible empreinte démoniaque subsiste.                    |
+| Repérer l'observateur              | Bois + Perception           | Très difficile   | Une silhouette reptilienne disparaît entre les rochers.      |
 
 ### 🔀 Ce que peuvent faire les PJ
 
@@ -439,7 +439,6 @@ Cette scène devient donc potentiellement une **préparation directe d'un évén
 --- 
 
 
-Cette version résout pour moi le problème des chevaux : **la falaise est une solution de raccourci pour les humains, pas la route des montures**. Les chevaux disposent de deux passages physiquement crédibles : le contournement supérieur ou l'ancien sentier descendant jusqu'au gué.
 
 ---
 
@@ -622,7 +621,7 @@ Il n'est pas magique.
 
 Mais son ancien propriétaire ajoute en riant :
 
-> « Alors que le renard vous montre le bon chemin demain. »
+> « Que le renard vous montre le bon chemin demain. »
 
 Le lendemain, il leur indique personnellement une piste connue des chasseurs.
 
@@ -745,7 +744,7 @@ Quelques tests possibles :
 
 ### 🧨 Complication
 
-Si tu veux rallonger légèrement la scène :
+Pour rallonger légèrement la scène :
 
 une bourrasque arrache **la sacoche contenant une partie des cartes ou des notes de Guo Yun**.
 Elle roule vers une pente rocheuse.
@@ -815,7 +814,7 @@ Quelques possibilités :
 | Action                        | Test                     | SR             |
 | ----------------------------- | ------------------------ | -------------- |
 | Lire le mouvement du troupeau | Eau + Survie             | Moyen          |
-| Maîtriser leur chevaux        | Eau + Équitation         | Difficile      |
+| Maîtriser les chevaux        | Eau + Équitation         | Difficile      |
 | Atteindre rapidement un abri  | Eau + Acrobatie          | Difficile      |
 | Protéger un autre PJ renversé | Métal + talent approprié | Très Difficile |
 
@@ -904,17 +903,11 @@ C'est un bon moyen d'établir clairement que le sanctuaire lui-même n'est pas c
 
 ### 🎁 Récompense
 
-Sous le fragment se trouve un petit **médaillon de passage en bronze** portant le même motif.
+Sous le fragment se trouve un petit **médaillon du Refuge en bronze** portant le même motif.
 
 Il peut être emporté.
 
-Plus tard, dans le sanctuaire, ce médaillon peut :
-
-- abaisser de **1 le SR d'une épreuve céleste** ;
-- permettre d'éviter l'activation d'un mécanisme ;
-- ou être reconnu par un gardien comme appartenant à l'ancien réseau de pèlerinage/gardiens.
-
-Je choisirais sa fonction précise lorsque nous concevrons le sanctuaire.
+Son effet dans le sanctuaire est décrit dans [[03 - Le Sanctuaire perdu#Le Médaillon du Refuge|Le Médaillon du Refuge]].
 
 ### 🔀 S'ils ne touchent à rien
 
@@ -926,7 +919,7 @@ En examinant correctement le cairn sans prendre les offrandes, ils peuvent déco
 
 **Investigation réussie :**
 
-- obtention du **Médaillon de passage** ;
+- obtention du **Médaillon du Refuge** ;
 - confirmation que leur destination possède une origine céleste ou rituelle ;
 - futur avantage dans le sanctuaire.
 
@@ -943,7 +936,7 @@ Ils perdent simplement du temps sans trouver davantage.
 ---
 # ⏱️ Conséquences globales du voyage
 
-Je garderais les conséquences suffisamment légères pour que le voyage **use** les personnages sans les mettre déjà à moitié morts avant le sanctuaire.
+Garder les conséquences suffisamment légères pour que le voyage **use** les personnages sans les mettre déjà à moitié morts avant le sanctuaire.
 
 À la fin des quatre aventures, le groupe peut raisonnablement avoir :
 
@@ -951,10 +944,10 @@ Je garderais les conséquences suffisamment légères pour que le voyage **use**
 - subi éventuellement **1 Fatigue : carte** ;
 - perdu quelques provisions ;
 - gagné un ou deux avantages ;
-- obtenu le Médaillon de passage ;
+- obtenu le Médaillon du Refuge ;
 - identifié ou non les éclaireurs de [[🐍Huò shé]].
 
-Je déconseille de dépasser environ **3 cases de Souffle vital perdues sur un seul événement**, sauf décision particulièrement dangereuse des joueurs. Le but est de faire sentir que les steppes sont difficiles, pas de décider le futur combat contre Guo Yun avant même qu'il commence.
+Éviter de dépasser environ **3 cases de Souffle vital perdues sur un seul événement**, sauf décision particulièrement dangereuse des joueurs. Le but est de faire sentir que les steppes sont difficiles, pas de décider le futur combat contre Guo Yun avant même qu'il commence.
 
 Et surtout les résultats du voyage pourront directement modifier la suite :
 

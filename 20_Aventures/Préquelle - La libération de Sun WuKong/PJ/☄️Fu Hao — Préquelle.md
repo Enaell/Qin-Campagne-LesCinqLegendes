@@ -6,8 +6,6 @@ aventure: prequelle
 ---
 # ☄️ Fu Hao — La montagne immobile
 
-Liens : future [[🔱Cœur-de-Montagne]]
-
 ## 🎭 Résumé
 
 Jeune guerrière des terres du Jin liées à la maison Zhao.
@@ -44,13 +42,13 @@ Le niveau 2 du Tao du Corps renforcé lui apporte quatre cases permanentes suppl
 
 **Don : Patte de l’Ours**
 
-Une fois par séance, Fu Hao peut ajouter sa **Terre 4** aux dégâts d'une attaque réalisée avec une arme contondante. Cela annonce directement sa future affinité avec Cœur-de-Montagne.
+Une fois par séance, Fu Hao peut ajouter sa **Terre 4** aux dégâts d'une attaque réalisée avec une arme contondante.
 
 **Faiblesse : Loyauté du Chien**
 
 Lorsqu'elle s'attache réellement à quelqu'un, Fu Hao éprouve beaucoup de difficultés à l'abandonner ou à admettre sa trahison.
 
-Cela ne prédétermine **aucune relation** pendant le one-shot : c'est au joueur de décider envers qui cette loyauté pourrait éventuellement se développer.
+C'est au joueur de décider envers qui cette loyauté se développe, et même si elle se développe.
 
 ## 📚 Talents
 
@@ -65,7 +63,7 @@ Cela ne prédétermine **aucune relation** pendant le one-shot : c'est au joueur
 
 - [[🪨Taoïsme]] : **1**
 
-Ses vrais scores de spécialité sont donc notamment **7 en Chuishù** et **6 en Empathie**.
+Ses spécialités sont notamment **7 en Chuishù** et **6 en Empathie**.
 
 ## ⚔️ Manœuvres
 
@@ -86,7 +84,7 @@ Ses vrais scores de spécialité sont donc notamment **7 en Chuishù** et **6 en
 - [[☯️Tao du Bouclier invisible]] : **2**
 - [[☯️Tao du Souffle destructeur]] : **1**
 
-L'idée est simple pour le joueur : **Corps renforcé pour durer, Bouclier invisible lorsqu'il faut absolument tenir, Souffle destructeur lorsqu'il faut briser quelque chose.**
+En pratique : **Corps renforcé pour durer, Bouclier invisible lorsqu'il faut absolument tenir, Souffle destructeur lorsqu'il faut briser quelque chose.**
 
 ## 🎒 Équipement
 

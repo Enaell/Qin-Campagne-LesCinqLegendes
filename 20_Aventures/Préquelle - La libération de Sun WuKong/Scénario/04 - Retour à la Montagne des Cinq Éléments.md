@@ -2,7 +2,7 @@
 
 ## 📌 Résumé
 
-Après une ellipse sur le voyage du retour, les quatre PJ reviennent à Wǔsè avec les reliques obtenues au [[🏯Sanctuaire perdu]] et, s'ils l'ont emporté, le [[🔱Bâton aux Dix Mille Formes]]. La montagne est plus agitée. [[☯️Guo Yun]], qui croit toujours restaurer les sceaux, a préparé un rituel autour d'un **Cercle de Contrainte** céleste. Les PJ peuvent examiner ses préparatifs, lui raconter ce qu'ils ont appris et changer réellement sa disposition à poursuivre.
+Après une ellipse sur le voyage du retour, les quatre PJ reviennent à Wǔsè avec les reliques obtenues au [[03 - Le Sanctuaire perdu|Sanctuaire perdu]] et, s'ils l'ont emporté, le [[🔱Bâton aux Dix Mille Formes]]. La montagne est plus agitée. [[☯️Guo Yun]], qui croit toujours restaurer les sceaux, a préparé un rituel autour d'un **Cercle de Contrainte** céleste. Les PJ peuvent examiner ses préparatifs, lui raconter ce qu'ils ont appris et changer réellement sa disposition à poursuivre.
 
 Dans une vaste cavité coupée par un abîme, ils découvrent [[🐒Sun WuKong]] fusionné à la paroi du fond. Le bâton doit être amené assez près de lui pour provoquer son réveil ; le Cercle doit encore être posé, puis relié aux sceaux par une canalisation prolongée. [[🐍Huò shé]] révèle alors sa présence, possède Guo Yun sur la rive de Sun et ouvre une brèche du côté de l'escalier. **Jouer le combat à partir de [[05 - Combat dans la prison de Sun WuKong]].** Revenir à l'épilogue du présent fichier une fois la confrontation résolue.
 
@@ -80,7 +80,6 @@ Il faut un gardien reconnu par la prison pour l'activer, un Sun éveillé mais e
 
 Rappeler l’arrivée et signaler les changements récents en quelques minutes.
 
-
 ### 📖 À lire aux PJ
 
 > Au détour du chemin, les cinq couleurs de Wǔsè réapparaissent entre les maisons de pierre. La fumée monte toujours des foyers et l'auberge accueille des voyageurs. Pourtant, de nouveaux talismans pendent aux seuils, si nombreux que certaines portes en sont presque tapissées.
@@ -93,6 +92,8 @@ Le village demeure vivant et hospitalier. Passer rapidement à l'ascension dès 
 
 ### 🔱 Le bâton
 
+Si les PJ ignorent qu'ils l'emportent (il s'est glissé sur l'un d'eux sous la forme d'une aiguille), c'est ici au plus tard qu'ils le découvrent : il reprend sa taille.
+
 S'il est avec eux, le bâton se réchauffe et semble changer de poids lorsque la montagne apparaît. Une fois posé, il pivote imperceptiblement vers elle. Donner ces signes sans Test : le Refuge a déjà établi sa volonté propre. Les PJ peuvent décider qui le porte, l'envelopper ou essayer de le retenir ; ces choix comptent lors de la descente, mais n'annulent pas son lien avec Sun.
 
 ---
@@ -102,7 +103,6 @@ S'il est avec eux, le bâton se réchauffe et semble changer de poids lorsque la
 ### 🎯 Fonction de la scène
 
 Retrouver un allié sincère, recueillir le récit des PJ et laisser la confiance de Guo Yun évoluer selon les preuves présentées.
-
 
 Au monastère, des disciples transportent huile, encens et rouleaux de talismans. Quelques accès sont fermés. Ils pensent aider Guo Yun à restaurer les sceaux et peuvent décrire les changements récents, sans connaître Huò Shé.
 
@@ -135,7 +135,6 @@ Révéler l’objet authentique et l’existence d’une autorité d’ordre, pu
 ### ⏮️ Situation
 
 Guo Yun n’a pas encore porté l’anneau jusqu’à Sun. Il accepte de l’exposer si les PJ parlent de leur découverte au Refuge ou demandent des explications sur la suite.
-
 
 Guo Yun conduit les PJ dans une pièce où un anneau de métal doré, fin comme un trait de pinceau, repose entre des rouleaux de soie. Il croit que le Cercle harmonisera le Chi du prisonnier avec les sceaux le temps de les restaurer.
 

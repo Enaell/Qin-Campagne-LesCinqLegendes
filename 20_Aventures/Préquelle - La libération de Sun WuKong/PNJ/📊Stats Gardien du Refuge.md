@@ -1,0 +1,49 @@
+---
+type: stat-bloc
+statut: a-relire
+public: mj
+aventure: prequelle
+---
+
+# 📊 Gardien du Refuge
+
+## 📌 Résumé
+
+Le Gardien du [[03 - Le Sanctuaire perdu|Sanctuaire perdu]] applique les lois du Refuge. Il est **invincible** : il n'a pas de Souffle vital et rien ne le détruit. Les PJ peuvent seulement le ralentir, le détourner ou lui échapper. Il ne cherche pas à tuer.
+
+## ⚖️ Stat bloc
+
+- **Aspects :** ⚙️ Métal **5** · 💧 Eau **3** · 🌳 Bois **4** · 🔥 Feu **1** · 🪨 Terre **6**.
+- **Secondaires :** Défense passive **9** · Résistance **11** · Chi **aucun** · Souffle vital **aucun**.
+- **Talents :** Arme d'hast (Qiangshu) **4**, Perception **4**, Esquive **1**.
+- **Arme :** Yue (hallebarde).
+- **Passes d'armes par tour :** 4, **1 action** par passe.
+- **Immunités :** Terreur, possession, poison, fatigue, chute.
+
+## ⚔️ Actions
+
+| Action | Jet | Effet |
+|---|---|---|
+| **Frappe de hampe** | Métal 5 + Arme d'hast 4 + carte, contre la Défense passive | **5 dégâts**, sans bonus Yang. Attaque ordinaire contre les PJ. |
+| **Désarmement** | Métal 5 + Arme d'hast 4 + carte, contre la parade ou l'esquive | Le bâton (ou l'objet tenu) tombe à quelques pas. Aucun dégât. |
+| **Balayage** | Métal 5 + Arme d'hast 4 + carte, contre la parade ou l'esquive | La cible est renversée ou repoussée. Aucun dégât. |
+| **Saisie** | Métal 5 + Arme d'hast 4 + carte, contre la parade ou l'esquive | La cible est immobilisée ; se libérer coûte une action et une opposition. |
+| **Tranchant** | Métal 5 + Arme d'hast 4 + carte | **9 dégâts** + bonus Yang. Réservé aux démons. |
+
+Contre lui, les PJ suivent la règle normale : Défense passive − 3 + carte d'Adversité. Il peut se défendre activement (parade : Métal + Arme d'hast + carte).
+
+## 🪨 L'ébranler
+
+Une attaque qui touche ne le blesse jamais, mais elle peut le retarder :
+
+- **moins de 8 dégâts :** il recule d'un pas, sans autre effet ;
+- **8 dégâts ou plus :** il perd sa prochaine action.
+
+Il ne peut perdre qu'**une action par tour** de cette façon. Une manœuvre, un Tao ou une bonne idée (le faire tomber, le coincer derrière un mécanisme, lui lancer le bâton à l'opposé) peut produire le même effet ou davantage.
+
+## 🎭 En jeu
+
+Il vise toujours le porteur du bâton et préfère désarmer plutôt que blesser. Face à des démons, il les traite en priorité : c'est la meilleure occasion de fuite des PJ.
+
+> [!note] 🧭 Proposition
+> Ces valeurs sont une adaptation créée pour cette scène, à ajuster après un premier essai.

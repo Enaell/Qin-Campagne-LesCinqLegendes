@@ -6,8 +6,6 @@ aventure: prequelle
 ---
 # 🏹 Wei Song — Le feu des steppes
 
-Liens : futur [[🔱Brasier des Steppes]]
-
 ## 🎭 Résumé
 
 Jeune femme issue d'une importante famille dirigeante des peuples cavaliers du Nord.
@@ -66,9 +64,7 @@ Cette Faiblesse ne doit pas empêcher son rôle social : au contraire, avec son 
 - [[⚙️Art de la Guerre|Art de la guerre]] : **1**
 - [[🔥Langues]] : **1**
 
-Ces deux derniers Talents servent surtout à donner de la profondeur au personnage et à annoncer ce qu'elle pourra devenir.
-
-Ses vrais domaines de spotlight sont **6 en Gongshù**, **6 en Éloquence**, **5 en Équitation** et **5 en Survie**.
+Ses spécialités sont **6 en Gongshù**, **6 en Éloquence**, **5 en Équitation** et **5 en Survie**.
 
 ## ⚔️ Manœuvres
 
@@ -86,7 +82,7 @@ Simple et immédiatement exploitable : **tirer avant les autres, tirer loin ou p
 - [[☯️Tao de l'Œil intérieur]] : **1**
 - [[☯️Tao des Six Directions]] : **1**
 
-L'Œil intérieur règle élégamment son paradoxe de chasseuse avec Bois 1 : lorsqu'elle dépense du Chi pour réellement se concentrer, sa Terre élevée compense sa faible perception intellectuelle.
+L'Œil intérieur compense son Bois 1 de chasseuse : lorsqu'elle dépense du Chi pour réellement se concentrer, sa Terre élevée compense sa faible perception intellectuelle.
 
 ## 🎒 Équipement
 
@@ -97,4 +93,7 @@ L'Œil intérieur règle élégamment son paradoxe de chasseuse avec Bois 1 : lo
 - cheval personnel
 - nécessaire de voyage des steppes
 
-Je donnerais **un nom et deux traits de caractère à son cheval** directement sur la fiche joueur : cela rend immédiatement son Équitation concrète sans exiger davantage de règles.
+## 🐎 Son cheval
+
+- **Nom :** à choisir par le joueur
+- **Deux traits de caractère :** à choisir par le joueur

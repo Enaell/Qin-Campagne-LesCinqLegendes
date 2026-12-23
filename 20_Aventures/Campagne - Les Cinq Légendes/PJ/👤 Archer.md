@@ -1,3 +1,9 @@
+---
+type: pj
+statut: a-relire
+public: joueurs
+aventure: cinq-legendes
+---
 # 👤 Archer
 
 **Stat Bloc :** [[📊 Archer - Stat Bloc]]
@@ -8,7 +14,7 @@ L'Archer est un **éclaireur-tireur extrêmement mobile**. Il combine trois Aspe
 
 ## Forces
 
-- [[⚙️Gongshù (tir à l’arc)]] **4** : attaque à distance à **8 + Dés**.
+- [[⚙️Gongshù (tir à l’arc)]] **4** : attaque à distance à **8 + Carte**.
 - [[🌳Perception]] **3** et [[🌳Investigation]] **2**.
 - **Discernement de la Kilin** : fiabilise encore l'Investigation.
 - **Défense passive 10** et [[💧Esquive]] **2**.
@@ -86,7 +92,7 @@ Je sais en revanche quand un cavalier veut réellement vous tuer.
 
 Cela s’est révélé utile.
 
-Il y a de nombreuses années, j’ai guidé plusieurs caravanes venues acheter des chevaux dans les steppes. L’une d’elles appartenait à un marchand qui commençait alors à se faire un nom mais qui deviendrait un des hommes les plus influent du [[🏯Zhao]] et le chef de la [[🏮Guilde des marchands du Zhao]] : [[👑Sung Cho-Kuan]].
+Il y a de nombreuses années, j’ai guidé plusieurs caravanes venues acheter des chevaux dans les steppes. L’une d’elles appartenait à un marchand qui commençait alors à se faire un nom mais qui deviendrait un des hommes les plus influents du [[🏯Zhao]] et le chef de la [[🏮Guilde des marchands du Zhao]] : [[👑Sung Cho-Kuan]].
 
 Il voyageait encore lui-même à cette époque.
 
@@ -126,4 +132,4 @@ Aujourd’hui, on me demande d’accompagner une princesse du Zhao vers les terr
 
 Pour une fois, mon arc pourrait peut-être empêcher des hommes de mourir plutôt que provoquer leur mort.
 
-C’est une raison suffisante pour accepter. Et puis la paie devrait excessivement bonne.
+C’est une raison suffisante pour accepter. Et puis la paie devrait être excessivement bonne.

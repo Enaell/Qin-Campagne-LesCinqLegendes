@@ -1,3 +1,9 @@
+---
+type: stat-bloc
+statut: a-relire
+public: joueurs
+aventure: cinq-legendes
+---
 # 📊 Soldat — Stat Bloc
 
 ### ⚖️ [[_🪷Aspects]] :
@@ -25,7 +31,7 @@
 
 ### 🎭 Don & Faiblesse :
 
-- **Don : Force du Buffle** — peut relancer un dé de force ([[⚙️Métal]]) et choisir le meilleur des deux.
+- **Don : Force du Buffle** — 1 fois par jour peut changer sa carte pour un test de [[⚙️Métal]] après révélation de la carte MJ.
 - **Faiblesse : Loyauté du Chien** — extrêmement fidèle au groupe ; ne peut pas trahir un engagement.
 
 ---
@@ -80,7 +86,7 @@
 - **Attaque — Qiangshù :** 9 + Carte
 - **Attaque — Jiànshù :** 8 + Carte
 - **Attaque — autre :** 5 + Carte
-- **Défense active — Qiangshù :** 7 + Carte
-- **Défense active — Jiànshù :** 6 + Carte
+- **Défense active — Qiangshù :** 9 + Carte
+- **Défense active — Jiànshù :** 8 + Carte
 - **Esquive :** 3 + Carte
 - **Dégâts de base :** 5 + dégâts de l'arme

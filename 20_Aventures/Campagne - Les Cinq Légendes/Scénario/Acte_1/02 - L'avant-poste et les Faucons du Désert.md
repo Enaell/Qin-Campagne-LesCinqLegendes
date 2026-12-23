@@ -208,7 +208,7 @@ Cette chronologie se modifie naturellement si les PJ attaquent le camp, fuient p
 > - Les hommes qui ont massacré la délégation xiongnu appartiennent au même dispositif que les traîtres de la forêt. Ils ont reçu les horaires et le lieu exact du rendez-vous.
 > - Leur objectif était de tuer les deux fils de Chagok, de capturer ou tuer Hua Mingyue et de laisser suffisamment d'éléments associés au Zhao pour provoquer des représailles xiongnu.
 > - [[👑Cheng Jiao]] a financé l'opération par des intermédiaires. Une lettre et des promesses de terres se trouvent dans la tente du chef de la Griffe Brisée.
-> - Les hommes portant une ceinture rouge sont liés au Qin, mais cette marque seule ne constitue pas une preuve irréfutable : elle pourrait être interprétée comme un uniforme incomplet, un signe mercenaire ou un élément placé pour tromper.
+> - Les hommes portant une ceinture rouge travaillent pour le Qin : ce signe des soldats du Zhao sert à faire accuser le royaume. Cette marque seule ne constitue pas une preuve irréfutable : elle pourrait être interprétée comme un uniforme incomplet, un signe mercenaire ou un élément placé pour tromper.
 > - [[☄️Fu Hao — Démone|Fu Hao]] agit indépendamment. Sa brume et ses servantes sont attirées par Hua Mingyue et par l'ancien temple construit sur un lieu associé à son emprisonnement.
 > - [[👑Sung Cho-Kuan]] espère que les PJ remonteront simultanément les deux pistes et se retourneront contre Cheng Jiao puis contre Fu Hao. Aucun participant présent ne connaît son rôle.
 > - [[👑Chagok]] veut sincèrement éviter d'affaiblir son peuple dans une guerre inutile, mais la mort de Djarga l'oblige à exiger vengeance devant les chefs de clans. Il doit obtenir une preuve, un coupable et des garanties pour pouvoir préserver l'alliance sans perdre son autorité.
@@ -250,7 +250,7 @@ Utiliser également : [[Avant-poste abandonné|📖 Avant-poste abandonné]].
 | Étudier la végétation piétinée          | [[🌳Perception]] ou [[💧Survie]]  |    Moyen ou Difficile | Plusieurs hommes à pied ont récemment contourné le fort.                   |
 | Faire le tour de la palissade           | Aucun si les PJ prennent le temps |                     — | Une seconde porte, entrebâillée, se trouve à l'opposé.                     |
 | Examiner les traces près de cette porte | [[🌳Investigation]]               |        Très Difficile | Les chevaux sont arrivés après les hommes à pied ; un combat a suivi.      |
-| Repérer les signes d'affrontement       | [[🌳Perception]]                  |              Standard | Pointes de flèches, carreaux d'arbalète, hampes brisées et traces de sang. |
+| Repérer les signes d'affrontement       | [[🌳Perception]]                  |              Moyen | Pointes de flèches, carreaux d'arbalète, hampes brisées et traces de sang. |
 | Ouvrir de force la porte principale     | Effort physique approprié         |        Très Difficile | Elle cède dans un grincement audible de très loin.                         |
 
 > [!tip] 💡 Aide au MJ
@@ -321,7 +321,7 @@ Si des chevaux agonisent encore, les PJ doivent choisir de les soigner, de les a
 - L'attaque du fort et celle du convoi appartiennent probablement au même plan, mais ont été menées par des groupes distincts.
 
 > [!info] 🔎 Indice important
-> Les pas des assaillants sont plus ancien que les traces laissées par l'arrivée des chevaux. Les tueurs attendaient donc la délégation. Ils ne sont pas tombés sur elle par hasard.
+> Les pas des assaillants sont plus anciens que les traces laissées par l'arrivée des chevaux. Les tueurs attendaient donc la délégation. Ils ne sont pas tombés sur elle par hasard.
 
 ### 🗺️ Ressources du fortin
 
@@ -989,7 +989,7 @@ Cette phase est facultative à ce moment du scénario. Elle peut servir :
 > [!caution] 🚫 À éviter
 > Ne pas obliger les PJ à affronter Fu Hao avant de rencontrer Chagok. Ils peuvent comprendre la nature de la malédiction grâce à la fresque, à la survivante et à la chamane, puis revenir mieux préparés.
 
- Toute la cette scène est décrite en précisions dans le scénario :
+ Toute cette scène est décrite en détail dans le scénario :
 ### [[Mission - Le Mausolée de Fu Hao]]
 
 ### ⚠️ Rencontrer Fu Hao
@@ -1138,7 +1138,7 @@ Sargaï et Hua Mingyue peuvent traduire lors des rencontres importantes. Dans le
 > [!example] Variante légère
 > - Lors d'un échange sans interprète, demander au joueur de choisir entre trois et six mots essentiels pour faire comprendre son intention, puis laisser les gestes, les objets et le contexte compléter la scène. Un test de [[🔥Langues]], [[🔥Comédie]] ou [[🪨Empathie]] peut améliorer la précision, mais ne doit pas transformer chaque conversation en blocage.
 >   
-> - Une autre option peut être de leur autoriser autant de mot que leur niveau en [[🔥Feu]] pour exprimer une idée lors des conversations avec des interlocuteurs xiongnu
+> - Une autre option peut être de leur autoriser autant de mots que leur niveau en [[🔥Feu]] pour exprimer une idée lors des conversations avec des interlocuteurs xiongnu
 
 ### 👥 Attitudes rencontrées
 
@@ -1155,9 +1155,9 @@ Sargaï et Hua Mingyue peuvent traduire lors des rencontres importantes. Dans le
 
 ### 🧩 Choisir les rencontres
 
-Entre une ou 4 rencontres suffisent normalement. Sélectionner celles qui donnent une place aux personnages restés en retrait ou fournissent une information encore manquante.
+Entre une et quatre rencontres suffisent normalement. Sélectionner celles qui donnent une place aux personnages restés en retrait ou fournissent une information encore manquante.
 
-On peut aussi demander à chaque joueur, ou groupe de joueur de tiré un dé 6 et de jouer la scène correspondante : 
+On peut aussi demander à chaque joueur, ou groupe de joueurs, de tirer une carte (valeur 1 à 6) et de jouer la scène correspondante : 
 1 - [[#13.1. Tir à l'arc et équitation]]
 2 - [[#13.2. Le poulain et le serpent]]
 3 - [[#13.3. La lutte des steppes]]
@@ -1233,15 +1233,15 @@ Une vieille femme reçoit les visiteurs dans une tente ornée de tentures, de pe
 
 #### Le calumet
 
-Chaque PJ reste libre d'accepter ou non une bouffée. Utiliser au maximum un effet par personnage et privilégier les transformations temporaires :
+Chaque PJ décide librement du nombre de bouffées qu'il prend, ou refuse le calumet. Il subit les effets de la liste ci-dessous dans l'ordre, un par bouffée : avec trois bouffées, il reçoit les effets 1, 2 et 3.
 
-| Résultat ou choix du MJ | Effet proposé                                                                                                       |
+|                      N° | Effet proposé                                                                                                       |
 | ----------------------: | ------------------------------------------------------------------------------------------------------------------- |
 |                       1 | Une chaleur apaisante réduit momentanément la fatigue.                                                              |
 |                       2 | Une mèche de cheveux devient dorée jusqu'à la prochaine lune.                                                       |
 |                       3 | Le personnage ne peut volontairement mentir pendant 24 heures.                                                      |
 |                       4 | Ses sens se mêlent à ceux d'un cheval proche pendant quelques instants.                                             |
-|                       5 | Vision d'une rivière tombant à l'intérieur d'un tertre. Une porte est caché derrière une cascade                    |
+|                       5 | Vision d'une rivière tombant à l'intérieur d'un tertre. Une porte est cachée derrière une cascade                    |
 |                       6 | Vision d'une femme en armure abandonnée par une armée qui se retire.                                                |
 |                       7 | Le prochain échec important se manifeste d'abord comme un présage, permettant au personnage de renoncer à l'action. |
 |                       8 | Le personnage perçoit pendant une scène la circulation du Yin et du Yang autour de lui.                             |
@@ -1454,7 +1454,7 @@ Chagok exige le commanditaire et le chef opérationnel morts ou vifs, quel que s
 - [[Mok Shi Min]].
 
 Il considère Cheng Jiao comme la cible principale dès que la lettre est authentifiée. 
-Son exigence porte sur toutes les personnes ayant prononcés, exécutés ou transmis l'ordre de la mort de son fils. Même si le chef de la Griffe Brisée est désigné coupable et abattu, dès que la culpabilité de Cheng Jiao est connu alors sa mort ou capture devient non négociable.
+Son exigence porte sur toutes les personnes ayant prononcé, exécuté ou transmis l'ordre de la mort de son fils. Même si le chef de la Griffe Brisée est désigné coupable et abattu, dès que la culpabilité de Cheng Jiao est connue, alors sa mort ou capture devient non négociable.
 Il ne considère pas Mok Shi Min ou Wan Yei comme responsable direct de la mort de son fils ni de ses hommes, mais seulement de la tentative de meurtre de la princesse du Zhao.
 
 ### 5. La purification de la forêt

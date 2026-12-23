@@ -1,3 +1,9 @@
+---
+type: pj
+statut: a-relire
+public: joueurs
+aventure: cinq-legendes
+---
 # 👤 Exorciste
 
 **Stat Bloc :** [[📊 Exorciste - Stat Bloc]]
@@ -14,14 +20,14 @@ L'Exorciste est le **spécialiste mystique** du groupe. Avec [[🪨Terre]] **5**
 - [[🪨Terre]] **5** : très forte affinité mystique.
 - [[🪨Méditation]] **3** : excellente capacité à restaurer ses ressources.
 - [[🌳Médecine]] **2** et [[🌳Herboristerie]] **1** : soutien même lorsque la magie n'est pas disponible.
-- **Défense passive 9** et **Résistance 7** : assez solide pour un spécialiste mystique.
+- **Défense passive 8** et **Résistance 7** : assez solide pour un spécialiste mystique.
 
 ## Faiblesses
 
 - [[⚙️Métal]] **2** et **Protection 1** : faible efficacité en combat purement martial.
 - [[🔥Feu]] **2** : moins à l'aise pour imposer son charisme dans une négociation ou une scène de cour.
 - Beaucoup de ses solutions demandent du **Chi** et parfois du temps de préparation.
-- **Obnubilé** : sa volonté de restaurer l'harmonie peut devenir une obsession, et la faiblesse impose des relances demandées par le MJ.
+- **Obnubilé** : sa volonté de restaurer l'harmonie peut devenir une obsession, et la faiblesse peut l'obliger à changer de carte à la demande du MJ.
 
 ## Spécialités
 
@@ -110,6 +116,6 @@ Mais je dois reconnaître que ce sont surtout les rumeurs concernant les terres 
 
 Depuis des mois, je cherche l’origine d'un déséquilibre dont je n’aperçois que les conséquences.
 
-Peut-être ne trouverai je rien là-bas.
+Peut-être ne trouverai-je rien là-bas.
 
 Je l’espère presque.

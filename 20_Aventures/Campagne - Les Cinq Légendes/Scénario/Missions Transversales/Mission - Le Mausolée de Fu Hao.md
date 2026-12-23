@@ -18,7 +18,7 @@ Lors de cette première exploration, ils ignorent encore le nom de la femme en a
 
 Après l'enquête menée à [[🏰Quzhi|Quzhi]], les mêmes fresques prennent un sens nouveau. Les PJ peuvent identifier [[☄️Fu Hao — Démone|Fu Hao]], reconnaître [[🦋Shen Tai]] et comprendre pourquoi elle confond [[👑Cheng Jiao]] avec son ancien amant. Ils reviennent alors purifier les terres du nord et satisfaire l'une des conditions imposées par [[👑Chagok]].
 
-Le sort de Cheng Jiao ne bloque aucune voie, mais transforme profondément la confrontation : vivant, il peut être livré, contraint de combattre ou utilisé pour tenter de raisonner Fu Hao ; mort, sa dépouille ou une preuve incontestable peut obtenir une trêve sans apaiser durablement sa colère ; absent, les PJ doivent affronter la démone sans ce levier.
+Cheng Jiao est la clef de la résolution : pour vaincre Fu Hao, sa vengeance doit être accomplie, donc Cheng Jiao doit être mort ou lui être livré. Pour l'apaiser, il doit être présent afin qu'elle puisse lui pardonner ; l'apaisement reste possible s'il est mort, mais plus difficile. Sans lui, mort ou vif, elle se reforme.
 
 ---
 
@@ -96,7 +96,7 @@ Les recherches menées dans les archives liées à Cheng Jiao apportent les info
 - la destruction de sa cité, son exécution et le déplacement de son corps ;
 - le lien de sang entre Shen Tai et Cheng Jiao.
 
-Les PJ peuvent désormais tenter un exorcisme complet. Cheng Jiao offre des leviers supplémentaires, mais sa présence n'est pas une condition absolue.
+Les PJ peuvent désormais tenter de la vaincre ou de l'apaiser définitivement, à condition de régler le sort de Cheng Jiao.
 
 ---
 
@@ -226,7 +226,6 @@ Cette rencontre est facultative, mais elle humanise la malédiction et peut four
 - des fragments de parures royales soigneusement cachés ;
 - plusieurs voiles de mariage dont elle refuse de s'approcher ;
 - des cartes incompréhensibles représentant ses anciennes tentatives de fuite.
-- 
 ### 🎭 Interprétation
 
 - **Attitude :** méfiante, hospitalière par à-coups et désorientée.
@@ -283,7 +282,7 @@ Si les PJ la menacent ou tentent de voler les parures, elle leur donne volontair
 | Comprendre la nature des collines | [[🌳Histoire]], [[🌳Architecture]] ou [[🌳Savoir]] | Ce sont des monuments funéraires artificiels. |
 | Examiner la cascade | Aucun si les PJ montent sur le tertre central | L'ouverture laisse passer une personne et un peu de lumière. |
 | Suivre les revenantes | Traces automatiques si Hua vient d'être enlevée | Le boyau utilisé par les épouses rejoint une aile du temple. |
-| Trouver le boyau sans traces | [[🌳Perception]] difficile | Un passage escarpé est caché sous la végétation. |
+| Trouver le boyau sans traces | [[🌳Perception]] Difficile | Un passage escarpé est caché sous la végétation. |
 ### 🔀 Accès possibles
 
 - descendre prudemment près de la cascade jusqu'à la caverne ;
@@ -340,7 +339,12 @@ Huit tablettes de pierre gisent au sol. Chacune porte un trigramme du Bagua. Ell
 
 **Ordre final : ☷ ☳ ☵ ☱ ☶ ☲ ☴ ☰**
 
+Le trait du bas vaut 1, celui du milieu 2, celui du haut 4.
+
 ### Indices progressifs
+
+Ces indices peuvent être distillés avant l'énigme dans les dialogues du Singe Ivre, ou donnés sur un test de [[🪨Taoïsme]] ou de [[🌳Bois]] si les PJ sont en difficulté. Le sens de lecture (le trait du bas pèse le moins) en fait partie.
+
 
 1. Les paroles du [[🐒Sun WuKong|Singe Ivre]] rappellent que le Yin vient avant le Yang.
 2. Les emplacements portent de zéro à sept petites encoches effacées.
@@ -351,7 +355,7 @@ Huit tablettes de pierre gisent au sol. Chacune porte un trigramme du Bagua. Ell
 
 L'énigme offre le chemin le plus sûr, pas l'unique moyen de poursuivre.
 
-Les PJ peuvent escalader les parois humides jusqu'à l'ouverture supérieure. S'ils ont examiné la cascade ou observé les traces, trouver le boyau vers le mausolée est de difficulté standard ; sans aucun indice, la recherche est difficile.
+Les PJ peuvent escalader les parois humides jusqu'à l'ouverture supérieure. S'ils ont examiné la cascade ou observé les traces, trouver le boyau vers le mausolée est de difficulté Moyen ; sans aucun indice, la recherche est Difficile.
 
 
 ---
@@ -370,9 +374,9 @@ Utiliser la description complète de [[Mausolée de Fu Hao#4. La grande caverne]
 
 ### Lumière corrompue
 
-- sans torche, la caverne est baignée d'une lueur bleuté. Les volumes et mouvements sont visibles, mais les détails et distances restent incertains ;
-- avec une torche, les environs immédiats sont nets, mais l'obscurité absorbe la lumière au-delà de quelques mètres. La lumière de la torche ébloui tout porteur, l'empêchant de voir au delà de ces quelques mètres
-- de très nombreuses sources de lumières réparties peuvent réduire ces désavantages lors d'une prochaine visite.
+- sans torche, la caverne est baignée d'une lueur bleutée. Les volumes et mouvements sont visibles, mais les détails et distances restent incertains ;
+- avec une torche, les environs immédiats sont nets, mais l'obscurité absorbe la lumière au-delà de quelques mètres. La lumière de la torche éblouit tout porteur, l'empêchant de voir au-delà de ces quelques mètres
+- de très nombreuses sources de lumière réparties peuvent réduire ces désavantages lors d'une prochaine visite.
 
 La première visite permet aux PJ de comprendre cette contrainte et de revenir mieux préparés.
 
@@ -574,17 +578,9 @@ Les PJ connaissent désormais l'organisation des lieux. Récompenser leur premi�
 
 ## 16. Cheng Jiao est absent
 
-S'il s'est échappé ou n'a jamais été capturé, Fu Hao n'offre aucune trêve. Les PJ disposent néanmoins de son nom et de son histoire : ils peuvent accomplir un exorcisme complet après avoir suffisamment affaibli sa manifestation.
+S'il s'est échappé ou n'a jamais été capturé, la vengeance de Fu Hao ne peut pas être accomplie. Les PJ peuvent disperser sa manifestation, mais ni la vaincre définitivement ni l'apaiser : elle se reforme.
 
-Cette voie est la plus directe et la plus difficile :
-
-- Fu Hao ne détourne son attention vers aucune autre cible ;
-- les revenantes restent pleinement actives ;
-- l'Exorciste doit préparer ou conduire le rite sous la pression du combat.
-
-La campagne ne doit toutefois pas être bloquée : Cheng Jiao facilite certaines solutions, il ne les rend pas possibles à lui seul.
-
----
+Pour achever la purification, ils doivent d'abord retrouver Cheng Jiao, vivant ou mort.
 
 ## 17. Cheng Jiao est mort
 
@@ -656,10 +652,10 @@ Une purification complète exige toujours :
 
 1. que les PJ connaissent et prononcent le nom de Fu Hao ;
 2. qu'ils révèlent la vérité sur sa trahison et celle de Shen Tai ;
-3. que sa manifestation soit suffisamment affaiblie, distraite ou apaisée ;
+3. que sa vengeance soit accomplie (Cheng Jiao mort ou livré) ou qu'elle pardonne à Cheng Jiao ;
 4. qu'un exorcisme, un renoncement ou une rupture volontaire mette fin à son attachement.
 
-Le sort de Cheng Jiao modifie la difficulté et la forme des troisième et quatrième conditions, mais ne remplace jamais les deux premières.
+Le pardon demande la présence de Cheng Jiao ; s'il est déjà mort, il reste possible mais plus difficile. La mort de Cheng Jiao ne remplace jamais les deux premières conditions.
 
 Les mécaniques précises seront ajoutées ultérieurement dans [[Combat_Fu_Hao]].
 
@@ -705,6 +701,9 @@ Les mécaniques précises seront ajoutées ultérieurement dans [[Combat_Fu_Hao]
 
 ---
 
+> [!danger] 🔒 MJ uniquement — Sceau
+> Fu Hao porte une part du sceau de [[🐍Huò shé|Huò shé]]. La vaincre définitivement ou l'apaiser brise cette part. Une victoire temporaire, une trêve ou une fuite la laisse intacte. Voir [[Sceaux et fins de campagne]].
+
 # 🎁 Conséquences et preuves
 
 ## Preuve pour Chagok
@@ -740,7 +739,7 @@ La possession définitive de [[🔱Cœur-de-Montagne]] dépendra de la résoluti
 | ------------------------------------------ | ---------------------------------------------------------------------------- |
 | Fu Hao peut-elle être battue avant Quzhi ? | Oui, mais sa manifestation se reforme.                                       |
 | Pourquoi l'exorcisme échoue-t-il ?         | Les PJ ignorent son nom véritable et l'histoire complète de son attachement. |
-| Cheng Jiao doit-il être vivant ?           | Non. Vivant, mort ou absent modifie les options et la difficulté.            |
+| Cheng Jiao doit-il être vivant ?           | Non, mais il faut l'avoir, vivant ou mort : absent, elle se reforme.         |
 | Fu Hao sait-elle qu'elle est morte ?       | Non. Elle confond les époques et vit encore sa trahison.                     |
 | Reconnaît-elle Cheng Jiao ?                | Elle reconnaît l'héritage de Shen Tai et croit voir Shen Tai lui-même.       |
 | Sa vengeance suffit-elle ?                 | Non. Après Cheng Jiao, sa haine se reporte sur le Qin et le Zhao.            |

@@ -150,6 +150,28 @@ Contrairement aux quatre autres cartes :
 C’est pourtant sur cette carte que se trouve le sanctuaire.
 
 ---
+## 🖨️ Cartes à imprimer
+
+### 🌳 Bois
+
+![[1 Carte paysagère chinoise ancienne en forêt mystérieuse.png]]
+
+### 🔥 Feu
+
+![[1 Carte antique des montagnes volcaniques.png]]
+
+### ⚙️ Métal
+
+![[1 Carte ancienne des montagnes et du fleuve.png]]
+
+### 💧 Eau
+
+![[1 Carte ancienne du delta brumeux.png]]
+
+### 🪨 Terre
+
+![[1 Carte ancienne des Hautes Terres Septentrionales.png]]
+
 # 🧠 Première étape — Reconstituer le monde
 
 Les PJ doivent comprendre que les cinq cartes ne doivent pas être lues séparément.
@@ -251,7 +273,7 @@ C’est **l’emplacement du sanctuaire perdu**.
 > 
 > Son doigt vient se poser exactement à l’intersection.
 > 
-> « C’est là que vous devez aller.
+> « C’est là que vous devez aller. »
 
 # 🧭 Interprétation MJ proposée
 
@@ -267,7 +289,9 @@ C’est **l’emplacement du sanctuaire perdu**.
 > 
 > Une réussite rapide l’impressionne sincèrement.
 > 
-> Un échec ne modifie en rien sa volonté de leur confier la mission.# 🔒 Secret de conception
+> Un échec ne modifie en rien sa volonté de leur confier la mission.
+
+# 🔒 Secret de conception
 
 > [!danger] 🔒 MJ uniquement  
 > Les anciens gardiens ont volontairement conçu ce système pour qu’aucune carte prise isolément ne puisse révéler l’emplacement du sanctuaire.
@@ -291,7 +315,7 @@ Les tests servent uniquement à fournir des indices s’ils bloquent.
 | Recherche                             | Test                        | Difficulté | Indice                                                                                                                     |
 | ------------------------------------- | --------------------------- | ---------- | -------------------------------------------------------------------------------------------------------------------------- |
 | Comprendre la disposition élémentaire | [[🪨Terre]] + [[🪨Taoïsme]] | Moyen      | La Terre occupe traditionnellement le centre ; Bois, Feu, Métal et Eau correspondent aux quatre directions.                |
-| Examiner la cohérence géographique    | [[💧Eau]] + [[💧Survie]]    | Moyen      | Seule la carte de la Terre semble être cohérente et ressemblerait même à certaines région du au nord des Terre du Zhongguo |
+| Examiner la cohérence géographique    | [[💧Eau]] + [[💧Survie]]    | Moyen      | Seule la carte de la Terre semble être cohérente et ressemblerait même à certaines régions au nord des terres du Zhongguo |
 
 
 ---
@@ -305,7 +329,7 @@ Les tests servent uniquement à fournir des indices s’ils bloquent.
 
 → Permet d’identifier les cinq éléments.
 
-### Quatrième indice
+### Deuxième indice
 
 Une fois les cartes correctement placées :
 

@@ -1,3 +1,9 @@
+---
+type: pj
+statut: a-relire
+public: joueurs
+aventure: cinq-legendes
+---
 # 👤 Alchimiste
 
 **Stat Bloc :** [[📊 Alchimiste - Stat Bloc]]

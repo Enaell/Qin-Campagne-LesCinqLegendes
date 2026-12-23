@@ -1,3 +1,9 @@
+---
+type: pj
+statut: a-relire
+public: mj
+aventure: cinq-legendes
+---
 
 - [[#👤 Soldat — vérités et secrets]]
 - [[#👤 Espionne — vérités et secrets]]
@@ -62,7 +68,7 @@ Et cette petite erreur, vieille de plus de vingt ans, peut finalement être le f
 
 ##  [[👤 Soldat]] — vérités et secrets
 
-Le Soldat a effectivement participé à **Changping** alors qu’il était un jeune officier. Son mentor, le général fictif **Han Ru**, commandait une formation subordonnée à l’état-major du Zhao. Gravement blessé avant l’effondrement final, Han Ru fut évacué vers l’arrière ; le Soldat reçut personnellement l’ordre de l’accompagner. C’est la raison principale pour laquelle tous deux échappèrent au sort de l’essentiel de leur armée. Le traumatisme et la reconstruction militaire du Zhao deviennent le socle de toute la carrière du PJ. Le Livre de Base présente bien le Zhao comme une puissance militaire en reconstruction après Changping, dont la cavalerie dépend notamment d’un approvisionnement considérable en chevaux.
+Le Soldat a effectivement participé à **Changping** alors qu’il était un jeune officier. Son mentor, le général **Han Ru**, commandait une formation subordonnée à l’état-major du Zhao. Gravement blessé avant l’effondrement final, Han Ru fut évacué vers l’arrière ; le Soldat reçut personnellement l’ordre de l’accompagner. C’est la raison principale pour laquelle tous deux échappèrent au sort de l’essentiel de leur armée. Le traumatisme et la reconstruction militaire du Zhao deviennent le socle de toute la carrière du PJ.
 
 Han Ru n’était pas innocent de toute politique : dans les années suivantes, il devint l’un des représentants les plus virulents du courant militaire hostile à l’influence croissante des marchands. Il souhaitait notamment reprendre à certains fournisseurs privés le contrôle de l’approvisionnement militaire et dénonçait les pressions exercées sur la cour.
 
@@ -109,7 +115,7 @@ Qiao Wen engagea une bande de brigands liée au **Clan de la Griffe Brisée** af
 
 Il porte donc une responsabilité réelle dans le massacre, même s’il n’a jamais personnellement connu le nom de la famille.
 
-L’assassin de la [[🛕Montagne du Tambour]] qui recueillit l’enfant surveillait la Griffe Brisée dans le cadre d’un contrat totalement indépendant. Il assista à sa fuite et à la mort d’un de ses poursuivants, puis décida de la sauver. Ce lien permet de rattacher naturellement l’Espionne à l’organisation dont venait autrefois [[🦋Shen Tai]], sans que le personnage connaisse encore l’importance de cette filiation dans la campagne. La campagne établit en effet Shen Tai comme un ancien assassin de la Montagne du Tambour devenu l’un des cinq héros légendaires.
+L’assassin de la [[🛕Montagne du Tambour]] qui recueillit l’enfant surveillait la Griffe Brisée dans le cadre d’un contrat totalement indépendant. Il assista à sa fuite et à la mort d’un de ses poursuivants, puis décida de la sauver. Ce lien permet de rattacher naturellement l’Espionne à l’organisation dont venait autrefois [[🦋Shen Tai]], sans que le personnage connaisse encore l’importance de cette filiation dans la campagne. Shen Tai était un assassin de la Montagne du Tambour avant de devenir l’un des cinq héros légendaires.
 
 Les années de vengeance de l’Espionne lui permirent de retrouver plusieurs membres de la bande, mais jamais Qiao Wen. L’un d’eux lui révéla seulement que l’attaque avait été **commanditée** et que leur groupe travaillait régulièrement pour des intermédiaires marchands.
 
@@ -143,7 +149,7 @@ L’Exorciste n’a **aucun passé caché avec [[👑Sung Cho-Kuan]] ou la guild
 
 C’est volontaire.
 
-Les perturbations qu’il ressent depuis quelque temps sont les conséquences indirectes de l’affaiblissement de la prison de [[🐍Huò shé]]. Lorsque [[🐒Sun WuKong]] a brisé sa propre part du sceau, le Grand Serpent a retrouvé suffisamment d’influence pour atteindre progressivement les autres porteurs et perturber l’ordre spirituel du monde. La campagne établit précisément que la rupture de ce premier sceau permet au démon de recommencer à influencer ses futurs libérateurs et victimes.
+Les perturbations qu’il ressent depuis quelque temps sont les conséquences indirectes de l’affaiblissement de la prison de [[🐍Huò shé]]. Lorsque [[🐒Sun WuKong]] a brisé sa propre part du sceau, le Grand Serpent a retrouvé suffisamment d’influence pour atteindre progressivement les autres porteurs et perturber l’ordre spirituel du monde.
 
 Les phénomènes rencontrés par l’Exorciste ne sont donc pas tous directement provoqués par Huò Shé. C’est plus subtil : son influence **aggrave les déséquilibres déjà existants**.
 
@@ -183,7 +189,7 @@ Son expérience des Xiongnu est réelle mais essentiellement pratique. Il conna�
 
 Son ancien contact avec [[👑Sung Cho-Kuan]] est également authentique.
 
-Lorsqu’il était encore un marchand en pleine ascension, [[👑Sung Cho-Kuan]] allait personnellement dans les steppes négocier les chevaux qui allaient faire sa fortune. Le Livre de Base en fait explicitement l’origine de son ascension et de son rôle de principal fournisseur de l’armée.
+Lorsqu’il était encore un marchand en pleine ascension, [[👑Sung Cho-Kuan]] allait personnellement dans les steppes négocier les chevaux qui allaient faire sa fortune.
 
 L’épisode de la tempête et des salaires versés aux familles est vrai.
 

@@ -241,7 +241,7 @@ Choisir au maximum un incident si la séance a besoin d'un peu d'espace :
 | Des marchands revenant du nord signalent que les patrouilles de Yanshan se font rares.                       | Premier indice politique.                      |
 | Une charrette brisée bloque partiellement la route.                                                          | Coopération et rencontre sans combat.          |
 | Des traces de sanglier traversent le campement.                                                              | Courte tension ou scène de chasse.             |
-| Deux voleurs se présente comme des voyageurs et tenterons de prendre quelques biens au convoi durant la nuit | Vigilance, mettre les PJs sur leur garde       |
+| Deux voleurs se présentent comme des voyageurs et tenteront de prendre quelques biens au convoi durant la nuit | Vigilance, mettre les PJs sur leur garde       |
 | Rien ne se produit.                                                                                          | Conserver du temps pour le village et Yanshan. |
 
 > [!caution] 🚫 À éviter
@@ -512,7 +512,7 @@ Le lendemain, le groupe reprend la route de [[Yanshan]].
 
 > Les murailles de Yanshan ne sont encore qu'une ligne sombre sur l'horizon lorsque plusieurs colonnes de poussière apparaissent au loin.
 
-Sur un jet de perception réussit : 
+Sur un test de Perception réussi : 
 > Elles se déplacent vers le sud-est, loin de la ville : une troupe importante, accompagnée de chariots, vient manifestement de quitter la frontière.
 > Lorsque le vent tourne, le grondement assourdi de centaines de pas et de sabots vous parvient avec retard.
 
@@ -626,8 +626,8 @@ Ne jamais faire reposer le soupçon sur un indice unique. Choisir ou laisser dé
 | -------------------------------------------------- | ----------------------------------------- | --------------------: | ------------------------------------------------------------------------------ |
 | Sentir que Mok Shi Min récite une version préparée | [[🪨Empathie]]                            |             Difficile | Son calme se crispe sur les disparitions et l'escorte.                         |
 | Examiner les registres de la ville                 | [[🌳Bureaucratie]] ou [[🌳Investigation]] |        Très Difficile | Des rapports manquent ou ont été recopiés après coup.                          |
-| Inspecter les hommes de Wan Yei                    | [[🌳Perception]] ou expérience militaire  |              Standard | Plusieurs ne se comportent pas comme des soldats réguliers.                    |
-| Interroger discrètement les habitants              | [[🔥Éloquence]] ou [[💧Discrétion]]       |              Standard | La brume et les disparitions sont connues de tous.                             |
+| Inspecter les hommes de Wan Yei                    | [[🌳Perception]] ou expérience militaire  |              Moyen | Plusieurs ne se comportent pas comme des soldats réguliers.                    |
+| Interroger discrètement les habitants              | [[🔥Éloquence]] ou [[💧Discrétion]]       |              Moyen | La brume et les disparitions sont connues de tous.                             |
 | Vérifier l'ordre de départ du commandant           | [[🌳Bureaucratie]]                        |        Très Difficile | Le document paraît régulier, mais son urgence et son circuit sont inhabituels. |
 
 Un échec ne signifie pas que tout paraît normal : il peut coûter du temps, attirer l'attention de Mok Shi Min ou ne fournir qu'une impression difficile à prouver.
@@ -908,8 +908,8 @@ La réussite des PJ au village n'est donc jamais annulée : ils reconnaissent un
 
 | Action | Test | Difficulté conseillée | Résultat |
 |---|---|---:|---|
-| Comparer leurs récits | [[🪨Empathie]] ou [[🌳Investigation]] | Standard | Leurs versions de la poursuite se contredisent. |
-| Observer leur dispositif | [[🌳Perception]] ou expérience militaire | Standard | Ils préparent l'encerclement du convoi. |
+| Comparer leurs récits | [[🪨Empathie]] ou [[🌳Investigation]] | Moyen | Leurs versions de la poursuite se contredisent. |
+| Observer leur dispositif | [[🌳Perception]] ou expérience militaire | Moyen | Ils préparent l'encerclement du convoi. |
 | Fouiller discrètement leur équipement | [[💧Larcins]] ou [[💧Discrétion]] | Difficile | Marques du clan, paiements récents ou matériel non réglementaire. |
 | Surveiller leur camp | [[💧Discrétion]] | Opposition | Un échange codé ou une préparation d'armes est observé. |
 | Les soumettre à une fausse information | [[🔥Comédie]] ou [[🔥Éloquence]] | Opposition | Leur réaction révèle ce qui les intéresse réellement. |
