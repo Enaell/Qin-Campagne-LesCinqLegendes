@@ -109,3 +109,7 @@ Toutes les caractéristiques de l'arme sont débloquées
 | Pouvoirs                 |                                               — |                                    — |                            **1** |                                                    **Tous** |
 | Résonance principale     |                                               — |                                    ✅ |                                ✅ |                                                           ✅ |
 | Résonance secondaire     |                                               — |                                    — |                                ✅ |                                                           ✅ |
+
+## Autres artefacts
+
+Règles officielles, distinctes des armes légendaires de la campagne : [[Objets de légende]] et [[Objets célestes]].
