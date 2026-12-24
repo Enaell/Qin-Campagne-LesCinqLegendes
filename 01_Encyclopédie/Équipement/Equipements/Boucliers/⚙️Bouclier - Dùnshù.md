@@ -1,3 +1,9 @@
+---
+type: regle
+statut: actif
+public: joueurs
+source: "LdB p. 258-260"
+---
 # Bouclier - [[⚙️Dùnshù (Bouclier)|⚙️Dùnshù]]
 
 Talent consacré aux boucliers.

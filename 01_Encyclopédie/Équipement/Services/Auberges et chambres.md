@@ -1,3 +1,9 @@
+---
+type: regle
+statut: actif
+public: joueurs
+source: "LdB p. 263-265"
+---
 # Auberges et chambres
 
 Prix indiqués dans l’ordre **basse qualité / ordinaire / de luxe**.

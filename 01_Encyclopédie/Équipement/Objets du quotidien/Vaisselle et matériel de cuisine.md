@@ -1,3 +1,9 @@
+---
+type: regle
+statut: actif
+public: joueurs
+source: "LdB p. 261-263"
+---
 # Vaisselle et matériel de cuisine
 
 | Objet | Prix | Objet | Prix |

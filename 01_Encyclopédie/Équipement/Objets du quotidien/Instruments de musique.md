@@ -1,3 +1,9 @@
+---
+type: regle
+statut: actif
+public: joueurs
+source: "LdB p. 261-263"
+---
 # Instruments de musique
 
 | Instrument | Prix | Instrument | Prix |

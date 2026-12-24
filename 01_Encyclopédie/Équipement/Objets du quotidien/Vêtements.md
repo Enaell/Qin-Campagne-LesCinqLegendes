@@ -1,3 +1,9 @@
+---
+type: regle
+statut: actif
+public: joueurs
+source: "LdB p. 261-263"
+---
 # Vêtements
 
 Prix indiqués dans l’ordre **mauvaise qualité / ordinaire / de luxe**. Pour les vêtements de luxe, le montant indiqué est un minimum.

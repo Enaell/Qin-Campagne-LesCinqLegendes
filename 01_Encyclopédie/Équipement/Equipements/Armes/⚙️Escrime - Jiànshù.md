@@ -1,3 +1,9 @@
+---
+type: regle
+statut: actif
+public: joueurs
+source: "LdB p. 258-260"
+---
 # Escrime - [[⚙️Jiànshù (Escrime)|⚙️Jiànshù]]
 
 Talent consacré aux épées et sabres.

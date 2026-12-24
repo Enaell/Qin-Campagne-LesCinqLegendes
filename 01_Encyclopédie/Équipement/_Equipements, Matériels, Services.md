@@ -1,3 +1,9 @@
+---
+type: index
+statut: actif
+public: joueurs
+source: "LdB p. 258-265"
+---
 ## Equipements, Matériels, Services
 
 - [[_Equipements]]

@@ -1,3 +1,9 @@
+---
+type: regle
+statut: actif
+public: joueurs
+source: "LdB p. 258-260"
+---
 # Armes de jet - [[⚙️Lancer]]
 
 Talent permettant d’utiliser certaines armes comme projectiles.

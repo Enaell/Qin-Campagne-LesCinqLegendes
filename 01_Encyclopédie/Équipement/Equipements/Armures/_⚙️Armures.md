@@ -1,9 +1,15 @@
+---
+type: index
+statut: actif
+public: joueurs
+source: "LdB p. 260-261"
+---
 
 ## Règles rapides
 
 - **Protection** : se retranche aux dégâts reçus.
 - **Solidité** : résistance de l’armure lorsqu’on tente de la briser.
-- **Encombrement** : pour les actions demandant une grande liberté de mouvement, le malus est égal à **Protection de l’armure - Métal du personnage**, si le résultat est positif.
+- **Encombrement** : pour les actions demandant une grande liberté de mouvement, le malus est égal à **Protection de l’armure - Métal du personnage**, si le résultat est positif. Ce malus augmente d’autant la difficulté du Test.
 
 ## Armures
 

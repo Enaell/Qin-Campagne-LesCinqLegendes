@@ -1,3 +1,9 @@
+---
+type: regle
+statut: actif
+public: joueurs
+source: "LdB p. 263"
+---
 # Monnaies
 
 Les prix des équipements et des services sont indiqués en **pièces**.
@@ -10,4 +16,4 @@ Quelques formes de monnaies citées :
 - **Yibi** : pièce en forme de cauri, principalement utilisée au Chu.
 - **Sapèque** : pièce ronde percée d’un trou carré, monnaie du Qin.
 
-Des lingots d’argent d’environ une once sont également utilisés comme monnaie. Un tel lingot vaut **1 000 pièces**.
+Des lingots d’argent d’environ une once sont également utilisés comme monnaie. Un tel lingot, le **tael**, vaut **1 000 pièces**.

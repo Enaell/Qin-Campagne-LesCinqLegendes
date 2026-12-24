@@ -1,3 +1,9 @@
+---
+type: regle
+statut: actif
+public: joueurs
+source: "LdB p. 258-260"
+---
 # Bâton - [[⚙️Bàngshù (Bâton)|⚙️Bàngshù]]
 
 Talent consacré aux bâtons de combat.
