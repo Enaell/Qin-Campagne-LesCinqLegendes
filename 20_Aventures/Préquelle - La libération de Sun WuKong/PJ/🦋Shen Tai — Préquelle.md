@@ -93,6 +93,7 @@ Pas de Force insufflée, pas de Mille Abeilles : Shen Tai ne transforme pas son 
 
 ## 🎒 Équipement
 
+- [[Ordre de mission de Shen Tai]]
 - plusieurs bishou — [[⚙️Dagues - Daoshu]]
 - étui permettant d'accéder rapidement aux couteaux de jet
 - [[⚙️Vêtements épais]]

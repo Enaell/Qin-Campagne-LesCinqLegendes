@@ -6,6 +6,8 @@ statut: pret
 
 ## 📌 Résumé
 
+L’aventure commence par l’[[Ordre de mission de Shen Tai]], remis à son joueur.
+
 Cette première partie ouvre le [[One-shot — La libération de Sun Wu Kong]].
 
 Les quatre jeunes héros — [[☄️Fu Hao — Préquelle|☄️Fu Hao]], [[🦋Shen Tai — Préquelle|🦋Shen Tai]], [[🏹Wei Song — Préquelle|🏹Wei Song]] et [[🍶Sima Zian — Préquelle|🍶Sima Zian]] — arrivent en fin d’après-midi au **village de Wǔsè**, installé au pied de la [[🛕Montagne des Cinq Éléments]].

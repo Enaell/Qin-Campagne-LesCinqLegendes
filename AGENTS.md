@@ -28,6 +28,20 @@ Vault Obsidian d'une campagne du jeu de rôle **Qin** : règles adaptées, lore,
 - **Trois niveaux à ne pas confondre** : ce qui s'est passé (MJ), ce que la légende raconte, ce que les PJ ont découvert.
 - Nouvelle aventure : copier `20_Aventures/_Modèle d'aventure`.
 
+## Où chercher
+
+| Je cherche | Emplacement |
+|---|---|
+| Tests, cartes, combat | `00_Système/Règles de Tests`, `00_Système/Règles de Combat` |
+| Blessures, soins, Chi, expérience | les deux autres dossiers de règles dans `00_Système` |
+| Talents, Taos, manœuvres, styles, magie, dons, faiblesses | `00_Système/Aspects, Capacités, Pouvoirs/<famille>` ; l’index est la note `_…` |
+| Créatures et PNJ génériques | `01_Encyclopédie/Bestiaire`, `01_Encyclopédie/Archétypes PNJ` |
+| Armes légendaires et objets célestes | `10_Univers/Artefacts` |
+| PJ, PNJ, scénario d’une aventure | `20_Aventures/<aventure>/PJ`, `PNJ`, `Scénario` ; commencer par son `_Accueil` |
+| Chiffres d’un personnage | la note `… - Stat Bloc` ou `📊…`, séparée de sa fiche narrative |
+
+Pour le reste, chercher par nom de fichier : il est identique au nom affiché dans les liens.
+
 ## Priorités en cas de conflit
 
 1. La demande de l'auteur.

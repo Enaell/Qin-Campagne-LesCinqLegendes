@@ -9,7 +9,7 @@ import sys
 sys.stdout.reconfigure(encoding="utf-8")
 RACINE = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "..", ".."))
 # Notes contenant volontairement des exemples de liens
-EXEMPTES = ("AGENTS.md", "CLAUDE.md", "README.md", "99_Atelier/Utils/", "99_Atelier/Conventions/", "99_Atelier/Rapport", "99_Atelier/Proposition", "99_Atelier/A trier/", "99_Atelier/A trier/arborescence.md")
+EXEMPTES = ("AGENTS.md", "CLAUDE.md", "README.md", "99_Atelier/Utils/", "99_Atelier/Conventions/", "99_Atelier/Rapport", "99_Atelier/Proposition")
 
 fichiers = []
 for dossier, sous, noms in os.walk(RACINE):

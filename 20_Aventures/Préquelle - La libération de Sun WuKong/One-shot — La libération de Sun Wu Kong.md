@@ -41,8 +41,6 @@ tags:
 | [[04 - Retour à la Montagne des Cinq Éléments]] | Soupçons, Cercle de Contrainte, descente vers la prison et épilogue. |
 | [[05 - Combat dans la prison de Sun WuKong]] | Guo Yun possédé, rituel à interrompre, brèche démoniaque et Taotiè. |
 
-Voir aussi [[Préparation]].
-
 ---
 
 ## 🔒 Ce qui est acquis pour la suite
