@@ -1,3 +1,8 @@
+---
+type: creature
+statut: pret
+public: mj
+---
 # 👹 Chi Mei
 
 **Type / espèce :** [[_👹 Démons - Èmó]]

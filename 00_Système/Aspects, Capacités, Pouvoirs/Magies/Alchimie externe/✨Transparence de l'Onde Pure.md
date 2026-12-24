@@ -20,6 +20,6 @@ source: "Livret écran p. 20"
 | Coût en Chi | 16 |
 | Amélioration | Pour chaque tranche de 3 points de Chi dépensée en plus, la durée augmente d'une heure pleine. |
 
-Celui qui boit cette potion devient aussi invisible que l'eau la plus claire. Il ne laisse ni traces de pas, ni reflet, ni odeur ; il se déplace dans un silence parfait et ne déplace pas d'air. Aucun Test ne permet de le repérer, pas même avec un équilibre Yin/Yang.
+Celui qui boit cette potion devient aussi invisible que l'eau la plus claire. Il ne laisse ni traces de pas, ni reflet, ni odeur ; il se déplace dans un silence parfait et ne déplace pas d'air. Aucun Test ne permet de le repérer, pas même avec une réussite critique.
 
 Il ne peut utiliser ni objet ni arme, qui trahiraient sa présence. Si quelqu'un le heurte, il ne sent qu'un courant d'air froid et mouvant.

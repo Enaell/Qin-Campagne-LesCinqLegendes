@@ -2,7 +2,7 @@
 type: regle
 statut: relu
 public: mj
-source: "Livret écran p. 29-31"
+source: "Livret écran p. 29-31 ; Mythes et animaux fantastiques p. 39-41"
 ---
 # Objets célestes
 
@@ -40,6 +40,9 @@ Le porteur dépense le Chi normal d’un Tao ou d’un sort octroyé. S’il le 
 | **Manteau de Plumes de Grue** | 10 | Terre +1 | Tao des Six Directions 4, du Pas léger 3 ; protection 3 sans encombrement | 15 |
 | **Collier de la Lune** | 6 | Feu +1 | Tao de la Présence sereine 4, de l’Œil intérieur 2 ; effet du [[✨Le Parfum du Lotus]] ; Don Beauté troublante. Ne s’éveille que porté par une femme | 20 |
 
+- **Jiànlóng** (épée-dragon) : Chi 16 ; dégâts 5 ; Tao du Souffle destructeur 4, des Six Directions 2 ; Renommée 50. Elle dort dans la queue d’un [[🐉 Lóng]].
+- **Vêtement en laine de mouton-tonnerre** : Chi 8 ; Eau +1 ; protection 2 ; immunise à la foudre, à la chaleur (jusqu’à 100 °C) et au froid (jusqu’à −60 °C) ; Tao des Six Directions 3, du Pas léger 2, de la Présence sereine 3 ; Renommée 20. Voir [[🐏 Tiàn yáng]].
+- **Statuette de renard** en jade, offerte par [[🎭 Chan Juan]] : Chi 5 ; Don Aimé de la Nature ; +2 aux Tests d’Empathie ; Renommée 5.
 - **Feu-ardent** : sabre forgé par des immortels pour un esprit xiongnu à la fin de la dynastie Yin. Perdu depuis la mort du chef barbare qui le portait.
 - **Manteau de Plumes de Grue** : laissé par une nymphe céleste à son fils mortel. On le dirait chez les Ferventes Prêtresses, faction du *jiang hu*.
 - **Collier de la Lune** : porté, dit-on, par une suivante de Chang-E, puis par la concubine Baosi. Sa trace est perdue.

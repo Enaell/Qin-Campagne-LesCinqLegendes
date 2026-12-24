@@ -1,3 +1,8 @@
+---
+type: creature
+statut: pret
+public: mj
+---
 # 🐋 Kun et Peng
 
 **Type :** [[_🧌🦄 Monstres et Créatures Fabuleuses]]

@@ -5,6 +5,9 @@ tags:
   - qin
   - pouvoir-occulte
   - creature-surnaturelle
+statut: actif
+public: mj
+source: "Mythes et animaux fantastiques"
 ---
 
 # 🌑 Illusion
@@ -15,7 +18,7 @@ Grâce à ce pouvoir, une créature peut créer un faux-semblant de réalité, c
 
 ## Règle
 
-Lorsqu’un humain est confronté à une telle illusion, il fait un **Test en Opposition de Terre + Perception** contre le niveau dans ce pouvoir de la créature.
+Lorsqu’un humain est confronté à une telle illusion, il fait un **Test de Terre + Perception** contre un **SR (niveau d’Illusion − 3) + Carte MJ**.
 
 - **En cas de réussite :** la victime comprend que la réalité est différente de ce qu’elle voit et cette prise de conscience lui permet de passer outre la chimère.
 - **En cas d’échec :** la victime prend l’illusion pour la réalité et agit en fonction de ce qu’elle croit percevoir.

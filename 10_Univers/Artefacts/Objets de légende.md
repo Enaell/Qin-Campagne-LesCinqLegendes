@@ -2,7 +2,7 @@
 type: regle
 statut: relu
 public: mj
-source: "Livret écran p. 25-28"
+source: "Livret écran p. 25-28 ; Mythes et animaux fantastiques p. 50, 62"
 ---
 # Objets de légende
 
@@ -52,6 +52,13 @@ Le Don ou la Faiblesse vient souvent d’un ancien propriétaire et peut dispara
 - **Poigne-de-Fer** : brassard que de grands généraux auraient porté, dont Bai Qi et Sun Bin.
 - **Manteau de Jun Cheng** : long manteau rouge et noir offert à un marquis généreux de la dynastie Yin.
 - **Flûte de la Bambouseraie** : jouet rustique imprégné de l’affection d’une femme pour les enfants de son village.
+
+## Objets des yao
+
+| Objet | Effets | Renommée |
+|---|---|---:|
+| **Brise-armure** (masse de [[🎭 Qiang Jing]]) | Dégâts 5, solidité 13 | 15 |
+| **Lames-tigres** de [[🎭 Tie Hu]] | Solidité 13 ; au choix du porteur : +1 au Talent martial, ou +2 à l’initiative, ou +2 aux dégâts | 20 |
 
 ## À faire plus tard
 

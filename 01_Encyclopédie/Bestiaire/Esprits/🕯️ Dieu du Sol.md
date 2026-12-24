@@ -1,3 +1,8 @@
+---
+type: creature
+statut: pret
+public: mj
+---
 # 🕯️ Dieu du Sol
 
 **Type / espèce :** [[_🕯️ Esprits divers]]

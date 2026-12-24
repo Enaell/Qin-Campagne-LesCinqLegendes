@@ -82,6 +82,7 @@ Ils visent l'immortalité et prennent la forme propre à chaque alchimiste (liqu
 - [[✨La Chair de la Montagne|La Chair de la Montagne]] - Densifie la peau et la chair, accordant une protection de 3 contre les agressions physiques.
 - [[✨Apaiser la Fureur du Monde|Apaiser la Fureur du Monde]] - Protège contre un Élément choisi et rend les techniques magiques élémentaires plus difficiles à employer contre l’utilisateur.
 - [[✨Respirer l'Haleine du Dragon|Respirer l'Haleine du Dragon]] - Rend les parties du corps enduites insensibles aux flammes et aux brûlures, sans protéger les vêtements ni les zones non couvertes.
+- [[✨Le Sang qui anime l’Argile|Le Sang qui anime l’Argile]] - Donne vie à une statue de céramique.
 
 ## Légendaire (5)
 

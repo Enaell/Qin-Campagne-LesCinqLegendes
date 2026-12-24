@@ -162,3 +162,7 @@ Seul le **petit bouclier rond** permet l’utilisation des Manœuvres.
 - [[⚔️Parade tournoyante]] — **inféré** — *si l’objet peut raisonnablement servir à parer puis riposter*
 - [[⚔️Repousser]] — **inféré** — *si l’objet permet une poussée ou une frappe d’impact*
 - [[⚔️Étranglement]] — **inféré** — *si l’objet est long, flexible ou permet de comprimer la gorge*
+
+## Styles
+
+Voir [[_⚔️Styles]].

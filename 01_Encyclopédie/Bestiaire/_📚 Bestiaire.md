@@ -9,8 +9,6 @@ Cet index regroupe les animaux, esprits, morts-vivants, démons et créatures fa
 ## Faune du Zhongguo
 
 - [[_🐾 Faune du Zhongguo]]
-- [[🐎 Cheval|Chevaux]]
-- [[🐍 Serpent venimeux|Serpents]]
 - [[🦅 Aigle]]
 - [[🐂 Bœuf - Buffle]]
 - [[🦌 Cerf]]
@@ -80,6 +78,21 @@ Cet index regroupe les animaux, esprits, morts-vivants, démons et créatures fa
 - [[_🦊 Yao]]
 - [[🦊 Yao renard]]
 - [[🦊 Yao serpent]]
+- [[🎭 Jun Lin]]
+- [[🎭 Qiang Jing]]
+- [[🎭 Li Mao]]
+- [[🎭 Fen Zhu]]
+- [[🎭 Zhuo Shi]]
+- [[🎭 Chan Juan]]
+- [[🎭 Pa Xing]]
+- [[🎭 Hui Náo]]
+- [[🎭 Tie Hu]]
+- [[🎭 Tien Guo]]
+- [[🎭 Nan Kan]]
+- [[🎭 Lao Shu]]
+- [[🎭 Sabreur à la Face tigrée]]
+- [[🎭 Zhu Cha]]
+- [[La Compagnie des Esprits-animaux]]
 
 ## Monstres et Merveilles
 
@@ -94,7 +107,6 @@ Cet index regroupe les animaux, esprits, morts-vivants, démons et créatures fa
 - [[🐲 Nián]]
 - [[🦊 Pi]]
 - [[🦁 Pixiu]]
-- [[🐛 Wúgong suì]]
 - [[🐛 Wúgong suì]]
 - [[🪓 Xing Tiàn]]
 - [[🕊️ Jian]]
@@ -112,3 +124,8 @@ Cet index regroupe les animaux, esprits, morts-vivants, démons et créatures fa
 
 - [[✨ Êtres célestes et fabuleux]]
 - [[🔥 Fenghuang]]
+- [[🐉 Lóng]]
+- [[👼 Tiàn nü]]
+- [[🦢 Hè]]
+- [[🐴 Lóng ma]]
+- [[🐏 Tiàn yáng]]

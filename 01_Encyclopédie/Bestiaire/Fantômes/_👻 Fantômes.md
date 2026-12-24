@@ -1,3 +1,8 @@
+---
+type: index
+statut: pret
+public: mj
+---
 # 👻 Fantômes
 
 Les fantômes sont des âmes qui refusent ou ne parviennent pas à quitter le monde des vivants. Ils peuvent rester liés au lieu de leur mort, à un endroit important pour eux, ou errer librement lorsqu’ils étaient déjà voyageurs de leur vivant.

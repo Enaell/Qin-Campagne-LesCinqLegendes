@@ -47,6 +47,8 @@ L'exorciste protège les vivants contre fantômes, morts-vivants et démons. Il 
 - [[✨Sceau entre la Terre et le Ciel|Sceau entre la Terre et le Ciel]] - Trace un piège qui emprisonne les créatures surnaturelles dans une zone et permet d’appeler sur elles un éclair céleste.
 - [[✨Questionner l'Au-delà|Questionner l'Au-delà]] - Force une créature captive à répondre sincèrement à une question, au risque d’un violent contrecoup spirituel.
 - [[✨Rituel d'Exorcisme|Rituel d'Exorcisme]] - Affronte l’essence d’une créature incorporelle par des attaques spirituelles répétées jusqu’à sa destruction définitive ou son évasion.
+- [[✨Défier le verdict de la Mort|Défier le verdict de la Mort]] - Crée un jiang shi à partir d’un cadavre.
+- [[✨La Poigne spirituelle|La Poigne spirituelle]] - Saisit et paralyse un être surnaturel.
 
 ## Légendaire (5)
 

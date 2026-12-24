@@ -1,3 +1,8 @@
+---
+type: index
+statut: pret
+public: mj
+---
 
 ## 🐾 Créatures dangereuses / neutres
 
