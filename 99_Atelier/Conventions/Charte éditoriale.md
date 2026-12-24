@@ -35,7 +35,7 @@ Pour les scénarios, le détail se trouve dans [[Template Scenario]]. Ce qui sui
 
 | Propriété | Valeurs |
 |---|---|
-| `type` | pj, pnj, stat-bloc, lieu, faction, creature, arme-legendaire, regle, scenario, acte, chronologie, index, convention, aide-de-jeu |
+| `type` | pj, pnj, stat-bloc, lieu, faction, creature, arme-legendaire, regle, scenario, acte, chronologie, index, convention, aide-de-jeu, accueil |
 | `statut` | brouillon, a-relire, relu, pret, actif |
 | `public` | mj, joueurs |
 | `aliases`, `tags` | listes ; `tags` sans crochets |

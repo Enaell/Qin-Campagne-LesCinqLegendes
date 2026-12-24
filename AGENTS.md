@@ -12,6 +12,8 @@ Vault Obsidian d'une campagne du jeu de rôle **Qin** : règles adaptées, lore,
 | Toucher à une règle ou à des chiffres | `99_Atelier/Conventions/Sources des règles.md` |
 | Créer une fiche | le gabarit adapté dans `99_Atelier/Utils/Templates/` |
 
+La porte d’entrée du vault est `_Accueil.md`. Ajouter à la page d’accueil concernée toute nouvelle note importante.
+
 ## Organisation
 
 | Dossier | Contenu |

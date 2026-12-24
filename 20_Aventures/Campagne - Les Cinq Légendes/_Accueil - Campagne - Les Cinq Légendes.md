@@ -2,5 +2,48 @@
 type: accueil
 statut: relu
 public: mj
+aventure: cinq-legendes
 ---
 # Campagne - Les Cinq Légendes
+
+> [!danger] MJ uniquement
+
+Des générations après la [[_Accueil - Préquelle - La libération de Sun WuKong|préquelle]], les héritiers des Cinq Légendes redécouvrent leur histoire. L’enjeu de fond et les fins possibles : [[Sceaux et fins de campagne]].
+
+## Scénario
+
+| Partie | Contenu | État |
+|---|---|---|
+| [[_Acte 1 - L'Escorte de la princesse|Acte I — L’Escorte de la princesse]] | [[00_Ouverture - Audience de Jinyan|Ouverture]] · [[01 - De Jinyan à la forêt maudite|Scénario 1]] · [[02 - L'avant-poste et les Faucons du Désert|Scénario 2]] | écrit |
+| [[Complot_Capitale_Zhao|Acte II — Complot dans la capitale]] | enquête au Zhao | à écrire |
+| [[Combat_Final_Huo_She|Acte III — Combat final]] | affrontement avec Huò shé | à écrire |
+| Transversal, actes I et II | [[Mission - Le Mausolée de Fu Hao]] · [[Combat_Fu_Hao|Rencontre avec Fu Hao]] | combat à revoir |
+
+## Personnages joueurs
+
+- [[_🎭 Personnages Joueurs (PJs)|Vue d’ensemble du groupe]] : [[👤 Espionne]] · [[👤 Soldat]] · [[👤 Exorciste]] · [[👤 Archer]] · [[👤 Alchimiste]]
+- [[_ 🔒Révélations Histoires et Secrets PJs|Histoires et secrets des PJ]]
+- Héritages : [[🦋Shen Tai — Héritage|Shen Tai]] · [[🏹Wei Song — Héritage|Wei Song]] · [[🍶Sima Zian — Héritage|Sima Zian]]
+
+## PNJ
+
+| Rôle | Fiches |
+|---|---|
+| Alliance Zhao–Xiongnu | [[🎭Hua Mingyue]] · [[👤Jin Hang]] · [[🎭Sargaï]] · [[👤Djarga]] · [[👑Chagok]] · [[Yuan Shu]] · [[👑Zhao Daoxiangwang]] |
+| Complot | [[👑Sung Cho-Kuan]] · [[👑Cheng Jiao]] · [[Wan Yei]] · [[Mok Shi Min]] |
+| Surnaturel | [[☄️Fu Hao — Démone|Fu Hao]] · [[🐒Sun WuKong]] · [[🐍Huò shé]] |
+| Autres | [[👤Fan Yuqi]] · [[👤Fen Shudi]] · [[👤Qiao Wen]] · [[👤Bruine de Printemps]] · [[Xiao Mei]] |
+| Brigands et revenantes | [[Chef de la Griffe Brisée]] · [[Brigand d’élite de la Griffe Brisée]] · [[Brigand épéiste]] · [[Brigand archer]] · [[Épouse de Fu Hao - Revenante nuptiale]] |
+
+## Factions et lieux
+
+- Factions : [[Clan de la griffe brisée]] · [[🏮Cheng Jiao et Quzhi]]
+- Lieux de l’acte I : [[Résidence du gouverneur de Jinyan]] · [[Village de pêcheurs]] · [[Yanshan]] · [[Forêt maudite de Fu Hao]] · [[Avant-poste abandonné]] · [[Camp de la Griffe Brisée]] · [[Mausolée de Fu Hao]] · [[Camp des Faucons du Désert]]
+
+## Armes légendaires
+
+[[📊Stats Cœur-de-Montagne|Cœur-de-Montagne]] · [[📊Stats Ailes Ecarlates|Ailes Écarlates]] · [[📊Stats Brasier des Steppes|Brasier des Steppes]] · [[📊Stats Cape des Brumes|Cape des Brumes]] · [[📊Stats Bâton aux Dix Mille Formes|Bâton aux Dix Mille Formes]]
+
+## Notes de travail anciennes
+
+Courtes et antérieures aux décisions récentes, à retravailler : [[Synopsis_Global]] · [[Arcs_Narratifs]] · [[Timeline]] · [[VisualTimeline]].
