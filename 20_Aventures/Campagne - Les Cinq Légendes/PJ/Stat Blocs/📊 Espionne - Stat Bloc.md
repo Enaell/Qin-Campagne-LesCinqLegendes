@@ -31,8 +31,8 @@ aventure: cinq-legendes
 
 ### 🎭 Don & Faiblesse :
 
-- **Don : Beauté troublante** — 1 fois par jour peut changer une carte de [[🔥Séduction|Séduction]] après révélation de la carte MJ 
-- **Faiblesse : Code d’honneur** — refuse de tuer volontairement ou gratuitement un être humain.
+- **Don : [[Dons#Beauté troublante|Beauté troublante]]** — 1 fois par jour peut changer une carte de [[🔥Séduction|Séduction]] après révélation de la carte MJ 
+- **Faiblesse : [[Faiblesses#Code d’honneur|Code d’honneur]]** — refuse de tuer volontairement ou gratuitement un être humain.
 
 ---
 

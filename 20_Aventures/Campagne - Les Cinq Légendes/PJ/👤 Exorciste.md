@@ -14,7 +14,7 @@ L'Exorciste est le **spécialiste mystique** du groupe. Avec [[🪨Terre]] **5**
 
 ## Forces
 
-- **Chi 80**, plus **Pondération de la Tortue** : énorme endurance magique et récupération très rapide.
+- **Chi 80**, plus **[[Dons#Respiration de la Tortue|Respiration de la Tortue]]** : énorme endurance magique et récupération très rapide.
 - [[🪨Alchimie interne]] **4** : soins, régénération, amélioration élémentaire, attaque et protection.
 - [[🪨Exorcisme]] **3** : détection, contrôle, protection et dissipation des créatures surnaturelles.
 - [[🪨Terre]] **5** : très forte affinité mystique.
@@ -45,8 +45,8 @@ L'Exorciste gagne énormément à **préparer** les scènes : talismans avant l'
 
 ## Éléments établis par la fiche
 
-- Don : **Pondération de la Tortue**.
-- Faiblesse : **Obnubilé**.
+- Don : **[[Dons#Respiration de la Tortue|Respiration de la Tortue]]**.
+- Faiblesse : **[[Faiblesses#Obnubilé|Obnubilé]]**.
 - Objectif explicitement indiqué : **ramener l'harmonie dans les Royaumes**.
 - Très forte maîtrise de la magie d'[[🪨Alchimie interne]] et d'[[🪨Exorcisme]].
 

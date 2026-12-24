@@ -31,8 +31,8 @@ aventure: cinq-legendes
 
 ### 🎭 Don & Faiblesse :
 
-- **Don : Pondération de la Tortue** — régénération de Chi doublée lors de la [[🪨Méditation|méditation]] et du sommeil.
-- **Faiblesse : Obnubilé** — veut ramener l'harmonie dans les Royaumes ; doit changer sa carte à la demande du MJ.
+- **Don : [[Dons#Respiration de la Tortue|Respiration de la Tortue]]** — régénération de Chi doublée lors de la [[🪨Méditation|méditation]] et du sommeil.
+- **Faiblesse : [[Faiblesses#Obnubilé|Obnubilé]]** — veut ramener l'harmonie dans les Royaumes ; doit changer sa carte à la demande du MJ.
 
 ---
 

@@ -24,7 +24,7 @@ statut: pret
 ### 🎭 Don & Faiblesse :
 
 - **Don :** —
-- **Faiblesse :** Loyauté du chien — envers [[🎭Hua Mingyue|Hua Mingyue]].
+- **Faiblesse :** [[Faiblesses#Loyauté du Chien|Loyauté du Chien]] — envers [[🎭Hua Mingyue|Hua Mingyue]].
 
 ---
 

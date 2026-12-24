@@ -31,8 +31,8 @@ aventure: cinq-legendes
 
 ### 🎭 Don & Faiblesse :
 
-- **Don : Force du Buffle** — 1 fois par jour peut changer sa carte pour un test de [[⚙️Métal]] après révélation de la carte MJ.
-- **Faiblesse : Loyauté du Chien** — extrêmement fidèle au groupe ; ne peut pas trahir un engagement.
+- **Don : [[Dons#Force du Buffle|Force du Buffle]]** — 1 fois par jour peut changer sa carte pour un test de [[⚙️Métal]] après révélation de la carte MJ.
+- **Faiblesse : [[Faiblesses#Loyauté du Chien|Loyauté du Chien]]** — extrêmement fidèle au groupe ; ne peut pas trahir un engagement.
 
 ---
 

@@ -23,8 +23,8 @@ statut: pret
 
 ### 🎭 Don & Faiblesse :
 
-- **Don :** Témérité du Phénix
-- **Faiblesse :** Disgrâce de Fu Xing
+- **Don :** [[Dons#Témérité du Phénix|Témérité du Phénix]]
+- **Faiblesse :** [[Faiblesses#Disgrâce de Fu Xing|Disgrâce de Fu Xing]]
 
 ---
 

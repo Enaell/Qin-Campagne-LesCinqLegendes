@@ -54,8 +54,8 @@ Son principe de jeu peut se résumer ainsi :
 ## Éléments établis par la fiche
 
 - [[🪨Alchimie externe]] **4** est sa compétence principale.
-- Don : **Sens aiguisés**.
-- Faiblesse : **Curieux comme le Rat**.
+- Don : **[[Dons#Sens aiguisés|Sens aiguisés]]**.
+- Faiblesse : **[[Faiblesses#Curieux comme le Rat|Curieux comme le Rat]]**.
 - [[💧Eau]] **4** et [[🪨Terre]] **4** sont ses Aspects dominants.
 - **Corps 6 / Esprit 6**.
 - **Chi 64**.

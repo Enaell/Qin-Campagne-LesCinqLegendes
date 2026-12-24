@@ -48,8 +48,8 @@ Le Soldat cherche à **imposer la géographie du combat** : garder les ennemis �
 
 ## Éléments établis par la fiche
 
-- Don : **Force du Buffle**.
-- Faiblesse : **Loyauté du Chien**.
+- Don : **[[Dons#Force du Buffle|Force du Buffle]]**.
+- Faiblesse : **[[Faiblesses#Loyauté du Chien|Loyauté du Chien]]**.
 - [[⚙️Métal]] au niveau **5**, valeur légendaire.
 - Formation avancée en armes d'hast et en escrime.
 - Très forte endurance physique.

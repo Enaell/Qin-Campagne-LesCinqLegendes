@@ -24,8 +24,8 @@ statut: pret
 
 ### 🎭 Don & Faiblesse :
 
-- **Don :** Beauté funèbre — leur apparence demeure surnaturellement belle malgré leur mort.
-- **Faiblesse :** Lien à Fu Hao — leur volonté est entièrement subordonnée à la malédiction et à la protection des futures épouses.
+- **Don :** [[Dons#Beauté troublante|Beauté troublante]] (leur beauté demeure malgré la mort)
+- **Faiblesse :** [[Faiblesses#Loyauté du Chien|Loyauté du Chien]] (entièrement soumises à la malédiction, elles protègent les futures épouses)
 
 ---
 

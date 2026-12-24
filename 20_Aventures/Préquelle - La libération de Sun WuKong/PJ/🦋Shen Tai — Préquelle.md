@@ -39,11 +39,11 @@ Sa réserve de Chi est faible : Shen Tai fonctionne parfaitement sans Tao et gar
 
 ## 🎁 Don et Faiblesse
 
-**Don : Don de Nezha**
+**Don : [[Dons#Don de Nezha|Don de Nezha]]**
 
 Shen Tai est ambidextre.
 
-**Faiblesse : Ascèse**
+**Faiblesse : [[Faiblesses#Ascèse|Ascèse]]**
 
 L'éducation reçue au monastère lui impose encore certaines disciplines, habitudes et interdits.
 

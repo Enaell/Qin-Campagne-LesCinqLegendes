@@ -23,7 +23,7 @@ statut: pret
 
 ### 🎭 Don & Faiblesse :
 
-- **Don :** Masque du démon — une fois par scène, peut relancer un test d’Intimidation et conserver le meilleur résultat.
+- **Don :** [[Dons#Masque du Démon|Masque du Démon]]
 - **Faiblesse :** —
 
 ---

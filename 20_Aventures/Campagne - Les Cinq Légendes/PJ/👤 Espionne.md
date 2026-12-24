@@ -45,8 +45,8 @@ Son meilleur schéma est : **observer → infiltrer → manipuler → frapper se
 
 ## Éléments établis par la fiche
 
-- Don : **Beauté troublante**.
-- Faiblesse : **Code d'honneur**.
+- Don : **[[Dons#Beauté troublante|Beauté troublante]]**.
+- Faiblesse : **[[Faiblesses#Code d’honneur|Code d’honneur]]**.
 - Très forte affinité avec [[🔥Feu]] et  [[💧Eau]]
 - Maîtrise exceptionnelle de la discrétion.
 

@@ -31,8 +31,8 @@ aventure: cinq-legendes
 
 ### 🎭 Don & Faiblesse :
 
-- **Don : Discernement de la Kilin** — 1 fois par jour peut changer sa carte pour un test d'[[🌳Investigation|Investigation]] après révélation de la carte MJ.
-- **Faiblesse : Timidité de la Kilin** — 1 fois par jour doit changer sa carte de [[🔥Séduction|Séduction]] ou d'[[🔥Intimidation|Intimidation]] à la demande du MJ.
+- **Don : [[Dons#Discernement de la Kilin|Discernement de la Kilin]]** — 1 fois par jour peut changer sa carte pour un test d'[[🌳Investigation|Investigation]] après révélation de la carte MJ.
+- **Faiblesse : [[Faiblesses#Timidité de la Kilin|Timidité de la Kilin]]** — 1 fois par jour doit changer sa carte de [[🔥Séduction|Séduction]] ou d'[[🔥Intimidation|Intimidation]] à la demande du MJ.
 
 ---
 

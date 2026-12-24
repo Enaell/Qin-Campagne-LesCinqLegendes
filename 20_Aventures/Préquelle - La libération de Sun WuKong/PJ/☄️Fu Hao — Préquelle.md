@@ -40,11 +40,11 @@ Le niveau 2 du Tao du Corps renforcé lui apporte quatre cases permanentes suppl
 
 ## 🎁 Don et Faiblesse
 
-**Don : Patte de l’Ours**
+**Don : [[Dons#Patte de l’Ours|Patte de l’Ours]]**
 
 Une fois par séance, Fu Hao peut ajouter sa **Terre 4** aux dégâts d'une attaque réalisée avec une arme contondante.
 
-**Faiblesse : Loyauté du Chien**
+**Faiblesse : [[Faiblesses#Loyauté du Chien|Loyauté du Chien]]**
 
 Lorsqu'elle s'attache réellement à quelqu'un, Fu Hao éprouve beaucoup de difficultés à l'abandonner ou à admettre sa trahison.
 

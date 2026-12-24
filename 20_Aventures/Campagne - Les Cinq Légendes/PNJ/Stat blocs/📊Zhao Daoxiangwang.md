@@ -20,8 +20,9 @@ statut: pret
 
 ### 🎭 Don & Faiblesse :
 
-- **Don :** Héritier du sceau (descendant de Wei Song, lié au sort de Huò Shé)
-- **Faiblesse :** Vieillard malade et paranoïaque (affaibli physiquement, manipulable)
+- **Don :** [[Dons#Aisance du Courtisan|Aisance du Courtisan]]
+- **Héritier du sceau :** descendant de Wei Song, lié au sort de Huò Shé.
+- **Faiblesse :** [[Faiblesses#Malingre|Malingre]] (vieillard malade et paranoïaque, manipulable)
 ---
 
 ### 📚 Talents :

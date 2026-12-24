@@ -47,8 +47,8 @@ L'Archer doit constamment **bouger, observer et choisir sa ligne de tir**. Son i
 
 ## Éléments établis par la fiche
 
-- Don : **Discernement de la Kilin**.
-- Faiblesse : **Timidité de la Kilin**.
+- Don : **[[Dons#Discernement de la Kilin|Discernement de la Kilin]]**.
+- Faiblesse : **[[Faiblesses#Timidité de la Kilin|Timidité de la Kilin]]**.
 - Très haut niveau dans trois Aspects : [[⚙️Métal]], [[💧Eau]], [[🌳Bois]].
 - Formation d'archer, d'escrimeur, d'éclaireur et de cavalier.
 

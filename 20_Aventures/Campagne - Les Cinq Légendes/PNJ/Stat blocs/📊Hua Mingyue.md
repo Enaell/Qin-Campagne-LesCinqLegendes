@@ -23,8 +23,8 @@ statut: pret
 
 ### 🎭 Don & Faiblesse :
 
-- **Don :** Beauté troublante — une fois par scène, peut relancer un test de Séduction et conserver le meilleur résultat.
-- **Faiblesse :** Code d’honneur — se montrer digne de son rang et de ses responsabilités.
+- **Don :** [[Dons#Beauté troublante|Beauté troublante]]
+- **Faiblesse :** [[Faiblesses#Code d’honneur|Code d’honneur]] — se montrer digne de son rang et de ses responsabilités.
 
 ---
 

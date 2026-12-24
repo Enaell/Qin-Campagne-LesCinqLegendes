@@ -19,8 +19,8 @@ statut: pret
 ---
 ### 🎭 Don & Faiblesse :
 
-- **Don :** _Griffe du Tigre_ (héritage martial, agressivité et instinct)
-- **Faiblesse :** _Obnubilé_ – sa destinée : monter sur le trône du Qin.
+- **Don :** [[Dons#Griffes du Tigre|Griffes du Tigre]] (héritage martial, agressivité et instinct)
+- **Faiblesse :** _[[Faiblesses#Obnubilé|Obnubilé]]_ – sa destinée : monter sur le trône du Qin.
 ---
 ### 📚 Talents :
 

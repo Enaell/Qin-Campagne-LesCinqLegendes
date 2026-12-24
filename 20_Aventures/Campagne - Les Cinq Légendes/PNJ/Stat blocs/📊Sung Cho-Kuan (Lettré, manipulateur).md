@@ -19,8 +19,8 @@ statut: pret
 ---
 ### 🎭 Don & Faiblesse :
 
-- **Don :** _Langue de Serpent_ – bonus pour manipuler, convaincre et corrompre.
-- **Faiblesse :** _Aveuglé par l’Ambition_ – persuadé de pouvoir contrôler le Serpent.
+- **Don :** [[Dons#Langue de Tsai Chen|Langue de Tsai Chen]] (manipuler, convaincre, corrompre)
+- **Faiblesse :** [[Faiblesses#Fierté du Coq|Fierté du Coq]] (persuadé de pouvoir contrôler le Serpent)
 ---
 ### 📚 Talents :
 

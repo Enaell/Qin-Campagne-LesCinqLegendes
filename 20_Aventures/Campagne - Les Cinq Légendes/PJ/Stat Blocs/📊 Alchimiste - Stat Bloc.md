@@ -31,8 +31,8 @@ aventure: cinq-legendes
 
 ### 🎭 Don & Faiblesse :
 
-- **Don : Sens aiguisés** — 1 fois par jour peut changer sa carte pour un test de [[🌳Perception|Perception]] après révélation de la carte MJ.
-- **Faiblesse : Curieux comme le Rat** — ne peut s'empêcher de fureter et de se mêler de ce qui se passe, même en cas de danger probable.
+- **Don : [[Dons#Sens aiguisés|Sens aiguisés]]** — 1 fois par jour peut changer sa carte pour un test de [[🌳Perception|Perception]] après révélation de la carte MJ.
+- **Faiblesse : [[Faiblesses#Curieux comme le Rat|Curieux comme le Rat]]** — ne peut s'empêcher de fureter et de se mêler de ce qui se passe, même en cas de danger probable.
 
 ---
 
