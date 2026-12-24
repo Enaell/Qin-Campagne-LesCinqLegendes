@@ -21,7 +21,7 @@ aventure: cinq-legendes
 - **Chi :** 24
 - **Souffle vital :** 19 — 7 / 5 / 4 / 2 / 1
 - **Défense passive :** 10
-- **Renommée :** non indiquée
+- **Renommée :** 4
 - **Résistance :** 6
 - **Protection :** 2
 - **Corps :** 8

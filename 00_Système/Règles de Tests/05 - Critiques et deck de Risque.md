@@ -16,6 +16,9 @@ Deck concerné : [[02 - Matériel et decks Yi Jing#Deck de Risque]].
 
 ---
 
+> [!important] Test sans le Talent
+> Un personnage qui tente un test sans posséder le Talent requis (voir [[_📚Talents]]) ne peut pas tirer de carte Risque.
+
 ## Réussite critique naturelle
 
 Si le score du personnage dépasse la difficulté finale de plus de 5, l'action est une réussite critique.

@@ -1,6 +1,6 @@
 ---
 type: index
-statut: relu
+statut: actif
 ---
 # Les _📚Talents
 
@@ -12,19 +12,19 @@ Les [[_📚Talents]] représentent ce que sait faire le personnage, ses domaines
 
 Les [[_📚Talents]] se définissent par le Niveau de Maîtrise qu’en possède le personnage.
 
-On en compte sept : Inexpérimenté, Apprenti, Confirmé, Expert, Maître, Légendaire et Divin. Chaque Niveau de Maîtrise est associé à une valeur et altère le résultat du lancé du Dé Yin/Yang lors d’un [[_Tests]] impliquant le [[_📚Talents]] concerné.
+On en compte sept : Inexpérimenté, Apprenti, Confirmé, Expert, Maître, Légendaire et Divin. Chaque Niveau de Maîtrise est associé à une valeur et s’ajoute à l’[[_🪷Aspects]] et à la carte jouée lors d’un [[_Tests]] impliquant le [[_📚Talents]] concerné.
 
 ### Inexpérimenté - 0
 
 Le personnage ne connaît pas vraiment le [[_📚Talents]] correspondant et n’en a pas acquis les bases. Certains [[_📚Talents]] sont annotés à l’aide d’un astérisque : il s’agit de connaissances érudites qui nécessitent un long apprentissage. S’il ne possède pas ce [[_📚Talents]] au moins au Niveau Apprenti, le personnage n’a tout simplement aucune chance de réussir l’action qui en dépend et ne peut donc tenter de [[_Tests]].
 
-Pour les autres, il peut toujours faire un [[_Tests]], se fiant à son instinct ou à des observations qu’il a pu faire, mais il n’utilise alors que la valeur de son [[_🪷Aspects]]. Il ne peut jamais, dans ce cas, obtenir un effet Yin/Yang. Un [[_Tests]] indiquant un double donne simplement un résultat de 0 (qui peut néanmoins suffire à réussir l’action).
+Pour les autres, il peut toujours faire un [[_Tests]], se fiant à son instinct ou à des observations qu’il a pu faire, mais son score se limite à son [[_🪷Aspects]] + la carte jouée. Il ne peut pas tirer de carte Risque sur ce test (voir [[05 - Critiques et deck de Risque]]).
 
 La valeur associée au Niveau Inexpérimenté est égale à 0.
 
 ### Apprenti - 1
 
-Le personnage connaît les fondamentaux liés à l’usage du [[_📚Talents]] et a suivi un entraînement sommaire. Il effectue ses [[_Tests]] normalement, comme décrit dans le chapitre sur le système de jeu (p. 168).
+Le personnage connaît les fondamentaux liés à l’usage du [[_📚Talents]] et a suivi un entraînement sommaire. Il effectue ses [[_Tests]] normalement, comme décrit dans [[04 - Difficulté et résolution des tests]].
 
 La valeur associée au Niveau Apprenti est égale à 1.
 

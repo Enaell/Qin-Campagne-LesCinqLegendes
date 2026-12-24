@@ -9,8 +9,9 @@ aliases:
   - Création de personnage expérimenté
   - Création de vétéran
   - Expérience de carrière
-type: règle-maison
-statut: optionnel
+type: regle
+statut: relu
+optionnel: true
 ---
 
 # 🧭 Création de personnages expérimentés — Règle maison
