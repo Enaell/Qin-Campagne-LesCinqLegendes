@@ -28,7 +28,7 @@ L’aventure commence par l’[[Ordre de mission de Shen Tai]], remis au seul jo
 
 | Joueurs | Adversaire |
 |---|---|
-| [[☄️Fu Hao — Préquelle|Fu Hao]] · [[🦋Shen Tai — Préquelle|Shen Tai]] · [[🏹Wei Song — Préquelle|Wei Song]] · [[🍶Sima Zian — Préquelle|Sima Zian]] | [[☯️Guo Yun]] |
+| [[☄️Fu Hao — Préquelle\|Fu Hao]] · [[🦋Shen Tai — Préquelle\|Shen Tai]] · [[🏹Wei Song — Préquelle\|Wei Song]] · [[🍶Sima Zian — Préquelle\|Sima Zian]] | [[☯️Guo Yun]] |
 
 ## Objets et pouvoirs
 

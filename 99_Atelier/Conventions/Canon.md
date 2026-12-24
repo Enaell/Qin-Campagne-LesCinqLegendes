@@ -34,6 +34,7 @@ Référence courte. En cas de doute sur les dates : [[🗓️ Chronologie des Ci
 - Huò shé a besoin d'au moins 4 sceaux brisés sur 5 pour s'incarner ; à 4, il est affaibli.
 - Les sceaux sont des verrous ; ils rendent leurs porteurs plus faciles à atteindre pour Huò shé.
 - Campagne principale : autour de −239.
+- Le roi du Zhao a des héritiers officiels, mais aucun n’est de son sang, Hua Mingyue comprise : son sceau ne peut plus être transmis.
 - Commanditaire caché : Sung Cho-Kuan. Antagoniste apparent de l'Acte I : Cheng Jiao.
 
 ## Points à trancher
@@ -41,4 +42,4 @@ Référence courte. En cas de doute sur les dates : [[🗓️ Chronologie des Ci
 > [!question]
 > - Fiches Daji, Quzhi, Handan, Lü Buwei, Qiao Wen écrites (à relire).
 > - Identité du chef actuel de la Griffe Brisée.
-> - Contenu des Actes II et III.
+> - Détail des Actes II et III (grandes lignes dans [[Synopsis_Global]]).

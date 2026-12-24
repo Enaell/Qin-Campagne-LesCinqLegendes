@@ -20,11 +20,11 @@ Pour en créer une : [[_Accueil - Modèle d'aventure|modèle d'aventure]].
 |---|---|
 | Tests et cartes | [[_Tests]] |
 | Combat | [[_Combat]] |
-| Blessures, soins, Chi | [[_Blessures et soins|Blessures et soins]] |
-| Expérience et Renommée | [[📘 Gestion de l’expérience — Règles officielles|Expérience]] · [[📣 Renommée|Renommée]] · [[🧭 Création de personnages expérimentés — Règle maison|Personnages expérimentés]] |
-| Personnage | [[_🪷Aspects|Aspects]] · [[_📚Talents|Talents]] · [[Dons]] · [[Faiblesses]] |
-| Arts martiaux | [[_⚔️Manœuvres|Manœuvres]] · [[_⚔️Styles|Styles]] · [[_☯️Taos|Taos]] |
-| Surnaturel | [[_✨Magie|Magie]] · [[_🌑Pouvoirs occultes|Pouvoirs occultes]] |
+| Blessures, soins, Chi | [[_Blessures et soins\|Blessures et soins]] |
+| Expérience et Renommée | [[📘 Gestion de l’expérience — Règles officielles\|Expérience]] · [[📣 Renommée\|Renommée]] · [[🧭 Création de personnages expérimentés — Règle maison\|Personnages expérimentés]] |
+| Personnage | [[_🪷Aspects\|Aspects]] · [[_📚Talents\|Talents]] · [[Dons]] · [[Faiblesses]] |
+| Arts martiaux | [[_⚔️Manœuvres\|Manœuvres]] · [[_⚔️Styles\|Styles]] · [[_☯️Taos\|Taos]] |
+| Surnaturel | [[_✨Magie\|Magie]] · [[_🌑Pouvoirs occultes\|Pouvoirs occultes]] |
 
 ## Encyclopédie
 
@@ -36,8 +36,8 @@ Pour en créer une : [[_Accueil - Modèle d'aventure|modèle d'aventure]].
 
 | Sujet | Entrées |
 |---|---|
-| Personnages | [[_Personnages|Personnages]] · [[_Héros de la légende|Héros de la légende]] · [[_Dirigeants|Dirigeants]] |
-| Factions | [[_Factions et Clans|Factions et clans]] |
-| Artefacts | [[_🔱 Armes Légendaires|Armes légendaires]] · [[Objets célestes]] · [[Objets de légende]] |
+| Personnages | [[_Personnages\|Personnages]] · [[_Héros de la légende\|Héros de la légende]] · [[_Dirigeants\|Dirigeants]] |
+| Factions | [[_Factions et Clans\|Factions et clans]] |
+| Artefacts | [[_🔱 Armes Légendaires\|Armes légendaires]] · [[Objets célestes]] · [[Objets de légende]] |
 | Lieux | [[🌏Zhongguo]] · [[🏰Handan]] · [[Jinyan]] · [[🏰Quzhi]] · [[🛕Montagne du Tambour]] · [[🛕Montagne des Cinq Éléments]] |
-| Histoire | [[📖 Histoire du Zhongguo|Histoire]] · [[🌟 Les Cinq Légendes — repères historiques et narratifs|Les Cinq Légendes]] · [[🗓️ Chronologie des Cinq Légendes (−500 → −453 av. J.-C.)|Chronologie des héros]] · [[🗓️ Chronologie condensée (−260 → −221 av. J.-C.)|Chronologie de −260 à −221]] · [[⚔️Changping]] |
+| Histoire | [[📖 Histoire du Zhongguo\|Histoire]] · [[🌟 Les Cinq Légendes — repères historiques et narratifs\|Les Cinq Légendes]] · [[🗓️ Chronologie des Cinq Légendes (−500 → −453 av. J.-C.)\|Chronologie des héros]] · [[🗓️ Chronologie condensée (−260 → −221 av. J.-C.)\|Chronologie de −260 à −221]] · [[⚔️Changping]] |

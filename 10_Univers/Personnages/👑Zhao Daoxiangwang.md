@@ -2,7 +2,7 @@
 **Stat bloc :** 📜 [Voir Bloc Officiel p.43 LdB]
 
 - **Faction :** Royaume du [[🏯Zhao]]
-- **Nom :** Zhao Daoxiangwang (赵孝成王)
+- **Nom :** Zhao Daoxiangwang (赵悼襄王)
 - **Âge / Genre :** Vieil homme – Homme
 - **Origine / Statut social :** Roi du [[🏯Zhao]], descendant de l’héroïne [[🏹Wei Song]]
 - **Faction / Allégeance :** Royaume du [[🏯Zhao]]
@@ -10,10 +10,10 @@
 ---
 ### 🧾 [[🌳Histoire]]
 
-Zhao Daoxiangwang est le dernier roi de la dynastie [[🏯Zhao]], héritier d’un royaume jadis prospère et premier en commerce. Descendant direct de l’ancienne héroïne **[[🏹Wei Song]]**, il est porteur de son sceau contre le Roi Démon [[🐍Huò shé]].  
+Zhao Daoxiangwang est l’un des derniers rois de la dynastie [[🏯Zhao]], héritier d’un royaume jadis prospère et premier en commerce. Descendant direct de l’ancienne héroïne **[[🏹Wei Song]]**, il est porteur de son sceau contre le Roi Démon [[🐍Huò shé]].  
 Aujourd’hui, son corps est brisé par l’âge et la maladie. Miné par la paranoïa, rongé par la corruption magique du Serpent Démon, il s’isole de plus en plus, incapable de maintenir l’équilibre entre les factions de sa cour : la **puissante[[🏮Guilde des marchands du Zhao]]** menée par **[[👑Sung Cho-Kuan]]**, ses ministres et ses eunuques.
 
-Affaibli, il cherche désespérément à préserver le royaume en négociant une fragile paix avec les [[🏯Xiongnu]] via le mariage de sa fille cadette, la princesse **[[🎭Hua Mingyue]]**. Mais il est manipulé de toutes parts et ne voit pas que sa propre cour travaille activement à sa perte.
+Affaibli, il cherche désespérément à préserver le royaume en négociant une fragile paix avec les [[🏯Xiongnu]] via le mariage de sa fille cadette officielle, la princesse **[[🎭Hua Mingyue]]**. Mais il est manipulé de toutes parts et ne voit pas que sa propre cour travaille activement à sa perte.
 
 ---
 ### 🎭 Rôle dans la campagne
@@ -47,12 +47,12 @@ Affaibli, il cherche désespérément à préserver le royaume en négociant une
     Figure tragique et symbole de décadence, le Roi peut être un commanditaire indirect (via sa cour), un obstacle diplomatique, ou encore une ultime figure d’autorité que les PJ tenteront de sauver ou d’influencer.
     
 - **Secrets cachés :**  
-    Le roi est le **dernier descendant direct de [[🏹Wei Song]]** et donc porteur d’un sceau. Sa mort ou sa corruption signe presque inévitablement la libération du Serpent Démon.
+    Le roi est le **dernier descendant direct de [[🏹Wei Song]]** et donc porteur d’un sceau. Il a officiellement des héritiers, mais aucun n’est de son sang, Hua Mingyue comprise : le sceau ne peut plus être transmis. Sa mort ou sa corruption brise son sceau. Les PJ ont une faible chance de le sauver : voir [[Sceaux et fins de campagne]].
     
 - **Évolution possible :**
     
     - **Mort naturelle ou assassinat** : accélère la chute du [[🏯Zhao]] et la libération de [[🐍Huò shé]].
         
-    - **Maintenu en vie par les PJ** (via rituel, médecine ou hasard héroïque) : il survit quelque temps mais le sceau est trop affaibli ; il n’empêche pas la libération du Démon mais réduit sa puissance initiale.
+    - **Maintenu en vie par les PJ** (via rituel, médecine ou hasard héroïque) : son sceau tient. Si les quatre autres sont brisés, le Démon s’incarne quand même, mais affaibli.
         
     - **Trahison ultime de [[👑Sung Cho-Kuan]]** : le Roi peut être exécuté par son propre allié, révélant la corruption totale de la cour.

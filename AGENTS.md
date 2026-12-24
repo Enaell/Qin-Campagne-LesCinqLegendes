@@ -7,7 +7,8 @@ Vault Obsidian d'une campagne du jeu de rôle **Qin** : règles adaptées, lore,
 | Pour | Lire |
 |---|---|
 | Nommer un fichier, poser un lien | `99_Atelier/Conventions/Nommage et liens.md` |
-| Rédiger ou mettre en forme | `99_Atelier/Conventions/Charte éditoriale.md` |
+| Mettre en forme une note | `99_Atelier/Conventions/Charte éditoriale.md` |
+| Écrire un scénario, une description, un PNJ | `99_Atelier/Conventions/Charte d'écriture.md` |
 | Parler du monde, des personnages, des dates | `99_Atelier/Conventions/Canon.md` |
 | Toucher à une règle ou à des chiffres | `99_Atelier/Conventions/Sources des règles.md` |
 | Créer une fiche | le gabarit adapté dans `99_Atelier/Utils/Templates/` |
