@@ -1,8 +1,9 @@
 ---
-type: scénario
+type: scenario
 acte: 1
 numero: 2
 statut: pret
+public: mj
 ---
 
 # 🎭 Scénario 2 — L'avant-poste et les Faucons du Désert

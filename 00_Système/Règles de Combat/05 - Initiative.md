@@ -1,3 +1,8 @@
+---
+type: regle
+statut: actif
+public: joueurs
+---
 # Initiative
 
 Au début du tour, chaque combattant disposant d’une [[04 - Main de combat]] choisit une carte de sa main pour l’[[05 - Initiative]].

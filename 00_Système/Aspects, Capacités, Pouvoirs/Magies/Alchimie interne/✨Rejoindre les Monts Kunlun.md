@@ -2,6 +2,7 @@
 type: regle
 statut: actif
 source: "Livret écran p. 22"
+public: joueurs
 ---
 # Rejoindre les Monts Kunlun
 

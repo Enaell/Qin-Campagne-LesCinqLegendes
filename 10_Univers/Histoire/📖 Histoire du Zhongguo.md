@@ -1,6 +1,7 @@
 ---
 type: chronologie
 statut: pret
+public: mj
 ---
 
 ## 🧭 Repères chronologiques

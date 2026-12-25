@@ -1,6 +1,7 @@
 ---
 type: regle
 statut: actif
+public: joueurs
 ---
 # Du Bourgeon à la Fleur
 

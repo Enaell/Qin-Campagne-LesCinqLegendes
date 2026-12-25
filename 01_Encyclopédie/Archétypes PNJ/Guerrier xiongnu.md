@@ -1,6 +1,7 @@
 ---
 type: regle
 statut: relu
+public: mj
 ---
 # 🐎 Guerrier xiongnu
 

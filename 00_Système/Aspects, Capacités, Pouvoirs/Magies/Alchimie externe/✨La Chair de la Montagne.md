@@ -1,6 +1,7 @@
 ---
 type: regle
 statut: actif
+public: joueurs
 ---
 # La Chair de la Montagne
 

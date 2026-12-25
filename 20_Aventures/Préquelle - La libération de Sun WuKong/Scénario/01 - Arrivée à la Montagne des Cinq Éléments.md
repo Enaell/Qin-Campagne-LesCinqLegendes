@@ -1,6 +1,7 @@
 ---
 type: scenario
 statut: pret
+public: mj
 ---
 # 🎬 01 — Introduction et Montagne des Cinq Éléments
 

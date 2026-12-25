@@ -1,11 +1,12 @@
 ---
-type: scénario-transversal
+type: scenario
 actes:
   - 1
   - 2
 ordre: variable
 statut: relu
 lieu_principal: Mausolée de Fu Hao
+public: mj
 ---
 
 # 🌫️ Mission — Le Mausolée de Fu Hao

@@ -2,6 +2,7 @@
 type: index
 statut: actif
 source: "LdB p. 233-234"
+public: joueurs
 ---
 # [[🪨Exorcisme]]
 

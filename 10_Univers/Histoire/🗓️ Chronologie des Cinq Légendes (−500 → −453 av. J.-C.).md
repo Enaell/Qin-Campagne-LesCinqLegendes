@@ -1,6 +1,7 @@
 ---
 type: chronologie
 statut: pret
+public: mj
 ---
 
 Cette chronologie sert de cadre à la jeunesse de [[☄️Fu Hao]], [[🦋Shen Tai]], [[🏹Wei Song]] et [[🍶Sima Zian]], puis à leur future lutte aux côtés de [[🐒Sun WuKong]] contre [[🐍Huò shé]].

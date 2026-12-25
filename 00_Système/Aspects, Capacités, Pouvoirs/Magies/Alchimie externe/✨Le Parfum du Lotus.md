@@ -1,6 +1,7 @@
 ---
 type: regle
 statut: actif
+public: joueurs
 ---
 # Le Parfum du Lotus
 

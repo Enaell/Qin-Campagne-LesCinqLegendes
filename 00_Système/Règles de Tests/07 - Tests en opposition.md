@@ -6,6 +6,7 @@ tags:
   - [[_Combat|règles de combat]]
 statut: actif
 type: regle
+public: joueurs
 ---
 
 # Tests en opposition

@@ -2,6 +2,7 @@
 type: regle
 statut: actif
 source: "LdB p. 239"
+public: joueurs
 ---
 # Enfermer les Mauvais Esprits
 

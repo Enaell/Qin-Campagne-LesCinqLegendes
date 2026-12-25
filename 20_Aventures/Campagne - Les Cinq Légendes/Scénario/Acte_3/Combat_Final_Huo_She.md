@@ -1,6 +1,7 @@
 ---
 type: scenario
 statut: relu
+public: mj
 ---
 # Combat final contre Huò shé
 Lieu : ruines d'un ancien temple.

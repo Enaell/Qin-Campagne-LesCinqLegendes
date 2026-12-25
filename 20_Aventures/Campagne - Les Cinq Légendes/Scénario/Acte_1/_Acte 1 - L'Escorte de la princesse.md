@@ -2,6 +2,7 @@
 type: acte
 acte: 1
 statut: pret
+public: mj
 ---
 # 🎭 Acte I — L'Escorte de la princesse
 

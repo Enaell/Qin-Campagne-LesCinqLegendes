@@ -12,6 +12,7 @@ aliases:
 type: regle
 statut: relu
 optionnel: true
+public: joueurs
 ---
 
 # 🧭 Création de personnages expérimentés — Règle maison

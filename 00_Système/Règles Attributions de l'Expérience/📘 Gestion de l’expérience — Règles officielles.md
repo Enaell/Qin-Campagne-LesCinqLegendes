@@ -11,6 +11,7 @@ aliases:
 source: "LdB p. 249-252 ; Livret écran p. 6, 12, 20"
 type: regle
 statut: actif
+public: joueurs
 ---
 
 # 📘 Gestion de l’expérience — Règles officielles

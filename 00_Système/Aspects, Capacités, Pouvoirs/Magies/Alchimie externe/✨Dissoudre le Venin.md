@@ -1,6 +1,7 @@
 ---
 type: regle
 statut: actif
+public: joueurs
 ---
 # Dissoudre le Venin
 

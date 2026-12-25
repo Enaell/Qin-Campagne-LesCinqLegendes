@@ -3,6 +3,9 @@ tags:
   - qin
   - règles
   - intention
+type: regle
+statut: actif
+public: joueurs
 ---
 
 # Objectif de la variante

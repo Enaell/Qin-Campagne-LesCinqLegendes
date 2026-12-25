@@ -1,6 +1,7 @@
 ---
 type: index
 statut: pret
+public: mj
 ---
 
 ### [[🐒Sun WuKong]] – Le Roi Singe

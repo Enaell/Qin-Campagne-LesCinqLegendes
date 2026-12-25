@@ -1,6 +1,7 @@
 ---
 type: regle
 statut: actif
+public: joueurs
 ---
 # Le Chi est le Souffle de la Vie
 

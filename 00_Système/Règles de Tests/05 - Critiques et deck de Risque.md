@@ -6,6 +6,7 @@ tags:
   - risque
 statut: actif
 type: regle
+public: joueurs
 ---
 
 # Critiques et deck de Risque

@@ -1,6 +1,7 @@
 ---
 type: scenario
 statut: pret
+public: mj
 ---
 # 🧩 Les Épreuves du Refuge
 

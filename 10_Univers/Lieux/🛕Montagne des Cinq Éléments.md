@@ -14,6 +14,7 @@ tags:
   - CinqLegendes
   - Taoïsme
   - SunWuKong
+public: mj
 ---
 
 # 🛕 Montagne des Cinq Éléments

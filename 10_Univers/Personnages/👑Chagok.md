@@ -1,3 +1,9 @@
+---
+type: pnj
+statut: pret
+public: mj
+aventure: commun
+---
 **Chanyu des [[🏯Xiongnu]]**
 **Stat bloc :**  [[📊Chagok]]
 

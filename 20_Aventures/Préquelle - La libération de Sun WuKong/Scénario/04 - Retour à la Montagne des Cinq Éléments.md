@@ -1,6 +1,7 @@
 ---
 type: scenario
 statut: relu
+public: mj
 ---
 # 🎬 04 — Retour à la Montagne des Cinq Éléments
 

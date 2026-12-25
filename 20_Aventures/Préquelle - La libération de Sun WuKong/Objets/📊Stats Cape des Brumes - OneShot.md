@@ -1,6 +1,7 @@
 ---
 type: stat-bloc
 statut: pret
+public: mj
 ---
 ## 💧 Statistiques Bonus
 

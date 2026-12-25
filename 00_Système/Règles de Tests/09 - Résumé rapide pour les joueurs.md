@@ -4,6 +4,9 @@ tags:
   - règles
   - résumé
   - joueurs
+type: regle
+statut: actif
+public: joueurs
 ---
 
 # Résumé rapide pour les joueurs

@@ -5,6 +5,7 @@ tags:
   - test
 statut: actif
 type: regle
+public: joueurs
 ---
 
 # Difficulté et résolution des tests

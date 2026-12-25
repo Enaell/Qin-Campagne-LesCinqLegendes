@@ -2,6 +2,7 @@
 type: index
 statut: actif
 source: "LdB p. 212-214 ; Livret écran p. 20"
+public: joueurs
 ---
 # Magie de Qin - Index
 

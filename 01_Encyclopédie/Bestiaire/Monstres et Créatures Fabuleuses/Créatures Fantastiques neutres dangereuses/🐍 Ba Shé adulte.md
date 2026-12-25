@@ -1,6 +1,7 @@
 ---
 type: creature
 statut: pret
+public: mj
 ---
 # 🐍 Ba Shé adulte
 

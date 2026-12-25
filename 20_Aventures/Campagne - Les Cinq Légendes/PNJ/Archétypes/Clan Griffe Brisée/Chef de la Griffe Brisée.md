@@ -1,6 +1,7 @@
 ---
 type: pnj
 statut: relu
+public: mj
 ---
 # 🗡️ Chef de la Griffe Brisée
 

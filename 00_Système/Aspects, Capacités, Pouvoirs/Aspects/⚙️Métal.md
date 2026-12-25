@@ -1,3 +1,8 @@
+---
+type: regle
+statut: actif
+public: joueurs
+---
 - **Yin**
 - **Engendre**  : [[💧Eau]]
 - **Domine**  : [[🌳Bois]]

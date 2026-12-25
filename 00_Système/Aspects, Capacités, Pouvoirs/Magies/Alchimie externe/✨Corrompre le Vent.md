@@ -2,6 +2,7 @@
 type: regle
 statut: actif
 source: "LdB p. 217"
+public: joueurs
 ---
 # Corrompre le Vent
 

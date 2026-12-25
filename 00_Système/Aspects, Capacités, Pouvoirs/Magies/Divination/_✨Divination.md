@@ -2,6 +2,7 @@
 type: index
 statut: actif
 source: "LdB p. 228-229"
+public: joueurs
 ---
 # Divination
 

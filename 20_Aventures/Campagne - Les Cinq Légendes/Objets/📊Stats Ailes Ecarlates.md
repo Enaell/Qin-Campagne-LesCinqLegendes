@@ -1,3 +1,9 @@
+---
+type: stat-bloc
+statut: pret
+public: mj
+aventure: cinq-legendes
+---
 [[⚙️Daoshù (Poignard)]] ou [[⚙️Armes improvisées]]
 ## ⚙️ Statistiques Bonus
 

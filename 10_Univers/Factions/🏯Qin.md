@@ -1,3 +1,9 @@
+---
+type: faction
+statut: pret
+public: mj
+aventure: commun
+---
 ### Dirigeant :
 
 - **Roi [[👑Ying Zheng]]** (le futur Premier Empereur Qin Shi Huangdi, en pleine conquête).

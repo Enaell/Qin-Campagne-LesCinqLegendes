@@ -1,6 +1,7 @@
 ---
 type: faction
 statut: pret
+public: mj
 ---
 
 ### Dirigeant :

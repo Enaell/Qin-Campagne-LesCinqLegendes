@@ -4,6 +4,9 @@ tags:
   - règles
   - yi-jing
   - système
+type: regle
+statut: actif
+public: joueurs
 ---
 # Qin — Règles alternatives de résolution par cartes Yi Jing
 

@@ -1,3 +1,9 @@
+---
+type: faction
+statut: pret
+public: mj
+aventure: commun
+---
 ### Dirigeant :
 
 - **Chanyu [[👑Chagok]]** – chef des tribus unifiées des Xiongnu, meneur charismatique et redoutable cavalier.

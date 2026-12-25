@@ -1,3 +1,9 @@
+---
+type: pnj
+statut: pret
+public: mj
+aventure: commun
+---
 **Chef du [[🏯Zhao]]**  
 **Stat bloc :** 📜 [Voir Bloc Officiel p.43 LdB]
 

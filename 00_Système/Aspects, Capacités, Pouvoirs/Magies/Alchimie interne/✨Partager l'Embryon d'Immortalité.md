@@ -2,6 +2,7 @@
 type: regle
 statut: actif
 source: "Livret écran p. 20-21"
+public: joueurs
 ---
 # Partager l'Embryon d'Immortalité
 

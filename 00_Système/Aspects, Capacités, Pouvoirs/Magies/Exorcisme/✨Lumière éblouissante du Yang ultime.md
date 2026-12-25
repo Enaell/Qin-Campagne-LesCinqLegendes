@@ -2,6 +2,7 @@
 type: regle
 statut: actif
 source: "Livret écran p. 23"
+public: joueurs
 ---
 # Lumière éblouissante du Yang ultime
 

@@ -1,3 +1,8 @@
+---
+type: regle
+statut: actif
+public: joueurs
+---
 # Deck de Risque en combat
 
 Le deck de Risque fonctionne comme pour les [[_Tests]] classiques.

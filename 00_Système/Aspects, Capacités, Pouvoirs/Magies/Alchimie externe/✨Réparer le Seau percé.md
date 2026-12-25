@@ -2,6 +2,7 @@
 type: regle
 statut: actif
 source: "LdB p. 220"
+public: joueurs
 ---
 # Réparer le Seau percé
 

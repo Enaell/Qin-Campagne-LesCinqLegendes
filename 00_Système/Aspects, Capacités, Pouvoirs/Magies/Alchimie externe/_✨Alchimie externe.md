@@ -2,6 +2,7 @@
 type: index
 statut: actif
 source: "LdB p. 214-221"
+public: joueurs
 ---
 # Alchimie externe
 

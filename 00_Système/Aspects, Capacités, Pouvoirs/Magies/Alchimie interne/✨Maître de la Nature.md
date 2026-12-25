@@ -2,6 +2,7 @@
 type: regle
 statut: actif
 source: "Livret écran p. 21"
+public: joueurs
 ---
 # Maître de la Nature
 

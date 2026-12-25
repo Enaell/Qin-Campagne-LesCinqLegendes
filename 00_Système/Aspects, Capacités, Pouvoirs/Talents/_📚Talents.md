@@ -1,6 +1,7 @@
 ---
 type: index
 statut: actif
+public: joueurs
 ---
 # Les _📚Talents
 
@@ -16,7 +17,7 @@ On en compte sept : Inexpérimenté, Apprenti, Confirmé, Expert, Maître, Lége
 
 ### Inexpérimenté - 0
 
-Le personnage ne connaît pas vraiment le [[_📚Talents]] correspondant et n’en a pas acquis les bases. Certains [[_📚Talents]] sont annotés à l’aide d’un astérisque : il s’agit de connaissances érudites qui nécessitent un long apprentissage. S’il ne possède pas ce [[_📚Talents]] au moins au Niveau Apprenti, le personnage n’a tout simplement aucune chance de réussir l’action qui en dépend et ne peut donc tenter de [[_Tests]].
+Le personnage ne connaît pas vraiment le [[_📚Talents]] correspondant et n’en a pas acquis les bases. Certaines notes portent la mention « Obligatoire » (l’astérisque du livre) : il s’agit de connaissances érudites qui nécessitent un long apprentissage. S’il ne possède pas ce [[_📚Talents]] au moins au Niveau Apprenti, le personnage n’a tout simplement aucune chance de réussir l’action qui en dépend et ne peut donc tenter de [[_Tests]].
 
 Pour les autres, il peut toujours faire un [[_Tests]], se fiant à son instinct ou à des observations qu’il a pu faire, mais son score se limite à son [[_🪷Aspects]] + la carte jouée. Il ne peut pas tirer de carte Risque sur ce test (voir [[05 - Critiques et deck de Risque]]).
 

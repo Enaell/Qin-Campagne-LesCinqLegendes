@@ -1,6 +1,7 @@
 ---
 type: scenario
 statut: pret
+public: mj
 ---
 # 🗺️ Le voyage vers le sanctuaire
 

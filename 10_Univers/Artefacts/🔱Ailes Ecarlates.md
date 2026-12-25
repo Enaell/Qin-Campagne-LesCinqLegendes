@@ -1,6 +1,7 @@
 ---
 type: arme-legendaire
 statut: pret
+public: mj
 ---
 [[📊Stats Ailes Ecarlates]]
 Possesseur  [[🦋Shen Tai]]

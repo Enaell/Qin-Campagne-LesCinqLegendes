@@ -1,6 +1,7 @@
 ---
 type: index
 statut: pret
+public: mj
 ---
 # 📚 Index du bestiaire
 

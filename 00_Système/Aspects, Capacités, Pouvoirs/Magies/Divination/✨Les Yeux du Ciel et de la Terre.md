@@ -1,6 +1,7 @@
 ---
 type: regle
 statut: actif
+public: joueurs
 ---
 # Les Yeux du Ciel et de la [[🪨Terre]]
 

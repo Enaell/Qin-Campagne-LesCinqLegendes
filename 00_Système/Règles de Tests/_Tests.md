@@ -6,6 +6,7 @@ tags:
   - mj
 statut: actif
 type: index
+public: joueurs
 ---
 - [[00 - Qin - Règles alternatives Yi Jing]]
 - [[01 - Objectif de la variante]]

@@ -1,3 +1,9 @@
+---
+type: personnage
+statut: pret
+public: mj
+aventure: commun
+---
 **Héros – Roi-Singe, maître des Dix-Mille Transformations**
 
 ---

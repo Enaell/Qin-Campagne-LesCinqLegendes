@@ -1,6 +1,7 @@
 ---
 type: index
 statut: actif
+public: joueurs
 ---
 ## Que sont les Taos ?
 

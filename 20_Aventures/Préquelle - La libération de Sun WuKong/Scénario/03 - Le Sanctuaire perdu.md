@@ -1,6 +1,7 @@
 ---
 type: scenario
 statut: relu
+public: mj
 ---
 # 🏯 Le Sanctuaire perdu
 

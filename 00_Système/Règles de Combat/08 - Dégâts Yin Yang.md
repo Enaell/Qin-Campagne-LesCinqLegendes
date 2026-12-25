@@ -1,3 +1,8 @@
+---
+type: regle
+statut: actif
+public: joueurs
+---
 # Dégâts Yin/Yang
 
 ## Dégâts de base

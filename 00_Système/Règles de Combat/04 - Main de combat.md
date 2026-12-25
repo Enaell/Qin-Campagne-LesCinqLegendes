@@ -1,3 +1,8 @@
+---
+type: regle
+statut: actif
+public: joueurs
+---
 # Main de combat
 
 Au début de chaque tour de [[_Combat]], chaque joueur pioche une [[04 - Main de combat]] depuis le [[02 - Deck de combat]].

@@ -8,6 +8,7 @@ tags:
   - alchimie
 statut: actif
 type: regle
+public: joueurs
 ---
 
 # Chi, 

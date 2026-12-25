@@ -1,6 +1,7 @@
 ---
 type: pnj
 statut: relu
+public: mj
 ---
 # 🏹 Brigand archer
 

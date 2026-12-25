@@ -1,6 +1,7 @@
 ---
 type: index
 statut: pret
+public: mj
 ---
 # 🕯️ Esprits divers
 

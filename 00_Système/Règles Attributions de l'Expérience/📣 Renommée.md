@@ -2,6 +2,7 @@
 type: regle
 statut: actif
 source: "LdB p. 252-256"
+public: joueurs
 ---
 # 📣 Renommée
 

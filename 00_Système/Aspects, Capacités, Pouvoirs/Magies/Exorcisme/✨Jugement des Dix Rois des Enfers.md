@@ -2,6 +2,7 @@
 type: regle
 statut: actif
 source: "Livret écran p. 24"
+public: joueurs
 ---
 # Jugement des Dix Rois des Enfers
 

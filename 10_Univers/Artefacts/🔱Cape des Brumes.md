@@ -1,6 +1,7 @@
 ---
 type: arme-legendaire
 statut: pret
+public: mj
 ---
 [[📊Stats Cape des Brumes]]
 Possesseur : [[🍶Sima Zian]]

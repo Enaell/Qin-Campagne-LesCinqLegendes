@@ -1,3 +1,8 @@
+---
+type: chronologie
+statut: brouillon
+public: mj
+---
 # Timeline
 1. Mission confiée par le roi du Zhao.
 2. Voyage vers Yanshan et rencontre avec les Xiongnu.

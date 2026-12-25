@@ -2,6 +2,7 @@
 type: regle
 statut: actif
 source: "Livret écran p. 23-24"
+public: joueurs
 ---
 # Annihiler la puissance du Yin
 

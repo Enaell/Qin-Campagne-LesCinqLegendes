@@ -5,6 +5,7 @@ environnement: temple souterrain et complexe funéraire
 influence: Fu Hao
 etat: maudit
 statut: pret
+public: mj
 ---
 
 # 🏮 Mausolée de Fu Hao

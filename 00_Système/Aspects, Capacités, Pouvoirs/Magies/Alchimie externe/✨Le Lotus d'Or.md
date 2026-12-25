@@ -2,6 +2,7 @@
 type: regle
 statut: actif
 source: "Livret écran p. 20"
+public: joueurs
 ---
 # Le Lotus d'Or
 

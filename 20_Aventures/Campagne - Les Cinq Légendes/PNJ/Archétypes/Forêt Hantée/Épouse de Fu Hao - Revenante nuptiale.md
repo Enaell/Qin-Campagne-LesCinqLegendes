@@ -1,6 +1,7 @@
 ---
 type: pnj
 statut: relu
+public: mj
 ---
 # 👰 Épouse de Fu Hao — Revenante nuptiale
 

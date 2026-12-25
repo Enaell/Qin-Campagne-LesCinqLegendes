@@ -2,6 +2,7 @@
 type: regle
 statut: actif
 source: "LdB p. 219"
+public: joueurs
 ---
 # La Fourrure du Lièvre
 

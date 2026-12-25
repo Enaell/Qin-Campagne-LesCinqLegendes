@@ -1,6 +1,7 @@
 ---
 type: regle
 statut: actif
+public: joueurs
 ---
 # Talisman de protection contre les Âmes pécheresses
 

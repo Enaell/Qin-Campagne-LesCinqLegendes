@@ -1,3 +1,9 @@
+---
+type: pnj
+statut: relu
+public: mj
+aventure: commun
+---
 **Prince dissident du [[🏯Qin]], Seigneur de [[🏰Quzhi]]**
 **Stat bloc :** [[📊Cheng Jiao]]
 

@@ -1,3 +1,9 @@
+---
+type: arme-legendaire
+statut: pret
+public: mj
+aventure: commun
+---
 [[📊Stats Bâton aux Dix Mille Formes]]
 Possesseur : [[🐒Sun WuKong]]
 ### ⚔️ Résumé
