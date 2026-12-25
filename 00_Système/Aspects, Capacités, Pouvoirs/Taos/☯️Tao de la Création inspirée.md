@@ -1,6 +1,6 @@
 ---
 type: regle
-statut: actif
+statut: a-relire
 public: joueurs
 source: "LdB p. 195-196 ; Livret écran p. 7 ; mise à jour officielle du Tao (texte fourni par l'auteur)"
 ---
@@ -21,7 +21,7 @@ Le personnage reçoit un bonus égal à son niveau dans ce [[_☯️Taos]] à to
 
 ## Niveau 3 — La main qui agit
 
-Le personnage s'affranchit de nombreuses contraintes naturelles lors de la création. Pour un [[_Tests]] continu nécessaire à l'œuvre, la période entre deux [[_Tests]] et le Seuil de Difficulté sont réduits de moitié.
+Le personnage s'affranchit de nombreuses contraintes naturelles lors de la création. Pour un [[10 - Test continu|test continu]] nécessaire à l'œuvre, la période entre deux [[_Tests]] et le Seuil de Difficulté sont réduits de moitié.
 
 **Soins :** pour traiter une blessure, le praticien peut faire **deux tests de [[🌳Médecine]] par jour**, avec un **SR réduit de moitié**.
 

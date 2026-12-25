@@ -1,6 +1,6 @@
 ---
 type: regle
-statut: relu
+statut: a-relire
 public: mj
 source: "Livret écran p. 29-31 ; Mythes et animaux fantastiques p. 39-41"
 ---
@@ -11,6 +11,8 @@ Reliques des dieux ou des immortels, très rares chez les mortels. Leurs pouvoir
 ## Fabrication
 
 Un mortel doit posséder le Talent approprié au niveau **Divin** et le [[☯️Tao de la Création inspirée]] au niveau 6. Test continu : SR d’au moins **40** et période d’au moins **une semaine**, avec l’effet du niveau 6 à chaque étape. Les matériaux doivent être liés au Ciel ou aux Sources jaunes. Moins d’un homme par siècle y parvient.
+
+Les SR de cette note sont ceux du livret : en jeu, applique l’échelle du [[10 - Test continu]].
 
 ## Capacités communes
 
@@ -46,7 +48,3 @@ Le porteur dépense le Chi normal d’un Tao ou d’un sort octroyé. S’il le 
 - **Feu-ardent** : sabre forgé par des immortels pour un esprit xiongnu à la fin de la dynastie Yin. Perdu depuis la mort du chef barbare qui le portait.
 - **Manteau de Plumes de Grue** : laissé par une nymphe céleste à son fils mortel. On le dirait chez les Ferventes Prêtresses, faction du *jiang hu*.
 - **Collier de la Lune** : porté, dit-on, par une suivante de Chang-E, puis par la concubine Baosi. Sa trace est perdue.
-
-## À faire plus tard
-
-- Les SR de fabrication restent ceux du livret tant que le Test continu n’est pas adapté aux cartes (voir [[Objets de légende]]).

@@ -6,7 +6,7 @@ tags:
   - taos
   - magie
   - alchimie
-statut: actif
+statut: a-relire
 type: regle
 public: joueurs
 ---
@@ -97,6 +97,8 @@ SR du livre − 3 + Carte MJ
 Exemples : un « SR 9 » du livre devient **6 + Carte MJ** ; une **Terreur 9** devient **6 + Carte MJ**.
 
 Les valeurs déjà écrites « X + Carte MJ » dans le vault, ainsi que les difficultés apparentes (Moyen, Difficile, etc.), sont déjà converties : ne pas retirer 3 une seconde fois.
+
+Exception : le [[10 - Test continu]] a sa propre échelle.
 
 Quand le SR est la valeur d'un personnage, voir [[07 - Tests en opposition#Test contre la valeur d'un personnage]].
 

@@ -4,7 +4,7 @@ tags:
   - règles
   - résumé
   - mj
-statut: actif
+statut: a-relire
 type: index
 public: joueurs
 ---
@@ -18,6 +18,7 @@ public: joueurs
 - [[07 - Tests en opposition]]
 - [[08 - Conseils de maîtrise]]
 - [[09 - Résumé rapide pour les joueurs]]
+- [[10 - Test continu]]
 
 
 ---

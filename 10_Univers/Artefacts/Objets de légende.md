@@ -1,6 +1,6 @@
 ---
 type: regle
-statut: relu
+statut: a-relire
 public: mj
 source: "Livret écran p. 25-28 ; Mythes et animaux fantastiques p. 50, 62"
 ---
@@ -16,6 +16,8 @@ Un objet de légende (bijou, arme, instrument…) est une relique d’une qualit
 - **Imprégnation** : un propriétaire dont la [[📣 Renommée]] dépasse 150 et qui s’en sert souvent. Le MJ choisit les capacités, ou les fait payer en points d’Apprentissage.
 - **Longue vie** : un objet ancien passé entre de nombreuses mains. Le MJ choisit les capacités.
 - Tout autre moyen utile à la campagne.
+
+Les SR de cette note sont ceux du livret : en jeu, applique l’échelle du [[10 - Test continu]].
 
 ## Capacités
 
@@ -62,5 +64,4 @@ Le Don ou la Faiblesse vient souvent d’un ancien propriétaire et peut dispara
 
 ## À faire plus tard
 
-- Les SR de fabrication restent ceux du livret tant que le Test continu n’est pas adapté aux cartes.
 - Les Dons Main du Singe et Pondération de la Tortue n’ont pas de fiche dans le vault.

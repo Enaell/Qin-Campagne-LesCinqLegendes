@@ -1,6 +1,6 @@
 ---
 type: convention
-statut: actif
+statut: a-relire
 public: mj
 ---
 # Sources des règles
@@ -9,7 +9,7 @@ Pour chaque sujet, une note fait foi. Les autres la résument et doivent s'align
 
 | Sujet | Fait foi | LdB |
 |---|---|---|
-| Tests, difficultés, cartes | `Règles de Tests/`, notes 02 à 07 | p. 168-173 (remplacé) |
+| Tests, difficultés, cartes | `Règles de Tests/`, notes 02 à 07 et 10 | p. 168-173 (remplacé) |
 | **Combat** | **`14 - Résumé rapide du combat`**, dernier ajout de l'auteur ; puis notes 02 à 13 | p. 175-184 |
 | Blessures et soins | `Blessures et Soins…/` | p. 185-190 |
 | Taos | `Taos/` | p. 191-203 |
