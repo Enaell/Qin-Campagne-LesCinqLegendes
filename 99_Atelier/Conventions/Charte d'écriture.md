@@ -8,7 +8,7 @@ public: mj
 > [!abstract] Résumé
 > Comment écrire les textes du vault, surtout les scénarios. La mise en forme est dans [[Charte éditoriale]], le squelette d'un scénario dans [[Template Scenario]].
 
-Les usages viennent de l'Acte I, de la préquelle et du brouillon de l'Acte II. Ce qui est marqué « (Proposition) » ne s'y observe pas, ou change une habitude.
+Les usages viennent de l'Acte I, de la préquelle et du brouillon de l'Acte II.
 
 ## Trois textes à ne pas mélanger
 
@@ -25,7 +25,7 @@ Les usages viennent de l'Acte I, de la préquelle et du brouillon de l'Acte II. 
 - « les PJ » désigne les personnages, « les joueurs » les personnes à table. « PJ » et « PJs » conviennent tous deux, jamais « Pjs » ni « pj ».
 - Noms propres : l'orthographe de [[Canon]], la même d'un bout à l'autre.
 - Guillemets « » et apostrophe droite, l'usage majoritaire du vault.
-- (Proposition) Aucun mot moderne ou anglais dans les descriptions : « poste de contrôle » plutôt que « checkpoint ».
+- Aucun mot moderne ou anglais dans les descriptions : « poste de contrôle » plutôt que « checkpoint ».
 
 ## Narration
 
@@ -55,11 +55,11 @@ Vaut pour les textes à lire, les histoires des PJ, les légendes et tout passag
 - Aller de la vue d'ensemble au détail qui intrigue, et finir sur ce qui appelle une réaction.
 - Aucun chiffre de règle, aucun secret, aucun nom que les PJ ignorent encore.
 - Pour les tailles et les distances, favoriser les images et les comparaisons, qui aident à visualiser. Une mesure reste permise quand elle sert l'image (« un mur épais de plusieurs mètres ») ou sonne naturellement (« il le dépassait de plusieurs centimètres ») : inutile de forcer une comparaison.
-- (Proposition) Décrire ce que les PJ perçoivent, pas ce qu'ils pensent, ressentent ou décident.
+- Décrire ce que les PJ perçoivent et, au besoin, ce qu'ils ressentent, sans jouer à leur place. Une pensée ou un geste qui découle directement de la description reste permis.
 
-| Au lieu de | Écrire |
+| Permis : découle de la scène | À éviter : décide pour les joueurs |
 |---|---|
-| Vous réalisez qu'on ne vous avait pas menti. | Devant vous, les gardes fouillent chaque voyageur, comme on vous l'avait annoncé. |
+| Les gardes fouillent chaque voyageur : vous réalisez qu'on ne vous avait pas menti. | Les gardes fouillent chaque voyageur ; vous décidez de cacher vos armes. |
 
 ## Préparation du MJ
 
@@ -74,7 +74,7 @@ Vaut pour les textes à lire, les histoires des PJ, les légendes et tout passag
 - Pour un PNJ présent dans une scène : attitude, objectif, ce qu'il sait, ce qu'il cache.
 - Quelques répliques entre « », qui révèlent une intention. Le reste se résume.
 - Prévoir les questions probables : « Si les PJ demandent… ».
-- (Proposition) Donner à chaque PNJ nommé un trait qu'on peut jouer : une manière de parler, un geste.
+- Donner à chaque PNJ nommé un trait qu'on peut jouer : une manière de parler, un geste.
 
 ## Tests
 

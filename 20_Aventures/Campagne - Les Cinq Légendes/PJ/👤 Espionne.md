@@ -52,101 +52,26 @@ Son meilleur schéma est : **observer → infiltrer → manipuler → frapper se
 
 ## Histoire - « Ce que l’on choisit de devenir »
 
-Je ne me souviens pas de mon village natal. Surtout car je n'en ai jamais vraiment eu, les routes étaient notre chez-nous.
+Je ne me souviens pas de mon village natal, surtout parce que je n'en ai jamais vraiment eu : notre chez-nous, c'étaient les routes. Nous étions musiciens, acteurs, acrobates, montreurs de marionnettes quand le public avait quelques pièces à donner, et transporteurs de petits colis lorsqu'il n'en avait pas. Nous suivions les chemins du [[🏯Zhao]], accrochions nos lanternes pour quelques jours sur une place de marché, puis repartions avant que les enfants du village aient eu le temps d'apprendre tous nos refrains. J'aimais cette vie. Ma mère chantait, mon père dirigeait la troupe et mes frères montaient et démontaient la scène avec les autres hommes, tandis que je me glissais partout où l'on ne voulait pas de moi, pour écouter les conversations des adultes depuis des cachettes où personne n'aurait eu l'idée de chercher une enfant.
 
-Nous étions musiciens, acteurs, acrobates, montreurs de marionnettes quand le public avait quelques pièces à donner, et transporteurs de petits colis lorsqu’il n’en avait pas. Nous suivions les routes du [[🏯Zhao]], installions nos lanternes pour quelques jours sur une place de marché, puis repartions avant que les enfants du village aient appris tous nos refrains.
+Puis un jour, mon père accepta un travail qu'il regretta presque aussitôt. Nous avions déjà transporté des caisses et des lettres pour des marchands, cela n'avait rien d'inhabituel, mais cette fois, une fois arrivés, il se disputa violemment avec l'homme qui nous avait engagés. Je ne compris presque rien à leurs paroles, seulement que mon père refusait de « recommencer », que l'autre parlait de marchandises qui ne nous regardaient pas et que ma mère voulait quitter la région sur-le-champ.
 
-J’aimais cette vie.
+Nous n'en eûmes pas le temps : des brigands nous trouvèrent sur la route. Ils ne se comportèrent pourtant pas comme des voleurs ordinaires, car ils fouillèrent les chariots avant de se rabattre sur l'argent et pressèrent mon père de questions sur quelque chose qu'il aurait dû leur rendre. Quand il refusa de répondre, ils commencèrent à tuer.
 
-Ma mère chantait. Mon père dirigeait la troupe. Mes frères montaient et démontaient la scène avec les autres hommes. Je me glissais partout où l’on ne voulait pas de moi et j’écoutais les conversations des adultes depuis des endroits où personne n’aurait imaginé chercher une enfant.
+Je ne raconterai pas ce qui arriva ensuite. Je me souviens des cris, des flammes, d'un de mes frères qui essayait de se relever, de ma mère qui s'interposait en me criant de fuir. Je me souviens surtout d'avoir couru, aussi vite que mes jambes et mes poumons me le permettaient, mais j'étais trop petite, et un homme me rattrapa. Il était plus grand, plus fort, et certain qu'une enfant terrifiée ne représentait aucun danger. Dans ma fuite, j'avais ramassé un morceau de métal dont je ne sais plus s'il s'agissait d'une lame brisée, d'une boucle ou d'autre chose. Je me rappelle seulement avoir attendu qu'il soit assez près. Puis je frappai.
 
-Puis un jour, mon père accepta un travail qu’il regretta presque aussitôt.
+J'avais dû l'atteindre à la gorge ou à la tête, car il s'effondra, mort. Je l'aurais sans doute rejoint quelques instants plus tard si quelqu'un ne m'avait pas trouvée et recueillie. Cet homme appartenait à la [[🛕Montagne du Tambour]]. Il observait les brigands depuis plusieurs jours, pour des raisons qu'il ne m'expliqua jamais vraiment, et il avait vu ma fuite comme il avait vu ce que je venais de faire. Il aurait pu me déposer dans le premier village venu, mais il me garda avec lui et fut mon maître bien avant que la confrérie ne devienne ma famille.
 
-Nous avions déjà transporté des caisses et des lettres pour des marchands. Rien d’inhabituel. Mais cette fois, après notre arrivée, il se disputa violemment avec l’homme qui nous avait engagés. Je ne compris presque rien à leur conversation. Seulement que mon père refusait de « recommencer », que l’autre homme parlait de marchandises qui ne nous regardaient pas, et que ma mère voulait que nous quittions la région immédiatement.
+Auprès de lui, j'appris à me déplacer sans bruit, à utiliser une pièce entière comme une arme, à écouter sans en avoir l'air, à entrer dans une maison sans en ouvrir la porte et, parfois, à passer par la porte principale sans que personne se demande ce que je faisais là. Pourtant, au plus profond de moi, je ne vivais que dans un seul but : retrouver ceux qui avaient détruit ma famille et le leur faire payer. Je devins bonne, très bonne même, et lorsqu'on commença à m'envoyer en mission, je profitai de chacune de mes sorties pour faire avancer ma vengeance.
 
-Nous n’en eûmes pas le temps, les brigands nous trouvèrent sur la route.
+J'avais imaginé la mort du premier pendant des années. Elle fut rapide et me procura une immense satisfaction qui, lorsque j'y repense, me fait presque plus peur que le meurtre lui-même. Le suivant fut plus difficile à retrouver, puis il y en eut un autre, et avec les années leur histoire devint plus claire. Ils n'avaient pas attaqué ma famille par hasard : quelqu'un les avait payés pour récupérer ce que mon père avait conservé après son dernier travail. Aucun d'eux ne connaissait le véritable commanditaire, puisque leurs ordres passaient par des intermédiaires. L'un d'eux portait cependant une petite marque que j'avais déjà aperçue sur certains hommes lors du massacre, un signe grossier qui ressemblait à une **griffe brisée par un trait oblique**. J'en ai griffonné une copie qui ne me quitte plus, et c'est tout ce qu'il me reste de cette piste.
 
-Mais ils ne se comportèrent pas comme des voleurs ordinaires.
-Ils fouillèrent les chariots avant de se rabattre sur l’argent. Ils interrogeaient mon père sur quelque chose qu’il aurait dû leur rendre. Quand il refusa de répondre, ils commencèrent à tuer.
+Lorsque je retrouvai le dernier homme dont j'étais certaine qu'il avait participé à l'attaque, je le tuai lui aussi, froidement, méthodiquement. Et cette fois-là, je ne ressentis rien, ni joie, ni soulagement, ni sentiment de justice, seulement l'impression d'avoir consacré une grande partie de ma vie à devenir exactement le genre de personne que j'avais passé toutes ces années à haïr.
 
-Je ne raconterai pas ce qui arriva ensuite.
-Je me souviens des cris. Des flammes. D’un de mes frères qui essayait de se relever. De ma mère s'interposant et me criant de fuir.
-Puis je me souviens surtout d’avoir couru. Aussi vite que mes jambes et mes poumons me le permettaient. 
-Mais j'étais trop jeune, et un homme me rattrapa.
+Quelques mois plus tard, la confrérie me confia une nouvelle mission. La cible devait mourir, et avec elle un témoin innocent, simplement parce qu'il avait vu ce qu'il n'aurait pas dû voir. J'ai refusé. On m'expliqua que ce témoin représentait un risque et qu'une professionnelle ne pouvait pas laisser ses sentiments compromettre une mission. Alors je disparus, laissant la Montagne du Tambour derrière moi sans jamais me retourner.
 
-Il était plus grand, plus fort et certain qu’une enfant terrifiée ne représentait aucun danger. J’avais ramassé un morceau de métal pendant ma fuite. Je ne sais plus si c’était une lame brisée, une boucle ou autre chose.
-Je me souviens seulement d’avoir attendu qu’il soit suffisamment proche.
+Je suppose que mon maître m'aida, car on ne quitte pas ainsi la confrérie sans conséquence. J'ignore ce qu'il raconta aux autres. Peut-être suis-je officiellement morte, peut-être a-t-il simplement engagé son propre honneur pour qu'on me laisse partir ; je ne le lui ai jamais demandé.
 
-Puis j’ai frappé.
+Depuis, je vends mes compétences, pas ma conscience. Je vole, je mens, je séduis, je triche, j'entre là où je ne suis pas invitée et je prends parfois ce qui ne m'appartient pas, mais je ne tue plus volontairement un être humain lorsque je peux l'éviter. Certains trouvent cette distinction hypocrite, et peut-être ont-ils raison. Elle est pourtant la seule chose qui sépare celle que je suis aujourd'hui de celle que j'avais commencé à devenir.
 
-J'ai dû l'atteindre à la gorge ou la tête car il s'est effondré. Mort
-
-Je l'aurais certainement rejoint quelques instants plus tard, si quelqu’un ne m’avait pas trouvée et recueillie.
-
-Cet homme appartenait à la [[🛕Montagne du Tambour]]. Il observait les brigands depuis plusieurs jours pour des raisons qu’il ne m’expliqua jamais vraiment. Il avait vu ma fuite. Il avait vu ce que j’avais fait.
-
-Il aurait pu me déposer dans le premier village venu.
-
-À la place, il me prit avec lui.
-
-Il fut mon maître avant que la confrérie devienne ma famille.
-
-J’appris à me déplacer sans bruit, à utiliser une pièce entière comme une arme, à écouter sans sembler écouter, à entrer dans une maison sans en ouvrir la porte et, parfois, à entrer par la porte principale sans que personne se demande pourquoi j’étais là.
-
-Cependant au plus profond de moi, je ne vivais plus que dans un seul but : retrouver ceux qui avaient détruit ma famille et leur faire payer.
-
-Je devins bonne. Très bonne.
-
-Puis on commença à m'envoyer en mission. Je profitais alors de chacune de mes sorties pour avancer dans ma quête de vengeance. 
-
-Le premier mourut rapidement. J’avais imaginé ce moment pendant des années et j'en ressentis une immense satisfaction.
-
-En y repensant, cela me fit presque plus peur que le meurtre lui-même.
-
-Le suivant fut plus difficile à retrouver. Puis un autre. 
-
-Avec les années, leur histoire devint plus claire. Ils n’avaient pas attaqué ma famille par hasard. Quelqu’un les avait payés. Ils cherchaient quelque chose que mon père avait conservé après son dernier travail.
-Aucun ne connaissait le véritable commanditaire. Ils recevaient leurs ordres par des intermédiaires.
-
-L’un d’eux portait sur lui une petite marque que j’avais déjà aperçue sur certains hommes lors du massacre : un signe grossier ressemblant à une **griffe brisée par un trait oblique**.
-
-J’en ai griffonné une copie que je garde toujours sur moi depuis. C’est tout ce qu’il me reste de cette piste.
-
-Lorsque je retrouvai le dernier homme dont j’étais certaine qu’il avait participé à l’attaque, je le tuai également. Froidement, méthodiquement.
-
-Et cette dernière fois, je ne ressentis rien.
-
-Ni joie.
-
-Ni soulagement.
-
-Ni justice.
-
-Seulement le sentiment d’avoir consacré une grande partie de ma vie à devenir exactement le genre de personne que j’avais passé toutes ces années à haïr.
-
-Quelques mois plus tard, la confrérie me confia une nouvelle mission. La cible devait mourir. Un témoin innocent aussi, simplement parce qu’il avait vu quelque chose qu’il n’aurait pas dû voir.
-
-J’ai refusé.
-
-On m’expliqua que ce témoin représentait un risque. Qu'un professionnel ne pouvait pas laisser ses sentiments compromettre une mission.
-
-Alors je disparus, laissant la [[🛕Montagne du Tambour]] derrière moi, sans jamais me retourner.
-
-Je suppose que mon maître m’aida. On ne quitte pas comme ça la confrérie sans conséquence. Je ne sais pas ce qu’il raconta aux autres. Peut-être suis-je officiellement morte. Peut-être a-t-il simplement engagé son propre honneur pour que l’on me laisse partir.
-
-Je ne lui ai jamais demandé.
-
-Depuis, je vends mes compétences, pas ma conscience.
-
-Je vole. Je mens. Je séduis. Je triche. J’entre là où je ne suis pas invitée et je prends parfois ce qui ne m’appartient pas.
-
-Mais je ne tue plus volontairement un être humain lorsque je peux l’éviter.
-
-Certains trouvent cette distinction hypocrite.
-Peut-être ont-ils raison.
-
-Elle est néanmoins la seule chose qui sépare celle que je suis aujourd’hui de celle que j’avais commencé à devenir.
-
-Quant à la marque retrouvée sur les hommes qui avaient massacré ma famille, je la garde encore.
-
-On ne sait jamais.
+Quant à la marque des hommes qui ont massacré ma famille, je la garde encore. On ne sait jamais.

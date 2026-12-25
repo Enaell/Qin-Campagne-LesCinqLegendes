@@ -54,82 +54,16 @@ L'Archer doit constamment **bouger, observer et choisir sa ligne de tir**. Son i
 
 ## Histoire - « Là où finissent les cartes »
 
-Je suis né dans un endroit qui changeait de royaume selon la personne à qui l’on posait la question.
+Je suis né dans un endroit qui changeait de royaume selon la personne à qui l'on posait la question. Pour les fonctionnaires du [[🏯Zhao]], nous vivions sur les terres du roi ; pour certains cavaliers [[🏯Xiongnu]], sur les terres de leurs ancêtres ; pour mon père, nous vivions simplement là où l'herbe poussait assez haut pour nourrir les chevaux et où le gibier n'avait pas encore appris à craindre ses flèches. Les frontières sont très nettes sur les cartes, beaucoup moins quand on les parcourt.
 
-Pour les fonctionnaires du [[🏯Zhao]], nous vivions sur les terres du roi.
+J'ai appris à tirer avant de savoir écrire correctement mon nom, et à suivre une piste parce que, si je perdais celle d'un animal, nous mangions moins bien le soir. Plus tard, je découvris que les mêmes talents permettaient de retrouver des hommes, ce qui paie davantage. J'ai été guide, chasseur, éclaireur, garde de caravanes et parfois auxiliaire dans l'armée du Zhao. On m'a proposé plusieurs fois d'y rester, mais je n'ai jamais accepté. Je respecte les soldats ; j'aime simplement mieux choisir la route que l'on me demande de suivre.
 
-Pour certains cavaliers [[🏯Xiongnu]], nous vivions sur les terres de leurs ancêtres.
+J'ai passé assez de temps près des steppes pour savoir que les histoires racontées dans les villes sur les Xiongnu sont rarement tout à fait vraies. J'ai vu leurs pillards massacrer des voyageurs, et j'ai vu des hommes du Zhao faire exactement la même chose. J'ai partagé le feu de familles xiongnu, échangé du gibier contre du lait fermenté, tiré aux côtés de leurs chasseurs et fui leurs guerriers quand la conversation tournait mal. Je ne parle pas assez bien leur langue pour négocier un traité, mais je sais reconnaître un cavalier qui veut réellement vous tuer, et cela s'est révélé utile.
 
-Pour mon père, nous vivions simplement là où l’herbe poussait assez haut pour nourrir les chevaux et où le gibier n’avait pas encore appris à craindre ses flèches.
+Il y a de nombreuses années, j'ai guidé plusieurs caravanes venues acheter des chevaux dans les steppes. L'une d'elles appartenait à un marchand qui commençait alors à se faire un nom et qui allait devenir l'un des hommes les plus influents du Zhao, à la tête de la [[🏮Guilde des marchands du Zhao]] : [[👑Sung Cho-Kuan]]. En ce temps-là, il voyageait encore lui-même. Je ne l'aimais pas particulièrement, car il parlait trop, négociait tout et semblait capable de connaître le prix d'une selle avant même de savoir si le cheval qui la portait était vivant. Mais il écoutait ceux qu'il payait. Lors d'un voyage, je lui conseillai d'abandonner une route pourtant plus courte, parce que le temps allait tourner. L'un de ses intendants protesta pendant une heure. Sung observa le ciel, me demanda combien de jours nous perdrions, puis ordonna de changer de chemin. La tempête nous rattrapa malgré tout et deux gardes disparurent. De retour au Zhao, il versa leur solde entière à leurs familles alors que rien ne l'y obligeait, et je m'en suis souvenu.
 
-Les frontières sont très nettes sur les cartes.
+Je ne l'ai que très peu croisé depuis. Pendant que je continuais à parcourir les frontières, il est devenu l'un des hommes les plus riches du royaume. Certains l'admirent, d'autres le détestent, et je n'ai pas assez fréquenté les palais pour décider lesquels ont raison. Je sais seulement qu'autrefois, lorsqu'il m'a engagé, il a tenu sa parole.
 
-Beaucoup moins quand on les parcourt.
+Les vieux des frontières racontent aussi d'autres histoires, parmi lesquelles celle de [[🏹Wei Song]], l'archère des steppes qui aurait combattu aux côtés des héros du Zhongguo avant de servir de lien entre les Xiongnu et le Zhao. Je ne sais pas ce qui, dans ces récits, relève de l'histoire et ce qui relève de la légende, mais cela n'a jamais empêché une bonne histoire d'être utile.
 
-J’ai appris à tirer avant d’apprendre à écrire correctement mon nom. J’ai appris à suivre une piste parce que si je perdais celle d’un animal, nous mangions moins bien le soir.
-
-Plus tard, je découvris que les mêmes compétences permettaient de retrouver des hommes.
-
-Cela paie davantage.
-
-J’ai travaillé comme guide, chasseur, éclaireur, garde de caravanes et parfois comme auxiliaire pour l’armée du Zhao. On m’a proposé plusieurs fois d'y rester.
-
-Je n’ai jamais accepté.
-
-Je respecte les soldats. J’aime simplement mieux choisir la route que l’on me demande de suivre.
-
-J’ai passé suffisamment de temps près des steppes pour savoir que les histoires racontées dans les villes sur les Xiongnu sont rarement complètement vraies.
-
-J’ai vu des pillards xiongnu massacrer des voyageurs.
-
-J’ai aussi vu des hommes du Zhao faire exactement la même chose.
-
-J’ai partagé le feu de familles xiongnu, échangé du gibier contre du lait fermenté, tiré aux côtés de leurs chasseurs et fui leurs guerriers quand la conversation tournait mal.
-
-Je ne parle pas suffisamment leur langue pour négocier un traité.
-
-Je sais en revanche quand un cavalier veut réellement vous tuer.
-
-Cela s’est révélé utile.
-
-Il y a de nombreuses années, j’ai guidé plusieurs caravanes venues acheter des chevaux dans les steppes. L’une d’elles appartenait à un marchand qui commençait alors à se faire un nom mais qui deviendrait un des hommes les plus influents du [[🏯Zhao]] et le chef de la [[🏮Guilde des marchands du Zhao]] : [[👑Sung Cho-Kuan]].
-
-Il voyageait encore lui-même à cette époque.
-
-Je ne l’aimais pas particulièrement. Il parlait trop, négociait tout et semblait capable de connaître le prix d’une selle avant même de savoir si le cheval sous celle-ci était vivant.
-
-Mais il écoutait ceux qu’il payait.
-
-Lors d’un voyage, je lui conseillai d’abandonner une route pourtant plus courte parce que le temps allait tourner. L’un de ses intendants protesta pendant une heure. Sung observa le ciel, me demanda combien de jours nous perdrions, puis ordonna de changer de chemin.
-
-La tempête nous rattrapa malgré tout.
-
-Deux gardes disparurent.
-
-Une fois revenu au Zhao, Sung versa leur solde entière à leurs familles.
-
-Il n’y était pas obligé.
-
-Je m’en suis souvenu.
-
-Je ne l’ai que très peu croisé depuis. Pendant que je continuais à parcourir les frontières, lui est devenu l’un des hommes les plus riches du royaume.
-
-Certains l’admirent.
-
-D’autres le détestent.
-
-Je n’ai pas suffisamment fréquenté les palais pour décider lesquels ont raison.
-
-Je sais seulement qu’autrefois, lorsqu’il m’a engagé, il a tenu sa parole.
-
-Les vieux des frontières racontent aussi d’autres histoires. Parmi elles, celle de [[🏹Wei Song]], l’archère des steppes qui aurait autrefois combattu aux côtés des héros du Zhongguo avant de servir de lien entre les Xiongnu et le Zhao.
-
-Je ne sais pas ce qui, dans ces récits, relève de l’histoire et ce qui relève de la légende.
-
-Cela n’a jamais empêché une bonne histoire d’être utile.
-
-Aujourd’hui, on me demande d’accompagner une princesse du Zhao vers les terres Xiongnu afin d’éviter une nouvelle guerre.
-
-Pour une fois, mon arc pourrait peut-être empêcher des hommes de mourir plutôt que provoquer leur mort.
-
-C’est une raison suffisante pour accepter. Et puis la paie devrait être excessivement bonne.
+Aujourd'hui, on me demande d'accompagner une princesse du Zhao vers les terres xiongnu afin d'éviter une nouvelle guerre. Pour une fois, mon arc pourrait peut-être empêcher des hommes de mourir au lieu de causer leur mort. C'est une raison suffisante pour accepter. Et puis la paie devrait être excessivement bonne.

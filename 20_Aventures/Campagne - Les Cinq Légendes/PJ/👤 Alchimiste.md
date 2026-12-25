@@ -66,80 +66,14 @@ Son principe de jeu peut se résumer ainsi :
 
 ## « Tout laisse une trace »
 
-Mon premier maître répétait qu’il n’existe aucune substance parfaitement pure.
+Mon premier maître répétait qu'il n'existe aucune substance parfaitement pure : le meilleur jade contient une imperfection, l'eau la plus claire transporte des minéraux, et l'or lui-même conserve la mémoire de la terre dont on l'a extrait. Les hommes sont pareils. Je suppose que c'est pour cela que je me suis toujours davantage intéressé aux choses qu'aux discours.
 
-Le meilleur jade contient une imperfection.
+J'ai commencé comme apprenti dans un atelier de Handan. Je préparais les creusets, nettoyais les instruments et passais probablement plus de temps à observer les expériences de mon maître qu'à faire le travail qu'il m'avait réellement confié. Avec les années, j'ai appris l'[[🪨Alchimie externe]], puis gagné le droit de travailler pour certains services de la cour du [[🏯Zhao]]. Je ne suis pas médecin, et les médecins connaissent mieux que moi le corps humain, ses maladies et ses humeurs. En revanche, lorsqu'ils veulent savoir ce que contient réellement une poudre, pourquoi deux remèdes se comportent différemment ou comment neutraliser une substance inconnue, il arrive qu'ils viennent jusqu'à mon atelier. Je travaille aussi sur les encres, les métaux, les conservateurs, les poisons, les antidotes et toutes sortes de préparations qu'il serait préférable de ne pas laisser à portée des enfants ou des fonctionnaires curieux.
 
-L’eau la plus claire transporte des minéraux.
+La cour est un excellent endroit pour apprendre une chose essentielle : la qualité d'une idée compte parfois moins que le sceau apposé sur le document qui l'accompagne. J'y ai appris à me taire et à écouter.
 
-Même l’or conserve la mémoire de la terre dont on l’a extrait.
+La [[🏮Guilde des marchands du Zhao]] est difficile à éviter lorsque l'on pratique mon métier. Certaines substances que j'utilise viennent de régions que je ne verrai probablement jamais, et les marchands trouvent du cinabre, des minerais, des plantes séchées et des objets que l'administration mettrait des mois à se procurer. Ils font payer ce service, parfois très cher, mais ils le rendent. Je n'ai rencontré [[👑Sung Cho-Kuan]] que quelques fois. Il m'a paru exactement tel qu'on me l'avait décrit : intelligent, affable et très conscient de la valeur de tout ce qui l'entoure. Je comprends pourquoi certains hommes de la cour le supportent mal, et je comprends aussi pourquoi ils continuent à acheter ce qu'il vend.
 
-Les hommes sont pareils.
+Depuis quelque temps, une grande partie des conversations du palais concerne la santé de [[👑Zhao Daoxiangwang]]. Je n'ai pas la prétention de pouvoir guérir le roi, mais j'ai été amené à examiner certaines préparations qui lui étaient destinées. Rien de ce que j'ai vu ne permet de conclure à quoi que ce soit. Certaines réactions me dérangent pourtant : un dépôt qui ne devrait pas être là, une variation entre deux préparations supposées identiques, un remède qui semble perdre son efficacité beaucoup trop vite. Les causes possibles se comptent par dizaines, entre une mauvaise conservation, des ingrédients médiocres, une erreur de dosage ou une interaction avec une autre préparation. J'ai demandé à examiner d'autres échantillons lorsque l'occasion se présenterait. Elle ne s'est pas encore présentée.
 
-Je suppose que c’est pour cela que je me suis toujours davantage intéressé aux choses qu’aux discours.
-
-J’ai commencé comme apprenti dans un atelier de Handan. Je préparais les creusets, nettoyais les instruments et passais probablement plus de temps à observer les expériences de mon maître qu’à effectuer le travail que l’on m’avait réellement confié.
-
-Avec les années, j’ai appris l’[[🪨Alchimie externe]], puis gagné le droit de travailler pour certains services de la cour du [[🏯Zhao]].
-
-Je ne suis pas médecin.
-
-Les médecins connaissent mieux que moi le corps humain, ses maladies et ses humeurs.
-
-En revanche, lorsqu’ils veulent savoir ce que contient réellement une poudre, pourquoi deux remèdes se comportent différemment ou comment neutraliser une substance inconnue, il arrive qu’ils viennent jusqu’à mon atelier.
-
-Je travaille également sur les encres, les métaux, les conservateurs, les poisons, les antidotes et toutes sortes de préparations qu’il serait préférable de ne pas laisser à portée des enfants ou des fonctionnaires curieux.
-
-La cour est un excellent endroit pour apprendre une chose essentielle : la qualité d’une idée compte parfois moins que le sceau apposé sur le document qui l’accompagne.
-
-J’y ai appris à me taire.
-
-Et à écouter.
-
-La [[🏮Guilde des marchands du Zhao]] est difficile à éviter lorsque l’on pratique mon métier. Certaines substances que j’utilise viennent de régions que je ne verrai probablement jamais. Les marchands trouvent du cinabre, des minerais, des plantes séchées et des objets que l’administration mettrait des mois à se procurer.
-
-Ils font payer ce service.
-
-Parfois très cher.
-
-Mais ils le rendent.
-
-Je n’ai rencontré [[👑Sung Cho-Kuan]] que quelques fois. Il m’a paru exactement comme on me l’avait décrit : intelligent, affable et très conscient de la valeur de tout ce qui l’entoure.
-
-Je comprends pourquoi certains hommes de la cour le supportent mal.
-
-Je comprends également pourquoi ils continuent à acheter ce qu’il vend.
-
-Depuis quelque temps, une grande partie des conversations du palais concerne la santé de [[👑Zhao Daoxiangwang]].
-
-Je n’ai pas la prétention de pouvoir guérir le roi.
-
-J’ai cependant été amené à examiner certaines préparations qui lui étaient destinées.
-
-Rien de ce que j’ai vu ne permet de conclure à quoi que ce soit.
-
-Néanmoins, certaines réactions me dérangent.
-
-Un dépôt qui ne devrait pas être là.
-
-Une variation entre deux préparations supposées identiques.
-
-Un remède qui semble perdre son efficacité beaucoup trop rapidement.
-
-Cela peut provenir de dizaines de causes : mauvaise conservation, ingrédients médiocres, erreur de dosage, interaction avec une autre préparation…
-
-J’ai demandé à examiner davantage d’échantillons lorsque l’occasion se présenterait.
-
-Elle ne s’est pas encore présentée.
-
-Entre-temps, on m’a proposé de participer à l’escorte d’une princesse vers les territoires [[🏯Xiongnu]].
-
-Officiellement, mes compétences pourraient être utiles pendant un voyage aussi long : médicaments, poisons, blessures, substances inconnues, cadeaux à contrôler et tout ce que des diplomates imaginent seulement lorsqu’un problème leur tombe dessus.
-
-J’ai hésité.
-
-Le laboratoire me manquera probablement avant même la fin de la première semaine.
-
-Mais un alchimiste qui ne quitte jamais son atelier finit par croire que le monde entier tient dans un creuset.
-
-Et puis, si cette alliance permet au Zhao de respirer un peu, j’aurai peut-être accompli quelque chose de plus utile qu’une nouvelle formule.
+Entre-temps, on m'a proposé de participer à l'escorte d'une princesse vers les territoires [[🏯Xiongnu]]. Officiellement, mes compétences pourraient être utiles pendant un voyage aussi long : médicaments, poisons, blessures, substances inconnues, cadeaux à contrôler et tout ce que des diplomates n'imaginent que lorsqu'un problème leur tombe dessus. J'ai hésité. Le laboratoire me manquera probablement avant même la fin de la première semaine. Mais un alchimiste qui ne quitte jamais son atelier finit par croire que le monde entier tient dans un creuset, et si cette alliance permet au Zhao de respirer un peu, j'aurai peut-être accompli quelque chose de plus utile qu'une nouvelle formule.
