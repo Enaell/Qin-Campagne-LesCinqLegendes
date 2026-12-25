@@ -6,7 +6,7 @@ tags:
   - conseils
 statut: actif
 type: regle
-public: joueurs
+public: mj
 ---
 
 # Conseils de maîtrise

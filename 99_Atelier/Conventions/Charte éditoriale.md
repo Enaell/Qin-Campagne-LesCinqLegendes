@@ -40,6 +40,12 @@ Ce qui suit vaut pour toutes les notes. La manière de rédiger est dans [[Chart
 
 Clés sans accent (`region`, pas `région`).
 
+### Notes MJ et notes joueurs
+
+- `public: joueurs` : le contenu peut être montré aux joueurs tel quel, sans secret du MJ. `public: mj` : tout le reste.
+- Les joueurs n’ouvrent pas le vault. Les liens d’une note joueurs vers une note MJ sont voulus : ils servent au MJ, ne pas les retirer.
+- Une autre interface destinée aux joueurs ne devra publier que les notes `joueurs` et afficher en simple texte les liens vers des notes MJ.
+
 ## Statuts
 
 | Statut | Sens |
