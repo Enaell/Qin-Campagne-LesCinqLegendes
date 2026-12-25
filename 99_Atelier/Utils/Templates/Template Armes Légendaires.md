@@ -2,35 +2,39 @@
 type: arme-legendaire
 statut: brouillon
 public: mj
+aventure: 
 ---
-### ⚔️ Résumé
+# 🔱 Nom
 
- xxx
+**Statistiques :** [[📊Stats Nom]]
+**Possesseur :** [[Héros]]
 
-- **Bonus d'Élément :** xxx (+2), xxx (+1)
-- **Base de _📚Talents Bonus:** xxx (5), xxx (3)
-- **Dégâts/Armure :** x – **Indestructible**
+## ⚔️ Résumé
 
----
-### 📍 Localisation
+%% Nature de l'arme en deux ou trois phrases. %%
 
-xxx
-Pour obtenir l'arme, les PJs devront xxx
+- **Bonus d'Élément :** (+2), (+1)
+- **Base de Talents bonus :** (5), (3)
+- **Dégâts ou Armure :**
 
----
-### 👁️ Description physique
+## 📍 Localisation
 
-- xxx
-- xxx
-- xxx
+%% Où elle est, qui la garde, ce que les PJs doivent faire pour l'obtenir. %%
+
+## 👁️ Description physique
+
 - 
 
---- 
-### 📖 Description à lire
+## 📖 Description à lire
 
-" xxx "
+> %% 60 à 150 mots, au présent, à la deuxième personne du pluriel, en images. %%
 
----
-### 📜 Légende de **XXX**
+## 📜 Légende
 
-xxx
+> [!quote] Ce que raconte la légende
+> Ce récit est celui qui a survécu aux siècles. Les événements réels peuvent en différer.
+
+## ⚠️ Points à trancher
+
+> [!question]
+> 

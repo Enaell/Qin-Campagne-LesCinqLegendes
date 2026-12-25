@@ -98,6 +98,7 @@ Les gabarits donnent les rubriques ; on retire celles qui resteraient vides.
 | un PNJ | [[Template PNJ]] |
 | un souverain, un chef de faction | [[Template Dirigeant]] |
 | un héros des légendes | [[Template Héros de la Légende]] |
+| ce qu'il en reste à l'époque de la campagne | [[Template Héritage]] |
 | un lieu | [[Template Lieu]] |
 | une faction | [[Template Faction]] |
 | une créature et ses chiffres | [[Template Créature]], [[Template Stat Bloc]] |

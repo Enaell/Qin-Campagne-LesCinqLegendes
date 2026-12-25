@@ -1,6 +1,8 @@
 # 📚 Charte de rédaction et template de scénario — Qin / Obsidian
 
 > [!abstract] But du document
+> La manière de rédiger est dans [[Charte d'écriture]], la mise en forme générale dans [[Charte éditoriale]].
+>
 > Cette fiche sert de **charte de mise en page** et de **squelette réutilisable** pour les scénarios.
 >
 > L'objectif est de fournir au MJ une base **complète, lisible et directement exploitable en jeu**, sans transformer le scénario en déroulé rigide.
@@ -139,7 +141,7 @@ Au début du scénario :
 - discours préparé ;
 - transition forte.
 
-**À éviter :** des blocs trop longs. Idéalement, une lecture de quelques dizaines de secondes.
+**Écriture :** 60 à 150 mots, 250 au plus, comme dans un roman, en images, sans jouer à la place des joueurs. Détail dans [[Charte d'écriture]].
 
 ---
 
@@ -195,6 +197,8 @@ Pour un élément qui ne doit pas bloquer le scénario, éviter de le cacher der
 ```
 
 **Usage :** uniquement lorsque les règles apportent une vraie incertitude.
+
+**Format :** `Aspect + Talent`, puis la difficulté par son nom (Facile, Moyen, Difficile…). La carte MJ s'ajoute toujours. Quand une grandeur sert à juger le test (hauteur d'une chute, distance), l'indiquer avec son unité.
 
 Ne pas demander de test pour une information nécessaire à la compréhension de la scène.
 
@@ -554,6 +558,12 @@ Copier la partie ci-dessous pour créer un nouveau scénario.
 ---
 
 ```md
+---
+type: scenario
+statut: brouillon
+public: mj
+aventure: 
+---
 # 🎬 [Numéro] — Nom du scénario
 
 ## 📌 Résumé

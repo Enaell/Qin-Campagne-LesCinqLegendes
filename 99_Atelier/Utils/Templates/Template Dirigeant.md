@@ -2,39 +2,59 @@
 type: pnj
 statut: brouillon
 public: mj
+aventure: 
+aliases: []
+importance: majeur
+faction: []
+actes: []
 ---
-**Chef de XXX**
-**Stat bloc :**  lien vers le bloc de stat 
+# 👑 Nom
 
-- **Faction :** 
-- **Nom :** 
-- **Âge / Genre :** 
-- **Origine / Statut social :** 
-- **Faction / Allégeance :** 
+**Stat Bloc :** [[📊 Nom]]
 
-### 🧾 Histoire
+## 📌 Résumé
 
+%% Deux ou trois phrases : sur quoi règne-t-il et pourquoi compte-t-il ? %%
 
-### 🎭 Rôle dans la campagne
+## 🎭 Situation
 
-- **Contexte :** 
+- **Titre :**
+- **Nom :** %% avec les caractères chinois s'ils sont vérifiés %%
+- **Âge et genre :**
+- **Origine et statut social :**
+- **Faction :**
 
-- **Personnalité :** 
+### 👁️ Apparence et comportement visible
 
+**Trait à jouer :**
+
+## 🌳 Histoire
+
+%% Écrite comme un récit, en paragraphes construits. %%
+
+## 📖 Rôle dans la campagne
+
+- **Contexte :**
+- **Personnalité :**
 - **Objectifs :**
-	- 
-	- 
-	- 
-
-- **Relations :**
-    - 
-	- 
-	- 
-
-### 📜 Notes MJ
-
-- **Utilisation en jeu :** 
-    
-- **Secrets cachés :** 
-    
+- **Utilisation en jeu :**
 - **Évolution possible :**
+
+## 🤝 Relations
+
+- [[Personnage]] : relation.
+
+## 🔒 Secrets
+
+> [!danger] 🔒 MJ uniquement
+> 
+
+## 🧭 Interprétation MJ proposée
+
+> [!note] Proposition d'interprétation
+> Conseils de jeu qui ne sont pas établis par le matériau de campagne.
+
+## ⚠️ Points à trancher
+
+> [!question]
+> 

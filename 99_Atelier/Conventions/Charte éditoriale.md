@@ -11,7 +11,7 @@ Ce qui suit vaut pour toutes les notes. La manière de rédiger est dans [[Chart
 
 - Propriétés en tête, puis **un seul** titre `#`. Exception : un scénario en prend un par grande partie.
 - `##` pour les grandes parties, `###` pour les détails.
-- Résumé de deux ou trois phrases avant tout le reste.
+- Résumé de deux ou trois phrases avant tout le reste ; un scénario peut prendre quelques paragraphes.
 - Secrets en fin de note, dans `> [!danger] 🔒 MJ uniquement`.
 
 ## Callouts
@@ -32,7 +32,7 @@ Ce qui suit vaut pour toutes les notes. La manière de rédiger est dans [[Chart
 
 | Propriété | Valeurs |
 |---|---|
-| `type` | pj, pnj, stat-bloc, lieu, faction, creature, arme-legendaire, regle, scenario, acte, chronologie, index, convention, aide-de-jeu, accueil |
+| `type` | pj, pnj, personnage, heritage, stat-bloc, lieu, faction, creature, arme-legendaire, pouvoir, regle, regle-de-campagne, scenario, acte, chronologie, index, convention, aide-de-jeu, accueil |
 | `statut` | brouillon, a-relire, relu, pret, actif |
 | `public` | mj, joueurs |
 | `aliases`, `tags` | listes ; `tags` sans crochets |

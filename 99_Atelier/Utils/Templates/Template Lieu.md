@@ -2,23 +2,45 @@
 type: lieu
 statut: brouillon
 public: mj
+aventure: 
 region: 
 ---
 # Nom
 
-## Résumé
+## 📌 Résumé
+
+%% Deux ou trois phrases. %%
 
 ## 👁️ Première impression
-> Texte à lire aux joueurs.
 
-## Description
+> %% 60 à 150 mots : de la vue d'ensemble au détail qui intrigue. Des images plutôt que des mesures. %%
 
-## Personnes et factions présentes
+## 🧭 Situation
 
-## Rôle dans la campagne
+%% Pour le MJ : vraies valeurs avec leurs unités (dimensions, hauteurs, distances). %%
 
-## Secrets
+- **Type :**
+- **Position :**
+- **Dimensions :**
+- **État :**
+
+## 👥 Personnes et factions présentes
+
+## 🎭 Rôle dans la campagne
+
+## 🔎 Informations et rumeurs
+
+## 🔒 Secrets
+
 > [!danger] 🔒 MJ uniquement
+> 
 
-## Points à trancher
+## 🧭 Interprétation MJ proposée
+
+> [!note] Proposition d'interprétation
+> Conseils de jeu qui ne sont pas établis par le matériau de campagne.
+
+## ⚠️ Points à trancher
+
 > [!question]
+> 
