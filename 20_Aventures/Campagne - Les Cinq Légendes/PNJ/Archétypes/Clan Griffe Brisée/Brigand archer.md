@@ -1,3 +1,8 @@
+---
+type: pnj
+statut: relu
+public: mj
+---
 # 🏹 Brigand archer
 
 [[Brigand archer - Stat Bloc|Stat Bloc]]

@@ -1,6 +1,6 @@
 ---
 type: pouvoir
-statut: a-relire
+statut: pret
 public: joueurs
 aventure: prequelle
 ---

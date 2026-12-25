@@ -1,3 +1,9 @@
+---
+type: index
+statut: actif
+public: joueurs
+source: "LdB p. 258-260 ; Livret écran p. 11-12"
+---
 
 Les armes sont regroupées selon le **Talent** utilisé pour les manier.
 
@@ -36,3 +42,9 @@ Les armes sont regroupées selon le **Talent** utilisé pour les manier.
 
 > **Dégâts** : valeur ajoutée au Métal pour calculer les dommages infligés lorsqu’un coup porte.  
 > **Solidité** : résistance de l’arme lorsqu’on tente de la briser.
+
+## Légalité des armes et des armures
+
+- Porter une épée ou une dague pour se défendre est courant et légal : gardes du corps et escortes vivent des armes sans être soldats.
+- Les **armes de guerre**, comme l’arbalète, sont interdites aux civils, et les **armures** réservées aux militaires. Un civil pris avec est arrêté et jugé ; on en trouverait au marché noir des bas-quartiers.
+- **Au Qin**, toute arme est interdite aux civils, sous peine de mort.

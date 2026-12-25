@@ -1,3 +1,9 @@
+---
+type: index
+statut: actif
+public: joueurs
+source: "LdB p. 186"
+---
 
 De nombreuses maladies peuvent affecter les personnages et mettre leur santé en péril.
 

@@ -1,3 +1,9 @@
+---
+type: index
+statut: actif
+public: joueurs
+source: "LdB p. 263-265"
+---
 # Services
 
 - [[Auberges et chambres]]

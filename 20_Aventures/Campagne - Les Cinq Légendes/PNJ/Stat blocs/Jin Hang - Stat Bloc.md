@@ -1,3 +1,8 @@
+---
+type: stat-bloc
+statut: pret
+public: mj
+---
 ### [[_🪷Aspects]] :
 
 - [[⚙️Métal]] : **4**
@@ -20,7 +25,7 @@
 ### 🎭 Don & Faiblesse :
 
 - **Don :** —
-- **Faiblesse :** Loyauté du chien — envers [[🎭Hua Mingyue|Hua Mingyue]].
+- **Faiblesse :** [[Faiblesses#Loyauté du Chien|Loyauté du Chien]] — envers [[🎭Hua Mingyue|Hua Mingyue]].
 
 ---
 

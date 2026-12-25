@@ -1,3 +1,8 @@
+---
+type: regle
+statut: actif
+public: joueurs
+---
 # Faire se lever les Vents de la Terre et du Ciel
 
 > [!abstract] Résumé

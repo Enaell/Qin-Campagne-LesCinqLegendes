@@ -1,3 +1,8 @@
+---
+type: regle
+statut: actif
+public: joueurs
+---
 # Sur la Piste du Dragon
 
 > [!abstract] Résumé

@@ -1,3 +1,9 @@
+---
+type: regle
+statut: actif
+public: joueurs
+source: "LdB p. 261-263"
+---
 # Jeux et jouets
 
 | Objet | Prix | Objet | Prix |

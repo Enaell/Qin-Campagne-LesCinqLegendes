@@ -1,3 +1,8 @@
+---
+type: creature
+statut: pret
+public: mj
+---
 # 🦌 Cerf
 
 **Type / espèce :** [[_🐾 Faune du Zhongguo]]

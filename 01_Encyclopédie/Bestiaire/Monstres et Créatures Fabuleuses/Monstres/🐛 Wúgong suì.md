@@ -1,3 +1,8 @@
+---
+type: creature
+statut: pret
+public: mj
+---
 # 🐛 Wúgong suì
 
 **Type / espèce :** [[🐛 Wúgong suì]]

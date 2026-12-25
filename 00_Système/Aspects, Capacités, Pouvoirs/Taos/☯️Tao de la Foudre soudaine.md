@@ -1,3 +1,9 @@
+---
+type: regle
+statut: actif
+public: joueurs
+source: "LdB p. 191-202 ; Livret écran p. 6-9"
+---
 
 Ce [[_☯️Taos]] donne au personnage l'anticipation et la vitesse nécessaires pour imposer le rythme d'un affrontement.
 
@@ -23,5 +29,4 @@ Le personnage peut agir en premier à chaque passe d'armes, sans devoir annoncer
 
 ## Niveau 6 — Sens absolu des enchaînements
 
-Chaque fois qu'un adversaire effectue une action dirigée contre lui, le personnage peut déclencher une action adverse en réussissant le [[_Tests]] d'opposition approprié. En cas de réussite, sa propre action n'est pas dépensée. Il peut activer cet effet un nombre de fois par tour au plus égal à son niveau de [[🪨Terre]].
-
+Quand le personnage réagit à une action adverse dirigée contre lui (défense active, course, bras de fer, etc.), il peut déclencher cet effet pour **refaire son test** en opposition si le premier résultat ne lui convient pas (voir la règle de relance des [[_Tests]]). Il peut l'activer contre une même action au plus autant de fois que son niveau de [[🪨Terre]].

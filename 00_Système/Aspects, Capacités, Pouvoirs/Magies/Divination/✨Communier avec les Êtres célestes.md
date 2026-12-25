@@ -1,3 +1,8 @@
+---
+type: regle
+statut: actif
+public: joueurs
+---
 # Communier avec les Êtres célestes
 
 > [!abstract] Résumé

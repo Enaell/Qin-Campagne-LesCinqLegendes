@@ -1,3 +1,8 @@
+---
+type: regle
+statut: actif
+public: joueurs
+---
 # Deck de combat
 
 Le [[02 - Deck de combat]] remplace le deck MJ pendant les [[_Combat]].

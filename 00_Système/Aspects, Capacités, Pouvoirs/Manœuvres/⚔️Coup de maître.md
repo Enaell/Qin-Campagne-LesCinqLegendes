@@ -1,3 +1,9 @@
+---
+type: regle
+statut: actif
+public: joueurs
+source: "LdB p. 205-209 ; Livret écran p. 10-12"
+---
 # ⚔️Coup de maître
 
 *la frappe infaillible*
@@ -6,7 +12,6 @@
 
 ## Armes / Talents pouvant l’utiliser
 
-### Accès explicitement indiqué
 - [[⚙️Gongshù (tir à l’arc)]] — **Niveau 3**
 - [[⚙️Nushù (Arbalète)]] — **Niveau 3**
 - [[⚙️Lancer]] — **Niveau 2** (poignard, dague, hachette, dard)

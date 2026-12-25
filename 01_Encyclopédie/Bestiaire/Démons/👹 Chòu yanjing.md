@@ -1,3 +1,8 @@
+---
+type: creature
+statut: pret
+public: mj
+---
 # 👹 Chòu yanjing
 
 **Type / espèce :** [[_👹 Démons - Èmó]]

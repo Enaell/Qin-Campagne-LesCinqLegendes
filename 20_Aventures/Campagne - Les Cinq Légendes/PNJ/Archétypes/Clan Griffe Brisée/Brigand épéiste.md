@@ -1,3 +1,8 @@
+---
+type: pnj
+statut: pret
+public: mj
+---
 # 🗡️ Brigand épéiste
 
 [[Brigand épéiste - Stat Bloc|Stat Bloc]]

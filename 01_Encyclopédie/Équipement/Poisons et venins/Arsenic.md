@@ -1,3 +1,9 @@
+---
+type: regle
+statut: pret
+public: joueurs
+source: "LdB p. 187"
+---
 # Arsenic
 
 Grand classique des empoisonneurs, l’arsenic se décline sous différentes formes mais reste mortel dans tous les cas. Les symptômes ressemblent à ceux du choléra, ce qui peut faire croire à un décès par causes naturelles.

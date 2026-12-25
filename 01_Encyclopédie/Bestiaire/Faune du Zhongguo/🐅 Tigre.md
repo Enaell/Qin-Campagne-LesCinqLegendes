@@ -1,3 +1,8 @@
+---
+type: creature
+statut: pret
+public: mj
+---
 # 🐅 Tigre
 
 **Type / espèce :** [[_🐾 Faune du Zhongguo]]

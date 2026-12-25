@@ -1,3 +1,7 @@
+---
+type: convention
+statut: pret
+---
 # Rapport d'harmonisation du vault
 
 *État au 22 décembre 2026, branche `development`. Aucun fichier existant n'a été modifié.*

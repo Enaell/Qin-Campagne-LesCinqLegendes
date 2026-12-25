@@ -1,3 +1,9 @@
+---
+type: chronologie
+statut: pret
+public: mj
+aventure: commun
+---
 
 **La bataille de Changping (260 av. J.-C.)** est un moment crucial de l’histoire réelle de la période des Royaumes Combattants, et le **Livre de Base** s’en sert comme toile de fond.
 

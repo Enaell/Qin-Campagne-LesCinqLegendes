@@ -26,7 +26,7 @@ aventure: cinq-legendes
 ### 🎭 Don & Faiblesse :
 
 - **Don :** —
-- **Faiblesse :** Haine obsessionnelle envers [[🦋Shen Tai|Shen Tai]] et tout ce qui évoque sa trahison.
+- **Faiblesse :** [[Faiblesses#Malédiction de Zhu Rong|Malédiction de Zhu Rong]] (haine de [[🦋Shen Tai|Shen Tai]] et de tout ce qui évoque sa trahison)
 
 ---
 

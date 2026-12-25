@@ -13,9 +13,9 @@ Pour chaque sujet, une note fait foi. Les autres la résument et doivent s'align
 | **Combat** | **`14 - Résumé rapide du combat`**, dernier ajout de l'auteur ; puis notes 02 à 13 | p. 175-184 |
 | Blessures et soins | `Blessures et Soins…/` | p. 185-190 |
 | Taos | `Taos/` | p. 191-203 |
-| Manœuvres | `Manœuvres/` | p. 204-211 |
+| Manœuvres | `Manœuvres/` | p. 204-209 ; Livret écran p. 10-12 (niveaux par arme, fait foi) |
 | Magie | `Magies/` | p. 212-240 |
-| Bestiaire | `01_Encyclopédie/Bestiaire/` | p. 241-248 |
+| Bestiaire | `01_Encyclopédie/Bestiaire/` | p. 241-248 ; supplément *Mythes et animaux fantastiques* |
 | Expérience | `Règles Attributions de l'Expérience/` | p. 249-257 |
 | Équipement | `01_Encyclopédie/Équipement/` | p. 258-265 |
 | Création, stats dérivées | LdB | p. 146-167 |
@@ -24,6 +24,7 @@ Pour chaque sujet, une note fait foi. Les autres la résument et doivent s'align
 
 - **Difficultés** : 0 / 2 / 4 / 6 / 8 / 10 / 12 (immanquable à légendaire), plus la carte MJ.
 - **Combat** : la carte d'Adversité (Défense passive − 3 + carte) et l'Assaut concentré sont en vigueur.
+- **Cartes et dés** : les cartes servent aux tests et aux combats. Les tirages de pur hasard (table d'événements, choix d'une scène) restent aux dés.
 - **Parade** : Métal + maîtrise de l'arme + carte. Le LdB p. 178 écrit Eau dans la règle mais Métal dans son exemple ; l'auteur retient Métal.
 - **Récupérer 1 carte** : une courte pause **ou** une dépense de 5 Chi. Les deux restent en vigueur, à titre d'essai, jusqu'à ce que l'auteur ait éprouvé le système.
 

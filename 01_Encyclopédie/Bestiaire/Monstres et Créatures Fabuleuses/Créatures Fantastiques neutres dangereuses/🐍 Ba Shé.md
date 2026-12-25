@@ -1,3 +1,8 @@
+---
+type: creature
+statut: pret
+public: mj
+---
 # 🐍 Ba Shé
 
 **Type :** [[_🧌🦄 Monstres et Créatures Fabuleuses]]

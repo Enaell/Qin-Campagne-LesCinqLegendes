@@ -1,3 +1,9 @@
+---
+type: pnj
+statut: relu
+public: mj
+aventure: commun
+---
 **Prince dissident du [[🏯Qin]], Seigneur de [[🏰Quzhi]]**
 **Stat bloc :** [[📊Cheng Jiao]]
 
@@ -21,7 +27,7 @@ Fils illégitime de l’ancien roi du [[🏯Qin]] et d’une concubine issue de 
 Refugié dans la **forteresse de [[🏰Quzhi]]**, il s’est proclamé dirigeant de la commanderie et rêve d’affirmer sa légitimité sur le trône de [[🏯Qin]]. Pour ce faire, il sème le chaos aux frontières du [[🏯Zhao]] et sabote l’alliance avec les [[🏯Xiongnu]]. 
 Pour sa propre sécurité, il ne sort presque plus de son palais, et seules certaines personnes triées sur le volet, comme [[👤Fan Yuqi]] ou [[👤Bruine de Printemps]] dont il s'est amouraché, sont autorisée à en passer les portes
 
-Son avidité et sa soif de pouvoir le condamnent : pour briser son sceau, il doit être tué – par les PJ, les [[🏯Xiongnu]], ou même [[☄️Fu Hao]], tous ses ennemis jurés. Quoi qu’il arrive, son destin est scellé.
+Son avidité et sa soif de pouvoir lui valent des ennemis jurés : les PJ, les [[🏯Xiongnu]] et [[☄️Fu Hao]]. Il a très peu de chances de leur survivre.
 
 ---
 ### 🎭 Rôle dans la campagne
@@ -49,9 +55,9 @@ Son avidité et sa soif de pouvoir le condamnent : pour briser son sceau, il doi
 > [!danger] 🔒 MJ uniquement
 >Cheng Jiao est manipulé à plusieurs niveaux : Sung Cho-Kuan attise ses ambitions tandis que Huò Shé exploite directement son obsession, sa colère et sa peur.
 >
->Son destin est scellé : il mourra quoi qu’il arrive (par la main des PJ, des [[🏯Xiongnu]] ou de [[☄️Fu Hao]]). Sa mort brise inévitablement son sceau.
+>Sa mort brise son sceau. Elle est très probable, mais pas écrite d’avance : voir [[Sceaux et fins de campagne]].
 >
->Sa défaite doit marquer une victoire amère : les PJ découvrent qu’en le tuant, ils ont contribué à affaiblir le sceau de [[🐍Huò shé]]
+>S’il meurt, sa défaite doit marquer une victoire amère : les PJ découvrent qu’en le tuant, ils ont contribué à affaiblir le sceau de [[🐍Huò shé]]
 
 ## 🧭 Interprétation MJ proposée
 > [!note] Proposition d'interprétation

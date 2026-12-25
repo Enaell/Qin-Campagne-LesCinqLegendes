@@ -1,3 +1,8 @@
+---
+type: creature
+statut: pret
+public: mj
+---
 # 🦊 Yao renard
 
 **Type / espèce :** [[_🦊 Yao]]

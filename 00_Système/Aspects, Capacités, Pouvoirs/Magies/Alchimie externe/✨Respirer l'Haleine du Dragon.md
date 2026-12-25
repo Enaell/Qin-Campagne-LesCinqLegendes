@@ -1,3 +1,8 @@
+---
+type: regle
+statut: actif
+public: joueurs
+---
 # Respirer l'Haleine du Dragon
 
 > [!abstract] Résumé

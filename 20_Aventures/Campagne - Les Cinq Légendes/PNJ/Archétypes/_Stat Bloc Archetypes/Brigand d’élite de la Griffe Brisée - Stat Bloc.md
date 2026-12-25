@@ -1,3 +1,8 @@
+---
+type: stat-bloc
+statut: pret
+public: mj
+---
 ### [[_🪷Aspects]] :
 
 - [[⚙️Métal]] : **4**

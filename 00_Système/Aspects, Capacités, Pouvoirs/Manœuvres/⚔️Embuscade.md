@@ -1,3 +1,9 @@
+---
+type: regle
+statut: actif
+public: joueurs
+source: "LdB p. 205-209 ; Livret écran p. 10-12"
+---
 # ⚔️Embuscade
 
 *la patience du faucon*
@@ -6,11 +12,10 @@
 
 ## Armes / Talents pouvant l’utiliser
 
-### Accès attribué par cohérence avec la description
-> Niveau de déblocage non précisé : aucun niveau n’est inventé pour ces associations.
-- [[⚙️Gongshù (tir à l’arc)]]
-- [[⚙️Nushù (Arbalète)]]
-- [[⚙️Lancer]]
+- [[⚙️Gongshù (tir à l’arc)]] — **Niveau 1**
+- [[⚙️Nushù (Arbalète)]] — **Niveau 2**
+- [[⚙️Lancer]] — **Niveau 6** (poignard, dague, hachette, dard)
+- [[⚙️Lancer]] — **Niveau 5** (javelot, javeline, lance)
 
 ## Règles
 

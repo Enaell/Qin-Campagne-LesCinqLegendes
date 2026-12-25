@@ -1,3 +1,8 @@
+---
+type: creature
+statut: pret
+public: mj
+---
 # 🕯️ Mei
 
 **Type / espèce :** [[_🕯️ Esprits divers]]

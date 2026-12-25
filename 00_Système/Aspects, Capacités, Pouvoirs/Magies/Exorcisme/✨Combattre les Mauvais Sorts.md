@@ -1,3 +1,8 @@
+---
+type: regle
+statut: actif
+public: joueurs
+---
 # Combattre les Mauvais Sorts
 
 > [!abstract] Résumé

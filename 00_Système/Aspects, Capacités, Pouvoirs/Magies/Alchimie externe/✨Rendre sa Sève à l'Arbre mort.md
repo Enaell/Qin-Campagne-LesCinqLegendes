@@ -1,3 +1,8 @@
+---
+type: regle
+statut: actif
+public: joueurs
+---
 # Rendre sa Sève à l'Arbre mort
 
 > [!abstract] Résumé

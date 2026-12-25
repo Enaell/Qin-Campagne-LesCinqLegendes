@@ -1,3 +1,8 @@
+---
+type: regle
+statut: actif
+public: joueurs
+---
 # Demeure des Ancêtres
 
 > [!abstract] Résumé

@@ -1,3 +1,8 @@
+---
+type: regle
+statut: actif
+public: joueurs
+---
 # Sens du Yin
 
 > [!abstract] Résumé

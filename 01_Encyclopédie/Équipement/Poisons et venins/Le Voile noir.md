@@ -1,3 +1,9 @@
+---
+type: regle
+statut: pret
+public: joueurs
+source: "LdB p. 187"
+---
 # Le Voile noir
 
 Poison de contact développé à partir de substances sécrétées par la peau de crapauds des marais du Sud.
@@ -13,6 +19,6 @@ La victime se sent nauséeuse. La partie touchée du corps rougit et devient irr
 
 Au bout de quelques minutes, la victime sent un voile noir tomber devant ses yeux et perd le sens de la vue.
 
-Cet effet reste temporaire si elle réussit un **second [[Test de Résistance]] contre un SR 3** ; sinon, il dure environ **2 à 3 jours**.
+Cet effet reste temporaire si elle réussit un **second [[Test de Résistance]] contre un SR 3 + Carte MJ** ; sinon, il dure environ **2 à 3 jours**.
 
 Voir aussi : [[_Poisons]], [[Médecine]] et [[Pharmacopée]].

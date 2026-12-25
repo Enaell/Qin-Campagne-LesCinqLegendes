@@ -1,3 +1,8 @@
+---
+type: creature
+statut: pret
+public: mj
+---
 # 🦈 Jiâo rén
 
 **Type / espèce :** [[_🧌🦄 Monstres et Créatures Fabuleuses]]

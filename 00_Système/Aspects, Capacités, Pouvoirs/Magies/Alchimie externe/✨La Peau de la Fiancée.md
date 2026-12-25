@@ -1,3 +1,8 @@
+---
+type: regle
+statut: actif
+public: joueurs
+---
 # La Peau de la Fiancée
 
 > [!abstract] Résumé
@@ -17,4 +22,4 @@ Cette crème parfumée provoque le désir chez toute personne réceptive, quel q
 
 Avec le coût de base, l’onguent ne fait effet que si l’utilisateur s’approche très près de son interlocuteur, par exemple pour lui chuchoter quelque chose à l’oreille, le coiffer ou lutter avec lui. Si l’alchimiste dépense 10 points de Chi à sa création, il agit sur toutes les personnes s’approchant à moins de deux mètres. Cette portée atteint cinq mètres s’il dépense 15 points de Chi.
 
-Une personne sous l’emprise de la Peau de la Fiancée se comporte comme si l’utilisateur avait obtenu un Équilibre Yin/Yang lors d’un Test de [[🔥Séduction]] à son encontre.
+Une personne sous l’emprise de la Peau de la Fiancée se comporte comme si l’utilisateur avait obtenu une réussite critique lors d’un Test de [[🔥Séduction]] à son encontre.

@@ -1,10 +1,12 @@
 ---
-type: pouvoir occulte
+type: pouvoir
 categorie: créature surnaturelle
 tags:
   - qin
   - pouvoir-occulte
   - creature-surnaturelle
+statut: actif
+public: mj
 ---
 
 # 🌑 Immatérialité

@@ -1,9 +1,12 @@
 ---
 aliases: [Hua Mingyue]
-type: PNJ
+type: pnj
 importance: majeur
 faction: [Zhao]
 actes: [Acte I]
+statut: relu
+public: mj
+aventure: cinq-legendes
 ---
 [[📊Hua Mingyue]]
 # 👸 Hua Mingyue
@@ -71,6 +74,8 @@ Elle sert d'abord d'interprète entre les PJ et [[👑Chagok]]. Le Chanyu compre
 ## 🔒 Secrets
 > [!danger] 🔒 MJ uniquement
 > Hua Mingyue aime [[👤Jin Hang]] et le rencontre secrètement à Yanshan.
+>
+> Princesse aux yeux de tous, elle n’est pas du sang du roi, comme aucun de ses héritiers officiels. Elle ne porte donc rien du sceau de [[🏹Wei Song]].
 >
 > Elle ignore que l'expédition s'inscrit dans le plan plus vaste de [[👑Sung Cho-Kuan]].
 ## 🧭 Interprétation MJ proposée

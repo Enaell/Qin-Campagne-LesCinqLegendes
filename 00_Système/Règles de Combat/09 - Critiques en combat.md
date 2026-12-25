@@ -1,3 +1,8 @@
+---
+type: regle
+statut: actif
+public: joueurs
+---
 # Critiques en combat
 
 ## Réussite critique en attaque

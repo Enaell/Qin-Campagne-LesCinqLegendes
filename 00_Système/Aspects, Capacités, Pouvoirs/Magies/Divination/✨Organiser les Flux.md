@@ -1,3 +1,8 @@
+---
+type: regle
+statut: actif
+public: joueurs
+---
 # Organiser les Flux
 
 > [!abstract] Résumé

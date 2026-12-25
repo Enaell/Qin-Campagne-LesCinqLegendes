@@ -1,9 +1,12 @@
 ---
 aliases: [Wan Yei]
-type: PNJ
+type: pnj
 importance: mineur
 faction: []
 actes: [Acte I]
+statut: pret
+public: mj
+aventure: cinq-legendes
 ---
 [[Brigand d’élite de la Griffe Brisée - Stat Bloc]]
 # 🗡️ Wan Yei
@@ -28,7 +31,7 @@ Il veille ostensiblement à la sécurité du convoi, répartit les gardes et par
 Avant la trahison, rien dans son attitude ne devrait le faire passer pour un simple brigand : **plus il paraît fiable, plus la révélation fonctionne**.
 
 ## 🎯 Motivations
-Le matériau actuel ne précise pas sa motivation personnelle. Il participe toutefois consciemment à une opération visant à :
+Il agit pour l'argent et le clan (voir plus bas). Il participe consciemment à une opération visant à :
 - tuer ou capturer Hua Mingyue ;
 - éliminer son escorte ;
 - empêcher le mariage ;
@@ -43,6 +46,6 @@ Une fois le groupe engagé dans la forêt et la brume levée, les traîtres atta
 > [!danger] 🔒 MJ uniquement
 > Wan Yei et ses hommes ne sont pas loyaux. Leur attaque n'est pas coordonnée avec [[☄️Fu Hao — Démone|☄️Fu Hao]] : **les deux menaces se déclenchent au même moment mais poursuivent des objectifs différents**.
 
-## ⚠️ Points à trancher
-> [!question] Motivation personnelle
-> Le brouillon ne dit pas s'il agit pour l'argent, par fidélité à [[👑Cheng Jiao]], par appartenance au [[Clan de la griffe brisée|Clan de la Griffe Brisée]] ou sous la contrainte.
+## 🧭 Interprétation MJ proposée
+> [!note] Proposition d'interprétation
+> Lieutenant ambitieux de la [[Clan de la griffe brisée|Griffe Brisée]], attiré par l'argent et par l'extension de l'influence du clan. Il n'est pas fidèle au Qin et ne connaît pas [[👑Cheng Jiao]]. Dangereux mais pragmatique : si la mission est perdue, il peut fuir, négocier ou se rendre.

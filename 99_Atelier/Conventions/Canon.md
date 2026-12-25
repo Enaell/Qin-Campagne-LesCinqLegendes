@@ -1,6 +1,6 @@
 ---
 type: convention
-statut: a-relire
+statut: actif
 public: mj
 ---
 # Canon de la campagne
@@ -30,14 +30,16 @@ Référence courte. En cas de doute sur les dates : [[🗓️ Chronologie des Ci
 - La préquelle a déjà été jouée une fois.
 - Fu Hao est un démon indépendant : elle ne sert ni Huò shé ni personne.
 - Fu Hao n'est vaincue que si sa vengeance est accomplie (Cheng Jiao mort ou livré). L'apaiser demande Cheng Jiao présent pour qu'elle lui pardonne (plus difficile s'il est mort). Une victoire temporaire ne brise pas son sceau. (La fiche Combat_Fu_Hao, non traitée, dit encore le contraire.)
+- Qiao Wen est vivant et doit le rester : témoin contre Cheng Jiao et lien entre Sung et le passé de l'Espionne.
 - Huò shé a besoin d'au moins 4 sceaux brisés sur 5 pour s'incarner ; à 4, il est affaibli.
 - Les sceaux sont des verrous ; ils rendent leurs porteurs plus faciles à atteindre pour Huò shé.
 - Campagne principale : autour de −239.
+- Le roi du Zhao a des héritiers officiels, mais aucun n’est de son sang, Hua Mingyue comprise : son sceau ne peut plus être transmis.
 - Commanditaire caché : Sung Cho-Kuan. Antagoniste apparent de l'Acte I : Cheng Jiao.
 
 ## Points à trancher
 
 > [!question]
-> - Fiches à écrire : Huò shé, Daji, Quzhi, Handan, Lü Buwei, Qiao Wen.
+> - Fiches Daji, Quzhi, Handan, Lü Buwei, Qiao Wen écrites (à relire).
 > - Identité du chef actuel de la Griffe Brisée.
-> - Contenu des Actes II et III.
+> - Détail des Actes II et III (grandes lignes dans [[Synopsis_Global]]).

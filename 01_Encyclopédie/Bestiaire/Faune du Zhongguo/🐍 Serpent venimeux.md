@@ -1,3 +1,8 @@
+---
+type: creature
+statut: pret
+public: mj
+---
 # 🐍 Serpent venimeux
 
 **Type / espèce :** [[_🐾 Faune du Zhongguo]]
@@ -12,4 +17,4 @@ Profil animal de référence pour la faune du Zhongguo.
 - **Aspects secondaires :** Chi /, Défense passive 6 + carte (base 9)
 - **Talents :** Discrétion 4, Esquive 3, Mordre 3
 - **Souffle vital :** 8 (3 / 0, 2 / 0, 1 / -1, 1 / -3, 1 / -5)
-- **Spécial :** Venin de virulence 5 à 11 selon l’espèce
+- **Spécial :** Venin de virulence 2 à 8 (+ Carte MJ) selon l’espèce

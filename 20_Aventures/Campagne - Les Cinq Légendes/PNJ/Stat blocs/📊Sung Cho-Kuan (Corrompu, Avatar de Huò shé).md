@@ -1,3 +1,8 @@
+---
+type: stat-bloc
+statut: pret
+public: mj
+---
 ### ⚖️ Aspects :
 
 - [[⚙️Métal]] **5**
@@ -15,8 +20,8 @@
 ---
 ### 🎭 Don & Faiblesse :
 
-- **Don :** _Voix du Serpent_ – influence hypnotique, pouvoir d’ensorceler et d’imposer sa volonté.
-- **Faiblesse :** _Marionnette de Huò shé_ – ses actions servent toujours le Serpent, parfois contre ses propres intérêts.
+- **Don :** [[Dons#Langue de Tsai Chen|Langue de Tsai Chen]] (la voix du Serpent parle à travers lui)
+- **Faiblesse :** [[Faiblesses#Obnubilé|Obnubilé]] (tous ses actes servent le Serpent)
 ---
 ### 📚 Talents :
 

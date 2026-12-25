@@ -1,3 +1,9 @@
+---
+type: index
+statut: pret
+public: mj
+aventure: commun
+---
 
 Les **armes légendaires** sont des artefacts uniques imprégnés de l'âme et du pouvoir de leur ancien propriétaire. En s'harmonisant avec leur nouveau porteur, elles lui transmettent progressivement une partie de leurs capacités, jusqu'à révéler leur plein potentiel.
 
@@ -109,3 +115,7 @@ Toutes les caractéristiques de l'arme sont débloquées
 | Pouvoirs                 |                                               — |                                    — |                            **1** |                                                    **Tous** |
 | Résonance principale     |                                               — |                                    ✅ |                                ✅ |                                                           ✅ |
 | Résonance secondaire     |                                               — |                                    — |                                ✅ |                                                           ✅ |
+
+## Autres artefacts
+
+Règles officielles, distinctes des armes légendaires de la campagne : [[Objets de légende]] et [[Objets célestes]].

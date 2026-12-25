@@ -1,3 +1,8 @@
+---
+type: regle
+statut: actif
+public: joueurs
+---
 # Sentir le Monde
 
 > [!abstract] Résumé

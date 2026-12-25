@@ -1,3 +1,8 @@
+---
+type: stat-bloc
+statut: pret
+public: mj
+---
 ### ⚖️ Aspects :
 
 - **[[⚙️Métal]] :** 5
@@ -15,8 +20,8 @@
 ---
 ### 🎭 Don & Faiblesse :
 
-- **Don :** Aura de chef né (impose le respect des guerriers et négocie en position de force).
-- **Faiblesse :** Fierté du Chanyu (refuse d’avouer une erreur ou une faiblesse devant ses pairs).
+- **Don :** [[Dons#Présence du Phénix|Présence du Phénix]] (impose le respect et négocie en position de force)
+- **Faiblesse :** [[Faiblesses#Fierté du Coq|Fierté du Coq]] (n’avoue jamais une erreur devant ses pairs)
 ---
 ### 📚 Talents :
 

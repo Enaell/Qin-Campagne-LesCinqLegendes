@@ -1,6 +1,6 @@
 ---
 type: stat-bloc
-statut: a-relire
+statut: pret
 public: joueurs
 aventure: cinq-legendes
 ---
@@ -21,7 +21,7 @@ aventure: cinq-legendes
 - **Chi :** 80
 - **Souffle vital :** 21 — 7 / 5 / 4 / 3 / 2
 - **Défense passive :** 8
-- **Renommée :** non indiquée
+- **Renommée :** 4
 - **Résistance :** 7
 - **Protection :** 1
 - **Corps :** 5
@@ -31,8 +31,8 @@ aventure: cinq-legendes
 
 ### 🎭 Don & Faiblesse :
 
-- **Don : Pondération de la Tortue** — régénération de Chi doublée lors de la [[🪨Méditation|méditation]] et du sommeil.
-- **Faiblesse : Obnubilé** — veut ramener l'harmonie dans les Royaumes ; doit changer sa carte à la demande du MJ.
+- **Don : [[Dons#Respiration de la Tortue|Respiration de la Tortue]]** — régénération de Chi doublée lors de la [[🪨Méditation|méditation]] et du sommeil.
+- **Faiblesse : [[Faiblesses#Obnubilé|Obnubilé]]** — veut ramener l'harmonie dans les Royaumes ; doit changer sa carte à la demande du MJ.
 
 ---
 

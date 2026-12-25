@@ -1,3 +1,9 @@
+---
+type: faction
+statut: relu
+public: mj
+aventure: cinq-legendes
+---
 # 🐾 Clan de la Griffe Brisée
 
 ### Dirigeant :
@@ -11,9 +17,9 @@ Le clan n’est pas dirigé par une grande figure politique connue. Son chef act
 
 Le **Clan de la Griffe Brisée** est une importante organisation de brigands implantée sur les routes du nord-ouest du [[🏯Zhao]]. Ses membres vivent de racket, de pillage, de contrebande et d’attaques de convois, mais acceptent également des **contrats clandestins** pour le compte de marchands, fonctionnaires ou intermédiaires désireux de faire disparaître une cargaison, un témoin ou un rival sans être directement impliqués.
 
-Le clan existe depuis plusieurs décennies. Une vingtaine d’années avant la campagne, certains de ses membres furent engagés par [[Qiao Wen]], un facteur marchand lié au réseau commercial dont [[👑Sung Cho-Kuan]] allait progressivement prendre le contrôle. Ils reçurent pour mission d’éliminer la troupe itinérante dans laquelle grandissait [[👤 Espionne]] et de récupérer un registre compromettant. L’attaque fut maquillée en simple massacre de grand chemin.
+Le clan existe depuis plusieurs décennies. Une vingtaine d’années avant la campagne, certains de ses membres furent engagés par [[👤Qiao Wen|Qiao Wen]], un facteur marchand lié au réseau commercial dont [[👑Sung Cho-Kuan]] allait progressivement prendre le contrôle. Ils reçurent pour mission d’éliminer la troupe itinérante dans laquelle grandissait [[👤 Espionne]] et de récupérer un registre compromettant. L’attaque fut maquillée en simple massacre de grand chemin.
 
-[[👑Sung Cho-Kuan]] ne connaissait pas personnellement les victimes, mais avait autorisé [[Qiao Wen]] à faire disparaître le problème susceptible de compromettre leurs activités. Le clan constitue ainsi **l’un des premiers liens invisibles entre l’histoire personnelle de l’Espionne et le véritable antagoniste de la campagne**.
+[[👑Sung Cho-Kuan]] ne connaissait pas personnellement les victimes, mais avait autorisé [[👤Qiao Wen|Qiao Wen]] à faire disparaître le problème susceptible de compromettre leurs activités. Le clan constitue ainsi **l’un des premiers liens invisibles entre l’histoire personnelle de l’Espionne et le véritable antagoniste de la campagne**.
 
 Aujourd’hui encore, la Griffe Brisée travaille ponctuellement pour les mêmes réseaux d’intermédiaires, sans nécessairement savoir qui se trouve au sommet de la chaîne de commandement.
 
@@ -35,7 +41,7 @@ Au début de la campagne, certains de ses membres participent au racket du [[Vil
 **PNJ liés :**
 
 - [[👤 Espionne]] — sa famille fut massacrée par une bande appartenant au clan ; elle en traque les responsables depuis son enfance.
-- Qiao Wen — ancien facteur marchand ayant commandité le massacre de la famille de l’Espionne.
+- [[👤Qiao Wen|Qiao Wen]] — ancien facteur marchand ayant commandité le massacre de la famille de l’Espionne.
 - [[👑Sung Cho-Kuan]] — responsable indirect du massacre et bénéficiaire actuel d’un réseau d’intermédiaires utilisant encore ponctuellement la Griffe Brisée.
 - [[👑Cheng Jiao]] — utilise le clan au début de la campagne afin de perturber l’alliance entre Zhao et Xiongnu tout en évitant d’exposer directement ses propres soldats.
 - [[Wan Yei]] — dirige l’escorte traîtresse remise aux PJ à [[Yanshan]].
@@ -80,7 +86,7 @@ Un brigand chargé d’un contrat peut connaître :
 2. éventuellement l’intermédiaire ayant apporté l’argent ;
 3. mais rarement le véritable commanditaire.
 
-Cette compartimentation explique pourquoi l’Espionne a pu éliminer ou interroger plusieurs membres du clan sans remonter jusqu’à [[Qiao Wen]], puis jusqu’à [[👑Sung Cho-Kuan]].
+Cette compartimentation explique pourquoi l’Espionne a pu éliminer ou interroger plusieurs membres du clan sans remonter jusqu’à [[👤Qiao Wen|Qiao Wen]], puis jusqu’à [[👑Sung Cho-Kuan]].
 
 > [!danger] 🔒 MJ uniquement
 >Le clan n’est pas secrètement dirigé par Sung Cho-Kuan. Il constitue simplement l’un des nombreux outils criminels que son réseau commercial sait employer. La plupart de ses membres ignorent totalement son implication.
@@ -149,7 +155,7 @@ Il est volontairement installé suffisamment loin de [[Jinyan]] pour rendre diff
 
 ### Avant la campagne
 
-Une vingtaine d’années auparavant, [[Qiao Wen]] fait appel à la Griffe Brisée pour récupérer un registre compromettant détenu par le père de l’[[👤 Espionne]].
+Une vingtaine d’années auparavant, [[👤Qiao Wen|Qiao Wen]] fait appel à la Griffe Brisée pour récupérer un registre compromettant détenu par le père de l’[[👤 Espionne]].
 Le clan attaque la troupe itinérante et massacre ses membres afin de faire passer l’opération pour une attaque de grand chemin.
 L’Espionne survit et est recueillie par un assassin lié à la [[🛕Montagne du Tambour]].
 Durant les années suivantes, elle retrouve plusieurs membres de la bande impliquée dans le massacre, mais n’apprend qu’une seule chose essentielle :
@@ -172,7 +178,7 @@ Pour l’Espionne, cette partie de la campagne transforme donc une vieille venge
 
 Les investigations autour de la Griffe Brisée peuvent permettre à l’Espionne de comprendre que les contrats du clan passent depuis des années par des **intermédiaires marchands**.
 
-Le nom de [[Qiao Wen]] peut alors réapparaître dans d’anciens registres, témoignages ou documents commerciaux.
+Le nom de [[👤Qiao Wen|Qiao Wen]] peut alors réapparaître dans d’anciens registres, témoignages ou documents commerciaux.
 
 Cette piste peut progressivement rapprocher les PJ de [[👑Sung Cho-Kuan]] sans révéler trop tôt qu’il fut lui-même impliqué dans le massacre.
 
@@ -182,7 +188,7 @@ Lorsque la véritable responsabilité de [[👑Sung Cho-Kuan]] est découverte, 
 
 La Griffe Brisée n’était que **l’arme**.
 
-[[Qiao Wen]] était **l’intermédiaire**.
+[[👤Qiao Wen|Qiao Wen]] était **l’intermédiaire**.
 
 Et Sung Cho-Kuan était l’un de ceux qui avaient décidé qu’il était acceptable que toute une troupe disparaisse afin de protéger leurs affaires.
 
@@ -191,8 +197,8 @@ Et Sung Cho-Kuan était l’un de ceux qui avaient décidé qu’il était accep
 ## 🔒 Secrets
 > [!danger] 🔒 MJ uniquement
 > - [[👑Sung Cho-Kuan]] ne connaît probablement toujours pas l’identité de l’Espionne ni le fait qu’un enfant ait survécu au massacre.
-> -  Il n’a jamais donné personnellement l’ordre « tuez sa famille » : il a autorisé [[Qiao Wen]] à régler le problème et accepté les conséquences.
+> -  Il n’a jamais donné personnellement l’ordre « tuez sa famille » : il a autorisé [[👤Qiao Wen|Qiao Wen]] à régler le problème et accepté les conséquences.
 >- Cette nuance permet d’éviter une vengeance trop simple : Sung Cho-Kuan peut sincèrement ne pas se souvenir de cet événement parmi les nombreuses opérations clandestines menées au début de son ascension.
 >  - Les membres actuels de la Griffe Brisée ne sont pas tous responsables du massacre. Beaucoup étaient enfants ou n’avaient pas encore rejoint le clan.
->  - Certains vétérans ou anciens lieutenants peuvent toutefois connaître [[Qiao Wen]] et constituer des témoins particulièrement importants.
+>  - Certains vétérans ou anciens lieutenants peuvent toutefois connaître [[👤Qiao Wen|Qiao Wen]] et constituer des témoins particulièrement importants.
 >  - Détruire le clan ne suffirait donc pas à accomplir réellement la vengeance de l’Espionne : son véritable enjeu consiste à **remonter la chaîne de responsabilité**.

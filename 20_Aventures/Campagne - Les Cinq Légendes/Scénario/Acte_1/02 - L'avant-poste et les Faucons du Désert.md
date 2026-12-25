@@ -1,8 +1,9 @@
 ---
-type: scénario
+type: scenario
 acte: 1
 numero: 2
-statut: prêt à jouer
+statut: pret
+public: mj
 ---
 
 # 🎭 Scénario 2 — L'avant-poste et les Faucons du Désert
@@ -1157,7 +1158,7 @@ Sargaï et Hua Mingyue peuvent traduire lors des rencontres importantes. Dans le
 
 Entre une et quatre rencontres suffisent normalement. Sélectionner celles qui donnent une place aux personnages restés en retrait ou fournissent une information encore manquante.
 
-On peut aussi demander à chaque joueur, ou groupe de joueurs, de tirer une carte (valeur 1 à 6) et de jouer la scène correspondante : 
+On peut aussi demander à chaque joueur, ou groupe de joueurs, de lancer un dé 6 et de jouer la scène correspondante : 
 1 - [[#13.1. Tir à l'arc et équitation]]
 2 - [[#13.2. Le poulain et le serpent]]
 3 - [[#13.3. La lutte des steppes]]

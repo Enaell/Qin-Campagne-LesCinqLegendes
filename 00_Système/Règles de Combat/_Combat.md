@@ -1,3 +1,8 @@
+---
+type: index
+statut: actif
+public: joueurs
+---
 
 
 > [!summary] Note d’index

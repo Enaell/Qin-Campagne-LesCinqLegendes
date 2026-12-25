@@ -1,3 +1,9 @@
+---
+type: regle
+statut: actif
+public: joueurs
+source: "LdB p. 258-260"
+---
 # Arbalète - [[⚙️Nushù (Arbalète)|⚙️Nushù]]
 
 Talent consacré à l’arbalète.

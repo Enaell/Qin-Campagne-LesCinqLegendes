@@ -1,3 +1,8 @@
+---
+type: creature
+statut: pret
+public: mj
+---
 # 🦊 Pi
 
 **Type / espèce :** [[_🧌🦄 Monstres et Créatures Fabuleuses]]

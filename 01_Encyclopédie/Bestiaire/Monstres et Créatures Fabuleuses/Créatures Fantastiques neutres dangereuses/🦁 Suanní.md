@@ -1,3 +1,8 @@
+---
+type: creature
+statut: pret
+public: mj
+---
 # 🦁 Suanní
 
 **Type / espèce :** [[_🧌🦄 Monstres et Créatures Fabuleuses]]

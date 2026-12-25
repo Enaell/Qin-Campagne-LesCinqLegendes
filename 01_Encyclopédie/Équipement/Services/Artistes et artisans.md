@@ -1,3 +1,9 @@
+---
+type: regle
+statut: actif
+public: joueurs
+source: "LdB p. 263-265"
+---
 # Artistes et artisans
 
 | Service | Prix |

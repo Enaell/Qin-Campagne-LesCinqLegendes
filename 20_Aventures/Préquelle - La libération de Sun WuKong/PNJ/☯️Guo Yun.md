@@ -1,12 +1,13 @@
 ---
-type: PNJ majeur
+type: pnj
 nom: "Guo Yun"
 nom_chinois: "郭云"
 role: "Maître de la communauté des Cinq Éléments"
 faction: "Communauté de la Montagne des Cinq Éléments"
 lieu: "Montagne des Cinq Éléments"
 periode: "vers −500 av. J.-C."
-statut: "vivant"
+etat: "vivant"
+statut: pret
 tags:
   - Qin
   - PNJ
@@ -14,6 +15,8 @@ tags:
   - CinqLegendes
   - Taoïsme
   - MontagneDesCinqÉléments
+importance: majeur
+public: mj
 ---
 
 # ☯️ Guo Yun — Maître des Cinq Éléments

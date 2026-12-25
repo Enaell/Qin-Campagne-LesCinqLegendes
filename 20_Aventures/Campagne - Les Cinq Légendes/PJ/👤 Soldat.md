@@ -1,6 +1,6 @@
 ---
 type: pj
-statut: a-relire
+statut: pret
 public: joueurs
 aventure: cinq-legendes
 ---
@@ -48,80 +48,28 @@ Le Soldat cherche à **imposer la géographie du combat** : garder les ennemis �
 
 ## Éléments établis par la fiche
 
-- Don : **Force du Buffle**.
-- Faiblesse : **Loyauté du Chien**.
+- Don : **[[Dons#Force du Buffle|Force du Buffle]]**.
+- Faiblesse : **[[Faiblesses#Loyauté du Chien|Loyauté du Chien]]**.
 - [[⚙️Métal]] au niveau **5**, valeur légendaire.
 - Formation avancée en armes d'hast et en escrime.
 - Très forte endurance physique.
 
 ## Histoire - « Ceux qui restent »
 
-J’avais à peine plus de vingt ans lorsque je suis arrivé à [[⚔️Changping]].
+J'avais à peine plus de vingt ans lorsque j'arrivai à [[⚔️Changping]]. À cet âge, je croyais encore qu'une bataille se gagnait avec du courage, de la discipline et de bons officiers. J'avais déjà combattu, suffisamment pour ne plus être une recrue, mais pas assez pour comprendre qu'une armée pouvait être condamnée bien avant que le premier homme ne tombe.
 
-À cet âge, je croyais encore qu’une bataille se gagnait avec du courage, de la discipline et de bons officiers. J’avais déjà combattu, suffisamment pour ne plus être une recrue, mais pas assez pour comprendre qu’une armée pouvait être condamnée bien avant que le premier homme ne tombe.
+Je servais alors sous les ordres du général **Han Ru**. Il n'était ni le plus célèbre des commandants du [[🏯Zhao]] ni le plus proche de la cour, mais ses soldats le suivaient sans hésiter. Il connaissait le nom de ses officiers, visitait lui-même les postes avancés et estimait qu'un général qui ignorait ce que mangeaient ses hommes ne méritait pas de décider où ils mourraient. Il me remarqua quelques mois avant Changping, au cours d'une escarmouche où j'avais tenu la position que l'on m'avait ordonné de défendre et réussi à ramener une poignée d'hommes quand tout le reste s'était effondré. Peu après, il me fit entrer dans son état-major.
 
-Je servais alors sous les ordres du général **Han Ru**. Il n’était pas le plus célèbre des commandants du [[🏯Zhao]], ni le plus proche de la cour, mais c’était un homme que ses soldats suivaient sans hésiter. Il connaissait le nom de ses officiers, visitait les postes avancés lui-même et estimait qu’un général qui ignorait ce que mangeaient ses hommes ne méritait pas de décider où ils mourraient.
+À Changping, cela me sauva la vie. Lorsque la situation tourna au désastre, Han Ru fut grièvement blessé et je reçus l'ordre de l'escorter vers l'arrière avec plusieurs autres. Je protestai. Il me répondit qu'obéir était parfois plus difficile que mourir. Nous partîmes, et des milliers de camarades restèrent. Je n'ai jamais oublié ceux que nous avons laissés derrière nous.
 
-Il me remarqua au cours d’une escarmouche quelques mois avant [[⚔️Changping]]. J’avais tenu une position que l’on m’avait ordonné de défendre et réussi à ramener une poignée d’hommes lorsque tout le reste s’était effondré. Il me fit entrer dans son état-major peu après.
+La défaite changea le Zhao. Il manquait des soldats partout, et plus encore des officiers expérimentés, si bien que ceux d'entre nous qui étaient revenus furent promus rapidement, parfois trop. Je passai d'un commandement à l'autre et d'une frontière à l'autre, et je consacrai les années suivantes à reconstruire ce que Changping avait détruit. Han Ru fit de même, mais le royaume n'était plus le même. Les généraux parlaient de chevaux, de fortifications et de recrues ; à la cour, on parlait de prix, de taxes, de contrats et de dettes. La [[🏮Guilde des marchands du Zhao]] finançait une part toujours plus grande de notre reconstruction, fournissait les montures dont notre cavalerie avait désespérément besoin et remplissait des greniers que l'État ne parvenait plus toujours à remplir seul.
 
-À [[⚔️Changping]], cela me sauva la vie.
+Je ne suis pas assez sot pour nier ce qu'elle a apporté au royaume. Mais j'ai vu aussi des officiers attendre la signature d'un marchand avant de recevoir leur équipement, des décisions militaires retardées parce qu'un contrat devait être renégocié, et des hommes capables remplacés par ceux qui savaient mieux plaire à certains fournisseurs. Han Ru le supportait encore moins bien que moi. Il disait qu'un royaume qui laisse ceux qui vendent ses armes décider de ses guerres finit tôt ou tard par appartenir à ceux qui tiennent les comptes.
 
-Lorsque la situation tourna au désastre, Han Ru fut grièvement blessé. Je reçus l’ordre de l’escorter vers l’arrière avec plusieurs autres hommes. J’ai protesté. Il m’a répondu qu’obéir était parfois plus difficile que mourir.
+Ses ennemis se multiplièrent. Quelques années après Changping, on l'accusa d'avoir falsifié des rapports d'approvisionnement, détourné des chevaux et, pour finir, volontairement abandonné des hommes pendant la bataille. Ceux-là mêmes qui louaient autrefois son courage expliquèrent soudain que sa survie prouvait sa lâcheté. Je connaissais assez mon maître pour savoir que tout cela était faux, mais je ne pus jamais le prouver. Des témoignages existaient, des comptes existaient, et des fonctionnaires apposèrent leurs sceaux au bas des accusations. Han Ru fut déchu de ses titres, puis reçut l'ordre de mettre fin à ses jours. Il obéit une dernière fois.
 
-Nous sommes partis.
+Je restai dans l'armée bien plus longtemps que lui, peut-être parce que j'espérais changer les choses, peut-être parce que partir aurait donné raison à ceux qui l'avaient détruit. Je continuai à gagner des grades et des batailles, et je vis la guilde s'installer toujours davantage dans les affaires de la cour. Son maître, [[👑Sung Cho-Kuan]], est un homme intelligent, je n'ai jamais prétendu le contraire. Ses chevaux sont excellents, son argent a permis de relever des unités entières et beaucoup de gens vivent mieux grâce au commerce qu'il a développé. Mais je n'oublie pas qu'il fut l'un de ceux qui tirèrent le plus grand bénéfice de l'affaiblissement de l'armée. J'ignore s'il a personnellement provoqué la chute de Han Ru. Je sais seulement que ses intérêts n'en souffrirent pas.
 
-Des milliers de camarades sont restés.
+Il y a quelques années, j'ai fini par rendre mon commandement. Je n'ai pas renié le Zhao, et je ne le pourrais probablement jamais, mais je préfère aujourd'hui choisir les batailles que je mène plutôt que de recevoir mes ordres d'hommes dont je ne respecte plus les décisions. Je travaille comme mercenaire, garde, instructeur ou conseiller lorsque la cause me paraît juste. Les jeunes officiers m'appellent parfois « maître », et je leur réponds généralement qu'un homme qui a survécu assez longtemps n'est pas nécessairement devenu sage.
 
-Je n’ai jamais oublié ceux que nous avons laissés derrière nous.
-
-La défaite changea le [[🏯Zhao]]. Il manquait des soldats partout, et plus encore des officiers expérimentés. Ceux d’entre nous qui étaient revenus furent promus rapidement. Trop rapidement parfois. Je suis passé d’un commandement à l’autre, d’une frontière à une autre, et j’ai consacré les années suivantes à reconstruire ce que [[⚔️Changping]] avait détruit.
-
-Han Ru fit de même.
-
-Mais le royaume avait changé.
-
-Les généraux parlaient de chevaux, de fortifications et de recrues. À la cour, on parlait de prix, de taxes, de contrats et de dettes. La [[🏮Guilde des marchands du Zhao]] finançait une part toujours plus importante de notre reconstruction. Elle fournissait les montures dont notre cavalerie avait désespérément besoin et remplissait des greniers que l’État ne parvenait plus toujours à remplir seul.
-
-Je ne suis pas assez sot pour nier ce qu’elle a apporté au royaume.
-
-Mais j’ai vu aussi des officiers attendre la signature d’un marchand avant de recevoir leur équipement. J’ai vu des décisions militaires retardées parce qu’un contrat devait être renégocié. J’ai vu des hommes capables remplacés par ceux qui savaient mieux plaire à certains fournisseurs.
-
-Han Ru supportait cela encore moins bien que moi.
-
-Il disait qu’un royaume qui laisse ceux qui vendent ses armes décider de ses guerres finit tôt ou tard par appartenir à ceux qui tiennent les comptes.
-
-Ses ennemis se multiplièrent.
-
-Quelques années après Changping, on l’accusa d’avoir falsifié des rapports d’approvisionnement, détourné des chevaux et, finalement, d’avoir abandonné volontairement des hommes lors de la bataille. Les mêmes hommes qui louaient autrefois son courage expliquèrent soudain que sa survie prouvait sa lâcheté.
-
-Je connaissais suffisamment mon maître pour savoir que ces accusations étaient mensongères.
-
-Je ne pus jamais le prouver.
-
-Des témoignages existaient. Des comptes existaient. Des fonctionnaires apposèrent leurs sceaux au bas des accusations.
-
-Han Ru fut déchu de ses titres. Peu après, il reçut l’ordre de mettre fin à ses jours.
-
-Il obéit une dernière fois.
-
-Je suis resté dans l’armée bien plus longtemps que lui.
-
-Peut-être parce que j’espérais changer les choses. Peut-être parce que partir aurait donné raison à ceux qui l’avaient détruit.
-
-J’ai continué à gagner des grades et des batailles. J’ai également vu la guilde s’installer toujours davantage dans les affaires de la cour. Son maître, [[👑Sung Cho-Kuan]], est un homme intelligent. Je n’ai jamais prétendu le contraire. Ses chevaux sont excellents, son argent a permis de relever des unités entières et beaucoup de gens vivent mieux grâce au commerce qu’il a développé.
-
-Mais je n’oublie pas qu’il fut l’un de ceux qui tirèrent le plus grand bénéfice de l’affaiblissement de l’armée.
-
-Je ne sais pas s’il a personnellement provoqué la chute de Han Ru.
-
-Je sais seulement que ses intérêts n’en souffrirent pas.
-
-Il y a quelques années, j’ai finalement rendu mon commandement. Je n’ai pas renié le [[🏯Zhao]]. Je ne le pourrais probablement jamais. Mais je préfère aujourd’hui choisir les batailles que je mène plutôt que recevoir mes ordres d’hommes dont je ne respecte plus les décisions.
-
-Je travaille comme mercenaire, garde, instructeur ou conseiller lorsque la cause me paraît juste. Les jeunes officiers m’appellent parfois « maître ». Je leur réponds généralement qu’un homme qui a survécu assez longtemps n’est pas nécessairement devenu sage.
-
-Je garde encore l’insigne de mon ancienne unité.
-
-Et celui de Han Ru.
-
-Je ne sais pas encore lequel des deux signifie le plus pour moi.
+Je garde encore l'insigne de mon ancienne unité, ainsi que celui de Han Ru. Je ne sais toujours pas lequel des deux compte le plus pour moi.

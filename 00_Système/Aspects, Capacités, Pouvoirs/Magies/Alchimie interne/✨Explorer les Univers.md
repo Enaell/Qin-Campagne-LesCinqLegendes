@@ -1,3 +1,8 @@
+---
+type: regle
+statut: actif
+public: joueurs
+---
 # Explorer les Univers
 
 > [!abstract] Résumé
@@ -16,7 +21,7 @@
 
 Le pratiquant est capable de concentrer son Chi dans son esprit, ce qui lui permet d’explorer les esprits environnants, voire de communiquer avec eux. Il doit passer une heure pleine à méditer. Une fois le calme atteint et son esprit aussi pur qu’un cristal, il peut sonder les pensées d’une personne qu’il connaît, parce qu’il l’a vue ou lui a parlé au moins une fois, si elle se trouve à moins de cent fois ([[🪨Terre]] + [[🪨Alchimie interne]]) kilomètres.
 
-Il doit réussir un Test de [[🪨Terre]] + [[🪨Alchimie interne]] contre un SR égal au double de la [[🪨Terre]] de sa cible et dépenser 8 points de Chi. Il n’accède alors qu’aux pensées conscientes, relativement claires et accessibles. En dépensant des points de Chi supplémentaires, il peut lire des pensées plus enfouies : pensées cachées, souvenirs, puis pensées inconscientes, etc.
+Il doit réussir un Test de [[🪨Terre]] + [[🪨Alchimie interne]] contre un SR égal au double de la [[🪨Terre]] de sa cible (voir [[07 - Tests en opposition#Test contre la valeur d'un personnage]]) et dépenser 8 points de Chi. Il n’accède alors qu’aux pensées conscientes, relativement claires et accessibles. En dépensant des points de Chi supplémentaires, il peut lire des pensées plus enfouies : pensées cachées, souvenirs, puis pensées inconscientes, etc.
 
 Il peut également projeter ses propres pensées dans l’esprit avec lequel il est en contact, sous la forme de phrases simples, de sons ou d’images. Généralement, les gens ne remarquent pas qu’ils sont ainsi sondés et prennent les pensées transmises pour les leurs, avec l’impression d’avoir compris une chose qui leur échappait ou d’avoir eu une soudaine intuition.
 

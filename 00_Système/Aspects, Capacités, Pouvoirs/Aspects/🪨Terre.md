@@ -1,3 +1,8 @@
+---
+type: regle
+statut: actif
+public: joueurs
+---
 - **Equilibre**
 - **Engendre**  : [[⚙️Métal]]
 - **Domine**  : [[💧Eau]]

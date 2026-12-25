@@ -1,3 +1,8 @@
+---
+type: creature
+statut: pret
+public: mj
+---
 # 🐾 Suishou cheval
 
 **Type / espèce :** [[_🐾 Suishou]]

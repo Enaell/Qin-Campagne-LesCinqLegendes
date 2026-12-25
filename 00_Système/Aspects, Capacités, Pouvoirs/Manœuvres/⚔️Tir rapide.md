@@ -1,3 +1,9 @@
+---
+type: regle
+statut: actif
+public: joueurs
+source: "LdB p. 205-209 ; Livret écran p. 10-12"
+---
 # ⚔️Tir rapide
 
 *l’éclair divin*
@@ -6,7 +12,6 @@
 
 ## Armes / Talents pouvant l’utiliser
 
-### Accès explicitement indiqué
 - [[⚙️Gongshù (tir à l’arc)]] — **Niveau 1**
 - [[⚙️Nushù (Arbalète)]] — **Niveau 1**
 - [[⚙️Lancer]] — **Niveau 1** (poignard, dague, hachette, dard)

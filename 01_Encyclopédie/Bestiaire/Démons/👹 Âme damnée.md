@@ -1,3 +1,8 @@
+---
+type: creature
+statut: pret
+public: mj
+---
 # 👹 Âme damnée
 
 **Type / espèce :** [[_👹 Âmes damnées]]

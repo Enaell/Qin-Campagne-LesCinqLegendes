@@ -5,6 +5,8 @@ tags:
   - qin
   - pouvoir-occulte
   - index
+statut: actif
+public: mj
 ---
 
 # 🌑 Pouvoirs occultes

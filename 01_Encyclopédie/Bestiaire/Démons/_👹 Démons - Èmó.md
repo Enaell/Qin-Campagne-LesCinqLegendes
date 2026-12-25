@@ -1,3 +1,8 @@
+---
+type: index
+statut: pret
+public: mj
+---
 # 👹 Démons - Èmó
 
 Les èmó sont des êtres voués au mal. Ceux issus du Feng Du ont pour rôle de torturer les âmes des défunts ; lorsqu’ils apparaissent sur Terre, ils répètent cette violence contre les vivants. Ils surgissent volontiers dans les lieux saturés de mort, de douleur ou de souffrance, ou peuvent être invoqués par des fangshi dévoyés.

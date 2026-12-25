@@ -1,3 +1,8 @@
+---
+type: creature
+statut: pret
+public: mj
+---
 # 👹 Shù-èmó
 
 **Type / espèce :** [[_👹 Âmes damnées]]

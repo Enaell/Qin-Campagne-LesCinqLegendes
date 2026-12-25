@@ -8,14 +8,18 @@ aliases:
   - Expérience
   - Points d'Apprentissage
   - PA
-source: "Qin — Livre de Base, p. 249-252"
-type: règle-officielle
+source: "LdB p. 249-252 ; Livret écran p. 6, 12, 20"
+type: regle
+statut: actif
+public: joueurs
 ---
 
 # 📘 Gestion de l’expérience — Règles officielles
 
 > [!info] Portée de cette fiche
-> Cette note résume uniquement les règles officielles du **Livre de Base de Qin**, principalement le chapitre **Expérience et Renommée**, p. 249 à 252.
+> Cette note résume les règles officielles de **Qin** : **Livre de Base**, chapitre **Expérience et Renommée** (p. 249 à 252), et **Livret écran** pour les niveaux 5 (Légendaire) et 6 (Divin) des Talents (p. 12), Taos (p. 6), Manœuvres (p. 12) et techniques magiques (p. 20).
+> 
+> Pour la réputation des personnages, voir [[📣 Renommée]].
 > 
 > Pour une méthode permettant de créer directement un héros ayant déjà plusieurs années de carrière, voir [[🧭 Création de personnages expérimentés — Règle maison]].
 
@@ -176,6 +180,8 @@ Chaque Niveau de Maîtrise est acheté séparément et les coûts sont **cumulat
 | Confirmé — 2 | **8 PA** |
 | Expert — 3 | **12 PA** |
 | Maître — 4 | **16 PA** |
+| Légendaire — 5 | **20 PA** |
+| Divin — 6 | **24 PA** |
 
 ### Coût cumulé depuis zéro
 
@@ -185,6 +191,8 @@ Chaque Niveau de Maîtrise est acheté séparément et les coûts sont **cumulat
 | 2 | **12 PA** |
 | 3 | **24 PA** |
 | 4 | **40 PA** |
+| 5 | **60 PA** |
+| 6 | **84 PA** |
 
 > [!example]
 > Acheter un nouveau Talent directement au niveau Confirmé coûte **4 + 8 = 12 PA**.
@@ -203,6 +211,8 @@ Les [[_☯️Taos]] suivent la même progression que les Talents.
 | Niveau 2 | **8 PA** |
 | Niveau 3 | **12 PA** |
 | Niveau 4 | **16 PA** |
+| Niveau 5 | **20 PA** |
+| Niveau 6 | **24 PA** |
 
 Les niveaux sont achetés séparément et les coûts sont **cumulatifs**.
 
@@ -214,6 +224,8 @@ Les niveaux sont achetés séparément et les coûts sont **cumulatifs**.
 | 2 | **12 PA** |
 | 3 | **24 PA** |
 | 4 | **40 PA** |
+| 5 | **60 PA** |
+| 6 | **84 PA** |
 
 ---
 
@@ -231,6 +243,8 @@ Le personnage doit posséder un Niveau de Maîtrise suffisant dans le Talent mar
 | Confirmé — 2 | **8 PA** |
 | Expert — 3 | **12 PA** |
 | Maître — 4 | **16 PA** |
+| Légendaire — 5 | **20 PA** |
+| Divin — 6 | **24 PA** |
 
 > [!important]
 > Contrairement aux niveaux d’un Talent ou d’un Tao, **le coût d’une Manœuvre n’est pas cumulatif**.
@@ -249,6 +263,8 @@ Une technique magique doit être achetée séparément et le personnage doit sat
 | Confirmé — 2 | **8 PA** |
 | Expert — 3 | **12 PA** |
 | Maître — 4 | **16 PA** |
+| Légendaire — 5 | **20 PA** |
+| Divin — 6 | **24 PA** |
 
 Comme pour les Manœuvres, **le coût n’est pas cumulatif** : une technique de niveau Confirmé coûte directement 8 PA.
 
@@ -342,10 +358,14 @@ Le coût d’une Manœuvre ou d’une technique n’est pas cumulatif.
 | Talent/Tao : niveau 2 | +8 |
 | Talent/Tao : niveau 3 | +12 |
 | Talent/Tao : niveau 4 | +16 |
+| Talent/Tao : niveau 5 | +20 |
+| Talent/Tao : niveau 6 | +24 |
 | Manœuvre/Technique niv. 1 | 4 |
 | Manœuvre/Technique niv. 2 | 8 |
 | Manœuvre/Technique niv. 3 | 12 |
 | Manœuvre/Technique niv. 4 | 16 |
+| Manœuvre/Technique niv. 5 | 20 |
+| Manœuvre/Technique niv. 6 | 24 |
 
 ## Liens
 
@@ -355,3 +375,4 @@ Le coût d’une Manœuvre ou d’une technique n’est pas cumulatif.
 - [[_☯️Taos]]
 - [[_⚔️Manœuvres]]
 - [[_✨Magie]]
+- [[📣 Renommée]]

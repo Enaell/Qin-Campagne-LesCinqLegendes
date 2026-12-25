@@ -1,3 +1,9 @@
+---
+type: regle
+statut: actif
+public: joueurs
+source: "LdB p. 205-209 ; Livret écran p. 10-12"
+---
 # ⚔️Attaque à distance montée
 
 *l’envol de la Kilin*
@@ -6,11 +12,10 @@
 
 ## Armes / Talents pouvant l’utiliser
 
-### Accès attribué par cohérence avec la description
-> Niveau de déblocage non précisé : aucun niveau n’est inventé pour ces associations.
-- [[⚙️Gongshù (tir à l’arc)]]
-- [[⚙️Nushù (Arbalète)]]
-- [[⚙️Lancer]]
+- [[⚙️Gongshù (tir à l’arc)]] — **Niveau 5**
+- [[⚙️Nushù (Arbalète)]] — **Niveau 4**
+- [[⚙️Lancer]] — **Niveau 5** (poignard, dague, hachette, dard)
+- [[⚙️Lancer]] — **Niveau 4** (javelot, javeline, lance)
 
 ## Règles
 

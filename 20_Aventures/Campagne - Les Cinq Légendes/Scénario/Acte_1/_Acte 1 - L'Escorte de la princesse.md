@@ -1,7 +1,8 @@
 ---
 type: acte
 acte: 1
-statut: retranscrit
+statut: pret
+public: mj
 ---
 # 🎭 Acte I — L'Escorte de la princesse
 

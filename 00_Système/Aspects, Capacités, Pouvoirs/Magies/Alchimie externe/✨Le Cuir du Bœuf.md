@@ -1,3 +1,8 @@
+---
+type: regle
+statut: actif
+public: joueurs
+---
 > [!abstract] Résumé
 > Durcit la peau et accorde une protection de 2 contre les armes tranchantes, cumulable avec une armure.
 

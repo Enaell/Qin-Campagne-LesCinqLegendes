@@ -1,3 +1,8 @@
+---
+type: creature
+statut: pret
+public: mj
+---
 # 👹 Ogre
 
 **Type / espèce :** [[_👹 Démons - Èmó]]

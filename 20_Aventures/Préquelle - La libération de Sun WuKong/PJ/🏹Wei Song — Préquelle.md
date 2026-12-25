@@ -39,11 +39,11 @@ Son Bois 1 constitue une vraie faiblesse. Elle n'est pas idiote : elle fonctionn
 
 ## 🎁 Don et Faiblesse
 
-**Don : Oreille des Chevaux**
+**Don : [[Dons#Oreille des Chevaux|Oreille des Chevaux]]**
 
 Une fois par séance, Wei Song peut refaire un Test d'Équitation et choisir le résultat qu'elle préfère. Voir [[04 - Difficulté et résolution des tests#Refaire un test]].
 
-**Faiblesse : Sang impur**
+**Faiblesse : [[Faiblesses#Sang impur|Sang impur]]**
 
 Son origine extérieure au Zhongguo peut provoquer méfiance, préjugés ou curiosité.
 

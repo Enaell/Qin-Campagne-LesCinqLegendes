@@ -1,3 +1,8 @@
+---
+type: creature
+statut: pret
+public: mj
+---
 # 🕊️ Jian
 
 **Type / espèce :** [[_🧌🦄 Monstres et Créatures Fabuleuses]]

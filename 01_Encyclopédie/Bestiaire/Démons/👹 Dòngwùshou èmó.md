@@ -1,3 +1,8 @@
+---
+type: creature
+statut: pret
+public: mj
+---
 # 👹 Dòngwùshou èmó
 
 **Type / espèce :** [[_👹 Démons - Èmó]]

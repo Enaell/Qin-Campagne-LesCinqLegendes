@@ -1,3 +1,8 @@
+---
+type: scenario
+statut: relu
+public: mj
+---
 # ⚔️ 05 — Combat dans la prison de Sun Wukong
 
 ## 📌 Résumé
@@ -247,7 +252,7 @@ Un Taotiè entier peut se jeter à plusieurs contre le défenseur, pousser un co
 | **Glyphes du Seuil** | Remonter la ligne jusqu'à l'ancrage et purifier depuis la rive d'entrée | Les Taotiè peuvent se tenir devant les marques et harceler l'exorciste. |
 | **Bandes de soie et talismans** | Corriger un caractère, attacher un contre-sceau, faire obstacle à une ligne de Chi | Guo Yun anime les bandes par **Sceaux rampants** ; une créature peut les arracher. |
 | **Reliefs et niches** | Couvert pour Wei Song ; prise pour sauver un PJ au bord de l'abîme | Une tête volante peut s'y dissimuler et surgir sur le flanc. |
-| **Objets tombés de Guo Yun** | Épée de bois, miroir, clochette et talismans : voir [[📊Stats Guo Yun possédé#🧾 Objets abandonnés pendant la transformation|sa fiche]] | Les Taotiè peuvent les écarter ou les déchirer s'ils comprennent leur usage. |
+| **Objets tombés de Guo Yun** | Épée de bois, miroir, clochette et talismans : voir [[📊Stats Guo Yun possédé#🧾 Objets abandonnés pendant la transformation\|sa fiche]] | Les Taotiè peuvent les écarter ou les déchirer s'ils comprennent leur usage. |
 
 ### 🎲 Résolution des initiatives de décor
 

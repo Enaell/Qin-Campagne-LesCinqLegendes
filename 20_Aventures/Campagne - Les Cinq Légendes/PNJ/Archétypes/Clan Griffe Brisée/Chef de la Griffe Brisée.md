@@ -1,3 +1,8 @@
+---
+type: pnj
+statut: relu
+public: mj
+---
 # 🗡️ Chef de la Griffe Brisée
 
 [[Chef de la Griffe Brisée - Stat Bloc|Stat Bloc]]

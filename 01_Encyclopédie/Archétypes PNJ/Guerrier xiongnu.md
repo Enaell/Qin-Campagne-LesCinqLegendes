@@ -1,3 +1,8 @@
+---
+type: regle
+statut: relu
+public: mj
+---
 # 🐎 Guerrier xiongnu
 
 [[Guerrier xiongnu - Stat Bloc|Stat Bloc]]

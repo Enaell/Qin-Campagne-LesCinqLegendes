@@ -1,3 +1,8 @@
+---
+type: regle
+statut: actif
+public: joueurs
+---
 # Supplice des Mille Aiguilles de Fer
 
 > [!abstract] Résumé

@@ -1,3 +1,8 @@
+---
+type: regle
+statut: actif
+public: joueurs
+---
 # Fleur d'Élixir
 
 > [!abstract] Résumé

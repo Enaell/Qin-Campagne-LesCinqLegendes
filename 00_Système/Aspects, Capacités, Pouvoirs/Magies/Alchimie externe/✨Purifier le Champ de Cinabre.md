@@ -1,3 +1,8 @@
+---
+type: regle
+statut: actif
+public: joueurs
+---
 # Purifier le Champ de Cinabre
 
 > [!abstract] Résumé

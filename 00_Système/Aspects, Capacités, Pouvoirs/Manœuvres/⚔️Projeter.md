@@ -1,3 +1,9 @@
+---
+type: regle
+statut: actif
+public: joueurs
+source: "LdB p. 205-209 ; Livret écran p. 10-12"
+---
 # ⚔️Projeter
 
 *la voie de la tornade*
@@ -6,9 +12,8 @@
 
 ## Armes / Talents pouvant l’utiliser
 
-### Accès explicitement indiqué
 - [[⚙️Boxe]] — **Niveau 1**
-- [[⚙️Bianshù (Armes Flexibles)]] — Niveau 4
+- [[⚙️Bianshù (Armes Flexibles)]] — **Niveau 4**
 
 ## Règles
 

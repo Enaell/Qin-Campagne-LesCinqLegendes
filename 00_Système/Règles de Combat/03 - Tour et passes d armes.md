@@ -1,3 +1,8 @@
+---
+type: regle
+statut: actif
+public: joueurs
+---
 # Tour et passes d’armes
 
 Un [[_Combat]] est découpé en **tours**.

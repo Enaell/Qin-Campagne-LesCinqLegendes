@@ -1,3 +1,9 @@
+---
+type: regle
+statut: actif
+source: "LdB p. 220"
+public: joueurs
+---
 # Réparer le Seau percé
 
 > [!abstract] Résumé
@@ -9,7 +15,7 @@
 | Niveau | Confirmé (rang 2) |
 | Sous-type | Onguent |
 | Temps de préparation | Une journée |
-| SR de préparation | 8 + Carte MJ |
+| SR de préparation | 4 + Carte MJ |
 | Coût en Chi | 2 |
 | Amélioration | Pour chaque tranche de 2 points de Chi dépensée en plus, l'utilisateur récupère une case de Souffle vital supplémentaire, jusqu’à un maximum égal à deux fois le Niveau d’[[🪨Alchimie externe]] de l’alchimiste. |
 

@@ -1,3 +1,9 @@
+---
+type: regle
+statut: actif
+public: joueurs
+source: "LdB p. 258-260"
+---
 # Arme d'hast - [[⚙️Arme d'hast - Qiangshu|⚙️Qiangshu]]
 
 Talent consacré aux lances et armes d’hast.

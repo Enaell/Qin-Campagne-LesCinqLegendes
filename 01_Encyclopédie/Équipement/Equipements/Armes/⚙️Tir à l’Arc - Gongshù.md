@@ -1,3 +1,9 @@
+---
+type: regle
+statut: actif
+public: joueurs
+source: "LdB p. 258-260"
+---
 # Tir à l’Arc - [[⚙️Gongshù (tir à l’arc)|⚙️Gongshù]]
 
 Talent consacré aux arcs.

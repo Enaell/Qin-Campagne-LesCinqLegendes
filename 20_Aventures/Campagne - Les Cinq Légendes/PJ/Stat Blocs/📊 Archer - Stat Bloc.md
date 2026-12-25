@@ -1,6 +1,6 @@
 ---
 type: stat-bloc
-statut: a-relire
+statut: pret
 public: joueurs
 aventure: cinq-legendes
 ---
@@ -21,7 +21,7 @@ aventure: cinq-legendes
 - **Chi :** 24
 - **Souffle vital :** 19 — 7 / 5 / 4 / 2 / 1
 - **Défense passive :** 10
-- **Renommée :** non indiquée
+- **Renommée :** 4
 - **Résistance :** 6
 - **Protection :** 2
 - **Corps :** 8
@@ -31,8 +31,8 @@ aventure: cinq-legendes
 
 ### 🎭 Don & Faiblesse :
 
-- **Don : Discernement de la Kilin** — 1 fois par jour peut changer sa carte pour un test d'[[🌳Investigation|Investigation]] après révélation de la carte MJ.
-- **Faiblesse : Timidité de la Kilin** — 1 fois par jour doit changer sa carte de [[🔥Séduction|Séduction]] ou d'[[🔥Intimidation|Intimidation]] à la demande du MJ.
+- **Don : [[Dons#Discernement de la Kilin|Discernement de la Kilin]]** — 1 fois par jour peut changer sa carte pour un test d'[[🌳Investigation|Investigation]] après révélation de la carte MJ.
+- **Faiblesse : [[Faiblesses#Timidité de la Kilin|Timidité de la Kilin]]** — 1 fois par jour doit changer sa carte de [[🔥Séduction|Séduction]] ou d'[[🔥Intimidation|Intimidation]] à la demande du MJ.
 
 ---
 

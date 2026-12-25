@@ -1,3 +1,8 @@
+---
+type: creature
+statut: pret
+public: mj
+---
 # 🦊 Renard
 
 **Type / espèce :** [[_🐾 Faune du Zhongguo]]

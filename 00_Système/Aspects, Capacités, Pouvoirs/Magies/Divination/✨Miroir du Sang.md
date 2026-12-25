@@ -1,3 +1,8 @@
+---
+type: regle
+statut: actif
+public: joueurs
+---
 # Miroir du Sang
 
 > [!abstract] Résumé

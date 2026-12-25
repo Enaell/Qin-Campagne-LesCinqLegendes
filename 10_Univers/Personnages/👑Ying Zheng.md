@@ -1,3 +1,9 @@
+---
+type: pnj
+statut: pret
+public: mj
+aventure: commun
+---
 **Chef de [[🏯Qin]]**  
 Ying Zheng n'intervient pas personnellement dans cette campagne
 

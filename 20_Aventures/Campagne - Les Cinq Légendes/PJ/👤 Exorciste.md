@@ -1,6 +1,6 @@
 ---
 type: pj
-statut: a-relire
+statut: pret
 public: joueurs
 aventure: cinq-legendes
 ---
@@ -14,7 +14,7 @@ L'Exorciste est le **spécialiste mystique** du groupe. Avec [[🪨Terre]] **5**
 
 ## Forces
 
-- **Chi 80**, plus **Pondération de la Tortue** : énorme endurance magique et récupération très rapide.
+- **Chi 80**, plus **[[Dons#Respiration de la Tortue|Respiration de la Tortue]]** : énorme endurance magique et récupération très rapide.
 - [[🪨Alchimie interne]] **4** : soins, régénération, amélioration élémentaire, attaque et protection.
 - [[🪨Exorcisme]] **3** : détection, contrôle, protection et dissipation des créatures surnaturelles.
 - [[🪨Terre]] **5** : très forte affinité mystique.
@@ -45,77 +45,19 @@ L'Exorciste gagne énormément à **préparer** les scènes : talismans avant l'
 
 ## Éléments établis par la fiche
 
-- Don : **Pondération de la Tortue**.
-- Faiblesse : **Obnubilé**.
+- Don : **[[Dons#Respiration de la Tortue|Respiration de la Tortue]]**.
+- Faiblesse : **[[Faiblesses#Obnubilé|Obnubilé]]**.
 - Objectif explicitement indiqué : **ramener l'harmonie dans les Royaumes**.
 - Très forte maîtrise de la magie d'[[🪨Alchimie interne]] et d'[[🪨Exorcisme]].
 
 ## Histoire - « Lorsque l’harmonie se tait »
 
-Je n’ai jamais vu les esprits comme des monstres.
+Je n'ai jamais vu les esprits comme des monstres. Certains le sont, mais beaucoup ne le sont pas, et un fantôme peut être dangereux sans être mauvais. Une âme qui refuse de partir ressemble parfois à un homme accroché au bord d'un précipice, qui frappe ceux qui veulent l'aider simplement parce qu'il a peur de lâcher prise. Mon premier maître m'a appris cela. Il m'a également appris qu'il est facile de détruire ce que l'on ne comprend pas, et beaucoup plus difficile de restaurer l'équilibre dont la rupture a permis à cette chose d'apparaître.
 
-Certains le sont.
+J'ai passé une grande partie de ma vie à essayer de suivre cet enseignement. J'ai voyagé à travers plusieurs royaumes, même si je reviens toujours au [[🏯Zhao]]. J'y ai purifié des maisons, accompagné des morts jusqu'au repos, soigné des malades lorsque je le pouvais et parfois combattu des choses pour lesquelles je n'ai jamais trouvé de nom satisfaisant. Avec le temps, j'ai appris à reconnaître les signes ordinaires du désordre. Une mort violente laisse certaines traces, une malédiction en laisse d'autres, et la colère d'un esprit local ne ressemble pas à la faim d'un revenant.
 
-Beaucoup ne le sont pas.
+Depuis quelque temps, pourtant, je rencontre quelque chose que je ne reconnais pas. Ce ne furent d'abord que de petites choses : un esprit domestique devenu inexplicablement agressif, un lieu purifié deux fois qui se troublait de nouveau quelques semaines plus tard, des talismans dont l'encre noircissait sans avoir été exposée ni à l'eau ni au feu. Puis j'ai commencé à ressentir la même impression dans des lieux très éloignés les uns des autres, une pression, un déséquilibre, comme lorsque l'on entend une corde fausse au milieu d'un orchestre sans parvenir à déterminer quel instrument la produit.
 
-Un fantôme peut être dangereux sans être mauvais. Une âme qui refuse de partir ressemble parfois à un homme qui s’accroche au bord d’un précipice : il frappe ceux qui veulent l’aider simplement parce qu’il a peur de lâcher prise.
+J'ai interrogé d'autres pratiquants. Certains n'avaient rien remarqué ; d'autres avaient fait des observations semblables, mais les expliquaient par les guerres, par le nombre croissant de morts sans sépulture, par les ambitions des souverains ou par la colère du Ciel. Ils ont peut-être raison. Je ne le crois pas. Quelque chose change, sans que je sois capable de dire quoi, et c'est en partie pour cette raison que je continue de voyager.
 
-Mon premier maître m’a appris cela.
-
-Il m’a également appris qu’il est facile de détruire ce que l’on ne comprend pas et beaucoup plus difficile de restaurer l’équilibre qui a permis à cette chose d’apparaître.
-
-J’ai passé une grande partie de ma vie à essayer de suivre cet enseignement.
-
-J’ai voyagé à travers plusieurs royaumes, même si je reviens toujours au [[🏯Zhao]]. J’y ai purifié des maisons, accompagné des morts jusqu’au repos, soigné des malades lorsque je le pouvais et parfois combattu des choses pour lesquelles je n’ai jamais trouvé de nom satisfaisant.
-
-Avec le temps, j’ai appris à reconnaître les signes ordinaires du désordre.
-
-Une mort violente laisse certaines traces.
-
-Une malédiction en laisse d’autres.
-
-La colère d’un esprit local ne ressemble pas à la faim d’un revenant.
-
-Depuis quelque temps, pourtant, je rencontre quelque chose que je ne reconnais pas.
-
-Au début, ce ne furent que de petites choses.
-
-Un esprit domestique devenu inexplicablement agressif.
-
-Un lieu purifié deux fois qui se troublait de nouveau quelques semaines plus tard.
-
-Des talismans dont l’encre noircissait sans avoir été exposée ni à l’eau ni au feu.
-
-Puis j’ai commencé à ressentir la même impression dans des lieux très éloignés les uns des autres.
-
-Une pression.
-
-Un déséquilibre.
-
-Comme lorsque l’on entend une corde fausse au milieu d’un orchestre sans parvenir à déterminer quel instrument la produit.
-
-J’ai interrogé d’autres pratiquants. Certains n’avaient rien remarqué. D’autres avaient fait des observations semblables mais leur donnaient des explications différentes : les guerres, le nombre croissant de morts sans sépulture, les ambitions des souverains, la colère du Ciel.
-
-Ils ont peut-être raison.
-
-Je ne le crois pas.
-
-Quelque chose change.
-
-Je serais incapable de dire quoi.
-
-C’est en partie pour cette raison que je continue de voyager.
-
-Lorsque j’ai appris qu’une importante délégation devait traverser des régions où l’on signalait disparitions, apparitions et phénomènes étranges, j’ai accepté de l’accompagner.
-
-Une princesse n'est pas une vie comme une autre.
-
-Sa protection mérite mes efforts.
-
-Mais je dois reconnaître que ce sont surtout les rumeurs concernant les terres du Nord qui ont retenu mon attention.
-
-Depuis des mois, je cherche l’origine d'un déséquilibre dont je n’aperçois que les conséquences.
-
-Peut-être ne trouverai-je rien là-bas.
-
-Je l’espère presque.
+Lorsque j'ai appris qu'une importante délégation devait traverser des régions où l'on signalait des disparitions, des apparitions et des phénomènes étranges, j'ai accepté de l'accompagner. La vie d'une princesse n'est pas une vie comme une autre, et sa protection mérite mes efforts. Je dois cependant reconnaître que ce sont surtout les rumeurs venues des terres du Nord qui ont retenu mon attention. Depuis des mois, je cherche l'origine d'un déséquilibre dont je n'aperçois que les conséquences. Peut-être ne trouverai-je rien là-bas. Je l'espère presque.

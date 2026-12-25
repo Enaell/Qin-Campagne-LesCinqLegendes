@@ -1,3 +1,8 @@
+---
+type: scenario
+statut: relu
+public: mj
+---
 # Combat final contre Huò shé
 Lieu : ruines d'un ancien temple.
 La force de Huò shé dépend du nombre de sceaux brisés : voir [[Sceaux et fins de campagne]].

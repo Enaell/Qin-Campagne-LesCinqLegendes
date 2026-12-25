@@ -1,3 +1,8 @@
+---
+type: regle
+statut: actif
+public: joueurs
+---
 # Sceller l'Énergie interne
 
 > [!abstract] Résumé

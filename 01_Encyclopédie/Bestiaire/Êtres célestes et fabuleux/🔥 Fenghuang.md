@@ -1,3 +1,8 @@
+---
+type: creature
+statut: pret
+public: mj
+---
 # 🔥 Fenghuang
 
 **Type / espèce :** [[✨ Êtres célestes et fabuleux]]

@@ -1,3 +1,8 @@
+---
+type: regle
+statut: actif
+public: joueurs
+---
 # Fusion avec la [[🪨Terre]]
 
 > [!abstract] Résumé

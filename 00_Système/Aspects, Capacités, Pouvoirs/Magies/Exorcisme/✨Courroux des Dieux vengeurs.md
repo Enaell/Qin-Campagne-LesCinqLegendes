@@ -1,3 +1,8 @@
+---
+type: regle
+statut: actif
+public: joueurs
+---
 # Courroux des Dieux vengeurs
 
 > [!abstract] Résumé

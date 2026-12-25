@@ -1,8 +1,21 @@
+---
+type: index
+statut: actif
+source: "LdB p. 228-229"
+public: joueurs
+---
 # Divination
 
-**21 sorts**
+**25 sorts**
 
 [[_✨Magie|Retour à l’index général]]
+
+## Règles de la voie
+
+**Prérequis** : [[🪨Taoïsme|Taoïsme]], [[🪨Divination|Divination]] et [[🪨Théologie|Théologie]] au niveau Apprenti au moins, plus [[🌳Calligraphie|Calligraphie]] pour les sorts qui lisent des idéogrammes et [[🌳Architecture|Architecture]] pour la géomancie (fengshui).
+
+**Au MJ** : le devin ne choisit pas ce qu'il apprend, et rien n'est jamais écrit d'avance. Une prédiction décrit des influences (périodes favorables, dangers, conditions de réussite), pas des événements certains, et ne donne aucun bonus par elle-même. Les personnages peuvent attendre un moment propice, changer leurs plans ou passer outre. Autant que possible, faire coïncider la suite du jeu avec les prédictions.
+
 
 ## Apprenti (1)
 
@@ -36,3 +49,13 @@
 - [[✨Organiser les Flux|Organiser les Flux]] - Réorganise un lieu pour harmoniser ou perturber son Chi, améliorant ou empêchant repos, récupération et méditation.
 - [[✨Communier avec les Êtres célestes|Communier avec les Êtres célestes]] - Entre humblement en contact avec une divinité de la Cour céleste ou une puissance équivalente afin d’obtenir un ordre ou un conseil.
 - [[✨Ouvrir les Portes de son Corps|Ouvrir les Portes de son Corps]] - Offre le corps du devin comme réceptacle à un esprit ou un ancêtre, qui peut agir et parler à travers lui pendant un temps limité.
+
+## Légendaire (5)
+
+- [[✨Les Suaves Effluves du Lotus Bleu|Les Suaves Effluves du Lotus Bleu]] - Révèle les influences heureuses des mois restants de l'année.
+
+## Divin (6)
+
+- [[✨Lisser les Écailles du Dragon|Lisser les Écailles du Dragon]] - Apaise l'esprit d'un lieu et le purifie de toute malédiction.
+- [[✨Explorer les Sources jaunes|Explorer les Sources jaunes]] - Descend en esprit aux Enfers pour parler à un mort connu.
+- [[✨Invoquer les Créatures célestes|Invoquer les Créatures célestes]] - Appelle une créature céleste et demande son aide pour une journée.

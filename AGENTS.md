@@ -7,10 +7,13 @@ Vault Obsidian d'une campagne du jeu de rôle **Qin** : règles adaptées, lore,
 | Pour | Lire |
 |---|---|
 | Nommer un fichier, poser un lien | `99_Atelier/Conventions/Nommage et liens.md` |
-| Rédiger ou mettre en forme | `99_Atelier/Conventions/Charte éditoriale.md` |
+| Mettre en forme une note | `99_Atelier/Conventions/Charte éditoriale.md` |
+| Écrire un scénario, une description, un PNJ | `99_Atelier/Conventions/Charte d'écriture.md` |
 | Parler du monde, des personnages, des dates | `99_Atelier/Conventions/Canon.md` |
 | Toucher à une règle ou à des chiffres | `99_Atelier/Conventions/Sources des règles.md` |
 | Créer une fiche | le gabarit adapté dans `99_Atelier/Utils/Templates/` |
+
+La porte d’entrée du vault est `_Accueil.md`. Ajouter à la page d’accueil concernée toute nouvelle note importante.
 
 ## Organisation
 
@@ -27,6 +30,20 @@ Vault Obsidian d'une campagne du jeu de rôle **Qin** : règles adaptées, lore,
 - **Versions** : `☄️Fu Hao` porte l'identité, `☄️Fu Hao — Préquelle` et `☄️Fu Hao — Démone` portent l'histoire et les stats d'une époque. Une aventure lie vers sa version.
 - **Trois niveaux à ne pas confondre** : ce qui s'est passé (MJ), ce que la légende raconte, ce que les PJ ont découvert.
 - Nouvelle aventure : copier `20_Aventures/_Modèle d'aventure`.
+
+## Où chercher
+
+| Je cherche | Emplacement |
+|---|---|
+| Tests, cartes, combat | `00_Système/Règles de Tests`, `00_Système/Règles de Combat` |
+| Blessures, soins, Chi, expérience | les deux autres dossiers de règles dans `00_Système` |
+| Talents, Taos, manœuvres, styles, magie, dons, faiblesses | `00_Système/Aspects, Capacités, Pouvoirs/<famille>` ; l’index est la note `_…` |
+| Créatures et PNJ génériques | `01_Encyclopédie/Bestiaire`, `01_Encyclopédie/Archétypes PNJ` |
+| Armes légendaires et objets célestes | `10_Univers/Artefacts` |
+| PJ, PNJ, scénario d’une aventure | `20_Aventures/<aventure>/PJ`, `PNJ`, `Scénario` ; commencer par son `_Accueil` |
+| Chiffres d’un personnage | la note `… - Stat Bloc` ou `📊…`, séparée de sa fiche narrative |
+
+Pour le reste, chercher par nom de fichier : il est identique au nom affiché dans les liens.
 
 ## Priorités en cas de conflit
 

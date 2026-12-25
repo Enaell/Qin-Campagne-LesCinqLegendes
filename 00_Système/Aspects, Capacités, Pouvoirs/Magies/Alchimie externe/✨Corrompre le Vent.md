@@ -1,3 +1,9 @@
+---
+type: regle
+statut: actif
+source: "LdB p. 217"
+public: joueurs
+---
 # Corrompre le Vent
 
 > [!abstract] Résumé
@@ -11,7 +17,7 @@
 | Temps de préparation | Celui de la potion à vaporiser multiplié par 2 |
 | Durée | Celle de la potion à vaporiser |
 | SR de préparation | Celui de la potion à vaporiser +2 |
-| Coût en Chi | Celui de la potion à vaporiser multiplié |
+| Coût en Chi | Celui de la potion à vaporiser multiplié par 2 |
 | Amélioration | Les mêmes que pour la potion à vaporiser. |
 
 L’expert alchimiste sait désormais fabriquer ses potions sous forme de gaz. Elles conservent les mêmes effets, mais prennent la forme d’un nuage de vapeur qui jaillit du flacon brisé et peut affecter plusieurs personnes par inhalation.

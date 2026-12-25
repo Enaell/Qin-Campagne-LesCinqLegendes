@@ -1,3 +1,9 @@
+---
+type: faction
+statut: pret
+public: mj
+aventure: commun
+---
 ### Dirigeant :
 
 - **[[👑Sung Cho-Kuan]]** – Maître de la guilde des marchands, homme le plus puissant du [[🏯Zhao]] après le roi [[👑Zhao Daoxiangwang]]. Ambitieux, rusé et corrompu par [[🐍Huò shé]].

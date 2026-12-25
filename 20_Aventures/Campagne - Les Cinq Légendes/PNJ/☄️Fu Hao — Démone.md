@@ -1,6 +1,6 @@
 ---
 type: pnj
-statut: pret
+statut: relu
 public: mj
 aventure: cinq-legendes
 ---
@@ -40,7 +40,9 @@ Ses mouvements et sa posture rappellent encore la générale qu’elle fut. Lors
 ## 🔮 Sceau du démon
 
 - Elle existe toujours sous forme de morte-vivante.
-- **Sa destruction ou son exorcisme** brise un sceau du démon.
+- Elle n'est vraiment vaincue que si sa vengeance est accomplie : [[👑Cheng Jiao]] mort ou livré. Une victoire sans cela reste temporaire et ne brise pas le sceau.
+- L'apaiser demande que Cheng Jiao soit présent pour recevoir son pardon (plus difficile s'il est mort).
+- Sa destruction, son exorcisme ou sa mort apaisée brisent son sceau.
 - Elle est donc une cible majeure des PJ et de [[🐍Huò shé]].
 
 ## 🎯 Motivations

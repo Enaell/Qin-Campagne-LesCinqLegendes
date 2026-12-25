@@ -1,3 +1,8 @@
+---
+type: chronologie
+statut: pret
+public: mj
+---
 
 Cette chronologie sert de cadre à la jeunesse de [[☄️Fu Hao]], [[🦋Shen Tai]], [[🏹Wei Song]] et [[🍶Sima Zian]], puis à leur future lutte aux côtés de [[🐒Sun WuKong]] contre [[🐍Huò shé]].
 
@@ -34,7 +39,7 @@ Elle cherche à concilier :
 #### [[🦋Shen Tai]]
 
 - Âge conseillé : **19 à 23 ans**.
-- Disciple du [[Monastère de la Montagne du Tambour]], sur les terres du [[🏯Qin]].
+- Disciple du [[🛕Montagne du Tambour|Monastère de la Montagne du Tambour]], sur les terres du [[🏯Qin]].
 - Vient d'achever l'essentiel de sa formation et commence à être envoyé hors du monastère.
 - Il est talentueux mais ne possède pas encore la réputation de maître assassin qu'il gagnera plus tard.
 - Le one-shot peut constituer **l'une de ses premières missions importantes**.
@@ -147,7 +152,7 @@ Pour [[🐒Sun WuKong]], immortel, il demeure directement lié à lui.
 
 ## −481 : **Passage symbolique aux Royaumes Combattants**
 
-Dans la chronologie du Livre de Base de **Qin**, −481 marque le début des [[📜 Royaumes Combattants]].
+Dans la chronologie du Livre de Base de **Qin**, −481 marque le début des Royaumes combattants.
 
 Historiquement, la frontière entre les deux périodes est conventionnelle ; de nombreuses chronologies modernes utilisent plutôt −475/−476.
 

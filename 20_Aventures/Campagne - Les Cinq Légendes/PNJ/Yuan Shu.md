@@ -1,9 +1,12 @@
 ---
 aliases: [Yuan Shu]
-type: PNJ
+type: pnj
 importance: mineur
 faction: [Zhao]
 actes: [Acte I]
+statut: pret
+public: mj
+aventure: cinq-legendes
 ---
 
 # 🏛️ Yuan Shu

@@ -1,3 +1,8 @@
+---
+type: index
+statut: pret
+public: joueurs
+---
 # [[_🪷Aspects]]
 
 Dans Qin, les caractéristiques du personnage sont nommées [[_🪷Aspects]] et sont au nombre de cinq, représentant les traits essentiels et innés des héros du jeu. Ils correspondent aux cinq Éléments du [[_☯️Taos]], fondements de l’univers, de la matière et de la vie.

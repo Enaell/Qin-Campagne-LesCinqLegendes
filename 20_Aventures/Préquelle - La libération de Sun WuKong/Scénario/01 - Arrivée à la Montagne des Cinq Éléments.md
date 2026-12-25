@@ -1,6 +1,13 @@
+---
+type: scenario
+statut: pret
+public: mj
+---
 # 🎬 01 — Introduction et Montagne des Cinq Éléments
 
 ## 📌 Résumé
+
+L’aventure commence par l’[[Ordre de mission de Shen Tai]], remis à son joueur.
 
 Cette première partie ouvre le [[One-shot — La libération de Sun Wu Kong]].
 

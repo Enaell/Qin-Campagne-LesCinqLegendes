@@ -1,3 +1,8 @@
+---
+type: regle
+statut: actif
+public: joueurs
+---
 # Amulette de Préservation
 
 > [!abstract] Résumé

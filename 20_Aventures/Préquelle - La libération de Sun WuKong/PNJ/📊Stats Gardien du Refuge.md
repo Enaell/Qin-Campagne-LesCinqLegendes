@@ -1,6 +1,6 @@
 ---
 type: stat-bloc
-statut: a-relire
+statut: pret
 public: mj
 aventure: prequelle
 ---

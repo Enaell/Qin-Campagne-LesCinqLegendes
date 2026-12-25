@@ -1,3 +1,9 @@
+---
+type: regle
+statut: actif
+public: joueurs
+source: "LdB p. 205-209 ; Livret écran p. 10-12"
+---
 # ⚔️Désarmer
 
 *la voie paisible*
@@ -6,20 +12,23 @@
 
 ## Armes / Talents pouvant l’utiliser
 
-### Accès explicitement indiqué
 - [[⚙️Bàngshù (Bâton)]] — **Niveau 4**
-- [[⚙️Bianshù (Armes Flexibles)]] — Niveau 2
 - [[⚙️Boxe]] — **Niveau 4**
+- [[⚙️ChuiShù (Masse d'arme)]] — **Niveau 6**
 - [[⚙️Daoshù (Poignard)]] — **Niveau 4**
 - [[⚙️Dùnshù (Bouclier)]] — **Niveau 3**
 - [[⚙️Jiànshù (Escrime)]] — **Niveau 3**
+- [[⚙️Qiangshù (Armes d’hast)]] — **Niveau 6**
+- [[⚙️Bianshù (Armes Flexibles)]] — **Niveau 2**
+- [[⚙️Gongshù (tir à l’arc)]] — **Niveau 6**
+- [[⚙️Nushù (Arbalète)]] — **Niveau 5**
+- [[⚙️Lancer]] — **Niveau 5** (poignard, dague, hachette, dard)
+- [[⚙️Lancer]] — **Niveau 6** (javelot, javeline, lance)
 
-### Accès attribué par cohérence avec la description
-> Niveau de déblocage non précisé : aucun niveau n’est inventé pour ces associations.
+> [!note] Proposition
+> Le livre ne liste pas cette association.
+
 - [[⚙️Armes improvisées]] — version de mêlée, si l’objet permet de détourner ou arracher l’arme
-- [[⚙️Gongshù (tir à l’arc)]] — version à distance
-- [[⚙️Nushù (Arbalète)]] — version à distance
-- [[⚙️Lancer]] — version à distance
 
 ## Règles
 

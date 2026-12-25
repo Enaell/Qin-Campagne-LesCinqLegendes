@@ -1,3 +1,8 @@
+---
+type: regle
+statut: actif
+public: joueurs
+---
 # Se placer sous la Protection des Éléments
 
 > [!abstract] Résumé
@@ -16,7 +21,7 @@
 
 En harmonisant son Chi avec un Élément de son choix, le pratiquant peut y faire appel pour se protéger.
 
-Selon l’Élément utilisé, il fait un Test de l’[[_🪷Aspects]] approprié + [[🪨Alchimie interne]] contre un SR égal aux dommages à encaisser et dépense 7 points de Chi. En combat, ceci ne compte pas comme une action et peut donc se faire même après avoir effectué une Défense active.
+Selon l’Élément utilisé, il fait un Test de l’[[_🪷Aspects]] approprié + [[🪨Alchimie interne]] contre un **SR (dommages à encaisser − 3) + Carte MJ** et dépense 7 points de Chi. En combat, ceci ne compte pas comme une action et peut donc se faire même après avoir effectué une Défense active.
 
 En cas de réussite, le pratiquant protégé par les éléments voit les dommages qui lui sont infligés réduits du Niveau de l’[[_🪷Aspects]] utilisé, plus les éventuelles augmentations dues à un investissement supplémentaire de Chi.
 

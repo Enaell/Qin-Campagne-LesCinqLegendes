@@ -2,22 +2,38 @@
 type: faction
 statut: brouillon
 public: mj
+aventure: 
 ---
-### Dirigeant :
+# 🏮 Nom
 
+## 📌 Résumé
 
-### Résumé :
+%% Deux ou trois phrases : qui sont-ils et que veulent-ils ? %%
 
----
-**Objectifs :**
+## 👑 Direction
 
----
+- [[Dirigeant]] : rôle.
 
-**PNJ liés :**
+## 🎯 Objectifs
 
----
-### 🏛️ Organisation politique du Qin
+- 
 
+## 🏛️ Organisation politique
 
----
-### ⚔️ Organisation militaire du Qin
+## ⚔️ Organisation militaire
+
+## 🤝 PNJ liés et relations
+
+- [[PNJ]] : rôle.
+
+## 📖 Rôle dans la campagne
+
+## 🔒 Secrets
+
+> [!danger] 🔒 MJ uniquement
+> 
+
+## ⚠️ Points à trancher
+
+> [!question]
+> 

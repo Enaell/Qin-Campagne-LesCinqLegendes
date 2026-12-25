@@ -1,3 +1,8 @@
+---
+type: regle
+statut: actif
+public: joueurs
+---
 # Nourrir le Guerrier d'Argile
 
 > [!abstract] Résumé

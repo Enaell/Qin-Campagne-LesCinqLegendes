@@ -1,8 +1,48 @@
+---
+type: index
+statut: actif
+source: "LdB p. 214-221"
+public: joueurs
+---
 # Alchimie externe
 
-**28 sorts**
+**31 sorts**
 
 [[_✨Magie|Retour à l’index général]]
+
+## Règles de la voie
+
+**Prérequis** : [[🪨Taoïsme|Taoïsme]], [[🪨Alchimie externe|Alchimie externe]], ainsi que [[🌳Calligraphie|Calligraphie]] et [[🌳Herboristerie|Herboristerie]] au niveau Apprenti au moins.
+
+**Préparation** : l'alchimiste a besoin d'un laboratoire et de matières premières. Une fois le temps de préparation écoulé, il paie le Chi et fait un Test de [[🪨Terre]] + [[🪨Alchimie externe|Alchimie externe]] contre le SR de préparation de la recette. En cas d'échec, le produit est raté et le Chi perdu ; sinon, il se conserve jusqu'à son utilisation.
+
+### Potions
+
+Liquides ou poudres, elles agissent quand on les boit, les respire ou les met au contact de la peau.
+
+En combat, lancer une fiole compte comme une attaque : Test d'[[💧Eau]] + [[⚙️Lancer|Lancer]] contre la défense de la cible (voir [[07 - Attaque et défense]]). Si l'attaque passe, la fiole se brise sur la cible et la potion agit. Si elle échoue, la potion est généralement perdue. Une parade brise la fiole à coup sûr : seule l'esquive (ou certains effets du Tao des Mille Abeilles) l'évite.
+
+### Onguents
+
+- La plupart couvrent tout le corps : il faut un lieu isolé et une petite heure, donc impossible en combat ou dans une foule. Ceux qui ne s'appliquent que sur le visage, le cou ou les mains prennent quelques minutes.
+- L'effet dure jusqu'à ce que la personne se lave, et au maximum une journée : le baume se corrompt à l'air.
+- Un corps enduit retient poussière et odeurs, ce qui est mal vu dans les Royaumes combattants.
+
+### Talismans
+
+Un talisman est un objet ordinaire (éventail, bol, vêtement, jouet…) dans lequel l'alchimiste enferme un sort pour le déclencher plus tard sans dépenser de Chi.
+
+- **Niveau requis** : [[🪨Alchimie externe|Alchimie externe]] Confirmé pour un talisman à usage unique, Maître pour un talisman à plusieurs usages.
+- **Création** (très rapide) : payer le Chi du sort, puis faire un Test de [[🪨Terre]] + le Talent mystique du sort, plafonné au niveau d'Alchimie externe, contre un SR de 6 + Carte MJ.
+- **Plusieurs usages** : payer autant de fois le Chi que d'utilisations voulues.
+- **Déclenchement** : une action en combat. Une autre personne peut s'en servir si elle connaît ses propriétés.
+- **Effet** : le sort utilise le résultat obtenu à la création ; sans Test, il se calcule sur les caractéristiques du créateur.
+- **Exclusions** : aucun produit d'Alchimie externe, ni aucun sort exigeant un support précis (beaucoup de techniques d'Exorcisme). Le MJ tranche.
+
+### Élixirs
+
+Ils visent l'immortalité et prennent la forme propre à chaque alchimiste (liqueur, poudre, onction, vapeur, bain…). Seuls les plus puissants réunissent la science et les moyens nécessaires.
+
 
 ## Apprenti (1)
 
@@ -43,3 +83,13 @@
 - [[✨La Chair de la Montagne|La Chair de la Montagne]] - Densifie la peau et la chair, accordant une protection de 3 contre les agressions physiques.
 - [[✨Apaiser la Fureur du Monde|Apaiser la Fureur du Monde]] - Protège contre un Élément choisi et rend les techniques magiques élémentaires plus difficiles à employer contre l’utilisateur.
 - [[✨Respirer l'Haleine du Dragon|Respirer l'Haleine du Dragon]] - Rend les parties du corps enduites insensibles aux flammes et aux brûlures, sans protéger les vêtements ni les zones non couvertes.
+- [[✨Le Sang qui anime l’Argile|Le Sang qui anime l’Argile]] - Donne vie à une statue de céramique.
+
+## Légendaire (5)
+
+- [[✨Sur les Plumes du Phénix|Sur les Plumes du Phénix]] - Permet de voler librement pendant une journée.
+
+## Divin (6)
+
+- [[✨Transparence de l'Onde Pure|Transparence de l'Onde Pure]] - Rend totalement invisible, inodore et silencieux pendant une journée.
+- [[✨Le Lotus d'Or|Le Lotus d'Or]] - L'Élixir d'Immortalité, but ultime de tout alchimiste.

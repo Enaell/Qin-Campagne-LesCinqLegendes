@@ -1,3 +1,8 @@
+---
+type: creature
+statut: pret
+public: mj
+---
 # 👻 Soldat tombé sur le champ de bataille
 
 **Type / espèce :** [[_👻 Fantômes]]

@@ -1,3 +1,8 @@
+---
+type: creature
+statut: pret
+public: mj
+---
 # 🐋 Kun
 
 **Type / espèce :** [[🐋 Kun et Peng]]

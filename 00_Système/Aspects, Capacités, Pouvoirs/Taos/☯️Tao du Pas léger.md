@@ -1,3 +1,9 @@
+---
+type: regle
+statut: actif
+public: joueurs
+source: "LdB p. 191-202 ; Livret écran p. 6-9"
+---
 
 Ce [[_☯️Taos]] permet de conserver son équilibre dans les situations les plus incongrues. Il ne permet pas de se déplacer à lui seul ; il doit être combiné à une action de déplacement ou à un autre [[_☯️Taos]].
 
@@ -7,11 +13,11 @@ Le personnage annule les malus liés à l'instabilité ou aux conditions diffici
 
 ## Niveau 2 — Pied assuré
 
-Le personnage peut tenir sans effort sur une surface étroite, instable mais solide — poutre, cime rocheuse, etc. — et s'y maintenir dans n'importe quelle position.
+Le personnage peut tenir sans effort sur une surface étroite (environ 10 cm) mais stable et solide — poutre, cime rocheuse, etc. — et s'y maintenir dans n'importe quelle position.
 
 ## Niveau 3 — Pied de singe
 
-Le personnage peut rester stable sur une surface extrêmement réduite, telle qu'une corde ou un drap de soie roulé, et y agir sans malus.
+Le personnage peut rester stable sur une surface extrêmement réduite, telle qu'une corde ou un drap de soie roulé (2 à 5 cm), et y agir sans malus.
 
 ## Niveau 4 — Équilibre impassible
 

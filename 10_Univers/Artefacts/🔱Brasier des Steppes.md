@@ -1,3 +1,8 @@
+---
+type: arme-legendaire
+statut: pret
+public: mj
+---
 [[📊Stats Brasier des Steppes]]
 Possesseur : [[🏹Wei Song]]
 ### ⚔️ Résumé

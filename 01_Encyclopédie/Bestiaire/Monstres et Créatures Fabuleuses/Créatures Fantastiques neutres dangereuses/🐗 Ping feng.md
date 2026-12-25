@@ -1,3 +1,8 @@
+---
+type: creature
+statut: pret
+public: mj
+---
 # 🐗 Ping feng
 
 **Type / espèce :** [[_🧌🦄 Monstres et Créatures Fabuleuses]]

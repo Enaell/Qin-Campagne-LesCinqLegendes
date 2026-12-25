@@ -1,3 +1,8 @@
+---
+type: regle
+statut: actif
+public: joueurs
+---
 # Nourriture spirituelle
 
 > [!abstract] Résumé

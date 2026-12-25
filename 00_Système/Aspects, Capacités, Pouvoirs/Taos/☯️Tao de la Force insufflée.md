@@ -1,3 +1,9 @@
+---
+type: regle
+statut: actif
+public: joueurs
+source: "LdB p. 191-202 ; Livret écran p. 6-9"
+---
 
 Le personnage insuffle son Chi dans des objets afin d'en modifier les propriétés. Sauf indication contraire, un effet de ce [[_☯️Taos]] dure un tour de [[_Combat]]. L'objet transformé est utilisé avec le [[_📚Talents]] martial *Improvisation* et ne peut normalement pas recevoir d'autres [[_☯️Taos]] ou Manœuvres.
 

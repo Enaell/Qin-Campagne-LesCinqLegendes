@@ -1,3 +1,8 @@
+---
+type: creature
+statut: pret
+public: mj
+---
 # 🧟 Puissant jiang shi
 
 **Type / espèce :** [[_🧟 Jiang shi|Jiang shi]]

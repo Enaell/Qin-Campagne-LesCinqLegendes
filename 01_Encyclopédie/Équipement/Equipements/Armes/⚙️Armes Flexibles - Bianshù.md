@@ -1,8 +1,14 @@
+---
+type: regle
+statut: actif
+public: joueurs
+source: "Livret écran p. 11-12"
+---
 # Armes Flexibles - Bianshù
 
 | Arme               | Dégâts | Solidité | Prix |
 | ------------------ | -----: | -------: | ---: |
-| Bian               |      1 |        5 |   15 |
+| Bian               |      1 |        5 |   25 |
 | Fléau              |      2 |        7 |   40 |
 | Guillotine volante |      3 |        7 |   50 |
 

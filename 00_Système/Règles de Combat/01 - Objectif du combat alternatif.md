@@ -1,3 +1,8 @@
+---
+type: regle
+statut: actif
+public: joueurs
+---
 # Objectif du combat alternatif
 
 Ces règles adaptent le [[_Combat]] de Qin au système de cartes Yi Jing utilisé pour les [[_Tests]] courants.

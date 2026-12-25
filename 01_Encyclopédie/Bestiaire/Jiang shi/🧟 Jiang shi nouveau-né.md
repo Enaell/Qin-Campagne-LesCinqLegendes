@@ -1,3 +1,8 @@
+---
+type: creature
+statut: pret
+public: mj
+---
 # 🧟 Jiang shi nouveau-né
 
 **Type / espèce :** [[_🧟 Jiang shi|Jiang shi]]

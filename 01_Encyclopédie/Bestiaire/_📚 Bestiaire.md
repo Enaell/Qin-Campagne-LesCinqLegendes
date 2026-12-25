@@ -1,3 +1,8 @@
+---
+type: index
+statut: pret
+public: mj
+---
 # 📚 Index du bestiaire
 
 Cet index regroupe les animaux, esprits, morts-vivants, démons et créatures fabuleuses extraits du corpus. Les fichiers de type ou d’espèce rassemblent leurs règles communes et renvoient vers les profils individuels.
@@ -5,8 +10,6 @@ Cet index regroupe les animaux, esprits, morts-vivants, démons et créatures fa
 ## Faune du Zhongguo
 
 - [[_🐾 Faune du Zhongguo]]
-- [[🐎 Chevaux]]
-- [[🐍 Serpents]]
 - [[🦅 Aigle]]
 - [[🐂 Bœuf - Buffle]]
 - [[🦌 Cerf]]
@@ -76,6 +79,21 @@ Cet index regroupe les animaux, esprits, morts-vivants, démons et créatures fa
 - [[_🦊 Yao]]
 - [[🦊 Yao renard]]
 - [[🦊 Yao serpent]]
+- [[🎭 Jun Lin]]
+- [[🎭 Qiang Jing]]
+- [[🎭 Li Mao]]
+- [[🎭 Fen Zhu]]
+- [[🎭 Zhuo Shi]]
+- [[🎭 Chan Juan]]
+- [[🎭 Pa Xing]]
+- [[🎭 Hui Náo]]
+- [[🎭 Tie Hu]]
+- [[🎭 Tien Guo]]
+- [[🎭 Nan Kan]]
+- [[🎭 Lao Shu]]
+- [[🎭 Sabreur à la Face tigrée]]
+- [[🎭 Zhu Cha]]
+- [[La Compagnie des Esprits-animaux]]
 
 ## Monstres et Merveilles
 
@@ -90,7 +108,6 @@ Cet index regroupe les animaux, esprits, morts-vivants, démons et créatures fa
 - [[🐲 Nián]]
 - [[🦊 Pi]]
 - [[🦁 Pixiu]]
-- [[🐛 Wúgong suì]]
 - [[🐛 Wúgong suì]]
 - [[🪓 Xing Tiàn]]
 - [[🕊️ Jian]]
@@ -108,3 +125,8 @@ Cet index regroupe les animaux, esprits, morts-vivants, démons et créatures fa
 
 - [[✨ Êtres célestes et fabuleux]]
 - [[🔥 Fenghuang]]
+- [[🐉 Lóng]]
+- [[👼 Tiàn nü]]
+- [[🦢 Hè]]
+- [[🐴 Lóng ma]]
+- [[🐏 Tiàn yáng]]

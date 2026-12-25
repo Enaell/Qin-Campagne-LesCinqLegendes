@@ -1,3 +1,9 @@
+---
+type: regle
+statut: pret
+public: joueurs
+source: "LdB p. 187"
+---
 # Venins divers
 
 Les serpents, scorpions et certains poissons sécrètent de puissantes toxines qu’un alchimiste avisé sait isoler. Il peut alors utiliser directement ce venin ou transformer la substance brute afin d’obtenir divers poisons.

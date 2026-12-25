@@ -1,3 +1,9 @@
+---
+type: regle
+statut: actif
+public: joueurs
+source: "LdB p. 263-265"
+---
 # Moyens de transport
 
 Vitesses moyennes de déplacement dans des conditions normales.
@@ -9,6 +15,18 @@ Vitesses moyennes de déplacement dans des conditions normales.
 | Caravane | 25 km / jour | 50 km / jour |
 | Jonque | 50 km / jour | 100 km / jour |
 
-> Les modificateurs de déplacement dus au type de terrain ou aux conditions météorologiques ne sont pas inclus.
+## Modificateurs de terrain et de temps
+
+Ces modificateurs se cumulent.
+
+| Terrain ou temps | Vitesse |
+|---|---:|
+| Route principale d’un Royaume | + 25 % |
+| Collines | − 25 % |
+| Forêt dense | − 30 % |
+| Temps d’orage | − 35 % |
+| Marais | − 50 % |
+| Montagnes | − 60 % |
+| Temps de neige | − 75 % |
 
 [[_Services]]

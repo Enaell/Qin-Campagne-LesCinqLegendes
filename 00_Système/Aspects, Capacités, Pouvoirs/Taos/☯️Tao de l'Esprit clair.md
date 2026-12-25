@@ -1,3 +1,9 @@
+---
+type: regle
+statut: actif
+public: joueurs
+source: "LdB p. 191-202 ; Livret écran p. 6-9"
+---
 
 Ce [[_☯️Taos]] favorise la concentration, la mémoire et le travail intellectuel. Il convient particulièrement aux érudits, artistes et stratèges.
 
@@ -23,4 +29,4 @@ Le personnage reçoit un bonus égal à son niveau dans ce [[_☯️Taos]] à to
 
 ## Niveau 6 — Harmonie parfaite
 
-Le personnage maîtrise totalement pensées et gestes. Il peut ajouter un bonus égal à son niveau dans ce [[_☯️Taos]] à tout [[_Tests]] d'ordre mental, littéraire, médical, artistique ou comparable, en dépensant un nombre de points de Chi égal au bonus choisi.
+Le personnage maîtrise totalement pensées et gestes. Il peut ajouter un bonus égal à son niveau dans ce [[_☯️Taos]] à tout type de [[_Tests]] (martial, littéraire, médical, artistique, etc.), en dépensant un nombre de points de Chi égal au bonus choisi.

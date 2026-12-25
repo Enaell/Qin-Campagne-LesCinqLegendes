@@ -1,3 +1,9 @@
+---
+type: faction
+statut: pret
+public: mj
+aventure: commun
+---
 ### Dirigeant :
 
 - **Roi [[👑Zhao Daoxiangwang]]** – vieux, malade, paranoïaque.

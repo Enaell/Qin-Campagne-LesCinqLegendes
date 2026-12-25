@@ -1,3 +1,8 @@
+---
+type: regle
+statut: actif
+public: joueurs
+---
 # Voir au-delà du Voile
 
 > [!abstract] Résumé

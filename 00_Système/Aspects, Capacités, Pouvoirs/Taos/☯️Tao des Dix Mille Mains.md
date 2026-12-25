@@ -1,9 +1,15 @@
+---
+type: regle
+statut: actif
+public: joueurs
+source: "LdB p. 191-202 ; Livret écran p. 6-9"
+---
 
-Ce [[_☯️Taos]] enseigne à enchaîner les gestes avec une fluidité parfaite. Les actions gratuites supplémentaires ne peuvent pas recevoir les effets d'un autre [[_☯️Taos]] ni d'une Manœuvre de [[_Combat]].
+Ce [[_☯️Taos]] enseigne à enchaîner les gestes avec une fluidité parfaite. Une même action ne peut recevoir qu'un effet de ce [[_☯️Taos]]. Sauf indication contraire, l'action gratuite ne reçoit ni [[_☯️Taos]] ni Manœuvre de [[_Combat]].
 
 ## Niveau 1 — Seconde main
 
-Après une action autre qu'une attaque ou un déplacement, le personnage peut accomplir une action gratuite simple : dégainer, ramasser un objet, encocher une flèche, etc. Elle se joue immédiatement après la première action, lors de la même passe d'armes et avant le tour suivant d'un autre protagoniste.
+Après une action, le personnage peut accomplir une action gratuite simple, qui n'est ni une attaque ni un déplacement : dégainer, ramasser un objet, encocher une flèche, etc. Elle se joue immédiatement, dans la même passe d'armes, avant que quiconque n'agisse.
 
 ## Niveau 2 — Second souffle
 
@@ -19,7 +25,7 @@ L'action gratuite permet d'employer une autre arme ou un bouclier. Le personnage
 
 ## Niveau 5 — Mille lames
 
-Le personnage dispose désormais de deux actions gratuites après avoir accompli une action normale. La première peut servir à attaquer ou à se défendre et bénéficie des Manœuvres de [[_Combat]], mais pas des effets d'un [[_☯️Taos]].
+Le personnage dispose de **deux** actions gratuites après une action normale. La première s'emploie comme au niveau 4. La seconde permet d'attaquer ou de se défendre et peut recevoir des Manœuvres de [[_Combat]], mais pas de [[_☯️Taos]].
 
 ## Niveau 6 — Dix mille lames
 

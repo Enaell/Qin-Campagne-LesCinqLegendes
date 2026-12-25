@@ -1,3 +1,8 @@
+---
+type: creature
+statut: pret
+public: mj
+---
 # 🐇 Petit gibier
 
 **Type / espèce :** [[_🐾 Faune du Zhongguo]]

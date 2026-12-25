@@ -1,3 +1,9 @@
+---
+type: regle
+statut: actif
+public: joueurs
+source: "LdB p. 205-209 ; Livret écran p. 10-12"
+---
 # ⚔️Assommer
 
 *la frappe de l’ours*
@@ -6,12 +12,15 @@
 
 ## Armes / Talents pouvant l’utiliser
 
-### Accès explicitement indiqué
 - [[⚙️Bàngshù (Bâton)]] — **Niveau 2**
 - [[⚙️ChuiShù (Masse d'arme)]] — **Niveau 1**
+- [[⚙️Dùnshù (Bouclier)]] — **Niveau 5**
+- [[⚙️Jiànshù (Escrime)]] — **Niveau 5**
+- [[⚙️Qiangshù (Armes d’hast)]] — **Niveau 6**
 
-### Accès attribué par cohérence avec la description
-> Niveau de déblocage non précisé : aucun niveau n’est inventé pour ces associations.
+> [!note] Proposition
+> Le livre ne liste pas cette association.
+
 - [[⚙️Armes improvisées]] — si l’objet improvisé est suffisamment contondant
 
 ## Règles

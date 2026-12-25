@@ -1,3 +1,8 @@
+---
+type: creature
+statut: pret
+public: mj
+---
 # 🕯️ Yú nü
 
 **Type / espèce :** [[_🕯️ Esprits divers]]

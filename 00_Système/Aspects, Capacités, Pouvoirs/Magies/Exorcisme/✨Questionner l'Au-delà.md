@@ -1,3 +1,8 @@
+---
+type: regle
+statut: actif
+public: joueurs
+---
 # Questionner l'Au-delà
 
 > [!abstract] Résumé

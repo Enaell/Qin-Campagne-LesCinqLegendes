@@ -1,3 +1,8 @@
+---
+type: creature
+statut: pret
+public: mj
+---
 # 🐾 Suishou loup
 
 **Type / espèce :** [[_🐾 Suishou]]

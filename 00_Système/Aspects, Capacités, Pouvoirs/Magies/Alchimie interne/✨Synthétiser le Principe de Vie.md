@@ -1,3 +1,8 @@
+---
+type: regle
+statut: actif
+public: joueurs
+---
 # Synthétiser le Principe de Vie
 
 > [!abstract] Résumé

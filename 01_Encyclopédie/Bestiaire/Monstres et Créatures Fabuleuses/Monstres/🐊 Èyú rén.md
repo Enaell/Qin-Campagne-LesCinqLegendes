@@ -1,3 +1,8 @@
+---
+type: creature
+statut: pret
+public: mj
+---
 # 🐊 Èyú rén
 
 **Type / espèce :** [[_🧌🦄 Monstres et Créatures Fabuleuses]]

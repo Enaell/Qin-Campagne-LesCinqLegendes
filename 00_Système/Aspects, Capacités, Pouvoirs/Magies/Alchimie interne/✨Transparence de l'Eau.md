@@ -1,3 +1,8 @@
+---
+type: regle
+statut: actif
+public: joueurs
+---
 # Transparence de l'Eau
 
 > [!abstract] Résumé

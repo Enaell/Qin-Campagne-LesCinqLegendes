@@ -1,3 +1,8 @@
+---
+type: regle
+statut: actif
+public: joueurs
+---
 # Couper le Souffle
 
 > [!abstract] Résumé

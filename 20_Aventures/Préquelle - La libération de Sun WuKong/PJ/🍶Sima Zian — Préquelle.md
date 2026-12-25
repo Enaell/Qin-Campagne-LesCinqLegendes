@@ -44,11 +44,11 @@ La Défense passive de **10** est particulièrement importante : Sima n'encaisse
 
 ## 🎁 Don et Faiblesse
 
-**Don : Sens du Tao — Exorcisme**
+**Don : [[Dons#Sens du Tao|Sens du Tao]] — Exorcisme**
 
 Une fois par séance, Sima peut refaire un Test d'Exorcisme et conserver le résultat qu'il préfère. Voir [[04 - Difficulté et résolution des tests#Refaire un test]].
 
-**Faiblesse : Curieux comme le Rat**
+**Faiblesse : [[Faiblesses#Curieux comme le Rat|Curieux comme le Rat]]**
 
 Lorsqu'il existe une porte interdite, un bruit étrange ou une légende locale que personne ne souhaite expliquer, Sima éprouve beaucoup de difficulté à ne pas aller voir.
 

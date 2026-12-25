@@ -1,3 +1,8 @@
+---
+type: index
+statut: pret
+public: mj
+---
 # 🐾 Faune du Zhongguo
 
 Les plaines, steppes, forêts et jungles des Royaumes combattants abritent une faune très variée. Les profils ci-dessous forment un échantillon de référence permettant aussi d’improviser des espèces proches.

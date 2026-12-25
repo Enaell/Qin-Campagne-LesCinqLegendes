@@ -1,3 +1,8 @@
+---
+type: regle
+statut: actif
+public: joueurs
+---
 # Geler la Rivière
 
 > [!abstract] Résumé

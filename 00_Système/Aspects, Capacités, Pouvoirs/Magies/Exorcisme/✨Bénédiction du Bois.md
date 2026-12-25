@@ -1,3 +1,8 @@
+---
+type: regle
+statut: actif
+public: joueurs
+---
 # Bénédiction du Bois
 
 > [!abstract] Résumé

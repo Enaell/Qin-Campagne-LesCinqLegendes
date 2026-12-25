@@ -1,3 +1,8 @@
+---
+type: regle
+statut: actif
+public: joueurs
+---
 # Sur le Chemin des Sources jaunes
 
 > [!abstract] Résumé

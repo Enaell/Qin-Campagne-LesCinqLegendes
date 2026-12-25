@@ -1,9 +1,12 @@
 ---
 aliases: [Mok Shi Min]
-type: PNJ
+type: pnj
 importance: mineur
 faction: [Qin]
 actes: [Acte I]
+statut: pret
+public: mj
+aventure: cinq-legendes
 ---
 # 🐍 Mok Shi Min
 

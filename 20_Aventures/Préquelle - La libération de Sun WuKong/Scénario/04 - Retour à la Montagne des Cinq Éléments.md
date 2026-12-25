@@ -1,3 +1,8 @@
+---
+type: scenario
+statut: relu
+public: mj
+---
 # 🎬 04 — Retour à la Montagne des Cinq Éléments
 
 ## 📌 Résumé
@@ -40,7 +45,7 @@ Après l'ellipse de retour et la récupération prévue au Refuge, Guo Yun a pr�
 | Guo Yun, récit du Refuge et Cercle | 15–25 min |
 | Décisions des PJ et descente | 10–15 min |
 | Chambre, réveil et révélation | 10 min |
-| [[05 - Combat dans la prison de Sun WuKong|Combat]] | 40–60 min |
+| [[05 - Combat dans la prison de Sun WuKong\|Combat]] | 40–60 min |
 | Épilogue | 10–15 min |
 | Témoignages des disciples | +8–12 min, optionnel |
 | Archives et talismans | +10–15 min, optionnel |

@@ -1,6 +1,6 @@
 ---
 type: stat-bloc
-statut: a-relire
+statut: pret
 public: joueurs
 aventure: cinq-legendes
 ---
@@ -21,7 +21,7 @@ aventure: cinq-legendes
 - **Chi :** 24
 - **Souffle vital :** 27 — 11 / 7 / 6 / 2 / 1
 - **Défense passive :** 7
-- **Renommée :** non indiquée
+- **Renommée :** 4
 - **Résistance :** 7
 - **Protection :** 4
 - **Corps :** 8
@@ -31,8 +31,8 @@ aventure: cinq-legendes
 
 ### 🎭 Don & Faiblesse :
 
-- **Don : Force du Buffle** — 1 fois par jour peut changer sa carte pour un test de [[⚙️Métal]] après révélation de la carte MJ.
-- **Faiblesse : Loyauté du Chien** — extrêmement fidèle au groupe ; ne peut pas trahir un engagement.
+- **Don : [[Dons#Force du Buffle|Force du Buffle]]** — 1 fois par jour peut changer sa carte pour un test de [[⚙️Métal]] après révélation de la carte MJ.
+- **Faiblesse : [[Faiblesses#Loyauté du Chien|Loyauté du Chien]]** — extrêmement fidèle au groupe ; ne peut pas trahir un engagement.
 
 ---
 

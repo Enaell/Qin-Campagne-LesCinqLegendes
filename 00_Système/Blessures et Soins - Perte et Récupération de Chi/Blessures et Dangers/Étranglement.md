@@ -1,3 +1,9 @@
+---
+type: regle
+statut: actif
+public: joueurs
+source: "LdB p. 185"
+---
 # Étranglement
 
 Lorsqu’un personnage est étranglé :

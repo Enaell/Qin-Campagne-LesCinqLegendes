@@ -1,6 +1,6 @@
 ---
 type: stat-bloc
-statut: a-relire
+statut: pret
 public: joueurs
 aventure: cinq-legendes
 ---
@@ -21,7 +21,7 @@ aventure: cinq-legendes
 - **Chi :** 64
 - **Souffle vital :** 21 — 7 / 5 / 4 / 3 / 2
 - **Défense passive :** 9
-- **Renommée :** non indiquée
+- **Renommée :** 4
 - **Résistance :** 6
 - **Protection :** 1
 - **Corps :** 6
@@ -31,8 +31,8 @@ aventure: cinq-legendes
 
 ### 🎭 Don & Faiblesse :
 
-- **Don : Sens aiguisés** — 1 fois par jour peut changer sa carte pour un test de [[🌳Perception|Perception]] après révélation de la carte MJ.
-- **Faiblesse : Curieux comme le Rat** — ne peut s'empêcher de fureter et de se mêler de ce qui se passe, même en cas de danger probable.
+- **Don : [[Dons#Sens aiguisés|Sens aiguisés]]** — 1 fois par jour peut changer sa carte pour un test de [[🌳Perception|Perception]] après révélation de la carte MJ.
+- **Faiblesse : [[Faiblesses#Curieux comme le Rat|Curieux comme le Rat]]** — ne peut s'empêcher de fureter et de se mêler de ce qui se passe, même en cas de danger probable.
 
 ---
 

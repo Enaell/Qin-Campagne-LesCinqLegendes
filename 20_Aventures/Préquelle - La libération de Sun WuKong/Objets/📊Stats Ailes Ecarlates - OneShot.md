@@ -1,3 +1,9 @@
+---
+type: stat-bloc
+statut: pret
+public: mj
+aventure: prequelle
+---
 [[⚙️Daoshù (Poignard)]] ou [[⚙️Armes improvisées]]
 
 ## ⚙️ Statistiques Bonus

@@ -1,3 +1,8 @@
+---
+type: creature
+statut: pret
+public: mj
+---
 # 🐍 Serpent constricteur
 
 **Type / espèce :** [[_🐾 Faune du Zhongguo]]

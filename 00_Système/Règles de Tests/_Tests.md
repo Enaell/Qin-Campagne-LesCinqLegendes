@@ -4,6 +4,9 @@ tags:
   - règles
   - résumé
   - mj
+statut: actif
+type: index
+public: joueurs
 ---
 - [[00 - Qin - Règles alternatives Yi Jing]]
 - [[01 - Objectif de la variante]]
@@ -60,7 +63,7 @@ Utilise une difficulté cachée seulement lorsque le personnage ne peut pas éva
 
 Pour un adversaire important, compare directement les scores : le plus haut l'emporte et, en cas d'égalité, l'avantage revient en général au défenseur. Pour un adversaire secondaire, utilise plutôt une difficulté apparente.
 
-Les dépenses de Chi, [[_☯️Taos]], techniques, alchimie, magie et pouvoirs gardent leurs coûts et effets habituels. Lorsqu'une règle donne un SR fixe, n'ajoute pas de carte MJ : compare seulement `[[_🪷Aspects]] + Compétence + carte PJ` au SR.
+Les dépenses de Chi, [[_☯️Taos]], techniques, alchimie, magie et pouvoirs gardent leurs coûts et effets habituels. Un PJ n'affronte jamais un SR fixe : un SR chiffré du livre devient **(SR − 3) + Carte MJ** (voir [[06 - Chi Taos techniques alchimie et magie]]).
 
 ## Main et récupération
 

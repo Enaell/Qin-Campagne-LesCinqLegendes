@@ -1,3 +1,8 @@
+---
+type: creature
+statut: pret
+public: mj
+---
 # 🐎 Cheval
 
 **Type / espèce :** [[_🐾 Faune du Zhongguo]] · [[🐎 Cheval]]

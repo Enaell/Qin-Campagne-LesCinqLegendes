@@ -1,6 +1,6 @@
 ---
 type: stat-bloc
-statut: a-relire
+statut: pret
 public: joueurs
 aventure: cinq-legendes
 ---
@@ -21,7 +21,7 @@ aventure: cinq-legendes
 - **Chi :** 36
 - **Souffle vital :** 19 — 7 / 5 / 4 / 2 / 1
 - **Défense passive :** 8
-- **Renommée :** non indiquée
+- **Renommée :** 4
 - **Résistance :** 5
 - **Protection :** 1
 - **Corps :** 6
@@ -31,8 +31,8 @@ aventure: cinq-legendes
 
 ### 🎭 Don & Faiblesse :
 
-- **Don : Beauté troublante** — 1 fois par jour peut changer une carte de [[🔥Séduction|Séduction]] après révélation de la carte MJ 
-- **Faiblesse : Code d’honneur** — refuse de tuer volontairement ou gratuitement un être humain.
+- **Don : [[Dons#Beauté troublante|Beauté troublante]]** — 1 fois par jour peut changer une carte de [[🔥Séduction|Séduction]] après révélation de la carte MJ 
+- **Faiblesse : [[Faiblesses#Code d’honneur|Code d’honneur]]** — refuse de tuer volontairement ou gratuitement un être humain.
 
 ---
 

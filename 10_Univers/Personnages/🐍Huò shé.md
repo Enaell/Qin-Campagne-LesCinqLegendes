@@ -1,6 +1,6 @@
 ---
 type: pnj
-statut: a-relire
+statut: relu
 public: mj
 aventure: commun
 importance: majeur

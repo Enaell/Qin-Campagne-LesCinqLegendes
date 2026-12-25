@@ -1,3 +1,8 @@
+---
+type: regle
+statut: actif
+public: joueurs
+---
 # Canaliser la Fureur des Éléments
 
 > [!abstract] Résumé

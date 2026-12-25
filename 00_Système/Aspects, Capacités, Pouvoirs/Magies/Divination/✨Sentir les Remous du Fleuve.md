@@ -1,3 +1,8 @@
+---
+type: regle
+statut: actif
+public: joueurs
+---
 # Sentir les Remous du Fleuve
 
 > [!abstract] Résumé

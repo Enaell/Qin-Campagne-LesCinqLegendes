@@ -1,3 +1,8 @@
+---
+type: regle
+statut: actif
+public: joueurs
+---
 # Changement ou perte d’arme
 
 Un personnage peut changer d’arme, ramasser une arme ou récupérer une arme perdue pendant un [[_Combat]].

@@ -1,3 +1,9 @@
+---
+type: regle
+statut: actif
+public: joueurs
+source: "LdB p. 191-202 ; Livret écran p. 6-9"
+---
 
 Ce [[_☯️Taos]] permet de masquer sa présence, de se fondre dans l'obscurité et d'agir sans attirer l'attention.
 
@@ -19,9 +25,8 @@ Toutes les actions demandant silence et [[💧Discrétion]] utilisent [[💧Disc
 
 ## Niveau 5 — Manteau d'ombre
 
-Le personnage s'entoure d'une aura qui rend son visage indécelable : même en le regardant, les gens ne le remarquent plus correctement. Pour le percevoir, un observateur doit réussir un [[_Tests]] de [[🌳Bois]] + [[🌳Perception]] contre un SR égal à **[[🔥Feu]] + niveau du [[_☯️Taos]]** du personnage. Dans une foule, le SR augmente de **+3**. L'effet dure un nombre de tours égal au niveau du personnage dans ce [[_☯️Taos]].
+Le personnage s'entoure d'une aura qui rend son visage indécelable : même en le regardant, les gens ne le remarquent plus correctement. Pour le percevoir, un observateur doit réussir un [[_Tests]] de [[🌳Bois]] + [[🌳Perception]] contre la valeur [[🔥Feu]] + niveau dans le [[_☯️Taos]] de l'utilisateur : **(valeur − 3) + Carte MJ** si un PJ observe un PNJ, la **valeur seule** si un PNJ observe un PJ (voir [[07 - Tests en opposition#Test contre la valeur d'un personnage]]). Dans une foule, le SR augmente de **+3**. L'effet dure un nombre de tours égal au niveau du personnage dans ce [[_☯️Taos]].
 
 ## Niveau 6 — Marche dans les ombres
 
-Le personnage peut s'enfoncer dans une zone d'ombre puis ressortir, lors de la passe d'armes suivante, à un autre endroit suffisamment sombre. Il peut ainsi se dissimuler totalement entre deux zones d'ombre assez grandes. Cet effet s'utilise une fois par action de déplacement et conserve les bonus et effets d'autres [[_☯️Taos]].
-
+Le personnage s'enfonce dans une zone d'ombre et ressort, à la passe d'armes suivante, d'un autre recoin sombre situé en ligne de vue du premier. Les deux zones doivent pouvoir le dissimuler entièrement. Entrer coûte une action de déplacement, sortir en coûte une autre. Il peut y cumuler les effets de n'importe quel autre [[_☯️Taos]].

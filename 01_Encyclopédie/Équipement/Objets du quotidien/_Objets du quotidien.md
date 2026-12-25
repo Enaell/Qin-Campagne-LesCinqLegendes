@@ -1,3 +1,9 @@
+---
+type: index
+statut: actif
+public: joueurs
+source: "LdB p. 261-263"
+---
 ## Objets du quotidien
 
 - [[Vaisselle et matériel de cuisine]]

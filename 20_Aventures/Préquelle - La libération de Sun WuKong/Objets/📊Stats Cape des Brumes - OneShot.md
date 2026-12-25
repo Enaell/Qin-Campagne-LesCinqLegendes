@@ -1,3 +1,8 @@
+---
+type: stat-bloc
+statut: pret
+public: mj
+---
 ## 💧 Statistiques Bonus
 
 - **Bonus de [[_📚Talents]] :** [[⚙️Boxe]] (+1)

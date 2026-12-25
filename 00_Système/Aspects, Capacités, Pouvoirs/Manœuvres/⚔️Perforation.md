@@ -1,3 +1,9 @@
+---
+type: regle
+statut: actif
+public: joueurs
+source: "LdB p. 205-209 ; Livret écran p. 10-12"
+---
 # ⚔️Perforation
 
 *la fouisseuse*
@@ -6,9 +12,9 @@
 
 ## Armes / Talents pouvant l’utiliser
 
-### Accès explicitement indiqué
 - [[⚙️Gongshù (tir à l’arc)]] — **Niveau 4**
 - [[⚙️Nushù (Arbalète)]] — **Niveau 3**
+- [[⚙️Lancer]] — **Niveau 6** (poignard, dague, hachette, dard)
 - [[⚙️Lancer]] — **Niveau 3** (javelot, javeline, lance)
 
 ## Règles

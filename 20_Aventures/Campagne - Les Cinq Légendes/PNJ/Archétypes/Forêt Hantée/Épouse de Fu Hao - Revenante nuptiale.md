@@ -1,3 +1,8 @@
+---
+type: pnj
+statut: relu
+public: mj
+---
 # 👰 Épouse de Fu Hao — Revenante nuptiale
 
 [[Épouse de Fu Hao - Revenante nuptiale - Stat Bloc|Stat Bloc]]
@@ -56,7 +61,7 @@ Pas de rôle fixé si la malédiction de Fu Hao a été résolue.
 
 ## ⚠️ Points à trancher
 > [!question]
->Tester en jeu le SR 7 de Fascination funèbre et le seuil de fuite à 10 SV ; ces deux valeurs pourront être ajustées en fonction de la puissance réelle des PJ.
+>Tester en jeu le niveau 7 (SR 4 + Carte MJ) de Fascination funèbre et le seuil de fuite à 10 SV ; ces deux valeurs pourront être ajustées en fonction de la puissance réelle des PJ.
 
 
 

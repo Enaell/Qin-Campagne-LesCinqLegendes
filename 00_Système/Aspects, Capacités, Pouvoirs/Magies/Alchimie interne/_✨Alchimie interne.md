@@ -1,8 +1,21 @@
+---
+type: index
+statut: actif
+source: "LdB p. 221-222"
+public: joueurs
+---
 # Alchimie interne
 
-**22 sorts**
+**26 sorts**
 
 [[_✨Magie|Retour à l’index général]]
+
+## Règles de la voie
+
+**Prérequis** : [[🪨Taoïsme|Taoïsme]], [[🪨Alchimie interne|Alchimie interne]], ainsi que [[🪨Méditation|Méditation]] et [[🌳Médecine|Médecine]] au niveau Apprenti au moins.
+
+L'Alchimie interne (*Nei Dan*) cherche l'immortalité en prenant le corps pour laboratoire : respiration, gymnastique, contrôle du Chi, connaissance des méridiens. Elle ne demande ni instrument ni accessoire et peut se pratiquer seul. Beaucoup d'adeptes vivent en ermites et suivent un régime strict (sans viande, céréales ni alcool).
+
 
 ## Apprenti (1)
 
@@ -39,3 +52,13 @@
 - [[✨Canaliser la Fureur des Éléments|Canaliser la Fureur des Éléments]] - Projette le Chi sous la forme d’une attaque élémentaire dont les dégâts dépendent de l’[[_🪷Aspects]] choisi.
 - [[✨Se placer sous la Protection des Éléments|Se placer sous la Protection des Éléments]] - Invoque instantanément un Élément pour réduire les dégâts d’une attaque, même après une Défense active.
 - [[✨Synthétiser le Principe de Vie|Synthétiser le Principe de Vie]] - Crée un embryon d’immortalité et suspend le vieillissement pendant un nombre de décennies lié à la Marge de Réussite.
+
+## Légendaire (5)
+
+- [[✨Partager l'Embryon d'Immortalité|Partager l'Embryon d'Immortalité]] - Crée un embryon d'immortalité chez un partenaire et suspend son vieillissement.
+- [[✨Maître de la Nature|Maître de la Nature]] - Fond l'esprit dans la nature pour en commander les éléments et les animaux.
+
+## Divin (6)
+
+- [[✨Violer le Sanctuaire de l'Esprit|Violer le Sanctuaire de l'Esprit]] - Envoie son esprit prendre le contrôle du corps d'une personne connue.
+- [[✨Rejoindre les Monts Kunlun|Rejoindre les Monts Kunlun]] - Fait mûrir l'embryon d'immortalité en un corps parfait et éternel.

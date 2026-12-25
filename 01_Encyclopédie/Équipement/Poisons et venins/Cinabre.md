@@ -1,3 +1,9 @@
+---
+type: regle
+statut: pret
+public: joueurs
+source: "LdB p. 187"
+---
 # Cinabre
 
 Composé du mercure très employé en pharmacologie et par les alchimistes, le cinabre entre également dans la composition de teintures aux nuances vermillon. Les fabuleuses pilules d’immortalité intègrent entre autres éléments, et en quantité infinitésimale, une portion de cinabre. Au-delà de ces proportions, il se transforme en un poison violent et mortel.

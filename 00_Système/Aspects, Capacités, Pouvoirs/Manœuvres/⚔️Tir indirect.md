@@ -1,3 +1,9 @@
+---
+type: regle
+statut: actif
+public: joueurs
+source: "LdB p. 205-209 ; Livret écran p. 10-12"
+---
 # ⚔️Tir indirect
 
 *la courbe meurtrière*
@@ -6,8 +12,8 @@
 
 ## Armes / Talents pouvant l’utiliser
 
-### Accès explicitement indiqué
 - [[⚙️Gongshù (tir à l’arc)]] — **Niveau 3**
+- [[⚙️Nushù (Arbalète)]] — **Niveau 6**
 - [[⚙️Lancer]] — **Niveau 1** (poignard, dague, hachette, dard)
 - [[⚙️Lancer]] — **Niveau 2** (javelot, javeline, lance)
 

@@ -1,3 +1,8 @@
+---
+type: stat-bloc
+statut: pret
+public: mj
+---
 ### [[_🪷Aspects]] :
 
 - [[⚙️Métal]] : **4**
@@ -19,8 +24,8 @@
 
 ### 🎭 Don & Faiblesse :
 
-- **Don :** Cuirasse de Bronze
-- **Faiblesse :** Impétuosité du Cheval
+- **Don :** [[Dons#Cuirasse de Bronze|Cuirasse de Bronze]]
+- **Faiblesse :** [[Faiblesses#Impétuosité du Cheval|Impétuosité du Cheval]]
 
 ---
 

@@ -1,9 +1,12 @@
 ---
 aliases: [Sargaï]
-type: PNJ
+type: pnj
 importance: majeur
 faction: [Xiongnu]
 actes: [Acte I]
+statut: relu
+public: mj
+aventure: cinq-legendes
 ---
 [[📊Sargaï]]
 # 🏹 Sargaï

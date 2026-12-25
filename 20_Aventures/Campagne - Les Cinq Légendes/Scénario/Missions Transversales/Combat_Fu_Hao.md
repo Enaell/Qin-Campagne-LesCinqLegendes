@@ -1,9 +1,10 @@
 ---
-type: scène-combat
+type: scenario
 actes:
   - 1
   - 2
-statut: structure narrative prête — mécaniques à finaliser
+statut: relu
+public: mj
 ---
 
 # ⚔️ Combat / Rencontre — Fu Hao

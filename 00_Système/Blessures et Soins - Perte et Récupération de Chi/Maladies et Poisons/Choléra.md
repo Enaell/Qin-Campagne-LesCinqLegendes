@@ -1,3 +1,9 @@
+---
+type: regle
+statut: actif
+public: joueurs
+source: "LdB p. 186"
+---
 # Choléra
 
 Maladie digestive essentiellement transmise par l’eau contaminée. Elle apparaît dans les zones insalubres et en cas de manque d’hygiène flagrant. Le choléra se répand alors très vite et peut faire de terribles ravages. Cette maladie est bien connue des armées en campagne.

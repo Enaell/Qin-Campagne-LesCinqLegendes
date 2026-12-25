@@ -1,3 +1,8 @@
+---
+type: regle
+statut: actif
+public: joueurs
+---
 # Le Silence du Lac
 
 > [!abstract] Résumé

@@ -1,3 +1,8 @@
+---
+type: regle
+statut: actif
+public: joueurs
+---
 # L'Eau dévorante
 
 > [!abstract] Résumé

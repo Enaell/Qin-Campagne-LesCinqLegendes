@@ -1,3 +1,8 @@
+---
+type: creature
+statut: pret
+public: mj
+---
 # 🦅 Peng
 
 **Type / espèce :** [[🐋 Kun et Peng]]

@@ -1,3 +1,9 @@
+---
+type: regle
+statut: actif
+public: joueurs
+source: "LdB p. 205-209 ; Livret écran p. 10-12"
+---
 # ⚔️Aveugler
 
 *sable et soleil*
@@ -6,16 +12,16 @@
 
 ## Armes / Talents pouvant l’utiliser
 
-### Accès attribué par cohérence avec la description
-> Niveau de déblocage non précisé : aucun niveau n’est inventé pour ces associations.
+- [[⚙️Bàngshù (Bâton)]] — **Niveau 4**
+- [[⚙️Boxe]] — **Niveau 1**
+- [[⚙️Daoshù (Poignard)]] — **Niveau 6**
+- [[⚙️Jiànshù (Escrime)]] — **Niveau 2**
+- [[⚙️Qiangshù (Armes d’hast)]] — **Niveau 5**
+
+> [!note] Proposition
+> Le livre ne liste pas cette association.
+
 - [[⚙️Armes improvisées]] — si l’objet permet de masquer la vue, projeter de la poussière ou réfléchir la lumière
-- [[⚙️Bàngshù (Bâton)]]
-- [[⚙️Boxe]]
-- [[⚙️ChuiShù (Masse d'arme)]]
-- [[⚙️Daoshù (Poignard)]]
-- [[⚙️Dùnshù (Bouclier)]]
-- [[⚙️Jiànshù (Escrime)]]
-- [[⚙️Qiangshù (Armes d’hast)]]
 
 ## Règles
 

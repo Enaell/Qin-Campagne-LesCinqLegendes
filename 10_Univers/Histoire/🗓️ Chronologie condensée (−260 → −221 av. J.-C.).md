@@ -1,3 +1,8 @@
+---
+type: chronologie
+statut: pret
+public: mj
+---
 
 
 > [!tip] Période recommandée pour la campagne

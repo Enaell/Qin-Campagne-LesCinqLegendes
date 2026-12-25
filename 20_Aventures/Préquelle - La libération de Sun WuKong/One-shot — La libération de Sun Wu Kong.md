@@ -5,7 +5,7 @@ aventure: prequelle
 public: mj
 periode: "vers −500 av. J.-C."
 duree: "4 à 8 heures"
-statut: a-relire
+statut: pret
 tags:
   - Qin
   - OneShot
@@ -40,8 +40,6 @@ tags:
 | [[03 - Le Sanctuaire perdu]] | Le Refuge, son Gardien et ses épreuves. Les quatre futures armes répondent aux héros, puis le Pilier est emporté et le sanctuaire se referme pendant la fuite. |
 | [[04 - Retour à la Montagne des Cinq Éléments]] | Soupçons, Cercle de Contrainte, descente vers la prison et épilogue. |
 | [[05 - Combat dans la prison de Sun WuKong]] | Guo Yun possédé, rituel à interrompre, brèche démoniaque et Taotiè. |
-
-Voir aussi [[Préparation]].
 
 ---
 

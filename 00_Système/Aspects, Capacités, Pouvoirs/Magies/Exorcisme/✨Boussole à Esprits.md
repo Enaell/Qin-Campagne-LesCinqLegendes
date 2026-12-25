@@ -1,3 +1,8 @@
+---
+type: regle
+statut: actif
+public: joueurs
+---
 # Boussole à Esprits
 
 > [!abstract] Résumé

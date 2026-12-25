@@ -1,3 +1,9 @@
+---
+type: stat-bloc
+statut: pret
+public: mj
+aventure: prequelle
+---
 [[⚙️ChuiShù (Masse d'arme)]]
 
 ## 🪨 Statistiques Bonus

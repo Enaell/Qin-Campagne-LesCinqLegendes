@@ -4,6 +4,9 @@ tags:
   - règles
   - cartes
   - yi-jing
+type: regle
+statut: actif
+public: joueurs
 ---
 
 # Matériel et decks Yi Jing

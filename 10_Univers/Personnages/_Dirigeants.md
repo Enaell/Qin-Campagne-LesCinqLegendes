@@ -1,3 +1,9 @@
+---
+type: index
+statut: pret
+public: mj
+aventure: commun
+---
 
 Dans la campagne : 
 

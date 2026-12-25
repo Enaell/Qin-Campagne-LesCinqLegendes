@@ -1,3 +1,8 @@
+---
+type: creature
+statut: pret
+public: mj
+---
 # 🐎 Cheval de labour
 
 **Type / espèce :** [[_🐾 Faune du Zhongguo]]

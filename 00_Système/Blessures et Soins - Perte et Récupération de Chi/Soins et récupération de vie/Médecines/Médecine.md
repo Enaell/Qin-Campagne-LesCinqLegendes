@@ -1,3 +1,9 @@
+---
+type: regle
+statut: actif
+public: joueurs
+source: "LdB p. 189"
+---
 # [[🌳Médecine]], maladies et poisons
 
 Quand un médecin examine un patient atteint d’une [[_Maladies|maladie]] ou victime d’un [[_Poisons|empoisonnement]], il doit d’abord poser un diagnostic.

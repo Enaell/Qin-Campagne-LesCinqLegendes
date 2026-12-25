@@ -1,3 +1,8 @@
+---
+type: regle
+statut: actif
+public: joueurs
+---
 # Reflet de la Vérité
 
 > [!abstract] Résumé

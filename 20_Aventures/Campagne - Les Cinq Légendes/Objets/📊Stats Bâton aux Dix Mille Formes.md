@@ -1,3 +1,9 @@
+---
+type: stat-bloc
+statut: pret
+public: mj
+aventure: cinq-legendes
+---
 [[⚙️Bàngshù (Bâton)]]
 ## 🌳 Statistiques Bonus
 

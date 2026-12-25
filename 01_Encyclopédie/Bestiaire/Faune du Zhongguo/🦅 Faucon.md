@@ -1,3 +1,8 @@
+---
+type: creature
+statut: pret
+public: mj
+---
 # 🦅 Faucon
 
 **Type / espèce :** [[_🐾 Faune du Zhongguo]]

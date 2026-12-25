@@ -1,3 +1,9 @@
+---
+type: regle
+statut: actif
+public: joueurs
+source: "LdB p. 185"
+---
 # Chute
 
 Quand un personnage tombe d’une certaine hauteur, peu importe ses dons d’acrobate, il risque de se blesser.
@@ -6,7 +12,7 @@ Quand un personnage tombe d’une certaine hauteur, peu importe ses dons d’acr
 
 Pour chaque tranche de **3 mètres** de hauteur de chute, le personnage subit **3 points de dégâts**.
 
-Exemple donné par la règle : une chute de **5 mètres** amène le personnage à cocher **6 cases de Souffle vital**.
+Toute tranche entamée compte. Exemple donné par la règle : une chute de **5 mètres** amène le personnage à cocher **6 cases de Souffle vital**.
 
 ## Se réceptionner
 

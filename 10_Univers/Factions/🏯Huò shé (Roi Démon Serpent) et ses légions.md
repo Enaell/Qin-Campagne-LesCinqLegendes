@@ -1,3 +1,8 @@
+---
+type: faction
+statut: pret
+public: mj
+---
 
 ### Dirigeant :
 
@@ -5,7 +10,7 @@
 
 ### Résumé :
 
-Ancien roi démon serpent, maître des **[[_🦊 Yao]], [[👹Gui]] et [[_🧌 Monstres]] corrompus**, [[🐍Huò shé]] fut scellé par cinq [[_Héros de la légende]] à la fin du règne des Zhou. Trop puissant pour être détruit, il fut emprisonné dans les corps et lignées de ses geôliers.
+Ancien roi démon serpent, maître des **[[_🦊 Yao]], Gui et [[_🧌 Monstres]] corrompus**, [[🐍Huò shé]] fut scellé par cinq [[_Héros de la légende]] à la fin du règne des Zhou. Trop puissant pour être détruit, il fut emprisonné dans les corps et lignées de ses geôliers.
 
 Aujourd’hui, les sceaux s’affaiblissent. Manipulant les héritiers humains et corrompant leurs cœurs, Huò shé attise leurs peurs, leurs désirs ou leur haine. Sa voix empoisonnée hante les rêves et les esprits faibles. Dans l’ombre, il rassemble ses légions de spectres, de démons et de monstres surnaturels pour préparer son retour.
 
@@ -34,7 +39,7 @@ Il agit rarement directement, préférant séduire ou asservir les ambitieux (co
     
 - **[[👑Sung Cho-Kuan]]** – Chef de la guilde des marchands, marionnette corrompue du serpent.
     
-- Légions de **[[👹Gui]] (esprits vengeurs)**, **[[_🦊 Yao]] (démons-animaux)**, **[[👻Fantômes et âmes tourmentées]]**, et **[[🧌Monstres surnaturels]]** (jiang shi, bêtes corrompues, etc.).
+- Légions de **Gui (esprits vengeurs)**, **[[_🦊 Yao]] (démons-animaux)**, **[[_👻 Fantômes|Fantômes et âmes tourmentées]]**, et **[[_🧌 Monstres|Monstres surnaturels]]** (jiang shi, bêtes corrompues, etc.).
     
 
 ---
@@ -58,7 +63,7 @@ Sa politique est celle du **chaos et de la corruption** : infiltrer les cours hu
 
 Les “légions” du Roi Démon ne sont pas une armée régulière, mais une nuée de créatures surnaturelles et corrompues :
 
-- **Fantômes et revenants ([[👻Youlíng]])** – âmes mortes sur les champs de bataille, liées à [[🐍Huò shé]].
+- **Fantômes et revenants (Youlíng)** – âmes mortes sur les champs de bataille, liées à [[🐍Huò shé]].
 
 - **[[_🧟 Jiang shi|Jiang shi]] (cadavres animés)** – morts-vivants voraces qui bondissent et se nourrissent du sang.
 

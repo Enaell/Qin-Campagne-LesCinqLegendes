@@ -1,3 +1,8 @@
+---
+type: stat-bloc
+statut: pret
+public: mj
+---
 ## 💧 Statistiques Bonus
 
 - **Bonus d'[[_🪷Aspects]] :** [[💧Eau]] (+2), [[🌳Bois]] (+1)
@@ -39,7 +44,7 @@ Le porteur exerce simultanément une pression sur deux points vitaux afin d'inte
 - Si l'attaque touche, la cible doit effectuer un **Test de Résistance SR 6 + Carte MJ**.
   - **Échec :** elle sombre dans l'inconscience pendant **10 + Alchimie Interne minutes**.
   - **Réussite :** elle demeure consciente mais subit un **malus de –3 à toutes ses actions jusqu'à la fin de son prochain tour**.
-- Une victime réveillée avant la fin de l'inconscience conserve un **malus de –3** jusqu'à réussir un Test de Résistance contre un **SR égal à 1 + nombre de minutes restantes**.
+- Une victime réveillée avant la fin de l'inconscience conserve un **malus de –3** jusqu'à réussir un Test de Résistance contre un **SR (nombre de minutes restantes − 2, minimum 0) + Carte MJ**.
 
 ## 🌟 Résonances
 

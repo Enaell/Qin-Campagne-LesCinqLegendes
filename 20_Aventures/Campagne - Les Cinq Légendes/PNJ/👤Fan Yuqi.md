@@ -1,3 +1,9 @@
+---
+type: pnj
+statut: relu
+public: mj
+aventure: cinq-legendes
+---
 # 🛡️ Fan Yuqi
 
 [[Fan Yuqi - Stat Bloc|Stat Bloc]]
@@ -47,14 +53,15 @@ Son sort dépend de ses choix lorsque la corruption de Cheng Jiao devient imposs
 
 ## 🔒 Secrets
 
-🔒 MJ uniquement
-
-Son affection pour Cheng Jiao peut devenir une faille décisive : s’il comprend que le prince est dévoré par une influence surnaturelle, il peut être partagé entre fidélité, protection et nécessité de l’arrêter.
+> [!danger] 🔒 MJ uniquement
+> Son affection pour Cheng Jiao peut devenir une faille décisive : s’il comprend que le prince est dévoré par une influence surnaturelle, il peut être partagé entre fidélité, protection et nécessité de l’arrêter.
 
 ## 🧭 Interprétation MJ proposée
 
-Le jouer comme un général discipliné et redoutable, dont la faiblesse n’est pas l’incompétence mais **l’attachement sincère à Cheng Jiao**.
+> [!note] Proposition d'interprétation
+> Le jouer comme un général discipliné et redoutable, dont la faiblesse n’est pas l’incompétence mais **l’attachement sincère à Cheng Jiao**.
 
 ## ⚠️ Points à trancher
 
-Déterminer jusqu’où Fan Yuqi est prêt à suivre Cheng Jiao lorsque l’influence de Huò Shé devient visible.
+> [!question]
+> Déterminer jusqu’où Fan Yuqi est prêt à suivre Cheng Jiao lorsque l’influence de Huò Shé devient visible.

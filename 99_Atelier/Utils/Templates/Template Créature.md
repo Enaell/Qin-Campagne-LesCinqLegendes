@@ -6,19 +6,23 @@ source:
 ---
 # Nom
 
-## Résumé
+**Type :** [[_Famille]]
 
 ## Description
 
+%% Deux ou trois phrases : allure, comportement, ce qui la rend dangereuse. %%
+
 ## Caractéristiques
 
-- **Aspects :** Métal , Eau , Terre , Bois , Feu 
-- **Aspects secondaires :** Chi , Défense passive 
-- **Souffle vital :** total (cases / malus)
+- **Aspects :** Métal , Eau , Bois , Feu , Terre 
+- **Aspects secondaires :** Chi , Défense passive   + carte (base )
 - **Talents :** 
+- **Souffle vital :** total (cases / malus)
 - **Pouvoirs :** 
 
-## En jeu
+## Particularités
 
 ## Points à trancher
+
 > [!question]
+> 

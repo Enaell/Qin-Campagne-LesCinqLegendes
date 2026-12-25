@@ -1,9 +1,15 @@
+---
+type: regle
+statut: actif
+public: joueurs
+source: "LdB p. 191-202 ; Livret écran p. 6-9"
+---
 
 Ce [[_☯️Taos]] régit les relations sociales et la lecture des signaux qui dépassent le sens littéral des paroles. Il fait de son adepte un diplomate difficile à tromper ou à ignorer.
 
 ## Niveau 1 — Sous le masque
 
-Le personnage reçoit un bonus de **[[🪨Terre]]** à tout [[_Tests]] visant à comprendre une personne ou à recueillir une information sur sa nature : émotions, motivations, état d'esprit ou troubles éventuels.
+Le personnage reçoit un bonus égal à son niveau dans ce [[_☯️Taos]] à tout [[_Tests]] visant à comprendre une personne ou à recueillir une information sur sa nature : émotions, motivations, état d'esprit ou troubles éventuels.
 
 ## Niveau 2 — Masque d'apaisement
 
@@ -19,7 +25,7 @@ Le personnage reçoit un bonus de **[[🪨Terre]]** à tous les [[_Tests]] serva
 
 ## Niveau 5 — Masque de domination
 
-Le personnage peut donner des ordres verbaux auxquels obéit toute personne ayant échoué à un [[_Tests]] d'Opposition de Résistance contre un [[_Tests]] de [[🪨Terre]] + niveau dans ce [[_☯️Taos]]. L'effet concerne aussi les gardes du personnage pendant un nombre d'heures égal à son niveau de [[🔥Feu]]. Les commandements ne doivent pas mettre la cible en péril ni exiger une action précaire ; celle-ci doit comprendre l'ordre et peut résister de nouveau si l'ordre heurte gravement ses valeurs morales.
+Le personnage donne des ordres verbaux que la cible suit à la lettre si elle échoue à un test en opposition de Résistance contre [[🪨Terre]] + niveau dans ce [[_☯️Taos]]. L'effet dure un nombre de petites heures égal à son niveau de [[🔥Feu]]. Les ordres doivent être clairs ; dans le doute, la cible s'abstient. Pour un ordre qui met en danger sa vie ou celle de ses proches, ou qui heurte gravement ses valeurs, elle peut tenter un second test en opposition.
 
 ## Niveau 6 — Masque des mille émotions
 

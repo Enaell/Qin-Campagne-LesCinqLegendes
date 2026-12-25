@@ -1,3 +1,8 @@
+---
+type: stat-bloc
+statut: pret
+public: mj
+---
 ### [[_🪷Aspects]] :
 
 - [[⚙️Métal]] : **3**
@@ -20,8 +25,8 @@
 
 ### 🎭 Don & Faiblesse :
 
-- **Don :** Beauté funèbre — leur apparence demeure surnaturellement belle malgré leur mort.
-- **Faiblesse :** Lien à Fu Hao — leur volonté est entièrement subordonnée à la malédiction et à la protection des futures épouses.
+- **Don :** [[Dons#Beauté troublante|Beauté troublante]] (leur beauté demeure malgré la mort)
+- **Faiblesse :** [[Faiblesses#Loyauté du Chien|Loyauté du Chien]] (entièrement soumises à la malédiction, elles protègent les futures épouses)
 
 ---
 
@@ -54,7 +59,7 @@
 
 - [[🌑Vampirisme]] : **4** — principalement utilisé sur une victime masculine isolée, charmée ou immobilisée.
 - [[🌑Armure naturelle]] : **1**
-- **Fascination funèbre : 7** — une épouse consacre une action à attirer un homme qui peut la voir ou l’entendre. La cible effectue un Test de Résistance SR 7. En cas d’échec, elle ne peut volontairement attaquer cette épouse jusqu’à la fin de sa prochaine action et cherche à s’en rapprocher si aucune menace immédiate ne l’en empêche. L’effet cesse si l’épouse attaque directement la victime ou révèle ostensiblement sa nature monstrueuse. Une cible qui résiste ou se libère est immunisée contre cette épouse jusqu’à la fin de la scène.
+- **Fascination funèbre : 7** — une épouse consacre une action à attirer un homme qui peut la voir ou l’entendre. La cible effectue un Test de Résistance SR 4 + Carte MJ. En cas d’échec, elle ne peut volontairement attaquer cette épouse jusqu’à la fin de sa prochaine action et cherche à s’en rapprocher si aucune menace immédiate ne l’en empêche. L’effet cesse si l’épouse attaque directement la victime ou révèle ostensiblement sa nature monstrueuse. Une cible qui résiste ou se libère est immunisée contre cette épouse jusqu’à la fin de la scène.
 - **Morte sans repos :** ne subit aucun malus de blessures.
 - **Préservation :** à **10 Souffle vital ou moins**, elle cherche à rompre le combat et à retourner auprès de Fu Hao, sauf si [[🎭Hua Mingyue|Hua Mingyue]] est immédiatement à sa portée.
 

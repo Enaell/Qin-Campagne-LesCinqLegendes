@@ -1,3 +1,8 @@
+---
+type: creature
+statut: pret
+public: mj
+---
 # 🐟 Máo jingyú
 
 **Type / espèce :** [[_🧌🦄 Monstres et Créatures Fabuleuses]]

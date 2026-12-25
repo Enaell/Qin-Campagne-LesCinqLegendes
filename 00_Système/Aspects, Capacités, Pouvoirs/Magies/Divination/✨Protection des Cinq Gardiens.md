@@ -1,3 +1,8 @@
+---
+type: regle
+statut: actif
+public: joueurs
+---
 # Protection des Cinq Gardiens
 
 > [!abstract] Résumé

@@ -1,3 +1,8 @@
+---
+type: creature
+statut: pret
+public: mj
+---
 # 🐴 Taowu
 
 **Type / espèce :** [[_🧌🦄 Monstres et Créatures Fabuleuses]]

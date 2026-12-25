@@ -1,3 +1,8 @@
+---
+type: regle
+statut: actif
+public: joueurs
+---
 # Souplesse du Bois
 
 > [!abstract] Résumé

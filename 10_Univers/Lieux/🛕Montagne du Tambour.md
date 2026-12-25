@@ -1,3 +1,8 @@
+---
+type: lieu
+statut: pret
+public: mj
+---
 # 🥁 Montagne du Tambour
 
 - [[#🌄 Présentation]]

@@ -1,3 +1,9 @@
+---
+type: stat-bloc
+statut: pret
+public: mj
+aventure: prequelle
+---
 [[⚙️Gongshù (tir à l’arc)]]
 
 ## 🔥 Statistiques Bonus

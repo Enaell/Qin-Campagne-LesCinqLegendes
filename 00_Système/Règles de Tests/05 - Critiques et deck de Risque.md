@@ -4,6 +4,9 @@ tags:
   - règles
   - critique
   - risque
+statut: actif
+type: regle
+public: joueurs
 ---
 
 # Critiques et deck de Risque
@@ -13,6 +16,9 @@ Cette note décrit les réussites critiques, les réussites avec effet négatif,
 Deck concerné : [[02 - Matériel et decks Yi Jing#Deck de Risque]].
 
 ---
+
+> [!important] Test sans le Talent
+> Un personnage qui tente un test sans posséder le Talent requis (voir [[_📚Talents]]) ne peut pas tirer de carte Risque.
 
 ## Réussite critique naturelle
 

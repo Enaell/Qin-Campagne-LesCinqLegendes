@@ -1,3 +1,8 @@
+---
+type: regle
+statut: actif
+public: joueurs
+---
 - **Yang**
 - **Engendre**  : [[🔥Feu]]
 - **Domine**  : [[🪨Terre]]

@@ -1,3 +1,8 @@
+---
+type: creature
+statut: pret
+public: mj
+---
 # 👻 Jeune fille éplorée
 
 **Type / espèce :** [[_👻 Fantômes]]

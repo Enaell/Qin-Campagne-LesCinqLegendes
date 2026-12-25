@@ -1,3 +1,8 @@
+---
+type: stat-bloc
+statut: pret
+public: mj
+---
 ### [[_🪷Aspects]] :
 
 - [[⚙️Métal]] : **4**
@@ -20,7 +25,8 @@
 ### 🎭 Don & Faiblesse :
 
 - **Don :** —
-- **Faiblesse :** nature spectrale — vulnérable aux techniques d’Exorcisme et aux effets visant les esprits.
+- **Faiblesse :** [[Faiblesses#Obnubilé|Obnubilé]] (rejoue sans fin son dernier combat)
+- **Nature spectrale :** vulnérable aux techniques d’Exorcisme et aux effets visant les esprits.
 
 ---
 

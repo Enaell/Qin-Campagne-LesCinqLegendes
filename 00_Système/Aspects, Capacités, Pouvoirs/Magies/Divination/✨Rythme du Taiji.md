@@ -1,3 +1,8 @@
+---
+type: regle
+statut: actif
+public: joueurs
+---
 # Rythme du Taiji
 
 > [!abstract] Résumé

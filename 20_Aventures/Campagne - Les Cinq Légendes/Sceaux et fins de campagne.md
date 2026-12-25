@@ -1,6 +1,6 @@
 ---
 type: regle-de-campagne
-statut: a-relire
+statut: pret
 public: mj
 aventure: cinq-legendes
 ---
@@ -18,9 +18,9 @@ Les sceaux sont des **verrous**. Comme ils relient sa prison au monde des vivant
 |---|---|---|
 | [[🐒Sun WuKong]] | a déjà brisé le sien | brisé |
 | [[👑Sung Cho-Kuan]] | tué, ou le brise lui-même | brisé |
-| [[👑Cheng Jiao]] | tué par les PJ ou les Xiongnu. Si les PJ font tout pour le garder en vie, Wukong tente de les convaincre de le tuer ; Wukong n'agit jamais contre lui hors champ | presque toujours brisé |
+| [[👑Cheng Jiao]] | tué par les PJ ou les Xiongnu, ou par le plan de secours de Sung si les PJ ne le déjouent pas. Si les PJ font tout pour le garder en vie, Wukong tente de les convaincre de le tuer ; Wukong n'agit jamais contre lui hors champ | presque toujours brisé |
 | [[☄️Fu Hao — Démone\|☄️Fu Hao]] | vaincue (vengeance accomplie : Cheng Jiao mort ou livré) ou apaisée (elle pardonne à Cheng Jiao, présent ; plus difficile s'il est mort) : son sceau se brise. Il tient si les PJ l'ignorent, ne remportent qu'une victoire temporaire ou n'ont pas Cheng Jiao | presque toujours brisé |
-| Le roi [[👑Zhao Daoxiangwang]] | les PJ ont une faible chance de le sauver | peut rester intact |
+| Le roi [[👑Zhao Daoxiangwang]] | les PJ ont une faible chance de le sauver ; le sceau ne peut pas être transmis | peut rester intact |
 
 Les actions des PJ ne sont pas bridées : un effort particulier pour sauver un porteur peut réussir.
 

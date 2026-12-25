@@ -1,3 +1,8 @@
+---
+type: creature
+statut: pret
+public: mj
+---
 # 👹 Wang Liang
 
 **Type / espèce :** [[_👹 Démons - Èmó]]

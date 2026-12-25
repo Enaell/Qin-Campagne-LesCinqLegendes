@@ -1,6 +1,6 @@
 ---
 type: pj
-statut: a-relire
+statut: pret
 public: mj
 aventure: cinq-legendes
 ---
@@ -121,7 +121,7 @@ Les années de vengeance de l’Espionne lui permirent de retrouver plusieurs me
 
 Le symbole qu’elle conserve correspond à une marque interne de la **Griffe Brisée**, pas à l’emblème officiel de la Guilde des marchands. C’est essentiel : elle ne peut donc pas reconnaître immédiatement [[👑Sung Cho-Kuan]] ou sa guilde comme responsables.
 
-Qiao Wen est aujourd’hui mort ou retiré. Son réseau clandestin, en revanche, a été intégré depuis longtemps à la toile d’intermédiaires de [[👑Sung Cho-Kuan]]. La Griffe Brisée travaille toujours ponctuellement pour ces relais.
+Qiao Wen est toujours en vie : il peut accuser Cheng Jiao et relier Sung au passé de l’Espionne. Son réseau clandestin, en revanche, a été intégré depuis longtemps à la toile d’intermédiaires de [[👑Sung Cho-Kuan]]. La Griffe Brisée travaille toujours ponctuellement pour ces relais.
 
 C’est pourquoi l’Espionne retrouvera **le même signe sur certains bandits au début de la campagne**.
 
