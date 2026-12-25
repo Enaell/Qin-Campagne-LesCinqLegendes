@@ -5,17 +5,11 @@ public: mj
 ---
 # Charte éditoriale
 
-Pour les scénarios, le détail se trouve dans [[Template Scenario]]. Ce qui suit vaut pour toutes les notes.
-
-## Voix
-
-- Règles : présent, phrases courtes, « le MJ », « le joueur ».
-- Textes à lire à table : deuxième personne du pluriel, sensoriels, moins d'une minute.
-- Lore : ton de chronique, en distinguant le fait, la légende et la rumeur.
+Ce qui suit vaut pour toutes les notes. La manière de rédiger est dans [[Charte d'écriture]], le détail d'un scénario dans [[Template Scenario]].
 
 ## Structure
 
-- Propriétés en tête, puis **un seul** titre `#`.
+- Propriétés en tête, puis **un seul** titre `#`. Exception : un scénario en prend un par grande partie.
 - `##` pour les grandes parties, `###` pour les détails.
 - Résumé de deux ou trois phrases avant tout le reste.
 - Secrets en fin de note, dans `> [!danger] 🔒 MJ uniquement`.
@@ -30,6 +24,9 @@ Pour les scénarios, le détail se trouve dans [[Template Scenario]]. Ce qui sui
 | `> [!info]` | Indice, contexte |
 | `> [!tip]` | Conseil de maîtrise |
 | `> [!question]` | À trancher |
+| `> [!warning]` | Complication |
+| `> [!caution]` | À éviter |
+| `> [!example]` | Variante |
 
 ## Propriétés
 

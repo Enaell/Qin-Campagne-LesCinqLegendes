@@ -15,7 +15,7 @@ Tissé d’un voile mouvant aux reflets d’argent par les immortels des Monts K
 ---
 ### 📍 Localisation
 
-Envoyée comme cadeau en gage de bonne foi par **Sung Cho Kuan** à **Cheng Jiao**, cette cape devait sceller leur alliance contre le roi du Zhao. En réalité, le présent sert de prétexte pour infiltrer des espions et assassins chargés d’abattre Cheng Jiao et de détruire son sceau si les PJs échouent.
+Envoyée comme cadeau en gage de bonne foi par **Sung Cho Kuan** à **Cheng Jiao**, cette cape devait sceller leur alliance contre le roi du Zhao. En réalité, le présent sert de prétexte pour infiltrer des espions et assassins chargés d’abattre Cheng Jiao et de détruire son sceau si les PJs échouent. Ce plan de secours avance en parallèle de leur mission : ils doivent pouvoir l’empêcher.
 
 Le convoi transportant la cape devra être intercepté. Si les PJs ne s’intéressent pas à cette affaire, elle sera dérobée par **Sun Wu Kong**, qui leur remettra plus tard au camp des **Xiongnu**.
 

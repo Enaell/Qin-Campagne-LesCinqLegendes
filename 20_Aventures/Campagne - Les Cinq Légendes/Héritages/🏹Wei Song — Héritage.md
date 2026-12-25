@@ -15,5 +15,5 @@ Ce qu'il reste de [[🏹Wei Song]] à l'époque de la campagne.
 
 ## Héritier et sceau du démon
 
-- **Héritier :** Le roi du Zhao, dernier descendant de Wei Song, vieilli, malade et sans héritier.
-- **Lien au sceau :** Porteur d’un fragment scellé de Huò Shé. La corruption du Serpent nourrit sa maladie et affaiblit le sceau. À la mort du roi, quasiment inéluctable, le sceau cédera et Huò Shé retrouvera presque toute sa puissance.
+- **Héritier :** Le roi du Zhao, dernier descendant de Wei Song, vieilli, malade et sans héritier de son sang : le sceau ne peut plus être transmis, même si la cour lui connaît des héritiers.
+- **Lien au sceau :** Porteur d’un fragment scellé de Huò Shé. La corruption du Serpent nourrit sa maladie et affaiblit le sceau. À la mort du roi, très probable, le sceau cédera. Les PJ ont une faible chance de le sauver : voir [[Sceaux et fins de campagne]].
