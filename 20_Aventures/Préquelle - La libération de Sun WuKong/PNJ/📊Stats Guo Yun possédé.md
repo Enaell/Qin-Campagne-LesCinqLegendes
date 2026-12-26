@@ -2,6 +2,7 @@
 type: stat-bloc
 statut: pret
 public: mj
+aventure: prequelle
 ---
 # 📊 Guo Yun possédé — Trois formes
 

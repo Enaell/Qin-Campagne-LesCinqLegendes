@@ -2,6 +2,7 @@
 type: scenario
 statut: pret
 public: mj
+aventure: prequelle
 ---
 ## 🧩 L’énigme des Cinq Cartes — Le Croisement des Cinq Souffles
 

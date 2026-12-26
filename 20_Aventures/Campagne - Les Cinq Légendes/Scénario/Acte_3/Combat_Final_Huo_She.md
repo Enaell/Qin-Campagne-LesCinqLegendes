@@ -2,6 +2,7 @@
 type: scenario
 statut: relu
 public: mj
+aventure: cinq-legendes
 ---
 # Combat final contre Huò shé
 Lieu : ruines d'un ancien temple.

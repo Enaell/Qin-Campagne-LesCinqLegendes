@@ -6,6 +6,7 @@ influence: Fu Hao
 etat: maudit
 statut: pret
 public: mj
+aventure: cinq-legendes
 ---
 
 # 🏮 Mausolée de Fu Hao

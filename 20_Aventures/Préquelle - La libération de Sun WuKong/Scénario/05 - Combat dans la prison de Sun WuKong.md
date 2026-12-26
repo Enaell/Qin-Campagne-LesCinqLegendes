@@ -2,6 +2,7 @@
 type: scenario
 statut: relu
 public: mj
+aventure: prequelle
 ---
 # ⚔️ 05 — Combat dans la prison de Sun Wukong
 

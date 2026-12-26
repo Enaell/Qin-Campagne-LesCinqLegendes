@@ -2,6 +2,7 @@
 type: scenario
 statut: pret
 public: mj
+aventure: cinq-legendes
 ---
 # 🎬 Ouverture — L'audience de Jinyan
 

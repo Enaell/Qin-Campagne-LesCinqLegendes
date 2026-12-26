@@ -17,6 +17,7 @@ tags:
   - MontagneDesCinqÉléments
 importance: majeur
 public: mj
+aventure: prequelle
 ---
 
 # ☯️ Guo Yun — Maître des Cinq Éléments

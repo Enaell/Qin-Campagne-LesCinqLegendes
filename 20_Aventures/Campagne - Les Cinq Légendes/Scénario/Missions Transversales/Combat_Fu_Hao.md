@@ -5,6 +5,7 @@ actes:
   - 2
 statut: relu
 public: mj
+aventure: cinq-legendes
 ---
 
 # ⚔️ Combat / Rencontre — Fu Hao

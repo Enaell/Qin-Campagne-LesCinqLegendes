@@ -2,6 +2,7 @@
 type: scenario
 statut: relu
 public: mj
+aventure: prequelle
 ---
 # 🎬 04 — Retour à la Montagne des Cinq Éléments
 

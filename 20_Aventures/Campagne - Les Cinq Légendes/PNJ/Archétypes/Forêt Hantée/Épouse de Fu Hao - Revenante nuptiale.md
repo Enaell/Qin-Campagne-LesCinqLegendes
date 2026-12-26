@@ -2,6 +2,7 @@
 type: pnj
 statut: relu
 public: mj
+aventure: cinq-legendes
 ---
 # 👰 Épouse de Fu Hao — Revenante nuptiale
 

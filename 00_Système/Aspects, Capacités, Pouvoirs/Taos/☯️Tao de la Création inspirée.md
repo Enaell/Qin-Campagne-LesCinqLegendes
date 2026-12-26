@@ -1,6 +1,6 @@
 ---
 type: regle
-statut: a-relire
+statut: actif
 public: joueurs
 source: "LdB p. 195-196 ; Livret écran p. 7 ; mise à jour officielle du Tao (texte fourni par l'auteur)"
 ---

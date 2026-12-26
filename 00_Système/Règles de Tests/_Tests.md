@@ -4,7 +4,7 @@ tags:
   - règles
   - résumé
   - mj
-statut: a-relire
+statut: actif
 type: index
 public: joueurs
 ---

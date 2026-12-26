@@ -2,6 +2,7 @@
 type: scenario
 statut: relu
 public: mj
+aventure: prequelle
 ---
 # 🏯 Le Sanctuaire perdu
 

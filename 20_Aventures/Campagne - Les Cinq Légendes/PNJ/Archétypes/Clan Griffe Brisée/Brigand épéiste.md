@@ -2,6 +2,7 @@
 type: pnj
 statut: pret
 public: mj
+aventure: cinq-legendes
 ---
 # 🗡️ Brigand épéiste
 

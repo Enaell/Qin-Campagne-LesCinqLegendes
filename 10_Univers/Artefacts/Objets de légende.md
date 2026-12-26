@@ -1,6 +1,6 @@
 ---
 type: regle
-statut: a-relire
+statut: relu
 public: mj
 source: "Livret écran p. 25-28 ; Mythes et animaux fantastiques p. 50, 62"
 ---

@@ -3,6 +3,7 @@ type: acte
 acte: 1
 statut: pret
 public: mj
+aventure: cinq-legendes
 ---
 # 🎭 Acte I — L'Escorte de la princesse
 

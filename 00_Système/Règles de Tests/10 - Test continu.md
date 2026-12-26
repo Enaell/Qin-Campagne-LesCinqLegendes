@@ -3,7 +3,7 @@ tags:
   - qin
   - règles
 type: regle
-statut: a-relire
+statut: actif
 public: joueurs
 source: "LdB p. 171-172"
 ---

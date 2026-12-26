@@ -1,6 +1,6 @@
 ---
 type: convention
-statut: a-relire
+statut: actif
 public: mj
 ---
 # Sources des règles

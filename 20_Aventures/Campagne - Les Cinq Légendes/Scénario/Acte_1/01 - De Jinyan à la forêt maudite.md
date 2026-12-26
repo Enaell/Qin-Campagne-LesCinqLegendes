@@ -4,6 +4,7 @@ acte: 1
 numero: 1
 statut: pret
 public: mj
+aventure: cinq-legendes
 ---
 
 # 🎭 Scénario 1 — De Jinyan à la forêt maudite

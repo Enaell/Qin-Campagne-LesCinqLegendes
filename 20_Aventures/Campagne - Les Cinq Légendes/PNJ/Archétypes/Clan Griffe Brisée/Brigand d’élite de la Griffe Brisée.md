@@ -2,6 +2,7 @@
 type: pnj
 statut: relu
 public: mj
+aventure: cinq-legendes
 ---
 # ⛓️ Brigand d’élite de la Griffe Brisée
 

@@ -2,6 +2,7 @@
 type: scenario
 statut: pret
 public: mj
+aventure: prequelle
 ---
 # 🧩 Les Épreuves du Refuge
 

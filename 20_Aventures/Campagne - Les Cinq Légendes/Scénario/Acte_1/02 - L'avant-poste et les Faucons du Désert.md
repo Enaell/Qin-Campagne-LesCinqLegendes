@@ -4,6 +4,7 @@ acte: 1
 numero: 2
 statut: pret
 public: mj
+aventure: cinq-legendes
 ---
 
 # 🎭 Scénario 2 — L'avant-poste et les Faucons du Désert

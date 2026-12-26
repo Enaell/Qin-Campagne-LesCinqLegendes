@@ -1,6 +1,6 @@
 ---
 type: regle
-statut: a-relire
+statut: actif
 public: joueurs
 source: "Livret écran p. 12-14, 19"
 ---

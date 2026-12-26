@@ -7,6 +7,7 @@ ordre: variable
 statut: relu
 lieu_principal: Mausolée de Fu Hao
 public: mj
+aventure: cinq-legendes
 ---
 
 # 🌫️ Mission — Le Mausolée de Fu Hao

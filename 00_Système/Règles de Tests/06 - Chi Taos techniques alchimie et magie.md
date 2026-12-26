@@ -6,7 +6,7 @@ tags:
   - taos
   - magie
   - alchimie
-statut: a-relire
+statut: actif
 type: regle
 public: joueurs
 ---

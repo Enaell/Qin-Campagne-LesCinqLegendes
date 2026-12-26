@@ -2,6 +2,7 @@
 type: pnj
 statut: relu
 public: mj
+aventure: cinq-legendes
 ---
 # 🗡️ Chef de la Griffe Brisée
 
