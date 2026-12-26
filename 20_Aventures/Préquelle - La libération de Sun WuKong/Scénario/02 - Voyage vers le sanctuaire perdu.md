@@ -158,7 +158,7 @@ Ils ne modifient cependant jamais la récupération de cartes accordée avant l'
 
 **Durée cible : 15 à 20 minutes**
 
-### 🎯 Fonction de la scène
+## 🎯 Fonction de la scène
 
 Cette scène doit permettre de :
 
@@ -170,17 +170,13 @@ Cette scène doit permettre de :
 
 ---
 
-### ⏮️ Situation
+## ⏮️ Situation
 
-Depuis plusieurs heures, l'ancienne piste s'est engagée dans un relief beaucoup plus accidenté.
-
-Elle suit désormais le flanc d'une profonde gorge creusée par un torrent.
-
-Un ancien éboulement a détruit une portion importante de la voie.
+Depuis plusieurs heures, l'ancienne piste s'est engagée dans un relief beaucoup plus accidenté. Elle suit désormais le flanc d'une profonde gorge creusée par un torrent. Un ancien éboulement a détruit une portion importante de la voie.
 
 ---
 
-### 📖 À lire aux PJ
+## 📖 À lire aux PJ
 
 > Depuis le milieu de la matinée, la grande steppe a laissé place à un paysage de plus en plus accidenté. La piste serpente maintenant à flanc de montagne, entre une paroi de roche grise qui monte presque à la verticale sur votre gauche et une gorge profonde qui s'ouvre sur votre droite.
 >
@@ -194,7 +190,7 @@ Un ancien éboulement a détruit une portion importante de la voie.
 >
 > En observant les alentours, d'autres possibilités apparaissent. Plus haut, une pente couverte d'éboulis rejoint une sorte d'épaule rocheuse avant de redescendre derrière l'effondrement. Plus bas, sous les broussailles, quelques pierres régulièrement alignées semblent appartenir à un ancien sentier descendant vers le torrent. Enfin, à deux ou trois cents mètres en aval, le cours d'eau paraît s'élargir et devenir beaucoup moins profond.
 
-### 👁️ Ce que le MJ sait du terrain
+## 👁️ Ce que le MJ sait du terrain
 
 Repères : le torrent coule une douzaine de mètres sous la piste, l'éboulement a emporté près de trente mètres de route et le gué se trouve à deux ou trois cents mètres en aval.
 
@@ -210,7 +206,7 @@ Les chevaux ne peuvent pas être raisonnablement hissés, descendus en rappel ou
 Il existe en revanche plusieurs véritables solutions permettant aux montures de passer.
 
 ---
-### 🔎 Solution possible — Le passage supérieur
+## 🔎 Solution possible — Le passage supérieur
 
 En revenant légèrement sur leurs pas, les PJ peuvent rejoindre la pente d'éboulis visible au-dessus du chemin.
 
@@ -229,7 +225,7 @@ Le passage est :
 - les faire avancer un par un ;
 - laisser de l'espace entre eux pour éviter qu'un animal qui glisse entraîne les suivants.
 
-#### 🎲 Test possible
+### 🎲 Test possible
 
 **Eau + Survie ou Équitation — Difficile**
 
@@ -237,7 +233,7 @@ Une réussite permet de franchir la pente sans incident.
 
 Une bonne marge permet même de repérer une ancienne trace animale qui facilite considérablement le passage.
 
-#### ➡️ Conséquence
+### ➡️ Conséquence
 
 - **Réussite :** aucun dégât, **+1 Retard**.
 - **Bonne réussite :** aucun dégât et aucun retard.
@@ -247,7 +243,7 @@ Cette voie est **la plus sûre**, mais pas la plus rapide.
 
 ---
 
-### 🔎 Solution possible — Descendre dans la gorge
+## 🔎 Solution possible — Descendre dans la gorge
 
 Les pierres aperçues sous les broussailles appartiennent réellement à un ancien chemin de service descendant en plusieurs lacets vers le torrent.
 
@@ -263,7 +259,7 @@ En bas, le torrent est trop violent exactement sous l'éboulement, mais le terra
 
 Une longue bande de galets traverse le cours d'eau où celui-ci s'élargit. Sur l'autre rive, un ravin sec permet de remonter jusqu'à l'ancienne piste.
 
-#### 🎲 Tests possibles
+### 🎲 Tests possibles
 
 | Action                                         | Test                              | SR        |
 | ---------------------------------------------- | --------------------------------- | --------- |
@@ -272,7 +268,7 @@ Une longue bande de galets traverse le cours d'eau où celui-ci s'élargit. Sur 
 | Choisir le meilleur endroit pour traverser     | Eau + Survie                      | Moyen     |
 | Sécuriser un passage particulièrement instable | Métal + talent approprié          | Difficile |
 
-#### ➡️ Conséquence
+### ➡️ Conséquence
 
 **Très bonne organisation :**
 
@@ -298,7 +294,7 @@ Une longue bande de galets traverse le cours d'eau où celui-ci s'élargit. Sur 
 
 ---
 
-### 🔎 Solution possible — Séparer temporairement hommes et chevaux
+## 🔎 Solution possible — Séparer temporairement hommes et chevaux
 
 Les PJ peuvent également combiner les deux approches.
 
@@ -322,7 +318,7 @@ Cette solution est potentiellement la **plus rapide**, mais sépare temporaireme
 
 ---
 
-### 🔎 Autres solutions
+## 🔎 Autres solutions
 
 Les solutions précédentes ne sont pas les seules.
 
@@ -338,7 +334,7 @@ Toute solution cohérente doit pouvoir fonctionner.
 
 ---
 
-### 🎯 Opportunités pour les PJ
+## 🎯 Opportunités pour les PJ
 
 [[🦋Shen Tai — Préquelle|🦋Shen Tai]] excelle naturellement dans la traversée directe et la reconnaissance des passages difficiles.
 
@@ -352,7 +348,7 @@ Aucun personnage n'est cependant indispensable à une solution particulière.
 
 ---
 
-### ➡️ Sortie de scène
+## ➡️ Sortie de scène
 
 Lorsque tous les PJ, chevaux et bagages sont de nouveau réunis sur l'ancienne piste, le groupe reprend sa progression.
 
@@ -362,15 +358,15 @@ Quelques heures plus tard, les reliefs commencent à s'abaisser et la steppe ré
 # 2. 🐎 Le Cheval qui refuse d'avancer
 
 **Durée cible : 10 à 15 min**  
-**Rôle : mystère / première trace directe de l'activité de Huò Shé.**
+**Rôle : mystère / première trace directe de l'activité de Huò shé.**
 
-### 📖 À lire aux PJ
+## 📖 À lire aux PJ
 
 > Sans avertissement, la monture du personnage qui ouvre la marche s'arrête net, relève la tête, souffle bruyamment et recule d'un pas. Lorsque vous essayez de la faire avancer, ses oreilles se couchent et ses muscles se tendent, et bientôt les autres chevaux commencent à s'agiter à leur tour.
 >
 > Devant vous, pourtant, la steppe semble parfaitement ordinaire.
 
-### 👁️ Ce que les PJ peuvent découvrir
+## 👁️ Ce que les PJ peuvent découvrir
 
 En examinant les environs :
 
@@ -382,7 +378,7 @@ En examinant les environs :
 
 Ce n'est **pas le sanctuaire** qui provoque cela.
 
-### 🔒 Ce qui se passe réellement
+## 🔒 Ce qui se passe réellement
 
 > [!danger] 🔒 MJ uniquement  
 > [[🐍Huò shé]] connaît approximativement la région dans laquelle les reliques célestes furent cachées, mais les protections du sanctuaire l'empêchent d'en déterminer précisément l'emplacement.
@@ -395,7 +391,7 @@ Ce n'est **pas le sanctuaire** qui provoque cela.
 > 
 > Une ou plusieurs créatures observent actuellement le groupe depuis les rochers.
 
-### 🎲 Investigation
+## 🎲 Investigation
 
 | Action                             | Test                        | SR  | Information                                                  |
 | ---------------------------------- | --------------------------- | --- | ------------------------------------------------------------ |
@@ -404,7 +400,7 @@ Ce n'est **pas le sanctuaire** qui provoque cela.
 | Chercher une présence surnaturelle | Terre + Taoïsme / Exorcisme | Difficile   | Une faible empreinte démoniaque subsiste.                    |
 | Repérer l'observateur              | Bois + Perception           | Très difficile   | Une silhouette reptilienne disparaît entre les rochers.      |
 
-### 🔀 Ce que peuvent faire les PJ
+## 🔀 Ce que peuvent faire les PJ
 
 Ils peuvent :
 
@@ -418,7 +414,7 @@ Si les PJ le poursuivent, l'éclaireur cherche **à fuir**, pas à combattre.
 
 S'il est acculé, utiliser provisoirement un petit démon du bestiaire adapté, éventuellement rethématisé en créature ophidienne.
 
-### ➡️ Conséquences
+## ➡️ Conséquences
 
 **Ils identifient et éliminent l'éclaireur :**
 
@@ -454,7 +450,7 @@ Cette scène devient donc potentiellement une **préparation directe d'un évén
 **Durée cible : 10 à 15 minutes**  
 **Durée avec nuit au camp : 20 à 25 minutes**
 
-### 🎯 Fonction de la scène
+## 🎯 Fonction de la scène
 
 Cette scène peut permettre de :
 
@@ -466,7 +462,7 @@ Cette scène peut permettre de :
 
 ---
 
-### 📖 À lire aux PJ
+## 📖 À lire aux PJ
 
 > Le premier cavalier apparaît sur une crête à plusieurs centaines de mètres de vous. Il reste immobile, parfaitement découpé contre le ciel, puis deux autres silhouettes émergent plus loin dans les herbes. Aucun ne semble vouloir approcher. Ils se contentent de vous observer quelques instants avant de tourner leurs chevaux et de disparaître derrière le relief.
 >
@@ -476,7 +472,7 @@ Cette scène peut permettre de :
 
 ---
 
-### 🎭 Les cavaliers
+## 🎭 Les cavaliers
 
 Il s'agit de chasseurs et d'éleveurs appartenant à une petite communauté installée à quelques heures de là.
 
@@ -716,13 +712,13 @@ Ils ignorent totalement l'existence du sanctuaire.
 **Durée cible : 8 à 12 min**  
 **Rôle : survie / gestion des ressources.**
 
-### 📖 À lire aux PJ
+## 📖 À lire aux PJ
 
 > Le personnage qui ouvre la marche remarque d'abord un changement presque imperceptible : les oiseaux ont disparu et le vent ne souffle plus tout à fait dans la même direction. Une rafale sèche balaie soudain les herbes, puis une autre, plus forte, soulève la poussière autour des chevaux.
 > 
 > À l'horizon, une longue masse sombre s'étire d'une colline à l'autre. Un éclair la traverse brièvement, suivi quelques secondes plus tard par un grondement de tonnerre. La tempête approche vite, bien plus vite que ne le laisse penser la distance, et vous n'avez probablement que quelques minutes pour décider quoi faire.
 
-### 👁️ Le danger
+## 👁️ Le danger
 
 Le groupe dispose de peu de temps pour :
 
@@ -733,7 +729,7 @@ Le groupe dispose de peu de temps pour :
 
 [[🏹Wei Song — Préquelle|🏹Wei Song]] sait qu'il est dangereux de rester sur un point élevé.
 
-### 🎲 Résolution
+## 🎲 Résolution
 
 Laisser les joueurs organiser leurs priorités.
 
@@ -744,7 +740,7 @@ Quelques tests possibles :
 - [[⚙️Métal]] + talent approprié pour sécuriser matériel et cordages ;
 - [[🌳Bois]] + [[🌳Perception]] pour repérer une corniche ou une cavité.
 
-### 🧨 Complication
+## 🧨 Complication
 
 Pour rallonger légèrement la scène :
 
@@ -752,7 +748,7 @@ une bourrasque arrache **la sacoche contenant une partie des cartes ou des notes
 Elle roule vers une pente rocheuse.
 Le PJ ayant déclenché l'aventure est le premier suffisamment proche pour intervenir.
 
-### ➡️ Conséquences
+## ➡️ Conséquences
 
 **Très bonne préparation :**
 
@@ -787,13 +783,13 @@ Le groupe perd du temps pour récupérer ce qui peut l'être.
 **Durée cible : 8 à 12 min**  
 **Rôle : scène d'action sans combat.**
 
-### 📖 À lire aux PJ
+## 📖 À lire aux PJ
 
 > Le personnage en tête ressent d'abord de légères vibrations transmises par le sol et par sa monture. Puis vient un grondement sourd, régulier, qui enfle rapidement jusqu'à couvrir le bruit du vent.
 > 
 > Quelques silhouettes apparaissent sur une hauteur devant vous, bientôt suivies de dizaines d'autres. En quelques instants, c'est un immense troupeau d'animaux sauvages qui franchit la crête au galop, soulevant derrière lui un nuage de poussière. Ils ne se dirigent pas exactement vers vous, mais ils sont assez nombreux et leur trajectoire assez large pour que cela ne fasse bientôt plus beaucoup de différence.
 
-### 👁️ Situation
+## 👁️ Situation
 
 Les animaux fuient quelque chose situé plusieurs kilomètres derrière eux.
 
@@ -811,7 +807,7 @@ Quelques possibilités :
 - calmer leurs montures ;
 - se séparer pour éviter la masse.
 
-### 🎲 Tests
+## 🎲 Tests
 
 | Action                        | Test                     | SR             |
 | ----------------------------- | ------------------------ | -------------- |
@@ -820,7 +816,7 @@ Quelques possibilités :
 | Atteindre rapidement un abri  | Eau + Acrobatie          | Difficile      |
 | Protéger un autre PJ renversé | Métal + talent approprié | Très difficile |
 
-### 🔎 Après le passage
+## 🔎 Après le passage
 
 Si les PJ s'intéressent à la raison de cette fuite, des traces peuvent montrer que le troupeau a été effrayé par plusieurs petites créatures.
 
@@ -828,7 +824,7 @@ Cela peut faire écho à **🐎 Le Cheval qui refuse d'avancer** si cette aventu
 
 Sinon, cela constitue un premier indice indépendant.
 
-### ➡️ Conséquences
+## ➡️ Conséquences
 
 **Excellente réaction :**
 
@@ -863,13 +859,13 @@ Aucune conséquence.
 **Durée cible : 8 à 12 min**  
 **Rôle : exploration / récompense / indice sur le sanctuaire.**
 
-### 📖 À lire aux PJ
+## 📖 À lire aux PJ
 
 > Un éclat attire l'œil du personnage qui ouvre la marche. Sur une petite hauteur, à quelques centaines de mètres de la piste, se dresse un amas de pierres trop régulier pour être naturel.
 > 
 > Lorsque vous approchez, vous comprenez qu'il s'agit d'un ancien cairn que des générations de voyageurs ont entretenu et agrandi. Des morceaux de tissu délavés pendent entre les pierres, mêlés à quelques plumes, des os gravés et de petites offrandes laissées aux esprits de la route. Au pied de l'amas, pourtant, un détail tranche avec tout le reste : entre deux blocs dépasse un fragment de bronze parfaitement lisse, beaucoup trop travaillé pour appartenir à ces modestes présents.
 
-### 🔎 Le fragment de bronze
+## 🔎 Le fragment de bronze
 
 L'objet est beaucoup plus ancien que les offrandes.
 
@@ -883,7 +879,7 @@ Il porte :
 
 C'est **une ancienne balise appartenant à la route menant au sanctuaire**.
 
-### 🎲 Tests possibles
+## 🎲 Tests possibles
 
 **[[🌳Bois]] + [[🌳Histoire]] / [[🌳Calligraphie]] — SR Difficile**
 
@@ -903,7 +899,7 @@ Au contraire, il est **extrêmement pur et ordonné**.
 
 C'est un bon moyen d'établir clairement que le sanctuaire lui-même n'est pas corrompu.
 
-### 🎁 Récompense
+## 🎁 Récompense
 
 Sous le fragment se trouve un petit **médaillon du Refuge en bronze** portant le même motif.
 
@@ -911,13 +907,13 @@ Il peut être emporté.
 
 Son effet dans le sanctuaire est décrit dans [[03 - Le Sanctuaire perdu#Le Médaillon du Refuge|Le Médaillon du Refuge]].
 
-### 🔀 S'ils ne touchent à rien
+## 🔀 S'ils ne touchent à rien
 
 Ce n'est pas un échec.
 
 En examinant correctement le cairn sans prendre les offrandes, ils peuvent découvrir le médaillon sous une pierre descellée.
 
-### ➡️ Conséquences
+## ➡️ Conséquences
 
 **Investigation réussie :**
 

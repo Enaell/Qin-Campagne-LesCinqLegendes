@@ -4,7 +4,9 @@ statut: pret
 public: mj
 aventure: prequelle
 ---
-[[⚙️ChuiShù (Masse d'arme)]]
+# 📊 Stats Cœur-de-Montagne - OneShot
+
+**Talent d'arme :** [[⚙️ChuiShù (Masse d'arme)]]
 
 ## 🪨 Statistiques Bonus
 

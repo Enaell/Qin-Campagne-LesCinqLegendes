@@ -4,19 +4,15 @@ statut: pret
 public: joueurs
 aventure: cinq-legendes
 ---
-# 📊 Alchimiste — Stat Bloc
+# 📊 Alchimiste
 
-### ⚖️ [[_🪷Aspects]] :
+## 🪷 Aspects
 
-- [[⚙️Métal]] : **2**
-- [[💧Eau]] : **4**
-- [[🌳Bois]] : **3**
-- [[🔥Feu]] : **3**
-- [[🪨Terre]] : **4**
+| [[⚙️Métal]] | [[💧Eau]] | [[🌳Bois]] | [[🔥Feu]] | [[🪨Terre]] |
+|:-:|:-:|:-:|:-:|:-:|
+| **2** | **4** | **3** | **3** | **4** |
 
----
-
-### ✨ [[_🪷Aspects]] secondaires :
+## ⚖️ Aspects secondaires
 
 - **Chi :** 64
 - **Souffle vital :** 21 — 7 / 5 / 4 / 3 / 2
@@ -27,32 +23,30 @@ aventure: cinq-legendes
 - **Corps :** 6
 - **Esprit :** 6
 
----
-
-### 🎭 Don & Faiblesse :
+## 🎭 Don et Faiblesse
 
 - **Don : [[Dons#Sens aiguisés|Sens aiguisés]]** — 1 fois par jour peut changer sa carte pour un test de [[🌳Perception|Perception]] après révélation de la carte MJ.
 - **Faiblesse : [[Faiblesses#Curieux comme le Rat|Curieux comme le Rat]]** — ne peut s'empêcher de fureter et de se mêler de ce qui se passe, même en cas de danger probable.
 
----
+## 📚 Talents
 
-### 📚 _📚Talents :
-
-- [[🪨Alchimie externe]] **4** 
+- [[🪨Alchimie externe]] **4**
 - [[⚙️Lancer]] **3**
 - [[⚙️Bàngshù (Bâton)]] **3**
 - [[🌳Histoire]] **2**
 - [[🔥Diplomatie]] **2**
 - [[💧Artisanat]] **1**
-- [[🪨Taoïsme]] **1** 
-- [[🌳Calligraphie]] **1** 
-- [[🔥Etiquette]] **1** 
-- [[💧Esquive]] **1** 
+- [[🪨Taoïsme]] **1**
+- [[🌳Calligraphie]] **1**
+- [[🔥Etiquette]] **1**
+- [[💧Esquive]] **1**
 - [[🌳Herboristerie]] **1**
 
----
+## ⚔️ Manœuvres
 
-### [[_☯️Taos]] :
+—
+
+## ☯️ Taos
 
 - [[☯️Tao de l'Esprit clair]] **2**
 - [[☯️Tao du Bouclier invisible]] **2**
@@ -60,29 +54,27 @@ aventure: cinq-legendes
 - [[☯️Tao de la Création inspirée]] **2**
 - [[☯️Tao des Dix Mille Mains]] **1**
 
----
+## 🪄 Magie et recettes
 
-### 🧪 Recettes d'Alchimie Externe
+**Recettes d'alchimie externe**
 
 - [[✨Le Silence du Lac]]
 	Plonge la cible dans un sommeil profond après un Test de Résistance raté; le sommeil devient progressivement plus facile à interrompre
 - [[✨Nourrir le Guerrier d'Argile]]
 	Régénère immédiatement le Souffle vital du buveur, avec une amélioration possible par dépense supplémentaire de Chi
-- [[✨Du Bourgeon à la Fleur]] 
+- [[✨Du Bourgeon à la Fleur]]
 	Augmente temporairement un [[_🪷Aspects]] de 1 niveau; cumuler plusieurs potions expose à un dangereux déséquilibre élémentaire.
--  [[✨L'Eau dévorante]] 
+-  [[✨L'Eau dévorante]]
 	Acide alchimique qui inflige de lourds dégâts, ignore la protection de l’armure et détruit vêtements et équipements portés.
 - [[✨Poudre de Tonnerre]]
 	Explosif alchimique dévastateur qui blesse la cible et toutes les personnes proches; sa fabrication est elle-même dangereuse
 
 -  [[✨Corrompre le Vent]] - Transforme une potion en gaz afin qu’elle affecte plusieurs personnes dans un espace clos ou abrité du vent.
 
----
-
-### 🧾 Équipement :
+## 🧾 Équipement
 
 - **Protection 1**
-- Potions, baumes, poudre alchimiques : 
+- Potions, baumes, poudre alchimiques :
 	- [[✨Le Silence du Lac]] :
 		- **1 potions + 1 dose gazeuse**
 		- Test de Résistance **SR 6 + carte MJ**
@@ -100,13 +92,11 @@ aventure: cinq-legendes
 		- 1 dose à 9 dégâts
 		- 1 dose à 12 dégâts
 		- les doses sont dans une boite en métal rembourrée et fermée par un cadenas pour éviter toute explosion non souhaitée
-	
+
 - 2 [[⚙️Dagues - Daoshu|Bishou]] à lancer : **3 dégâts** (Métal 2 + arme 1)
 - Le bâton de marche ([[⚙️Bâton - Bàngshù|Bàng]]) : **4 dégâts** (Métal 2 + arme 2)
 
----
-
-### ⚔️ Repères de combat
+## 🎯 Repères de combat
 
 - **Initiative :** 4 + Carte
 - **Attaque — Bàngshù :** 5 + Carte

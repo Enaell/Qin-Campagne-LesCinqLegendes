@@ -36,7 +36,7 @@ Dans une vaste cavité coupée par un abîme, ils découvrent [[🐒Sun WuKong]]
 
 ## ⏮️ Situation initiale
 
-Après l'ellipse de retour et la récupération prévue au Refuge, Guo Yun a préparé les sceaux et les voies du Chi. Il lui reste deux gestes matériels : approcher le bâton de Sun Wukong et poser le Cercle sur son front visible. La canalisation rituelle prendra ensuite du temps. Aucun de ces gestes n'est déjà accompli à l'arrivée des PJ.
+Après l'ellipse de retour et la récupération prévue au Refuge, Guo Yun a préparé les sceaux et les voies du Chi. Il lui reste deux gestes matériels : approcher le bâton de Sun WuKong et poser le Cercle sur son front visible. La canalisation rituelle prendra ensuite du temps. Aucun de ces gestes n'est déjà accompli à l'arrivée des PJ.
 
 ## ⏱️ Rythme conseillé
 
@@ -62,19 +62,19 @@ Le voyage de retour est une ellipse. Appliquer la récupération complète prév
 ## 🔒 Ce qui se passe réellement — MJ uniquement
 
 > [!danger] 🔒 MJ uniquement
-> Depuis des mois, Huò Shé s'est fait passer auprès de Guo Yun pour une ancienne présence de la montagne. Il lui a indiqué de véritables archives, puis fait modifier les rites jusqu'à infiltrer les sceaux. Guo Yun croit que le « Pilier céleste », autrefois séparé du prisonnier, lui permettra de restaurer la prison. Le Pilier est le bâton de Sun Wukong.
+> Depuis des mois, Huò shé s'est fait passer auprès de Guo Yun pour une ancienne présence de la montagne. Il lui a indiqué de véritables archives, puis fait modifier les rites jusqu'à infiltrer les sceaux. Guo Yun croit que le « Pilier céleste », autrefois séparé du prisonnier, lui permettra de restaurer la prison. Le Pilier est le bâton de Sun WuKong.
 >
-> Pendant le voyage des PJ, Guo Yun a retrouvé un **artefact céleste authentique** : le Cercle de Contrainte. Il pense que celui-ci régulera le souffle du prisonnier pendant la restauration. L'artefact établit en réalité une liaison entre le Chi de Sun, l'autorité du gardien et les ancrages de la prison. Huò Shé veut détourner cette autorité afin de punir toute désobéissance de Sun et lui imposer quelques actes précis.
+> Pendant le voyage des PJ, Guo Yun a retrouvé un **artefact céleste authentique** : le Cercle de Contrainte. Il pense que celui-ci régulera le souffle du prisonnier pendant la restauration. L'artefact établit en réalité une liaison entre le Chi de Sun, l'autorité du gardien et les ancrages de la prison. Huò shé veut détourner cette autorité afin de punir toute désobéissance de Sun et lui imposer quelques actes précis.
 >
-> Le bâton est la pièce manquante : dès qu'il se trouve suffisamment près de Sun, le réveil devient inéluctable, même s'il est ensuite éloigné. Ce réveil entame sa séparation avec la roche. Le Cercle, qui doit encore être placé physiquement sur sa tête, exige ensuite une canalisation prolongée du Chi pour établir la contrainte. Huò Shé ne peut franchir lui-même les protections célestes ; sa brèche laisse passer ses serviteurs, mais il lui faudrait forcer Sun à briser les protections restantes pour venir dans le monde des hommes.
+> Le bâton est la pièce manquante : dès qu'il se trouve suffisamment près de Sun, le réveil devient inéluctable, même s'il est ensuite éloigné. Ce réveil entame sa séparation avec la roche. Le Cercle, qui doit encore être placé physiquement sur sa tête, exige ensuite une canalisation prolongée du Chi pour établir la contrainte. Huò shé ne peut franchir lui-même les protections célestes ; sa brèche laisse passer ses serviteurs, mais il lui faudrait forcer Sun à briser les protections restantes pour venir dans le monde des hommes.
 >
-> Guo Yun ignore cette finalité. Même si les PJ le convainquent d'arrêter, les rites déjà corrompus permettent à Huò Shé de tenter une prise de contrôle précipitée. Leur intervention précoce doit toutefois rendre la situation **concrètement plus favorable**.
+> Guo Yun ignore cette finalité. Même si les PJ le convainquent d'arrêter, les rites déjà corrompus permettent à Huò shé de tenter une prise de contrôle précipitée. Leur intervention précoce doit toutefois rendre la situation **concrètement plus favorable**.
 
 ## ⭕ Le Cercle de Contrainte — ce que le MJ doit savoir
 
-Fin anneau doré, antérieur aux récits ultérieurs du bandeau de Sun Wukong : cet ancien instrument céleste limite un immortel en reliant son Chi à une autorité et à des sceaux. Il ne commande pas ses pensées. En cas de refus, il perturbe son Chi, lui inflige une douleur terrible et peut interrompre temporairement ses pouvoirs. Sun conserve sa parole, sa volonté et la possibilité de résister.
+Fin anneau doré, antérieur aux récits ultérieurs du bandeau de Sun WuKong : cet ancien instrument céleste limite un immortel en reliant son Chi à une autorité et à des sceaux. Il ne commande pas ses pensées. En cas de refus, il perturbe son Chi, lui inflige une douleur terrible et peut interrompre temporairement ses pouvoirs. Sun conserve sa parole, sa volonté et la possibilité de résister.
 
-Il faut un gardien reconnu par la prison pour l'activer, un Sun éveillé mais encore entravé, le Cercle posé sur son front et des ancrages alimentés par les sceaux. Le sceau de commandement de Guo Yun transmet normalement les ordres ; Huò Shé en a corrompu les inscriptions pour y faire passer sa volonté. Le détail des trois ancrages, la progression du rite et leurs effets est réservé à [[05 - Combat dans la prison de Sun WuKong]].
+Il faut un gardien reconnu par la prison pour l'activer, un Sun éveillé mais encore entravé, le Cercle posé sur son front et des ancrages alimentés par les sceaux. Le sceau de commandement de Guo Yun transmet normalement les ordres ; Huò shé en a corrompu les inscriptions pour y faire passer sa volonté. Le détail des trois ancrages, la progression du rite et leurs effets est réservé à [[05 - Combat dans la prison de Sun WuKong]].
 
 ---
 
@@ -110,7 +110,7 @@ S'il est avec eux, le bâton se réchauffe et semble changer de poids lorsque la
 
 Retrouver un allié sincère, recueillir le récit des PJ et laisser la confiance de Guo Yun évoluer selon les preuves présentées.
 
-Au monastère, des disciples transportent huile, encens et rouleaux de talismans. Quelques accès sont fermés. Ils pensent aider Guo Yun à restaurer les sceaux et peuvent décrire les changements récents, sans connaître Huò Shé.
+Au monastère, des disciples transportent huile, encens et rouleaux de talismans. Quelques accès sont fermés. Ils pensent aider Guo Yun à restaurer les sceaux et peuvent décrire les changements récents, sans connaître Huò shé.
 
 ### 📖 À lire aux PJ
 
@@ -162,7 +162,7 @@ Une recherche approfondie peut identifier le risque que le « gardien » soit ut
 
 Ils peuvent convaincre Guo Yun, prévenir les disciples, demander à voir la prison, mettre le Cercle à l'écart, garder le bâton ou refuser de descendre. Accorder un effet à chacune de ces initiatives plausibles : un ancrage inachevé, des disciples évacués, un sceau de commandement isolé, une meilleure connaissance des lieux ou une résistance plus forte de Guo Yun. Reporter ces acquis dans [[05 - Combat dans la prison de Sun WuKong]].
 
-Si Guo Yun accepte de suspendre l'opération, il propose de descendre **pour inspecter et neutraliser les préparatifs**, sans les activer. Si les PJ refusent même cette descente, ils peuvent enquêter au monastère ou éloigner le bâton : Huò Shé presse alors Guo Yun et déclenche les rites altérés ; les PJ entendent les cloches et sentent la secousse sous leurs pieds. Ils gardent le choix de répondre à la crise. Ne pas faire apparaître le bâton dans la chambre contre leur décision.
+Si Guo Yun accepte de suspendre l'opération, il propose de descendre **pour inspecter et neutraliser les préparatifs**, sans les activer. Si les PJ refusent même cette descente, ils peuvent enquêter au monastère ou éloigner le bâton : Huò shé presse alors Guo Yun et déclenche les rites altérés ; les PJ entendent les cloches et sentent la secousse sous leurs pieds. Ils gardent le choix de répondre à la crise. Ne pas faire apparaître le bâton dans la chambre contre leur décision.
 
 ---
 
@@ -219,7 +219,7 @@ Les PJ accèdent aux archives avec l'accord de Guo Yun s'il est ébranlé ; ils 
 
 ### 🔀 Si les PJ agissent sur les documents
 
-Montrer ces preuves à Guo Yun peut le conduire à suspendre le rite. Corriger une copie, enlever les instructions altérées ou tracer un contre-sceau peut diminuer la prise future de Huò Shé. Détruire les archives anciennes risque de compromettre les protections ; informer les PJ de ce risque avant leur décision.
+Montrer ces preuves à Guo Yun peut le conduire à suspendre le rite. Corriger une copie, enlever les instructions altérées ou tracer un contre-sceau peut diminuer la prise future de Huò shé. Détruire les archives anciennes risque de compromettre les protections ; informer les PJ de ce risque avant leur décision.
 
 ### ➡️ Conséquences
 
@@ -255,7 +255,7 @@ Une infiltration découverte devient une scène avec Guo Yun ; elle ne ferme pas
 
 ### 🔀 Si Guo Yun commence sans les PJ
 
-S'il a déjà obtenu **le bâton et le Cercle**, Guo Yun peut être sur la rive de Sun en train d'approcher le bâton et de préparer la pose de l'anneau. Les PJ peuvent intervenir depuis l'escalier, le pont ou la rive d'entrée avant que la canalisation soit achevée. S'ils gardent le bâton ou le Cercle, Guo Yun ne peut pas achever ces gestes à leur place : Huò Shé devra chercher à récupérer l'objet manquant.
+S'il a déjà obtenu **le bâton et le Cercle**, Guo Yun peut être sur la rive de Sun en train d'approcher le bâton et de préparer la pose de l'anneau. Les PJ peuvent intervenir depuis l'escalier, le pont ou la rive d'entrée avant que la canalisation soit achevée. S'ils gardent le bâton ou le Cercle, Guo Yun ne peut pas achever ces gestes à leur place : Huò shé devra chercher à récupérer l'objet manquant.
 
 > [!warning] 🧨 Complication
 > Quand le portail s'ouvrira côté escalier, les premiers démons pourront surprendre les PJ qui s'y trouvent encore, **en remontant les marches**. Décrire leur arrivée ; les PJ choisissent de se replier, de gagner la cavité ou de tenir le passage.
@@ -290,7 +290,7 @@ Les PJ arrivent depuis l'escalier ; selon leurs actions, Guo Yun les précède, 
 
 # 🐒 Partie III — La cavité et le piège
 
-## 8. La prison de Sun Wukong
+## 8. La prison de Sun WuKong
 
 ### 🎯 Fonction de la scène
 
@@ -324,7 +324,7 @@ La roche et le corps de Sun portent les mêmes sceaux. Trois points rituels déj
 
 - **Avec Guo Yun :** il demande qu'on porte le bâton de l'autre côté du pont, puis présente le Cercle. Ils peuvent refuser ou proposer d'examiner les sceaux.
 - **En infiltration :** Guo Yun peut préparer le rituel sur la rive du fond ; les PJ choisissent quand intervenir depuis leur position réelle.
-- **Après l'avoir convaincu :** il descend pour vérifier et désamorcer les tracés. Huò Shé pourra le posséder malgré sa résistance, mais ne reçoit aucun avantage fictif qui effacerait les décisions des PJ.
+- **Après l'avoir convaincu :** il descend pour vérifier et désamorcer les tracés. Huò shé pourra le posséder malgré sa résistance, mais ne reçoit aucun avantage fictif qui effacerait les décisions des PJ.
 
 ---
 
@@ -340,7 +340,7 @@ Le bâton vibre et tente de rejoindre Sun. Décrire ce mouvement et demander au 
 
 ### 📖 À lire aux PJ si le bâton franchit ce seuil
 
-> Une fissure claque dans la paroi du fond. Les inscriptions s'allument par vagues. Les doigts du prisonnier bougent et de la poussière tombe sur son visage. Puis Sun Wukong ouvre les yeux et fixe le bâton.
+> Une fissure claque dans la paroi du fond. Les inscriptions s'allument par vagues. Les doigts du prisonnier bougent et de la poussière tombe sur son visage. Puis Sun WuKong ouvre les yeux et fixe le bâton.
 >
 > « Où... étais-tu ? »
 
@@ -355,20 +355,20 @@ Guo Yun doit maintenir et établir la liaison entre le Cercle, son sceau de comm
 ### 🔀 Si un élément manque
 
 - **Bâton loin de Sun :** Sun dort encore ; le Cercle seul ne peut être lié à son Chi.
-- **Bâton proche, Cercle retenu :** Sun s'éveille, la roche se fissure, mais Huò Shé doit encore obtenir et placer l'anneau.
-- **Bâton proche, Cercle posé :** Huò Shé peut tenter la canalisation, dont l'issue reste ouverte.
+- **Bâton proche, Cercle retenu :** Sun s'éveille, la roche se fissure, mais Huò shé doit encore obtenir et placer l'anneau.
+- **Bâton proche, Cercle posé :** Huò shé peut tenter la canalisation, dont l'issue reste ouverte.
 
 ---
 
-## 10. La révélation de Huò Shé
+## 10. La révélation de Huò shé
 
 ### ⏮️ Déclenchement
 
-Dès que Guo Yun veut commencer la canalisation, dès que le bâton rend possible le réveil, ou si les PJ sont sur le point de démanteler les préparatifs, Huò Shé se révèle :
+Dès que Guo Yun veut commencer la canalisation, dès que le bâton rend possible le réveil, ou si les PJ sont sur le point de démanteler les préparatifs, Huò shé se révèle :
 
 - **Guo Yun était déjà possédé :** son maître démoniaque l'utilise pour entamer les gestes rituels disponibles.
-- **Guo Yun allait commencer de lui-même :** Huò Shé le possède totalement à cet instant, puis détourne son rite.
-- **Guo Yun avait renoncé :** Huò Shé force la possession et doit encore obtenir les éléments manquants ; les efforts des PJ et la résistance de Guo donnent des avantages concrets.
+- **Guo Yun allait commencer de lui-même :** Huò shé le possède totalement à cet instant, puis détourne son rite.
+- **Guo Yun avait renoncé :** Huò shé force la possession et doit encore obtenir les éléments manquants ; les efforts des PJ et la résistance de Guo donnent des avantages concrets.
 
 Il **commence le rituel de contrainte dès sa révélation**, dans la limite de ce qu'il possède : si le bâton ou le Cercle manquent, le Guo Yun possédé doit les obtenir et accomplir les gestes nécessaires. Le portail peut, lui, s'ouvrir grâce aux tracés déjà préparés.
 
@@ -407,11 +407,11 @@ Reprendre ici une fois résolus le sort de Guo Yun, le Cercle et la brèche. Ne 
 | Le bâton s'est-il assez approché de Sun ? | Si oui, son réveil et sa séparation progressive de la roche sont irréversibles ; sinon, ne pas annoncer cette libération. |
 
 > [!danger] 🔒 MJ uniquement — la libération aura lieu
-> Quelle que soit l'issue de ce dernier acte, Sun Wukong a été redécouvert par les gens du monastère et le bâton est sorti du Refuge. Les deux finiront par se rencontrer et Sun Wukong sera libéré, d'une façon ou d'une autre : dans les jours, les semaines, les mois ou les années qui séparent ce combat de celui qui aboutira au scellement de Huò shé. Les choix des PJ changent le moment et la manière, pas le résultat.
+> Quelle que soit l'issue de ce dernier acte, Sun WuKong a été redécouvert par les gens du monastère et le bâton est sorti du Refuge. Les deux finiront par se rencontrer et Sun WuKong sera libéré, d'une façon ou d'une autre : dans les jours, les semaines, les mois ou les années qui séparent ce combat de celui qui aboutira au scellement de Huò shé. Les choix des PJ changent le moment et la manière, pas le résultat.
 
 ### Si Sun a retrouvé son bâton
 
-Même lorsque les PJ ont démantelé le dispositif, Sun demeure partiellement prisonnier. Ses fissures ne se referment plus et son Chi travaille la pierre de l'intérieur. Sa sortie pourra prendre des semaines, des mois ou davantage. Si le Cercle fonctionne encore, il ne peut pas pour autant le transformer immédiatement en arme contre les protections : la fusion avec la montagne et sa résistance compliquent le plan de Huò Shé.
+Même lorsque les PJ ont démantelé le dispositif, Sun demeure partiellement prisonnier. Ses fissures ne se referment plus et son Chi travaille la pierre de l'intérieur. Sa sortie pourra prendre des semaines, des mois ou davantage. Si le Cercle fonctionne encore, il ne peut pas pour autant le transformer immédiatement en arme contre les protections : la fusion avec la montagne et sa résistance compliquent le plan de Huò shé.
 
 ### 📖 À lire aux PJ, si Sun peut leur parler
 
@@ -419,11 +419,11 @@ Même lorsque les PJ ont démantelé le dispositif, Sun demeure partiellement pr
 >
 > Pourtant, ses doigts se sont refermés autour du bâton. Une nouvelle fissure court sous sa main, lente et obstinée.
 >
-> Sun Wukong relève les yeux vers vous. Il vous regarde tour à tour, comme pour graver vos visages dans sa mémoire.
+> Sun WuKong relève les yeux vers vous. Il vous regarde tour à tour, comme pour graver vos visages dans sa mémoire.
 >
 > « Vous avez vraiment traversé tout ce chemin pour me rapporter ça ? » Un sourire apparaît malgré la fatigue. « Racontez-moi comment vous avez fait. »
 
-Adapter ses paroles si le Cercle reste actif : il peut choisir de se taire devant une injonction, puis parler malgré la douleur ; laisser l'état du dispositif déterminer cette rencontre. S'il ne peut pas parler, un regard conscient suffit à établir qu'il reconnaît ceux qui lui ont rendu son bâton et affronté Huò Shé.
+Adapter ses paroles si le Cercle reste actif : il peut choisir de se taire devant une injonction, puis parler malgré la douleur ; laisser l'état du dispositif déterminer cette rencontre. S'il ne peut pas parler, un regard conscient suffit à établir qu'il reconnaît ceux qui lui ont rendu son bâton et affronté Huò shé.
 
 La première rencontre des cinq futurs [[_Héros de la légende|Héros de la légende]] se produit ici, à travers ce qu'ils ont accompli ensemble. Aucun des personnages ne connaît leur avenir.
 
@@ -434,5 +434,5 @@ La première rencontre des cinq futurs [[_Héros de la légende|Héros de la lé
 - Guo Yun a été manipulé ; sa confiance peut être ébranlée et son sauvetage est possible.
 - Les PJ peuvent retarder le rituel ou conserver le bâton : leurs choix modifient véritablement la crise.
 - Sun reste conscient sous le Cercle et peut résister, mais ne mène pas le combat à la place des PJ.
-- Huò Shé veut obtenir assez de contrôle pour faire briser par Sun les protections qu'il ne peut lui-même traverser.
+- Huò shé veut obtenir assez de contrôle pour faire briser par Sun les protections qu'il ne peut lui-même traverser.
 - Le retour du bâton amorce la séparation irréversible de Sun et de la roche, jamais sa libération instantanée.

@@ -10,7 +10,7 @@ aventure: cinq-legendes
 
 ## 📌 Résumé
 
-Anciennes femmes promises à des alliances politiques, enlevées par Fu Hao avant leur mariage puis mortes sous l’effet de sa malédiction. Elles demeurent pourtant magnifiquement conservées et servent leur « protectrice » comme des revenantes corporelles, chargées de soustraire d’autres futures épouses à leur mariage.
+Anciennes femmes promises à des mariages diplomatiques avec les [[🏯Xiongnu]], enlevées par Fu Hao avant leur mariage puis mortes sous l’effet de sa malédiction. Elles demeurent pourtant magnifiquement conservées et servent leur « protectrice » comme des revenantes corporelles, chargées de soustraire d’autres futures épouses à leur mariage.
 
 ## 🎭 Situation
 

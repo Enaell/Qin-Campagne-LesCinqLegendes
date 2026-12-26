@@ -4,6 +4,8 @@ statut: pret
 public: mj
 aventure: prequelle
 ---
+# 📊 Stats Cape des Brumes - OneShot
+
 ## 💧 Statistiques Bonus
 
 - **Bonus de [[_📚Talents]] :** [[⚙️Boxe]] (+1)

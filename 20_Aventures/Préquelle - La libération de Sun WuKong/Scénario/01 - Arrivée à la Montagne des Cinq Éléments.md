@@ -119,10 +119,10 @@ Le groupe devrait idéalement rencontrer [[☯️Guo Yun]] dans les **35 à 45 p
 >
 > - La communauté de la [[🛕Montagne des Cinq Éléments]] garde depuis des générations la prison de [[🐒Sun WuKong]], même si la majorité de ses membres ignore désormais l'identité du prisonnier.
 > - [[☯️Guo Yun]] est progressivement influencé par [[🐍Huò shé]], qui communique avec lui depuis le monde démoniaque.
-> - Huò Shé lui a révélé l'existence d'une carte oubliée dans les archives.
+> - Huò shé lui a révélé l'existence d'une carte oubliée dans les archives.
 > - Cette carte conduit vers le sanctuaire où est caché le [[🔱Bâton aux Dix Mille Formes]] de Sun WuKong.
 > - Guo Yun présente cet artefact comme un **Pilier céleste** capable de renforcer les sceaux.
-> - Les nouveaux rites et talismans introduits récemment dans la communauté sont progressivement altérés sous l'influence de Huò Shé.
+> - Les nouveaux rites et talismans introduits récemment dans la communauté sont progressivement altérés sous l'influence de Huò shé.
 > - La majorité des disciples est innocente et ne comprend pas la véritable origine de ces changements.
 
 ---
@@ -400,7 +400,7 @@ Au lieu de simplement repousser une influence, certaines lignes semblent permett
 
 Deux caractères apparaissent dans les traits secondaires :
 
-> **祸蛇 — Huò Shé**
+> **祸蛇 — Huò shé**
 
 Le personnage peut comprendre quelque chose comme **« Serpent du Malheur »** ou **« Serpent de la Calamité »**, mais il ne connaît aucune créature précise portant ce nom.
 
@@ -435,7 +435,7 @@ Et éventuellement :
 >
 > Des disciples innocents reproduisent ces nouveaux modèles sans comprendre leur véritable effet.
 >
-> Ce talisman a créé une faible ouverture par laquelle l'influence de Huò Shé a atteint les rêves de l'enfant.
+> Ce talisman a créé une faible ouverture par laquelle l'influence de Huò shé a atteint les rêves de l'enfant.
 
 ---
 
@@ -444,7 +444,7 @@ Et éventuellement :
 > [!caution] 🚫 À éviter
 > Ne pas permettre d'identifier l'auteur précis du talisman.
 >
-> Ne pas révéler que Huò Shé est réellement un démon.
+> Ne pas révéler que Huò shé est réellement un démon.
 >
 > Le talisman doit créer **une question**, pas résoudre le mystère.
 
@@ -663,7 +663,7 @@ Elle vient seulement d'être retrouvée dans une section oubliée des archives.
 > [!danger] 🔒 MJ uniquement
 > Guo Yun ne précise pas que [[🐍Huò shé]] lui a indiqué exactement où chercher.
 
-**Que signifie Huò Shé ?**
+**Que signifie Huò shé ?**
 
 Si les PJ possèdent le talisman de l'enfant, Guo Yun explique qu'il s'agit du nom d'un ancien serpent de légende associé aux cauchemars et au malheur.
 

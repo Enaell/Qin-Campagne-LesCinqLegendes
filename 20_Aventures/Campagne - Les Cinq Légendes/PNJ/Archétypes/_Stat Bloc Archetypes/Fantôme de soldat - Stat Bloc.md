@@ -4,64 +4,50 @@ statut: pret
 public: mj
 aventure: cinq-legendes
 ---
-### [[_🪷Aspects]] :
+# 📊 Fantôme de soldat
 
-- [[⚙️Métal]] : **4**
-- [[💧Eau]] : **3**
-- [[🌳Bois]] : **2**
-- [[🔥Feu]] : **2**
-- [[🪨Terre]] : **2**
+## 🪷 Aspects
 
----
+| [[⚙️Métal]] | [[💧Eau]] | [[🌳Bois]] | [[🔥Feu]] | [[🪨Terre]] |
+|:-:|:-:|:-:|:-:|:-:|
+| **4** | **3** | **2** | **2** | **2** |
 
-### ⚖️ Aspects secondaires :
+## ⚖️ Aspects secondaires
 
 - **Chi :** 0
 - **Souffle vital :** 20
 - **Défense passive :** 5 + carte (base 8)
 - **Renommée :** 0
 
----
-
-### 🎭 Don & Faiblesse :
+## 🎭 Don et Faiblesse
 
 - **Don :** —
 - **Faiblesse :** [[Faiblesses#Obnubilé|Obnubilé]] (rejoue sans fin son dernier combat)
 - **Nature spectrale :** vulnérable aux techniques d’Exorcisme et aux effets visant les esprits.
 
----
+## 📚 Talents
 
-### [[_📚Talents]] :
+- [[🔥Intimidation]] **2**
+- [[⚙️Qiangshù (Armes d’hast)]] **2**
+- [[⚙️Jiànshù (Escrime)]] **3**
+- [[💧Esquive]] **1**
+- [[🔥Héraldique]] **2**
 
-- Intimidation : **2**
-- Qiangshù (Armes d’hast) : **2**
-- Jiànshù (Escrime) : **3**
-- Esquive : **1**
-- Héraldique : **2**
+## ⚔️ Manœuvres
 
----
+—
 
-### [[_⚔️Manœuvres]] :
+## ☯️ Taos
 
-- —
+—
 
----
-
-### [[_☯️Taos]] :
-
-- —
-
----
-
-### 🌑 Pouvoirs occultes :
+## 🌑 Pouvoirs
 
 - [[🌑Immatérialité]]
 - [[🌑Terreur]] : **9**
 - [[🌑Possession]] : **5**
 - **Insensible aux malus de blessures**
 
----
-
-### 🧾 Équipement  :
+## 🧾 Équipement
 
 - Épée ou hallebarde spectrale

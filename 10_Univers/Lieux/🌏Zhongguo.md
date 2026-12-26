@@ -6,7 +6,7 @@ source: "LdB p. 16"
 ---
 # 🌏 Zhongguo
 
-## Résumé
+## 📌 Résumé
 
 Le Zhongguo, le « pays du Milieu », est le nom commun des États chinois des Royaumes combattants. Il désigne le monde civilisé tel que ses habitants le conçoivent, par opposition aux peuples des marges comme les [[🏯Xiongnu]].
 

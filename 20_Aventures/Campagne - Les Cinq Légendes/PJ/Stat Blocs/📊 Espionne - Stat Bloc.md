@@ -4,19 +4,15 @@ statut: pret
 public: joueurs
 aventure: cinq-legendes
 ---
-# 📊 Espionne — Stat Bloc
+# 📊 Espionne
 
-### ⚖️ [[_🪷Aspects]] :
+## 🪷 Aspects
 
-- [[⚙️Métal]] : **2**
-- [[💧Eau]] : **4**
-- [[🌳Bois]] : **2**
-- [[🔥Feu]] : **5**
-- [[🪨Terre]] : **3**
+| [[⚙️Métal]] | [[💧Eau]] | [[🌳Bois]] | [[🔥Feu]] | [[🪨Terre]] |
+|:-:|:-:|:-:|:-:|:-:|
+| **2** | **4** | **2** | **5** | **3** |
 
----
-
-### ✨ [[_🪷Aspects]] secondaires :
+## ⚖️ Aspects secondaires
 
 - **Chi :** 36
 - **Souffle vital :** 19 — 7 / 5 / 4 / 2 / 1
@@ -27,16 +23,12 @@ aventure: cinq-legendes
 - **Corps :** 6
 - **Esprit :** 6
 
----
+## 🎭 Don et Faiblesse
 
-### 🎭 Don & Faiblesse :
-
-- **Don : [[Dons#Beauté troublante|Beauté troublante]]** — 1 fois par jour peut changer une carte de [[🔥Séduction|Séduction]] après révélation de la carte MJ 
+- **Don : [[Dons#Beauté troublante|Beauté troublante]]** — 1 fois par jour peut changer une carte de [[🔥Séduction|Séduction]] après révélation de la carte MJ
 - **Faiblesse : [[Faiblesses#Code d’honneur|Code d’honneur]]** — refuse de tuer volontairement ou gratuitement un être humain.
 
----
-
-### 📚 _📚Talents :
+## 📚 Talents
 
 - [[💧Discrétion]] **4**
 - [[⚙️Armes improvisées]] **3**
@@ -48,16 +40,12 @@ aventure: cinq-legendes
 - [[💧Esquive]] **1**
 - [[💧Larcins]] **1**
 
----
-
-### ⚔️ Manœuvres :
+## ⚔️ Manœuvres
 
 - [[⚔️Tir indirect]] — avec les armes lancées ; permet d'éviter un obstacle et réduit de 2 la Défense passive ou active indiquée par la fiche.
 - [[⚔️Coup de maître]] — avec les armes lancées ; réduit la Protection de 2 selon la fiche.
 
----
-
-### [[_☯️Taos]] :
+## ☯️ Taos
 
 - [[☯️Tao de l'Ombre dissimulée]] **4**
 - [[☯️Tao de la Force insufflée]] **3**
@@ -65,18 +53,14 @@ aventure: cinq-legendes
 - [[☯️Tao des Six Directions]] **2**
 - [[☯️Tao de l'Œil intérieur]] **1**
 
----
-
-### 🧾 Équipement :
+## 🧾 Équipement
 
 - **Protection 1**
 - 4 [[⚙️Dagues - Daoshu|Bishou]] à lancer : **3 dégâts** (Métal 2 + arme 1)
 - 1 [[⚙️Dagues - Daoshu|Lürong]] : **4 dégâts** (Métal 2 + arme 2)
 - [[⚙️Armes improvisées|Armes improvisées]] (épingle, éventail)
 
----
-
-### ⚔️ Repères de combat
+## 🎯 Repères de combat
 
 - **Initiative :** 4 + Carte
 - **Attaque — Armes improvisées :** 5 + Carte

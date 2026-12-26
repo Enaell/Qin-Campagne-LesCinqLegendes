@@ -3,22 +3,23 @@ type: faction
 statut: pret
 public: mj
 ---
+# 🏯 Huò shé et ses légions
 
-### Dirigeant :
-
-**[[🐍Huò shé]] (祸蛇)** – Serpent géant démoniaque (90 m de long, 5 m de haut), incarnation du chaos et de la destruction.
-
-### Résumé :
+## 📌 Résumé
 
 Ancien roi démon serpent, maître des **[[_🦊 Yao]], Gui et [[_🧌 Monstres]] corrompus**, [[🐍Huò shé]] fut scellé par cinq [[_Héros de la légende]] à la fin du règne des Zhou. Trop puissant pour être détruit, il fut emprisonné dans les corps et lignées de ses geôliers.
+
+## 🧭 Présentation
 
 Aujourd’hui, les sceaux s’affaiblissent. Manipulant les héritiers humains et corrompant leurs cœurs, Huò shé attise leurs peurs, leurs désirs ou leur haine. Sa voix empoisonnée hante les rêves et les esprits faibles. Dans l’ombre, il rassemble ses légions de spectres, de démons et de monstres surnaturels pour préparer son retour.
 
 Il agit rarement directement, préférant séduire ou asservir les ambitieux (comme **[[👑Sung Cho-Kuan]]**, chef de la [[🏮Guilde des marchands du Zhao]]). Si ses projets aboutissent, son retour plongera le **[[🌏Zhongguo]]** dans le chaos, annonçant la fin de la civilisation humaine.
 
----
+## 👑 Direction
 
-**Objectifs :**
+**Huò shé (祸蛇)** – Serpent géant démoniaque (90 m de long, 5 m de haut), incarnation du chaos et de la destruction.
+
+## 🎯 Objectifs
 
 - Briser les sceaux restants liés aux cinq héros.
 
@@ -28,23 +29,7 @@ Il agit rarement directement, préférant séduire ou asservir les ambitieux (co
 
 - Reprendre sa domination sur la terre des hommes et imposer le règne des monstres et des esprits.
 
-
----
-
-**PNJ liés :**
-
-- **[[🐍Huò shé]] (祸蛇)** – Roi Démon Serpent, incarnation du mal.
-    
-- **[[🦊Daji]]** – Démone renarde séductrice, alliée de Sung Cho-Kuan.
-    
-- **[[👑Sung Cho-Kuan]]** – Chef de la guilde des marchands, marionnette corrompue du serpent.
-    
-- Légions de **Gui (esprits vengeurs)**, **[[_🦊 Yao]] (démons-animaux)**, **[[_👻 Fantômes|Fantômes et âmes tourmentées]]**, et **[[_🧌 Monstres|Monstres surnaturels]]** (jiang shi, bêtes corrompues, etc.).
-    
-
----
-
-### 🏛️ Organisation politique de Huò shé
+## 🏛️ Organisation politique
 
 Huò shé ne connaît ni hiérarchie ni bureaucratie humaine. Sa “cour” est un cercle de **serviteurs corrompus** :
 
@@ -53,25 +38,31 @@ Huò shé ne connaît ni hiérarchie ni bureaucratie humaine. Sa “cour” est 
 - **Démons majeurs** (Daji) : entités spirituelles perverties, chargées de semer le chaos.
     
 - **Esprits inférieurs** : fantômes, âmes en peine, démons mineurs, regroupés en meutes anarchiques.
-    
 
 Sa politique est celle du **chaos et de la corruption** : infiltrer les cours humaines, manipuler les seigneurs, pousser à la guerre civile ou à la trahison, jusqu’à ce que les sceaux se brisent et que sa domination s’impose naturellement.
 
----
-
-### ⚔️ Organisation militaire de Huò shé
+## ⚔️ Organisation militaire
 
 Les “légions” du Roi Démon ne sont pas une armée régulière, mais une nuée de créatures surnaturelles et corrompues :
 
-- **Fantômes et revenants (Youlíng)** – âmes mortes sur les champs de bataille, liées à [[🐍Huò shé]].
+- **Fantômes et revenants (Youlíng)** – âmes mortes sur les champs de bataille, liées à Huò shé.
 
 - **[[_🧟 Jiang shi|Jiang shi]] (cadavres animés)** – morts-vivants voraces qui bondissent et se nourrissent du sang.
 
-- **[[_🦊 Yao]] (esprits - animaux)** – renards, serpents, tigres ou corbeaux démoniaques.
+- **Yao (esprits - animaux)** – renards, serpents, tigres ou corbeaux démoniaques.
 
-- **[[_🧌 Monstres]] corrompus** – araignées géantes, bêtes de cauchemar, aberrations des forêts.
+- **Monstres corrompus** – araignées géantes, bêtes de cauchemar, aberrations des forêts.
 
 - **Serviteurs humains dévoyés** – sectes occultes, bandits ou généraux pervertis, utilisés comme chair à canon.
 
-
 La force de cette armée est son **hétérogénéité et son horreur** : chaque légion répand la peur, la superstition et la terreur psychologique, autant que la destruction physique.
+
+## 🤝 PNJ liés et relations
+
+- **Huò shé (祸蛇)** – Roi Démon Serpent, incarnation du mal.
+    
+- **[[🦊Daji]]** – Démone renarde séductrice, alliée de Sung Cho-Kuan.
+    
+- **Sung Cho-Kuan** – Chef de la guilde des marchands, marionnette corrompue du serpent.
+    
+- Légions de **Gui (esprits vengeurs)**, **Yao (démons-animaux)**, **[[_👻 Fantômes|Fantômes et âmes tourmentées]]**, et **Monstres surnaturels** (jiang shi, bêtes corrompues, etc.).

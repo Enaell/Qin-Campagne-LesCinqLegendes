@@ -4,7 +4,9 @@ statut: pret
 public: mj
 aventure: prequelle
 ---
-[[⚙️Gongshù (tir à l’arc)]]
+# 📊 Stats Brasier des Steppes - OneShot
+
+**Talent d'arme :** [[⚙️Gongshù (tir à l’arc)]]
 
 ## 🔥 Statistiques Bonus
 

@@ -27,8 +27,8 @@ L'ordre suit la règle retenue : finir l'harmonisation, puis travailler les scé
 
 ### 1. Finir l'harmonisation
 
-- [ ] Appliquer la [[Charte d'écriture]] aux textes à lire et aux passages narratifs, en commençant par la préquelle : [[01 - Arrivée à la Montagne des Cinq Éléments]], [[02 - Voyage vers le sanctuaire perdu]], [[03 - Le Sanctuaire perdu]], les énigmes, puis [[🛕Montagne du Tambour]] et l'acte 1. En cours : [[01 - Arrivée à la Montagne des Cinq Éléments]] fait ; [[02 - Voyage vers le sanctuaire perdu]] faits ; [[03 - Le Sanctuaire perdu]] fait ; [[La Carte du Sanctuaire]] et [[Les Épreuves du Refuge]] à relire.
-- [ ] Mettre les fiches au format des gabarits : PNJ, lieux, blocs de statistiques.
+- [x] Appliquer la [[Charte d'écriture]] aux textes à lire et aux passages narratifs : préquelle, énigmes, [[🛕Montagne du Tambour]], [[🛕Montagne des Cinq Éléments]] et acte 1 (26 décembre).
+- [ ] Mettre les fiches au format des gabarits : PNJ, lieux, blocs de statistiques. Blocs de statistiques : gabarits revus et fiches converties, à relire. Dirigeants : [[👑Chagok]], [[👑Cheng Jiao]] et [[👑Ying Zheng]] à relire ([[👑Zhao Daoxiangwang]] et [[👑Sung Cho-Kuan]] attendront leur refonte). Grandes fiches (les deux Montagnes, [[☯️Guo Yun]], [[Mausolée de Fu Hao]]) : titres hiérarchisés, à relire. Petits lieux (Quzhi, palais, Handan, Zhongguo) et résumé de [[🛕Montagne du Tambour]] : à relire. Six autres PNJ et les sept factions : à relire. Résumés de [[🛕Montagne des Cinq Éléments]] et [[☯️Guo Yun]] placés sous le titre du gabarit, à relire.
 - [ ] Relire pour la cohérence ce qui ne l'a pas encore été en entier : orthographes, dates, faits contradictoires.
 
 ### 2. Acte 2
@@ -47,6 +47,7 @@ L'ordre suit la règle retenue : finir l'harmonisation, puis travailler les scé
 - [ ] [[Complot_Capitale_Zhao]].
 - [ ] Rôle de [[🦊Daji]].
 - [ ] [[Combat_Final_Huo_She]].
+- [ ] Statistiques de [[👑Sung Cho-Kuan]] à retravailler (homme possédé, sur le modèle de [[📊Stats Guo Yun possédé]]) et de [[👑Zhao Daoxiangwang]] à refaire.
 
 ### Plus tard
 

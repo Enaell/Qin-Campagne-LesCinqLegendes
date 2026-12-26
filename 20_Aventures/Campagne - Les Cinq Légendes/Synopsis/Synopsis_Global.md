@@ -78,7 +78,7 @@ Il commence après les actions qui mènent à la destruction des deux sceaux, ou
 - **La capitale :** un réseau d’assassins lié à la guilde ; le roi peut être sauvé ou non ([[Complot_Capitale_Zhao]]).
 - La responsabilité de Sung apparaît au grand jour.
 - Le sort de Fu Hao a des conséquences sur les sceaux ; celui de Fan Yuqi dépend de ses choix.
-- Le combat final se joue dans les ruines d’un ancien temple, avec des armées alliées possibles ([[Combat_Final_Huo_She]]). L’adversaire est Huò shé. Si les PJ se sont efforcés de ne tuer ni Cheng Jiao ni Fu Hao, c’est Sun WuKong qu’ils affrontent ([[Sceaux et fins de campagne|conditions]]).
+- Le combat final se joue dans les ruines d’un ancien temple, avec des armées alliées possibles ([[Combat_Final_Huo_She]]). L’adversaire est Huò shé. Si trois sceaux ou moins sont brisés et que les PJ refusent de briser les autres, c’est Sun WuKong qu’ils affrontent ([[Sceaux et fins de campagne|conditions]]).
 
 ## La chaîne des révélations
 

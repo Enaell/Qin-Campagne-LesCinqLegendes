@@ -11,14 +11,46 @@ aventure: prequelle
 
 Le Gardien du [[03 - Le Sanctuaire perdu|Sanctuaire perdu]] applique les lois du Refuge. Il est **invincible** : il n'a pas de Souffle vital et rien ne le détruit. Les PJ peuvent seulement le ralentir, le détourner ou lui échapper. Il ne cherche pas à tuer.
 
-## ⚖️ Stat bloc
+## 🪷 Aspects
 
-- **Aspects :** ⚙️ Métal **5** · 💧 Eau **3** · 🌳 Bois **4** · 🔥 Feu **1** · 🪨 Terre **6**.
-- **Secondaires :** Défense passive **6 + carte** (base 9) · Résistance **11** · Chi **aucun** · Souffle vital **aucun**.
-- **Talents :** Arme d'hast (Qiangshu) **4**, Perception **4**, Esquive **1**.
-- **Arme :** Yue (hallebarde).
-- **Passes d'armes par tour :** 4, **1 action** par passe.
+| [[⚙️Métal]] | [[💧Eau]] | [[🌳Bois]] | [[🔥Feu]] | [[🪨Terre]] |
+|:-:|:-:|:-:|:-:|:-:|
+| **5** | **3** | **4** | **1** | **6** |
+
+## ⚖️ Aspects secondaires
+
+- **Chi :** aucun
+- **Souffle vital :** aucun
+- **Défense passive :** 6 + carte (base 9)
+- **Résistance :** 11
+
+## 🎭 Don et Faiblesse
+
+- **Don :** —
+- **Faiblesse :** —
+
+## 📚 Talents
+
+- [[⚙️Qiangshù (Armes d’hast)]] **4**
+- [[🌳Perception]] **4**
+- [[💧Esquive]] **1**
+
+## ⚔️ Manœuvres
+
+—
+
+## ☯️ Taos
+
+—
+
+## 🌑 Pouvoirs
+
 - **Immunités :** Terreur, possession, poison, fatigue, chute.
+- **Passes d'armes par tour :** 4, **1 action** par passe.
+
+## 🧾 Équipement
+
+- Yue (hallebarde)
 
 ## ⚔️ Actions
 

@@ -15,7 +15,7 @@ Ancienne membre des [[_Héros de la légende|Cinq Légendes]] et héroïne deven
 ## 🎭 Situation
 
 - **Origine :** anciennes terres du Zhao
-- **Fonction :** ancienne générale, porteuse d’un sceau de Huò Shé
+- **Fonction :** ancienne générale, porteuse d’un sceau de Huò shé
 - **Faction :** aucune ; liée à ses mortes et à son mausolée
 - **Statut :** Légende morte-vivante / créature surnaturelle unique
 
@@ -35,7 +35,7 @@ Ses mouvements et sa posture rappellent encore la générale qu’elle fut. Lors
 ## 📍 Localisation
 
 - Hante son ancien mausolée, au nord-ouest du Zhao : [[Mausolée de Fu Hao]].
-- Sa colère corrompt les terres alentour ([[Forêt maudite de Fu Hao]]), infestées de spectres et de ses concubines mortes-vivantes.
+- Sa colère corrompt les terres alentour ([[Forêt maudite de Fu Hao]]), infestées de spectres et de ses épouses mortes-vivantes : des femmes promises à des mariages diplomatiques avec les [[🏯Xiongnu]], qu'elle a enlevées.
 
 ## 🔮 Sceau du démon
 
@@ -70,7 +70,7 @@ Confrontation majeure autour de son mausolée, de sa vengeance et de Cœur-de-Mo
 
 ### Acte III
 
-Les conséquences de sa destruction ou de son apaisement affectent directement l’état des sceaux de Huò Shé.
+Les conséquences de sa destruction ou de son apaisement affectent directement l’état des sceaux de Huò shé.
 
 ## 🔒 Secrets
 > [!danger] 🔒 MJ uniquement

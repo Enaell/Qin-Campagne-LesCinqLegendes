@@ -4,21 +4,22 @@ statut: relu
 public: mj
 aventure: commun
 importance: majeur
+faction: []
 ---
 # 🐍 Huò shé
-
-Le Roi Démon Serpent (祸蛇), antagoniste de fond de la préquelle et de la campagne.
 
 > [!danger] MJ uniquement
 > Toute cette note est secrète. Pendant la préquelle, les PJ ignorent jusqu'à la signification de son nom.
 
-## Résumé
+## 📌 Résumé
+
+Le Roi Démon Serpent (祸蛇), antagoniste de fond de la préquelle et de la campagne.
 
 Serpent démoniaque gigantesque (90 m de long, 5 m de haut), incarnation du chaos. Les cinq héros n'ont pas pu le détruire : ils l'ont scellé en se partageant le sceau. Deux siècles plus tard, les sceaux s'affaiblissent et il prépare son retour.
 
 Son organisation, ses objectifs et ses légions : [[🏯Huò shé (Roi Démon Serpent) et ses légions]].
 
-## Histoire
+## 🌳 Histoire
 
 Pourquoi il se trouve dans le monde démoniaque, personne ne le sait vraiment : cela relève de la légende. Il n'en est peut-être jamais sorti. En −481, les héros l'empêchent de franchir la barrière entre les mondes ; faute de pouvoir le tuer, ils le scellent.
 
@@ -46,27 +47,29 @@ Il faut qu'au moins **quatre** soient brisées pour qu'il s'incarne ; avec quatr
 
 La rupture de la première part, celle de Sun WuKong, lui a permis de recommencer à influencer les autres porteurs.
 
-## Façons d'agir
+## 📖 Rôle dans la campagne
+
+### Façons d'agir
 
 - Il intervient rarement en personne : il parle dans les rêves et aux esprits faibles.
 - Il attise les peurs, les désirs, la haine et les ambitions déjà présents.
 - Il peut posséder un corps préparé, comme celui de [[☯️Guo Yun]].
 - Ses alliés humains croient se servir de lui ; il les trahira.
 
-## Serviteurs et relais
-
-- [[👑Sung Cho-Kuan]], son principal instrument pendant la campagne, qui manipule Cheng Jiao et le roi.
-- [[🦊Daji]], démone renarde alliée de Sung Cho-Kuan.
-
-[[☄️Fu Hao]] n'est **pas** à son service : elle est pour lui une cible, à cause du sceau qu'elle porte.
-
-## En jeu
+### En jeu
 
 - Préquelle : [[📊Stats Guo Yun possédé]].
 - Campagne : [[📊Sung Cho-Kuan (Corrompu, Avatar de Huò shé)]].
 - Combat final : [[Combat_Final_Huo_She]], encore à l'état d'ébauche.
 
-## Points à trancher
+## 🤝 Relations
+
+- Sung Cho-Kuan, son principal instrument pendant la campagne, qui manipule Cheng Jiao et le roi.
+- [[🦊Daji]], démone renarde alliée de Sung Cho-Kuan.
+
+Fu Hao n'est **pas** à son service : elle est pour lui une cible, à cause du sceau qu'elle porte.
+
+## ⚠️ Points à trancher
 
 > [!question]
 > - **Sa prison et celle de Sun WuKong** sont-elles liées ? La question est aussi posée dans la préquelle.

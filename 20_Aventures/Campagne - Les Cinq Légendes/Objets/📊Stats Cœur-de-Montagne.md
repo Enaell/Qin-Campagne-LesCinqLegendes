@@ -4,7 +4,9 @@ statut: pret
 public: mj
 aventure: cinq-legendes
 ---
-[[⚙️ChuiShù (Masse d'arme)]]
+# 📊 Stats Cœur-de-Montagne
+
+**Talent d'arme :** [[⚙️ChuiShù (Masse d'arme)]]
 ## 🪨 Statistiques Bonus
 
 - **Bonus d'[[_🪷Aspects]] :** [[🪨Terre]] (+2), [[⚙️Métal]] (+1)

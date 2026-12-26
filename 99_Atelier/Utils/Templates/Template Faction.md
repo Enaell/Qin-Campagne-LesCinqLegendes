@@ -10,6 +10,10 @@ aventure:
 
 %% Deux ou trois phrases : qui sont-ils et que veulent-ils ? %%
 
+## 🧭 Présentation
+
+%% Facultatif : ce qui ne tient pas dans le résumé. %%
+
 ## 👑 Direction
 
 - [[Dirigeant]] : rôle.

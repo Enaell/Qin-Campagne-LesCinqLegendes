@@ -124,11 +124,7 @@ Yuan Shu laisse quelques instants aux PJ pour observer la jeune femme ou éventu
 
 ### 📖 À lire aux PJ — Yuan Shu
 
-> « Vous devez probablement vous demander pourquoi je vous ai fait venir sans vous révéler la nature exacte de votre mission.
->
-> Je pourrais envoyer des soldats. J'en possède encore suffisamment pour entourer une personne importante de plusieurs dizaines de lances et faire savoir à toute la frontière que le Zhao déplace quelqu'un qu'il juge précieux.
->
-> Ce n'est précisément pas ce dont j'ai besoin.
+> « Vous devez probablement vous demander pourquoi je vous ai fait venir sans vous révéler la nature exacte de votre mission. Je pourrais envoyer des soldats : j'en possède encore suffisamment pour entourer une personne importante de plusieurs dizaines de lances et faire savoir à toute la frontière que le Zhao déplace quelqu'un qu'il juge précieux, mais ce n'est précisément pas ce dont j'ai besoin.
 >
 > Vous avez chacun montré que vous pouviez vous débrouiller loin des routes sûres, prendre des décisions sans attendre les ordres d'un supérieur et, surtout, accomplir une tâche sans qu'une compagnie entière de soldats ne vous précède d'une journée.
 >
@@ -238,11 +234,7 @@ Il conseille néanmoins aux PJ capables de traiter avec les esprits de ne pas co
 
 # 4. 🤝 Mandat diplomatique
 
-Yuan Shu ne demande pas aux PJ de construire un traité entièrement nouveau.
-
-L'essentiel a déjà été négocié avec les représentants de [[👑Chagok]].
-
-En revanche, plusieurs éléments doivent encore être finalisés.
+Yuan Shu ne demande pas aux PJ de construire un traité entièrement nouveau. L'essentiel a déjà été négocié avec les représentants de [[👑Chagok]]. En revanche, plusieurs éléments doivent encore être finalisés.
 
 ## 🎯 Priorité absolue de Yuan Shu
 
@@ -309,11 +301,7 @@ Yuan Shu montre directement sur la grande carte de la commanderie la région qu'
 
 ## 💰 Tribut
 
-Yuan Shu préférerait **ne verser aucun tribut régulier**.
-
-Un tribut permanent pourrait être interprété comme une reconnaissance de dépendance du Zhao envers Chagok.
-
-Il autorise néanmoins les PJ à en proposer un si les négociations risquent autrement d'échouer.
+Yuan Shu préférerait **ne verser aucun tribut régulier**. Un tribut permanent pourrait être interprété comme une reconnaissance de dépendance du Zhao envers Chagok. Il autorise néanmoins les PJ à en proposer un si les négociations risquent autrement d'échouer.
 
 ### Proposition de base
 
@@ -411,9 +399,7 @@ Les PJ peuvent demander raisonnablement du matériel supplémentaire.
 
 ### 🧭 Gestion proposée
 
-Il n'est pas nécessaire de transformer cette ouverture en longue séance d'achats.
-
-Tout équipement **courant et logiquement nécessaire à une mission officielle** peut être accordé.
+Il n'est pas nécessaire de transformer cette ouverture en longue séance d'achats. Tout équipement **courant et logiquement nécessaire à une mission officielle** peut être accordé.
 
 Un objet :
 
@@ -430,7 +416,7 @@ nécessite en revanche une justification ou une négociation avec Yuan Shu.
 
 Après le briefing, Hua Mingyue ne reste pas silencieuse.
 
-### 📖 À lire aux PJ — Hua Mingyue
+## 📖 À lire aux PJ — Hua Mingyue
 
 > La princesse attend que Yuan Shu termine avant de se tourner vers vous.
 >
@@ -525,17 +511,11 @@ Lorsque les questions sont terminées, Yuan Shu fait apporter les documents offi
 
 Avant que les PJ quittent la salle :
 
-### 📖 À lire aux PJ — Dernier avertissement de Yuan Shu
+## 📖 À lire aux PJ — Dernier avertissement de Yuan Shu
 
-> « Une dernière chose.
+> « Une dernière chose : ne cherchez pas à gagner chaque négociation. Si vous revenez en m'expliquant que vous avez économisé cent taels mais déclenché une guerre avec les Xiongnu, je ne serai pas impressionné par votre talent pour les affaires.
 >
-> Ne cherchez pas à gagner chaque négociation.
->
-> Si vous revenez en m'expliquant que vous avez économisé cent taels mais déclenché une guerre avec les Xiongnu, je ne serai pas impressionné par votre talent pour les affaires.
->
-> Ramenez-moi un traité.
->
-> Le reste, nous trouverons toujours un moyen de le payer. »
+> Ramenez-moi un traité. Le reste, nous trouverons toujours un moyen de le payer. »
 
 [[🎭Hua Mingyue]] rejoint ensuite officiellement le groupe.
 

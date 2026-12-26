@@ -4,7 +4,7 @@ statut: relu
 public: mj
 aventure: prequelle
 ---
-# ⚔️ 05 — Combat dans la prison de Sun Wukong
+# ⚔️ 05 — Combat dans la prison de Sun WuKong
 
 ## 📌 Résumé
 
@@ -103,19 +103,19 @@ Noter **R = 0 / 1 / 2 / 3**, le nombre d'étapes de canalisation achevées. Ce c
 | **R0 — Préparatifs** | Insignes allumés séparément, Cercle encore indépendant | Aucune autorité sur Sun. |
 | **R1 — Souffle capté** | Les sceaux aspirent une part de son Chi ; la pierre vibre | Le Cercle devient plus difficile à enlever, mais peut être interrompu. |
 | **R2 — Autorité reliée** | Une ligne court du sceau de Guo Yun jusqu'au front de Sun | Un premier refus provoque douleur et spasmes ; Sun peut encore parler et résister. |
-| **R3 — Contrainte établie** | Le Cercle se resserre spirituellement ; les trois lignes battent ensemble | Huò Shé peut, à l'action suivante de Guo Yun, tenter un **ordre précis**. Sun reste conscient et résiste. |
+| **R3 — Contrainte établie** | Le Cercle se resserre spirituellement ; les trois lignes battent ensemble | Huò shé peut, à l'action suivante de Guo Yun, tenter un **ordre précis**. Sun reste conscient et résiste. |
 
 ### 🎲 Action de Guo Yun : Canalisation corrompue
 
 **Une action entière**, entreprise depuis l'aire rituelle sur la rive du fond. Faire un Test de **🪨 Terre + Canalisation corrompue** : **5 + 5** en formes I–II, **5 + 6** en forme III, contre **SR 6 + carte MJ** selon les Tests habituels de la table. Sur une réussite, augmenter **R de 1** et décrire le signe de la ligne correspondante. Sur un échec, R ne monte pas ; les sceaux crépitent et offrent un indice sur la liaison mise en tension.
 
-Guo Yun **choisit** cette action au lieu de mordre, de saisir un PJ, d'utiliser Possession brève, de poser le Cercle, de poursuivre le bâton ou d'employer une autre attaque. Une mue n'avance pas R d'elle-même. Si un ancrage nécessaire est momentanément neutralisé, il ne peut pas progresser jusqu'à ce qu'il soit rétabli. S'il est rompu définitivement, Huò Shé doit trouver une solution nouvelle : le rituel de cette scène est hors d'état de fonctionner.
+Guo Yun **choisit** cette action au lieu de mordre, de saisir un PJ, d'utiliser Possession brève, de poser le Cercle, de poursuivre le bâton ou d'employer une autre attaque. Une mue n'avance pas R d'elle-même. Si un ancrage nécessaire est momentanément neutralisé, il ne peut pas progresser jusqu'à ce qu'il soit rétabli. S'il est rompu définitivement, Huò shé doit trouver une solution nouvelle : le rituel de cette scène est hors d'état de fonctionner.
 
 ### 🔀 Avant et après R3
 
 Il faut encore **placer le Cercle physiquement** sur la tête de Sun ; Guo Yun doit être à portée et y consacrer une action contestable. Si le bâton a été tenu loin de l'aire du fond, la pose du Cercle ne lance rien. Une fois Sun éveillé, éloigner le bâton ne le rend pas inconscient et ne remet pas R à 0 : pour interrompre la contrainte, agir sur le Cercle, les liaisons, Guo Yun ou les ancrages.
 
-À **R3**, Huò Shé n'obtient pas immédiatement la venue dans le monde des hommes : Sun est toujours fusionné à la montagne. Une nouvelle action de Guo Yun permet de formuler un ordre limité, par exemple forcer Sun à affaiblir une protection céleste. **Au premier ordre**, Sun résiste ; le Cercle lui inflige une douleur visible et l'empêche de venir en aide aux PJ pendant un tour. Si Guo Yun peut consacrer **une seconde action d'ordre** sans que les PJ aient rompu ou abaissé le lien, Sun cède une partie d'un sceau de la montagne sous la contrainte : la brèche s'élargit et un Taotiè d'élite peut franchir le seuil au prochain battement, même si une élite avait déjà été vaincue. Huò Shé ne peut toujours pas traverser lui-même ni sortir Sun de la roche. Si le lien demeure après le combat, il conserve cet avantage dangereux pour la suite.
+À **R3**, Huò shé n'obtient pas immédiatement la venue dans le monde des hommes : Sun est toujours fusionné à la montagne. Une nouvelle action de Guo Yun permet de formuler un ordre limité, par exemple forcer Sun à affaiblir une protection céleste. **Au premier ordre**, Sun résiste ; le Cercle lui inflige une douleur visible et l'empêche de venir en aide aux PJ pendant un tour. Si Guo Yun peut consacrer **une seconde action d'ordre** sans que les PJ aient rompu ou abaissé le lien, Sun cède une partie d'un sceau de la montagne sous la contrainte : la brèche s'élargit et un Taotiè d'élite peut franchir le seuil au prochain battement, même si une élite avait déjà été vaincue. Huò shé ne peut toujours pas traverser lui-même ni sortir Sun de la roche. Si le lien demeure après le combat, il conserve cet avantage dangereux pour la suite.
 
 ### 🔎 Comment les PJ ralentissent R
 
@@ -143,7 +143,7 @@ Il faut encore **placer le Cercle physiquement** sur la tête de Sun ; Guo Yun d
 |---|---|---|---|
 | **Ancrage du Gardien** — stèle de soie et bronze, rive du fond, près de Guo | Couvrir ou inverser son signe, **1 action, Terre + Taoïsme ou Exorcisme, SR 4 + carte MJ** ; inerte jusqu'au prochain tour de Guo | **8 dégâts effectifs**, protection **2**, Défense **8** ; ou **2 réussites rituelles SR 5 + carte MJ** | Coupe l'autorité de Guo sur le Cercle : R ne progresse plus ; s'il est rompu, R tombe à 0 et la contrainte de cette scène cesse. |
 | **Ancrage de la Prison** — pierre portant les sceaux originels, rive du fond, au pied de Sun | Détourner le flux, **1 action, Terre + Exorcisme ou Taoïsme, SR 5 + carte MJ** ; inerte un tour | **12 dégâts effectifs**, protection **3**, Défense **9** ; ou **2 réussites rituelles SR 5 + carte MJ** | Prive le Cercle de sa source : R cesse et revient à 0 si rompu. Une destruction par la force fissure davantage la prison et provoque des éclats ; l'inversion rituelle évite cette secousse. |
-| **Ancrage du Seuil** — point de bronze et soie sur la rive du fond, lié aux glyphes près du portail | Court-circuiter l'une des extrémités, **1 action, Terre + Exorcisme/Taoïsme ou Bois + Calligraphie, SR 4 + carte MJ** ; aucune arrivée au prochain battement et R ne progresse pas jusqu'au tour suivant de Guo Yun | **8 dégâts effectifs**, protection **1**, Défense **8** ; ou **2 réussites rituelles SR 5 + carte MJ**, depuis l'ancrage ou ses glyphes | Rompt le lien du royaume démoniaque : portail fermé définitivement pour cette scène ; Huò Shé ne peut plus acheminer ses ordres au Cercle par ce dispositif ; R revient à 0. |
+| **Ancrage du Seuil** — point de bronze et soie sur la rive du fond, lié aux glyphes près du portail | Court-circuiter l'une des extrémités, **1 action, Terre + Exorcisme/Taoïsme ou Bois + Calligraphie, SR 4 + carte MJ** ; aucune arrivée au prochain battement et R ne progresse pas jusqu'au tour suivant de Guo Yun | **8 dégâts effectifs**, protection **1**, Défense **8** ; ou **2 réussites rituelles SR 5 + carte MJ**, depuis l'ancrage ou ses glyphes | Rompt le lien du royaume démoniaque : portail fermé définitivement pour cette scène ; Huò shé ne peut plus acheminer ses ordres au Cercle par ce dispositif ; R revient à 0. |
 | **Sceau de commandement** — porté par Guo Yun ou là où les PJ l'ont réellement laissé | Le subtiliser, le coincer ou le couvrir d'un contre-sceau : Guo doit consacrer une action à le récupérer ou le dégager | Au contact, **attaque ciblée contre Défense passive de sa forme + 2**, puis **3 dégâts effectifs à l'objet** ; ou **1 réussite d'Exorcisme SR 5 + carte MJ** appliquée directement | Une fois brisé, Guo perd son autorité reconnue : R tombe à 0 et ne peut plus progresser. Sa possession continue éventuellement, mais son exorcisme devient plus accessible. |
 | **Cercle de Contrainte** — d'abord objet mobile, puis front de Sun | Avant la pose : le garder hors de portée. Après la pose : couper temporairement une liaison ou poser un contre-sceau ; R est figé | Après avoir neutralisé **au moins une liaison**, le retirer avec une action au contact de Sun ; ou, pour le briser, **10 dégâts effectifs à l'anneau**, protection **3**, Défense **10**, avec une arme capable d'affecter un artefact céleste | Retiré ou brisé, le rituel s'arrête, R retombe à 0. Un arrachage alors que toutes les liaisons brûlent encore exige une action dangereuse et inflige une douleur grave à Sun ; annoncer ce risque. |
 | **Portail** — rive de l'escalier | Les glyphes du Seuil peuvent suspendre une arrivée ; des PJ peuvent protéger l'escalier pendant ce temps | **2 réussites d'Exorcisme SR 5 + carte MJ** sur la brèche, ou rupture de l'Ancrage du Seuil | Les arrivées cessent. Fermer directement la brèche laisse l'Ancrage du Seuil utilisable : Guo peut tenter de la rouvrir en dépensant une action, sauf si ses glyphes sont ensuite scellés. |
@@ -151,7 +151,7 @@ Il faut encore **placer le Cercle physiquement** sur la tête de Sun ; Guo Yun d
 ### 🧭 Application sans ambiguïté
 
 - **Une seule action, un seul effet principal.** Un PJ qui casse un ancrage ne touche pas automatiquement Guo Yun en plus. Les conséquences propres à l'ancrage s'appliquent immédiatement.
-- **Rupture du Seuil :** coupe simultanément le portail et la voie par laquelle Huò Shé détourne le commandement. Les démons déjà passés demeurent dans la salle ou dans l'escalier.
+- **Rupture du Seuil :** coupe simultanément le portail et la voie par laquelle Huò shé détourne le commandement. Les démons déjà passés demeurent dans la salle ou dans l'escalier.
 - **Rupture du Gardien ou du sceau :** empêche l'asservissement, mais **ne ferme pas le portail** ; la rive d'entrée reste à défendre.
 - **Rupture de la Prison :** stoppe l'asservissement et aggrave matériellement les fissures autour de Sun. Si le bâton ne l'a jamais éveillé, la pierre est endommagée mais cela **ne déclenche pas à elle seule son réveil**.
 - **Récupérer le Cercle :** aucun ancrage ne peut le placer à distance. Un démon doit le porter jusqu'à la paroi ou Guo Yun doit l'atteindre lui-même.
@@ -261,7 +261,7 @@ La plupart des idées coûtent **une action lorsque le personnage agit sous la p
 
 ---
 
-# 🐒 V — Sun Wukong et le vrai Guo Yun
+# 🐒 V — Sun WuKong et le vrai Guo Yun
 
 ## 8. Sun, encore dans la roche
 
@@ -273,7 +273,7 @@ Après **deux succès importants des PJ** contre la contrainte ou ses liaisons, 
 
 Guo Yun peut brièvement émerger lorsque les PJ l'interpellent, brisent une liaison ou appliquent un talisman réparé. Montrer sa résistance par un geste précis : la main lâche le Cercle, sa queue se déplace hors du pont, il prononce le nom d'un ancrage ou il retarde une action de canalisation. Une prise de conscience obtenue avant le combat, dans [[04 - Retour à la Montagne des Cinq Éléments]], donne au moins **une telle ouverture sans Test supplémentaire**.
 
-S'il est sauvé, ses blessures sont réelles. S'il est vaincu par des coups mortels, les PJ ont stoppé son corps démoniaque mais n'ont pas automatiquement sauvé l'homme. La voix de Huò Shé peut reculer vers la brèche encore ouverte ; tant que les PJ n'ont pas traité celle-ci, leur tâche n'est pas terminée.
+S'il est sauvé, ses blessures sont réelles. S'il est vaincu par des coups mortels, les PJ ont stoppé son corps démoniaque mais n'ont pas automatiquement sauvé l'homme. La voix de Huò shé peut reculer vers la brèche encore ouverte ; tant que les PJ n'ont pas traité celle-ci, leur tâche n'est pas terminée.
 
 ---
 
@@ -298,7 +298,7 @@ S'il est sauvé, ses blessures sont réelles. S'il est vaincu par des coups mort
 1. **Début :** Guo Yun emploie sa forme I ; un entier fragile et une tête fragile sortent. Les PJ voient le Cercle, le sceau et les lignes actives.
 2. **Premier échange :** Fu Hao retient un entier au pont ; une tête volante contourne, ou un démon choisit l'escalier. Guo Yun décide s'il pose le Cercle, canalise ou se défend.
 3. **Pression :** forme II lorsque sa première tentative est contrariée ; ses objets tombent et ouvrent des possibilités aux PJ. Le battement suivant du portail est annoncé.
-4. **Décision :** les PJ coupent un lien, ferment la brèche ou protègent le temple ; Guo Yun passe à sa forme finale si Huò Shé doit employer davantage de puissance.
+4. **Décision :** les PJ coupent un lien, ferment la brèche ou protègent le temple ; Guo Yun passe à sa forme finale si Huò shé doit employer davantage de puissance.
 5. **Issue :** résoudre séparément le Cercle, Guo Yun et les Taotiè déjà passés, puis revenir à l'épilogue du fichier 04.
 
 > [!tip] 💡 Ajuster la difficulté sans retirer les enjeux

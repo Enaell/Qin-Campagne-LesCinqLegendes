@@ -4,7 +4,9 @@ statut: pret
 public: mj
 aventure: prequelle
 ---
-[[⚙️Daoshù (Poignard)]] ou [[⚙️Armes improvisées]]
+# 📊 Stats Ailes Ecarlates - OneShot
+
+**Talent d'arme :** [[⚙️Daoshù (Poignard)]] ou [[⚙️Armes improvisées]]
 
 ## ⚙️ Statistiques Bonus
 

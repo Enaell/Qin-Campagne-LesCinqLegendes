@@ -992,16 +992,16 @@ Cette phase est facultative à ce moment du scénario. Elle peut servir :
 > Ne pas obliger les PJ à affronter Fu Hao avant de rencontrer Chagok. Ils peuvent comprendre la nature de la malédiction grâce à la fresque, à la survivante et à la chamane, puis revenir mieux préparés.
 
  Toute cette scène est décrite en détail dans le scénario :
-### [[Mission - Le Mausolée de Fu Hao]]
+## [[Mission - Le Mausolée de Fu Hao]]
 
-### ⚠️ Rencontrer Fu Hao
+## ⚠️ Rencontrer Fu Hao
 
 Fu Hao croit que les PJ servent l'homme qui l'a trahie ou sa descendance. Elle peut les provoquer, les accuser puis les attaquer. Elle combat avec [[🔱Cœur-de-Montagne]], mais reste liée au mausolée et ne peut pas les poursuivre hors de la caverne.
 
 > [!danger] 🔒 MJ uniquement
 > A ce stade, Les PJ ne peuvent pas la vaincre définitivement. Ils doivent pouvoir fuir ou partir après avoir recueilli des informations. La piste de [[👑Cheng Jiao]], descendant de la lignée qui porte la faute de son ancien amant, offre une future manière d'affronter sa vengeance ou de la conduire vers une résolution.
 
-### 🎁 Ce qu'une reconnaissance peut apporter
+## 🎁 Ce qu'une reconnaissance peut apporter
 
 - connaissance de l'obscurité et du terrain ;
 - nombre approximatif de revenantes ;
@@ -1010,7 +1010,7 @@ Fu Hao croit que les PJ servent l'homme qui l'a trahie ou sa descendance. Elle p
 - voie d'entrée et de sortie repérée ;
 - possibilité de préparer torches, talismans et stratégie avant de revenir.
 
-### ➡️ Sorties de scène
+## ➡️ Sorties de scène
 
 Les PJ peuvent ressortir par le boyau des mariées, revenir par la caverne ou fuir vers la forêt. S'ils ont retrouvé Hua Mingyue, leur priorité naturelle redevient Sargaï et la rencontre avec Chagok.
 
@@ -1636,20 +1636,20 @@ Le butin et les récompenses mécaniques doivent rester secondaires par rapport 
 - les PJ disposent d'un contact à L'Hospitalité des Steppes ;
 - Quzhi devient leur destination logique.
 
-### ✅ Issue favorable
+## ✅ Issue favorable
 
 - la lettre de Cheng Jiao est présentée ;
 - Chagok disculpe publiquement le Zhao ;
 - le mariage avec Sargaï est accepté ou préparé ;
 - les PJ partent avec le soutien de Sargaï et un mandat clair.
 
-### ⚠️ Issue intermédiaire
+## ⚠️ Issue intermédiaire
 
 - Chagok croit Sargaï mais juge les preuves insuffisantes ;
 - l'alliance est suspendue ;
 - les PJ disposent d'un délai pour capturer un responsable ou confirmer l'origine de la lettre.
 
-### ❌ Issue défavorable mais jouable
+## ❌ Issue défavorable mais jouable
 
 - Hua Mingyue reste captive, les preuves sont perdues ou Sargaï n'a pas survécu ;
 - les cavaliers xiongnu se préparent à marcher vers Yanshan ;

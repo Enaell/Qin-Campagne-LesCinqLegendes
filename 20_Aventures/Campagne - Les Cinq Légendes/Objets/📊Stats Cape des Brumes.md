@@ -4,6 +4,8 @@ statut: pret
 public: mj
 aventure: cinq-legendes
 ---
+# 📊 Stats Cape des Brumes
+
 ## 💧 Statistiques Bonus
 
 - **Bonus d'[[_🪷Aspects]] :** [[💧Eau]] (+2), [[🌳Bois]] (+1)

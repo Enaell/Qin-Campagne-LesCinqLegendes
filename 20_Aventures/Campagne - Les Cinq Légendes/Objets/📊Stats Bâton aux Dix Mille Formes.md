@@ -4,7 +4,9 @@ statut: pret
 public: mj
 aventure: cinq-legendes
 ---
-[[⚙️Bàngshù (Bâton)]]
+# 📊 Stats Bâton aux Dix Mille Formes
+
+**Talent d'arme :** [[⚙️Bàngshù (Bâton)]]
 ## 🌳 Statistiques Bonus
 
 - **Bonus d'[[_🪷Aspects]] :** [[🌳Bois]] (+2), [[🔥Feu]] (+1)
@@ -16,7 +18,7 @@ aventure: cinq-legendes
 
 ## ✨ Pouvoirs
 
-### 🪨 Poids des Cinq Montagnes — 4 Chi — Attaque**
+### 🪨 Poids des Cinq Montagnes — 4 Chi — Attaque
 
 Au dernier instant, le bâton acquiert un poids colossal.
 Le porteur effectue une attaque normale avec [[⚙️Bàngshù (Bâton)]].
@@ -62,7 +64,7 @@ _Effet secondaire : le bâton s'allonge sous les pieds du porteur et le projette
 
 ---
 
-## 🌊 Le Pilier qui stabilise les Mers — 9 Chi — Pouvoir majeur
+### 🌊 Le Pilier qui stabilise les Mers — 9 Chi — Pouvoir majeur
 
 Le porteur révèle momentanément une fraction de la véritable taille du Bâton aux Dix Mille Formes.
 

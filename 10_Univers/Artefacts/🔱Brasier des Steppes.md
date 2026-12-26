@@ -16,7 +16,7 @@ Arme des plaines, symbole de la fureur de Wei Song, **Le Brasier des Steppes** e
 ---
 ### 📍 Localisation
 
-Conservé par les [[🏯Xiongnu]], **Le Brasier des Steppes** est transmis de Chanyu en Chanyu et trône au-dessus du siège du chef suprême.  
+Conservé par les [[🏯Xiongnu]], **Le Brasier des Steppes** est transmis de Chanyu en Chanyu et trône au-dessus du siège du chef suprême. Retrouvé au Refuge par les héros pendant la préquelle, il appartient à Wei Song jusqu'à sa mort ; les premiers rois du Zhao l'offrent ensuite en cadeau aux Xiongnu.  
 Les PJs ne pourront l’obtenir qu’en gage d’alliance entre le [[🏯Zhao]] et les [[🏯Xiongnu]], ou en réalisant un acte héroïque assez grand pour être reconnu par le Chanyu lui-même.
 
 ---

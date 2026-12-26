@@ -25,7 +25,7 @@ Déclamant ses vers sur les routes, il façonna un art martial unique, **imprév
 
 Jamais pris au sérieux par les seigneurs, il resta un **vagabond des auberges et des bordels**, laissant derrière lui des enfants illégitimes et des poèmes oubliés.
 
-Après son combat contre **Huò Shé**, il continua à errer, **gardant le lien entre tous les héros**, seul véritable trait d’union entre les cinq légendes.
+Après son combat contre **Huò shé**, il continua à errer, **gardant le lien entre tous les héros**, seul véritable trait d’union entre les cinq légendes.
 
 Lorsque Fu Hao sombra dans la malédiction, Sima Zian prit sur lui d’accomplir les rituels funéraires. Il scella son corps sous un tertre secret, puis se retira du monde.  
 Pourtant, des rumeurs affirment qu’il visita encore sa tombe, **guidé par un attachement tragique à son ancienne camarade**.

@@ -122,17 +122,17 @@ Répartir plusieurs lanternes, employer une lumière magique ou préparer le ter
 
 ---
 
-# 📍 Zones détaillées
+## 📍 Zones détaillées
 
-## 1. La caverne du lac
+### 1. La caverne du lac
 
-### 👁️ Description
+#### 👁️ Description
 
 > Une vaste grotte s'ouvre autour d'un lac noir alimenté par une cascade. De petits poissons lumineux se déplacent sous la surface et projettent des reflets bleus sur les fougères pâles accrochées aux rochers.
 >
 > Un passage étroit suit la paroi jusqu'au rideau d'eau. Au-dessus, très loin, une ouverture laisse tomber une faible lumière venue de l'extérieur.
 
-### Éléments remarquables
+#### Éléments remarquables
 
 - le chemin longeant le lac devient glissant près de la cascade ;
 - l'eau est froide mais potable loin des zones stagnantes ;
@@ -140,7 +140,7 @@ Répartir plusieurs lanternes, employer une lumière magique ou préparer le ter
 - Presque invisible depuis le bas, l'ouverture supérieure par laquelle coule la cascade rejoint le tertre central.
 - des traces de pieds nus apparaissent parfois dans la vase puis s'arrêtent brusquement.
 
-### Usage en jeu
+#### Usage en jeu
 
 - point de rassemblement avant d'entrer ;
 - lieu de retraite ;
@@ -150,7 +150,7 @@ Répartir plusieurs lanternes, employer une lumière magique ou préparer le ter
 
 ---
 
-## 2. La porte des Bagua
+### 2. La porte des Bagua
 
 Derrière la cascade se trouve une cavité volontairement creusée dans la roche. Huit emplacements rectangulaires entourent cette inscription :
 
@@ -162,27 +162,27 @@ Huit tablettes gravées des trigrammes du Bagua ouvrent un pan de mur lorsqu'ell
 
 Le mécanisme est décrit dans [[Mission - Le Mausolée de Fu Hao#7. La porte des Bagua]].
 
-### Fonction ancienne
+#### Fonction ancienne
 
 La porte obligeait les officiants à reconnaître l'équilibre du Yin et du Yang avant d'entrer dans un lieu dominé par un esprit instable. Elle servait également à ralentir les profanateurs.
 
-### Passage de secours
+#### Passage de secours
 
 Une escalade près de la cascade permet de rejoindre un boyau plus haut. Cette voie est plus physique, mais empêche l'énigme de bloquer toute progression.
 
 ---
 
-## 3. Le tunnel des avertissements
+### 3. Le tunnel des avertissements
 
 Le couloir suivant la porte est assez étroit pour imposer une progression en file.
 
-### Gravures
+#### Gravures
 
 Les premières scènes montrent des prêtres portant des torches. Plus loin, ils éteignent leurs flammes, avancent les mains tendues et se couvrent les yeux devant une femme en armure.
 
 Avant Quzhi, ces images suggèrent seulement que la lumière se comporte étrangement. Après Quzhi, elles peuvent être comprises comme des consignes destinées à ne pas attirer immédiatement l'attention de Fu Hao.
 
-### Signes de corruption
+#### Signes de corruption
 
 - talismans noircis ;
 - cordons rituels rompus ;
@@ -192,19 +192,19 @@ Avant Quzhi, ces images suggèrent seulement que la lumière se comporte étrang
 
 ---
 
-## 4. La grande caverne
+### 4. La grande caverne
 
-### 📖 Première impression
+#### 📖 Première impression
 
 > L'étroit passage laisse place à une immensité bleutée. Une enceinte de pierre se dessine au centre de la caverne. Derrière son mur bas se dressent les toits recourbés d'un temple taoïste, intacts par endroits, effondrés à d'autres.
 >
 > Aucune présence vivante ne se manifeste. Le silence paraît pourtant habité, comme si le lieu entier retenait son souffle.
 
-### Dimensions perçues
+#### Dimensions perçues
 
 Les limites de la caverne sont difficiles à discerner. Le temple peut être traversé en quelques minutes sans opposition, mais l'obscurité, les détours et les manifestations donnent l'impression d'un espace beaucoup plus vaste.
 
-### Terrain
+#### Terrain
 
 - zones de dalles régulières dans l'enceinte ;
 - roche brute autour du temple ;
@@ -214,11 +214,11 @@ Les limites de la caverne sont difficiles à discerner. Le temple peut être tra
 
 ---
 
-## 5. L'enceinte et la cour
+### 5. L'enceinte et la cour
 
 Un mur bas entoure le temple. Sa porte principale reste entrouverte et deux statues taoïstes décapitées la gardent.
 
-### Dans la cour
+#### Dans la cour
 
 - braseros remplis de cendres compactes ;
 - cloches rituelles verdies ;
@@ -226,7 +226,7 @@ Un mur bas entoure le temple. Sa porte principale reste entrouverte et deux stat
 - pierres portant les traces d'anciens talismans ;
 - rainures destinées à canaliser l'eau autour du sanctuaire.
 
-### Manifestations possibles
+#### Manifestations possibles
 
 - une cloche tinte lorsqu'un PJ ment ;
 - le bassin reflète le temple tel qu'il était autrefois ;
@@ -237,11 +237,11 @@ Ces phénomènes installent la tension. Ils ne doivent pas tous déclencher un c
 
 ---
 
-## 6. La galerie des fresques
+### 6. La galerie des fresques
 
 La galerie court autour de la cour et relie les deux ailes au sanctuaire.
 
-### État des œuvres
+#### État des œuvres
 
 Les peintures sont remarquablement conservées, sauf à des endroits précis :
 
@@ -250,7 +250,7 @@ Les peintures sont remarquablement conservées, sauf à des endroits précis :
 - plusieurs emblèmes des Cinq Légendes ont été recouverts ;
 - les dernières lignes de certaines inscriptions ont été arrachées.
 
-### Récit visible
+#### Récit visible
 
 1. cinq héros affrontent une grande menace ;
 2. une femme guerrière et un homme se rapprochent ;
@@ -262,21 +262,21 @@ Les peintures sont remarquablement conservées, sauf à des endroits précis :
 8. son corps est transféré sous les trois tertres ;
 9. des prêtres lient son esprit au temple.
 
-### Lecture avant Quzhi
+#### Lecture avant Quzhi
 
 Les scènes permettent de comprendre la succession générale, mais pas l'identité des protagonistes ni les responsabilités précises. Le récit officiel peut même faire passer la femme pour l'unique traîtresse.
 
-### Lecture après Quzhi
+#### Lecture après Quzhi
 
 Les archives permettent d'identifier Fu Hao, Shen Tai et les symboles des Cinq Légendes. Les PJ comprennent alors que les mutilations servaient autant à protéger le secret qu'à empêcher qu'un exorciste puisse employer le vrai nom de Fu Hao.
 
 ---
 
-## 7. Les ailes des épouses
+### 7. Les ailes des épouses
 
 Deux bâtiments symétriques encadrent la cour. Chacun contient cinq femmes vêtues comme des mariées.
 
-### Apparence
+#### Apparence
 
 - beauté intacte malgré l'ancienneté de certaines parures ;
 - peau glacée ;
@@ -285,7 +285,7 @@ Deux bâtiments symétriques encadrent la cour. Chacun contient cinq femmes vêt
 - voile relevé ;
 - bijoux provenant d'époques et de royaumes différents.
 
-### Mobilier
+#### Mobilier
 
 - lits bas jamais utilisés ;
 - coffres de vêtements nuptiaux ;
@@ -293,7 +293,7 @@ Deux bâtiments symétriques encadrent la cour. Chacun contient cinq femmes vêt
 - peignes, épingles et rubans ;
 - tablettes portant des noms parfois lisibles.
 
-### Comportement
+#### Comportement
 
 Elles restent immobiles tant qu'elles ne sont pas appelées ou profanées. Lorsqu'elles s'éveillent, elles abaissent leur voile avant de se lever.
 
@@ -301,11 +301,11 @@ Présenter leurs statistiques grâce à [[Épouse de Fu Hao - Revenante nuptiale
 
 ---
 
-## 8. La chambre de préparation
+### 8. La chambre de préparation
 
 Cette pièce servait autrefois aux purifications précédant les rites du temple. Fu Hao et ses servantes l'utilisent désormais pour préparer les femmes enlevées.
 
-### Contenu
+#### Contenu
 
 - bassin de pierre rempli d'une eau extrêmement froide ;
 - vêtements nuptiaux soigneusement pliés ;
@@ -313,27 +313,27 @@ Cette pièce servait autrefois aux purifications précédant les rites du temple
 - cordons de soie permettant d'immobiliser sans blesser ;
 - autel secondaire tourné vers le sanctuaire.
 
-### Une captive récente
+#### Une captive récente
 
 Une victime vivante, notamment Hua Mingyue, est engourdie et maintenue par des fils spirituels presque invisibles. Elle n'est pas immédiatement transformée. Cette attente donne aux PJ une véritable possibilité de sauvetage.
 
-### Sortie discrète
+#### Sortie discrète
 
 Une galerie de service rejoint le boyau des revenantes. Elle constitue la meilleure voie de fuite après un sauvetage.
 
 ---
 
-## 9. Le sanctuaire intérieur
+### 9. Le sanctuaire intérieur
 
 Le bâtiment le plus profond est plus ancien que les ailes. Ses portes portent des traces de coups venant de l'intérieur.
 
-### 📖 À lire aux PJ
+#### 📖 À lire aux PJ
 
 > Les piliers du sanctuaire sont couverts de bandelettes décolorées. Certaines pendent encore au plafond ; d'autres ont été arrachées puis piétinées jusqu'à se confondre avec la poussière.
 >
 > Au fond, devant un autel fendu, une femme en armure se tient auprès d'une masse de guerre aux proportions impressionnantes. Derrière elle, une porte de bronze sans poignée est couverte de centaines de caractères rituels.
 
-### Éléments du sanctuaire
+#### Éléments du sanctuaire
 
 - espace dégagé favorable aux larges mouvements de Cœur-de-Montagne ;
 - piliers pouvant s'effondrer sous les chocs ;
@@ -341,7 +341,7 @@ Le bâtiment le plus profond est plus ancien que les ailes. Ses portes portent d
 - porte de bronze séparant le temple de la chambre funéraire ;
 - galeries latérales par lesquelles arrivent les revenantes.
 
-### Influence de Fu Hao
+#### Influence de Fu Hao
 
 Plus elle se met en colère :
 
@@ -354,11 +354,11 @@ Le combat et ses variantes sont développés dans [[Combat_Fu_Hao]].
 
 ---
 
-## 10. La chambre funéraire scellée
+### 10. La chambre funéraire scellée
 
 Cette salle se trouve derrière la porte de bronze. Elle contient l'ancrage matériel du domaine : le tombeau, les restes des rites et les objets déposés lors du transfert de Fu Hao.
 
-### Accès
+#### Accès
 
 La porte ne s'ouvre pas simplement avec de la force. Elle réagit :
 
@@ -369,7 +369,7 @@ La porte ne s'ouvre pas simplement avec de la force. Elle réagit :
 
 Avant Quzhi, les PJ peuvent entrevoir ou atteindre cette chambre après une victoire temporaire, mais ils ne comprennent pas encore tout ce qu'ils observent.
 
-### Contenu suggéré
+#### Contenu suggéré
 
 - sarcophage de pierre sans nom apparent ;
 - armure cérémonielle endommagée ;
@@ -383,7 +383,7 @@ Avant Quzhi, les PJ peuvent entrevoir ou atteindre cette chambre après une vict
 
 ---
 
-# 👥 Habitants et présences
+## 👥 Habitants et présences
 
 | Présence                                  | Zone habituelle                     | Intention                                                              |
 | ----------------------------------------- | ----------------------------------- | ---------------------------------------------------------------------- |
@@ -395,9 +395,9 @@ Avant Quzhi, les PJ peuvent entrevoir ou atteindre cette chambre après une vict
 
 ---
 
-# 🔎 Indices disponibles
+## 🔎 Indices disponibles
 
-## Sans test
+### Sans test
 
 - le temple fut construit pour contenir quelque chose ;
 - les femmes des ailes proviennent d'époques différentes ;
@@ -405,7 +405,7 @@ Avant Quzhi, les PJ peuvent entrevoir ou atteindre cette chambre après une vict
 - la colère est concentrée autour du sanctuaire ;
 - les rites anciens ne fonctionnent plus correctement.
 
-## Avec investigation
+### Avec investigation
 
 - les talismans ont été détruits depuis l'intérieur ;
 - certaines épouses furent autrefois des captives vivantes ;
@@ -413,7 +413,7 @@ Avant Quzhi, les PJ peuvent entrevoir ou atteindre cette chambre après une vict
 - les prêtres connaissaient le risque d'une manifestation récurrente ;
 - une partie des archives fut envoyée à une lignée du Qin.
 
-## Après Quzhi
+### Après Quzhi
 
 - le nom de Fu Hao peut être restitué ;
 - Shen Tai peut être identifié ;
@@ -423,7 +423,7 @@ Avant Quzhi, les PJ peuvent entrevoir ou atteindre cette chambre après une vict
 
 ---
 
-# 🔄 État du lieu selon la campagne
+## 🔄 État du lieu selon la campagne
 
 | État | Brume | Revenantes | Fu Hao | Temple |
 |---|---|---|---|---|
@@ -435,7 +435,7 @@ Avant Quzhi, les PJ peuvent entrevoir ou atteindre cette chambre après une vict
 
 ---
 
-# 🚪 Sorties et retraite
+## 🚪 Sorties et retraite
 
 - retour par la porte des Bagua et le tunnel de l'avant-poste ;
 - remontée près de la cascade ;
@@ -449,7 +449,7 @@ Fu Hao est liée à la grande caverne et ne peut pas poursuivre personnellement 
 
 ---
 
-# 🔒 Histoire véritable
+## 🔒 Histoire véritable
 
 > [!danger] 🔒 MJ uniquement
 > Après la victoire des Cinq Légendes, Fu Hao s'attacha à Shen Tai et trahit son royaume pour lui. Lorsque les armées du Zhao revinrent reprendre la région, Shen Tai retira ses forces et l'abandonna. Fu Hao défendit sa cité jusqu'à sa chute ; elle fut capturée puis exécutée.
@@ -462,7 +462,7 @@ Fu Hao est liée à la grande caverne et ne peut pas poursuivre personnellement 
 
 ---
 
-# 🧾 Mémo MJ
+## 🧾 Mémo MJ
 
 - Le mausolée peut être exploré avant Quzhi.
 - Fu Hao peut y être vaincue temporairement.

@@ -137,11 +137,7 @@ Zone plus sombre où les arbres et buissons sont progressivement recouverts de f
 
 ## 🐦 Clairière des corbeaux
 
-Avant les tertres, le silence est parfois rompu par des dizaines de corbeaux installés dans les arbres.
-
-Ils ne font rien d'autre qu'observer.
-
-Leur présence sert surtout à signaler que les PJ pénètrent dans la partie la plus profondément marquée par Fu Hao.
+Avant les tertres, le silence est parfois rompu par des dizaines de corbeaux installés dans les arbres. Ils ne font rien d'autre qu'observer. Leur présence sert surtout à signaler que les PJ pénètrent dans la partie la plus profondément marquée par Fu Hao.
 
 ## ⛰️ Clairière des trois tertres
 
@@ -159,11 +155,7 @@ Il s'agit en réalité d'anciens tertres funéraires.
 
 ## 📖 Histoire
 
-Après la mort de [[☄️Fu Hao]], [[🍶Sima Zian]] participa aux rites destinés à contenir son esprit.
-
-Trois tertres furent construits dans la région et le corps de Fu Hao fut enfermé sous le tertre central.
-
-Au fil des générations, son ressentiment corrompit lentement la forêt.
+Après la mort de [[☄️Fu Hao]], [[🍶Sima Zian]] participa aux rites destinés à contenir son esprit. Trois tertres furent construits dans la région et le corps de Fu Hao fut enfermé sous le tertre central. Au fil des générations, son ressentiment corrompit lentement la forêt.
 
 Les anciennes tentatives d'alliance par mariage traversant cette région provoquèrent plusieurs disparitions. Après la destruction d'un convoi environ quarante ans avant la campagne, la pratique fut abandonnée jusqu'à la mission de [[🎭Hua Mingyue]].
 
@@ -199,7 +191,7 @@ Elle semble particulièrement attirée par :
 > [!danger] 🔒 MJ uniquement
 > Fu Hao n'agit pas consciemment comme un prédateur cherchant des victimes au hasard.
 > 
-> Dans sa folie, elle associe le mariage à la trahison de [[🦋Shen Tai]]. Elle enlève donc les futures épouses afin de les « sauver » de ce qu'elle considère comme un destin inévitable.
+> Dans sa folie, elle associe le mariage à la trahison de [[🦋Shen Tai]]. Elle enlève donc les femmes promises à des mariages diplomatiques avec les Xiongnu afin de les « sauver » de ce qu'elle considère comme un destin inévitable.
 > 
 > Elle ne comprend plus que son intervention les tue et les transforme progressivement en revenantes.
 

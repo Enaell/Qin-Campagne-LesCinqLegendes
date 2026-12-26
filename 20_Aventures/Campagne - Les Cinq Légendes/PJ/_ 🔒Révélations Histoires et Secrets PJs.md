@@ -21,9 +21,9 @@ Mais chacun constitue également une pièce particulière de sa manipulation.
 | --------------------- | -------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------- |
 | **[[👤 Soldat]]**     | La guilde a participé à la disgrâce de son mentor et prend beaucoup trop de pouvoir                      | Sung a effectivement favorisé la chute de Han Ru                                                                                              | Sa loyauté au Zhao le poussera contre Cheng Jiao ; l’éloigner ou le voir mourir supprime aussi un critique respecté |
 | **[[👤 Espionne]]**   | Sa famille a été massacrée sur ordre d’un commanditaire inconnu ; elle ne possède qu’une ancienne marque | Le massacre provenait d’un réseau commercial clandestin lié à l’ascension de Sung ; la Griffe Brisée travaille encore pour ses intermédiaires | Sung ignore son identité réelle ; il veut simplement ses talents d’infiltration                                     |
-| **[[👤 Exorciste]]**  | Quelque chose perturbe depuis quelque temps l’harmonie spirituelle                                       | Il ressent les conséquences de l’affaiblissement des sceaux de Huò Shé                                                                        | Sung sait qu’il cherchera spontanément à purifier Fu Hao                                                            |
+| **[[👤 Exorciste]]**  | Quelque chose perturbe depuis quelque temps l’harmonie spirituelle                                       | Il ressent les conséquences de l’affaiblissement des sceaux de Huò shé                                                                        | Sung sait qu’il cherchera spontanément à purifier Fu Hao                                                            |
 | **[[👤 Archer]]**     | Sung fut autrefois un employeur compétent et honorable avec lui                                          | Son souvenir positif est parfaitement authentique                                                                                             | Compétences frontalières, rapport aux Xiongnu et contrepoids naturel à la méfiance du Soldat                        |
-| **[[👤 Alchimiste]]** | La santé du roi présente quelques anomalies difficiles à expliquer                                       | Le roi est lentement empoisonné par le réseau de Sung en plus de subir l’influence de Huò Shé                                                 | L’éloigner empêche qu’il découvre trop tôt le poison ; sa mort éventuelle arrangerait également Sung                |
+| **[[👤 Alchimiste]]** | La santé du roi présente quelques anomalies difficiles à expliquer                                       | Le roi est lentement empoisonné par le réseau de Sung en plus de subir l’influence de Huò shé                                                 | L’éloigner empêche qu’il découvre trop tôt le poison ; sa mort éventuelle arrangerait également Sung                |
 
 L’important est que les cinq personnages n’orientent **pas tous les soupçons dans la même direction**.
 
@@ -53,7 +53,7 @@ L’Archer possède enfin **la preuve que Sung n’a pas toujours été un monst
 → **aggravation anormale de la maladie du roi**  
 → **identification du poison**  
 → **recoupement des circuits commerciaux**  
-→ **preuves reliant les intermédiaires à Sung Cho-kuan**  
+→ **preuves reliant les intermédiaires à Sung Cho-Kuan**  
 → **compréhension de son objectif concernant les sceaux**.
 
 Et seulement à ce moment-là, le groupe peut comprendre le véritable niveau de sa manipulation : Sung ne leur a pratiquement jamais ordonné de briser un sceau.
@@ -151,7 +151,7 @@ C’est volontaire.
 
 Les perturbations qu’il ressent depuis quelque temps sont les conséquences indirectes de l’affaiblissement de la prison de [[🐍Huò shé]]. Lorsque [[🐒Sun WuKong]] a brisé sa propre part du sceau, le Grand Serpent a retrouvé suffisamment d’influence pour atteindre progressivement les autres porteurs et perturber l’ordre spirituel du monde.
 
-Les phénomènes rencontrés par l’Exorciste ne sont donc pas tous directement provoqués par Huò Shé. C’est plus subtil : son influence **aggrave les déséquilibres déjà existants**.
+Les phénomènes rencontrés par l’Exorciste ne sont donc pas tous directement provoqués par Huò shé. C’est plus subtil : son influence **aggrave les déséquilibres déjà existants**.
 
 Des fantômes deviennent plus agressifs.
 

@@ -64,4 +64,4 @@ Son sort dépend de ses choix lorsque la corruption de Cheng Jiao devient imposs
 ## ⚠️ Points à trancher
 
 > [!question]
-> Déterminer jusqu’où Fan Yuqi est prêt à suivre Cheng Jiao lorsque l’influence de Huò Shé devient visible.
+> Déterminer jusqu’où Fan Yuqi est prêt à suivre Cheng Jiao lorsque l’influence de Huò shé devient visible.

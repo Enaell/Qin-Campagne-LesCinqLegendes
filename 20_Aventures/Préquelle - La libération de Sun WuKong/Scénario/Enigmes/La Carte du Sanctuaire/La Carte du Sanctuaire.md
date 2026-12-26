@@ -1,12 +1,12 @@
 ---
 type: scenario
-statut: a-relire
+statut: pret
 public: mj
 aventure: prequelle
 ---
-## 🧩 L'énigme des Cinq Cartes — Le Croisement des Cinq Souffles
+# 🧩 L'énigme des Cinq Cartes — Le Croisement des Cinq Souffles
 
-### 🎯 Fonction de l'énigme
+## 🎯 Fonction de l'énigme
 
 Cette énigme doit permettre de :
 
@@ -20,7 +20,7 @@ Cette énigme doit permettre de :
 
 ---
 
-### ⏮️ Situation
+## ⏮️ Situation
 
 Après avoir expliqué l'existence du **Pilier céleste**, [[☯️Guo Yun]] ne montre pas une carte unique. Il dépose devant les PJ **cinq cartes anciennes**, toutes réalisées dans le même style et à la même échelle. Chacune représente une région différente des terres septentrionales. À première vue, elles semblent être cinq cartes indépendantes.
 
@@ -28,7 +28,7 @@ Guo Yun a cependant déjà résolu leur secret et connaît désormais l'emplacem
 
 ---
 
-### 📖 À lire aux PJ
+## 📖 À lire aux PJ
 
 > Guo Yun retire lentement les poids de pierre qui maintiennent la grande carte devant lui. Mais au lieu d'un seul document, ce sont cinq feuilles de soie distinctes qu'il étale sur la table, toutes dessinées de la même main. Sur la première s'étendent des forêts presque sans fin, une autre montre des montagnes rouges, des terres brûlées et des sources fumantes, et une troisième des pics clairs aux reliefs rocheux. Sur la quatrième dominent les rivières, les lacs et les vallées noyées de brume, tandis que la dernière, beaucoup plus ouverte, laisse onduler de vastes plaines et des steppes sous un ciel immense.
 >
@@ -42,7 +42,7 @@ Les cinq documents représentent chacun un territoire associé à l'un des [[_�
 
 Les PJ peuvent facilement reconnaître leur thème général.
 
-### 🌳 Carte du Bois
+## 🌳 Carte du Bois
 
 La région est dominée par :
 
@@ -55,7 +55,7 @@ Un **point remarquable** est clairement identifiable sur la carte.
 
 ---
 
-### 🔥 Carte du Feu
+## 🔥 Carte du Feu
 
 Cette région montagneuse est plus sèche.
 
@@ -72,7 +72,7 @@ Un **point remarquable** est clairement identifiable sur la carte.
 
 ---
 
-### ⚙️ Carte du Métal
+## ⚙️ Carte du Métal
 
 Le paysage est froid et rocheux.
 
@@ -87,7 +87,7 @@ Un **point remarquable** est clairement identifiable sur la carte.
 
 ---
 
-### 💧 Carte de l'Eau
+## 💧 Carte de l'Eau
 
 Cette région est dominée par :
 
@@ -101,7 +101,7 @@ Un **point remarquable** est clairement identifiable sur la carte.
 
 ---
 
-### 🪨 Carte de la Terre
+## 🪨 Carte de la Terre
 
 Cette carte est différente des quatre autres.
 
@@ -185,7 +185,7 @@ La dernière phrase de l'inscription fournit alors la clé :
 
 Les PJ doivent relier les éléments opposés.
 
-### Premier axe
+## Premier axe
 
 Tracer une ligne entre :
 
@@ -193,7 +193,7 @@ Tracer une ligne entre :
 
 La ligne traverse la carte centrale de la [[🪨Terre]].
 
-### Deuxième axe
+## Deuxième axe
 
 Tracer une seconde ligne entre :
 
@@ -211,7 +211,7 @@ C'est **l'emplacement du sanctuaire perdu**.
 
 --- 
 
-### 📖 Lorsque les PJ trouvent la solution
+## 📖 Lorsque les PJ trouvent la solution
 
 > Les deux traits traversent la carte centrale : le premier descend des eaux du nord jusqu'aux terres de feu du sud, le second relie les montagnes métalliques de l'ouest aux grandes forêts de l'est, et ils se coupent au milieu des steppes. À cet endroit, rien n'avait attiré votre attention jusque-là, ni ville, ni temple, ni route importante, seulement quelques collines dessinées d'un trait léger au milieu d'une immense étendue vide.
 >
@@ -265,13 +265,13 @@ Les tests servent uniquement à fournir des indices s'ils bloquent.
 # 💡 Les indices de Guo Yun
 
 
-### Premier indice
+## Premier indice
 
 > « Commencez peut-être par oublier les routes. Regardez ce que représente chacune de ces cartes. »
 
 → Permet d'identifier les cinq éléments.
 
-### Deuxième indice
+## Deuxième indice
 
 Une fois les cartes correctement placées :
 
@@ -286,7 +286,7 @@ L'énigme ne doit jamais bloquer le scénario.
 
 Si les PJ ne trouvent pas la solution après quelques minutes, Guo Yun leur explique le principe.
 
-### 📖 Réaction de Guo Yun
+## 📖 Réaction de Guo Yun
 
 > Guo Yun observe encore quelques instants les cartes, puis un léger sourire adoucit son visage. « Ne vous tourmentez pas. » Il rapproche la carte de la Terre et la place au centre de la table. « J'ai passé presque trois jours à comprendre ce que les anciens avaient fait. Je ne vous ai accordé que quelques minutes. »
 >

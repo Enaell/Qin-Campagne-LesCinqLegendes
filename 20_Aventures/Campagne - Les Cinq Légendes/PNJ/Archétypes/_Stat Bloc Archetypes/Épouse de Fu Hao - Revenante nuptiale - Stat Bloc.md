@@ -4,17 +4,15 @@ statut: pret
 public: mj
 aventure: cinq-legendes
 ---
-### [[_🪷Aspects]] :
+# 📊 Épouse de Fu Hao - Revenante nuptiale
 
-- [[⚙️Métal]] : **3**
-- [[💧Eau]] : **4**
-- [[🌳Bois]] : **2**
-- [[🔥Feu]] : **5**
-- [[🪨Terre]] : **3**
+## 🪷 Aspects
 
----
+| [[⚙️Métal]] | [[💧Eau]] | [[🌳Bois]] | [[🔥Feu]] | [[🪨Terre]] |
+|:-:|:-:|:-:|:-:|:-:|
+| **3** | **4** | **2** | **5** | **3** |
 
-### ⚖️ Aspects secondaires :
+## ⚖️ Aspects secondaires
 
 - **Chi :** 0
 - **Souffle vital :** 25
@@ -22,41 +20,28 @@ aventure: cinq-legendes
 - **Renommée :** 0
 - **Résistance :** 6
 
----
-
-### 🎭 Don & Faiblesse :
+## 🎭 Don et Faiblesse
 
 - **Don :** [[Dons#Beauté troublante|Beauté troublante]] (leur beauté demeure malgré la mort)
 - **Faiblesse :** [[Faiblesses#Loyauté du Chien|Loyauté du Chien]] (entièrement soumises à la malédiction, elles protègent les futures épouses)
 
----
+## 📚 Talents
 
-### [[_📚Talents]] :
+- [[🔥Séduction]] **5**
+- [[⚙️Bianshù (Armes Flexibles)]] **3**
+- [[🌳Perception]] **2**
+- [[🪨Empathie]] **2**
+- [[💧Esquive]] **2**
 
-- Séduction : **5**
-- Bianshù (Armes Flexibles) : **3**
-- Perception : **2**
-- Empathie : **2**
-- Esquive : **2**
+## ⚔️ Manœuvres
 
----
+- **Bianshù :** [[⚔️Mise à distance]], [[⚔️Étranglement]], [[⚔️Bloquer]], [[⚔️Désarmer]]
 
-### [[_⚔️Manœuvres]] :
+## ☯️ Taos
 
-- Bianshù — [[⚔️Mise à distance]]
-- Bianshù — [[⚔️Étranglement]]
-- Bianshù — [[⚔️Bloquer]]
-- Bianshù — [[⚔️Désarmer]]
+—
 
----
-
-### [[_☯️Taos]] :
-
-- —
-
----
-
-### 🌑 Pouvoirs occultes et capacités spéciales :
+## 🌑 Pouvoirs
 
 - [[🌑Vampirisme]] : **4** — principalement utilisé sur une victime masculine isolée, charmée ou immobilisée.
 - [[🌑Armure naturelle]] : **1**
@@ -64,9 +49,7 @@ aventure: cinq-legendes
 - **Morte sans repos :** ne subit aucun malus de blessures.
 - **Préservation :** à **10 Souffle vital ou moins**, elle cherche à rompre le combat et à retourner auprès de Fu Hao, sauf si [[🎭Hua Mingyue|Hua Mingyue]] est immédiatement à sa portée.
 
----
-
-### 🧾 Équipement  :
+## 🧾 Équipement
 
 - Atours de mariage anciens mais parfaitement conservés
 - Longs rubans, étoffes et chevelure utilisés avec Bianshù

@@ -14,7 +14,7 @@ tags:
   - Prequel
 ---
 
-# 🐒 One-shot — La libération de Sun Wu Kong
+# 🐒 One-shot — La libération de Sun WuKong
 
 > [!summary] En bref
 > Vers −500 av. J.-C., quatre jeunes héros encore inconnus, [[☄️Fu Hao — Préquelle|☄️Fu Hao]], [[🦋Shen Tai — Préquelle|🦋Shen Tai]], [[🏹Wei Song — Préquelle|🏹Wei Song]] et [[🍶Sima Zian — Préquelle|🍶Sima Zian]], sont réunis par le réseau de la [[🛕Montagne du Tambour]] pour aider la communauté de la [[🛕Montagne des Cinq Éléments]]. On leur demande de rapporter un **Pilier céleste** destiné à renforcer des sceaux. Ce Pilier est le [[🔱Bâton aux Dix Mille Formes]], et la prison qu'il doit « renforcer » est celle de [[🐒Sun WuKong]].
@@ -25,9 +25,9 @@ tags:
 
 ## 🕸️ Ce qui se passe réellement
 
-- La communauté garde la prison de Sun Wukong depuis des générations, mais presque plus personne ne sait qui est le prisonnier.
+- La communauté garde la prison de Sun WuKong depuis des générations, mais presque plus personne ne sait qui est le prisonnier.
 - [[🐍Huò shé]], depuis le monde démoniaque, influence [[☯️Guo Yun]], le maître de la communauté. Guo Yun croit sincèrement restaurer les sceaux.
-- Huò shé veut lier la volonté de Sun Wukong avec un **Cercle de Contrainte** pour lui faire briser les protections qu'il ne peut franchir lui-même.
+- Huò shé veut lier la volonté de Sun WuKong avec un **Cercle de Contrainte** pour lui faire briser les protections qu'il ne peut franchir lui-même.
 
 ---
 
@@ -46,16 +46,16 @@ tags:
 ## 🔒 Ce qui est acquis pour la suite
 
 - La tentative de venue de Huò shé est repoussée de quelques années, pas empêchée.
-- Sun Wukong finit toujours par être libéré : il a été redécouvert et le bâton est sorti du Refuge. Seuls le moment et la manière dépendent des PJ.
+- Sun WuKong finit toujours par être libéré : il a été redécouvert et le bâton est sorti du Refuge. Seuls le moment et la manière dépendent des PJ.
 - Les quatre héros repartent avec ce qui deviendra les armes des [[_Héros de la légende|Cinq Légendes]] : [[🔱Cœur-de-Montagne]], [[🔱Ailes Ecarlates]], [[🔱Brasier des Steppes]] et [[🔱Cape des Brumes]]. Un joueur peut refuser la sienne.
 - Les récits transmis sur l'origine de ces armes relèvent de la légende et diffèrent de ces événements.
-- Sun Wukong se souvient d'eux. C'est lui qui pourra les rechercher quand Huò shé reviendra.
+- Sun WuKong se souvient d'eux. C'est lui qui pourra les rechercher quand Huò shé reviendra.
 
 ---
 
 ## 🎭 Ce qui reste libre pour les joueurs
 
-Le scénario ne fixe ni romance, ni amitié immédiate, ni admiration pour Sun Wukong, ni la décision de rester ensemble. Le futur connu indique où ces personnages arriveront, pas comment.
+Le scénario ne fixe ni romance, ni amitié immédiate, ni admiration pour Sun WuKong, ni la décision de rester ensemble. Le futur connu indique où ces personnages arriveront, pas comment.
 
 ---
 

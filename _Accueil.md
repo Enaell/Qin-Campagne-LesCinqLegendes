@@ -9,7 +9,7 @@ public: mj
 
 | Aventure | Quand |
 |---|---|
-| [[_Accueil - Préquelle - La libération de Sun WuKong\|Préquelle — La libération de Sun Wukong]] | vers −500 av. J.-C. |
+| [[_Accueil - Préquelle - La libération de Sun WuKong\|Préquelle — La libération de Sun WuKong]] | vers −500 av. J.-C. |
 | [[_Accueil - Campagne - Les Cinq Légendes\|Campagne — Les Cinq Légendes]] | des générations plus tard |
 
 Pour en créer une : [[_Accueil - Modèle d'aventure|modèle d'aventure]].

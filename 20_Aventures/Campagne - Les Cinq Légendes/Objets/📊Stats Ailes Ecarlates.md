@@ -4,7 +4,9 @@ statut: pret
 public: mj
 aventure: cinq-legendes
 ---
-[[⚙️Daoshù (Poignard)]] ou [[⚙️Armes improvisées]]
+# 📊 Stats Ailes Ecarlates
+
+**Talent d'arme :** [[⚙️Daoshù (Poignard)]] ou [[⚙️Armes improvisées]]
 ## ⚙️ Statistiques Bonus
 
 - **Bonus d'[[_🪷Aspects]] :** [[⚙️Métal]] (+2), [[💧Eau]] (+1)

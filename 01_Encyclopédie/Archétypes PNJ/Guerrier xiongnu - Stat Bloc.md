@@ -3,54 +3,42 @@ type: stat-bloc
 statut: pret
 public: mj
 ---
-### [[_🪷Aspects]] :
+# 📊 Guerrier xiongnu
 
-- [[⚙️Métal]] : **3**
-- [[💧Eau]] : **3**
-- [[🌳Bois]] : **1**
-- [[🔥Feu]] : **2**
-- [[🪨Terre]] : **1**
+## 🪷 Aspects
 
----
+| [[⚙️Métal]] | [[💧Eau]] | [[🌳Bois]] | [[🔥Feu]] | [[🪨Terre]] |
+|:-:|:-:|:-:|:-:|:-:|
+| **3** | **3** | **1** | **2** | **1** |
 
-### ⚖️ Aspects secondaires :
+## ⚖️ Aspects secondaires
 
 - **Chi :** 4
 - **Souffle vital :** — **Sbire : Résistance 4**
 - **Défense passive :** 3 + carte (base 6)
 - **Renommée :** 2
 
----
-
-### 🎭 Don & Faiblesse :
+## 🎭 Don et Faiblesse
 
 - **Don :** —
 - **Faiblesse :** —
 
----
+## 📚 Talents
 
-### [[_📚Talents]] :
+- [[⚙️Jiànshù (Escrime)]] **2**
+- [[💧Équitation]] **1**
+- [[⚙️Gongshù (tir à l’arc)]] **1**
 
-- Jiànshù (Escrime) : **2**
-- Équitation : **1**
-- Gongshù (tir à l’arc) : **1**
+## ⚔️ Manœuvres
 
----
+- **Jiànshù :** [[⚔️Combat monté]]
+- **Gongshù :** [[⚔️Embuscade]]
 
-### [[_⚔️Manœuvres]] :
+## ☯️ Taos
 
-- Jiànshù — [[⚔️Combat monté]]
-- Gongshù — [[⚔️Embuscade]]
+—
 
----
-
-### [[_☯️Taos]] :
-
-- —
-
----
-
-### 🧾 Équipement  :
+## 🧾 Équipement
 
 - Sabre
 - Arc et flèches

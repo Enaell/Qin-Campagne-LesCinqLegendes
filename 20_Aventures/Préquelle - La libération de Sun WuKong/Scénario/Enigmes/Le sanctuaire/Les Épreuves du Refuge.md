@@ -1,6 +1,6 @@
 ---
 type: scenario
-statut: a-relire
+statut: pret
 public: mj
 aventure: prequelle
 ---
@@ -157,7 +157,7 @@ Si le MJ souhaite en faire jouer une seconde, le Gardien ne libère pas immédia
 
 # ⚖️ Épreuve I — Équilibre — Les Neuf Demeures
 
-### 🎯 Fonction de la scène
+## 🎯 Fonction de la scène
 
 Cette épreuve doit permettre de :
 
@@ -168,7 +168,7 @@ Cette épreuve doit permettre de :
 
 ---
 
-### ⏮️ Situation
+## ⏮️ Situation
 
 Lorsque les PJ choisissent l'Équilibre, le Gardien frappe une fois le sol de son arme.
 
@@ -176,7 +176,7 @@ Une partie du dallage se transforme.
 
 ---
 
-### 📖 À lire aux PJ
+## 📖 À lire aux PJ
 
 > Un claquement sec résonne dans la salle. Devant le Gardien, neuf dalles s'enfoncent légèrement dans le sol et dessinent un carré parfait de trois rangées sur trois. De fines lignes de bronze apparaissent entre elles : trois traversent le carré horizontalement, trois autres verticalement, et deux dernières relient ses angles opposés.
 >
@@ -190,7 +190,7 @@ Il ne donne aucune autre explication.
 
 ---
 
-### 👁️ Ce que les PJ voient
+## 👁️ Ce que les PJ voient
 
 - la grille comporte exactement **neuf emplacements** ;
 - chaque plaque ne peut occuper qu'un emplacement ;
@@ -223,7 +223,7 @@ Dès que les joueurs comprennent ou proposent qu'il s'agit de nombres, leur donn
 
 ---
 
-### ⚙️ Manipuler les plaques
+## ⚙️ Manipuler les plaques
 
 Chaque plaque pèse plusieurs dizaines de kilos. Les personnages peuvent les porter, mais les déplacements répétés deviennent rapidement fatigants.
 
@@ -247,7 +247,7 @@ Les Taos, pouvoirs ou idées permettant raisonnablement de faciliter la manipula
 
 ---
 
-### 🌫️ Réaction du mécanisme
+## 🌫️ Réaction du mécanisme
 
 Le Refuge réagit immédiatement aux dispositions proposées.
 
@@ -269,13 +269,13 @@ il répond simplement :
 
 ---
 
-### 🔎 Informations accessibles
+## 🔎 Informations accessibles
 
 Les joueurs peuvent résoudre l'énigme sans aucun test.
 
 Les tests servent uniquement à obtenir des étapes du raisonnement s'ils choisissent d'étudier le mécanisme ou commencent à bloquer.
 
-### 🎲 Tests possibles
+## 🎲 Tests possibles
 
 | Action                                                             | Test                             |     Difficulté | Résultat                                                                                                                         |
 | ------------------------------------------------------------------ | -------------------------------- | -------------: | -------------------------------------------------------------------------------------------------------------------------------- |
@@ -292,7 +292,7 @@ Les tests servent uniquement à obtenir des étapes du raisonnement s'ils choisi
 
 ---
 
-### 🔒 Solution de l'épreuve
+## 🔒 Solution de l'épreuve
 
 > [!danger] 🔒 MJ uniquement
 >
@@ -318,7 +318,7 @@ Les tests servent uniquement à obtenir des étapes du raisonnement s'ils choisi
 
 ---
 
-### 🧩 La fausse solution naturelle
+## 🧩 La fausse solution naturelle
 
 Si les PJ placent spontanément :
 
@@ -343,7 +343,7 @@ Le Gardien ne dit rien. Cette réaction doit leur faire comprendre qu'ils ne son
 
 ---
 
-### 💡 Si les joueurs bloquent
+## 💡 Si les joueurs bloquent
 
 Les indices peuvent être donnés progressivement.
 
@@ -367,7 +367,7 @@ Ne jamais commencer par le dernier.
 
 ---
 
-### 🧩 Effet éventuel du Médaillon du Refuge
+## 🧩 Effet éventuel du Médaillon du Refuge
 
 Si les PJ possèdent le Médaillon du Refuge, celui-ci ne résout pas l'énigme. Il reconnaît seulement leur droit à être guidés.
 
@@ -375,9 +375,9 @@ Après une période de blocage ou si les PJ demandent directement l'aide du Gard
 
 ---
 
-### ✅ Lorsque l'équilibre est atteint
+## ✅ Lorsque l'équilibre est atteint
 
-### 📖 À lire aux PJ
+## 📖 À lire aux PJ
 
 > Lorsque la dernière plaque trouve sa place, une première ligne de bronze s'illumine, puis une deuxième, bientôt suivie par toutes les autres. En quelques instants, les huit chemins brillent simultanément d'une pâle lumière blanche et, cette fois, aucun ne s'éteint.
 >
@@ -387,7 +387,7 @@ Après une période de blocage ou si les PJ demandent directement l'aide du Gard
 
 ---
 
-### ➡️ Sortie de l'épreuve
+## ➡️ Sortie de l'épreuve
 
 L'Épreuve de l'Équilibre est réussie. Les cartes de Fatigue éventuellement acquises restent en jeu.
 

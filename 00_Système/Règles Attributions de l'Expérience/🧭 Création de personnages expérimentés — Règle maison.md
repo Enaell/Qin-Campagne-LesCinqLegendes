@@ -239,7 +239,7 @@ Il devrait être justifié par au moins l’un des éléments suivants :
 
 Les Aspects peuvent être augmentés avec les coûts officiels, mais doivent également avoir une justification.
 
-### Métal
+## Métal
 
 Peut être développé par :
 
@@ -249,7 +249,7 @@ Peut être développé par :
 - pratique martiale ;
 - épreuves de force et d’endurance.
 
-### Eau
+## Eau
 
 Peut être développé par :
 
@@ -260,7 +260,7 @@ Peut être développé par :
 - déplacements constants ;
 - survie dans des situations dangereuses.
 
-### Bois
+## Bois
 
 Peut être développé par :
 
@@ -271,7 +271,7 @@ Peut être développé par :
 - administration ;
 - recherche intellectuelle.
 
-### Feu
+## Feu
 
 Peut être développé par :
 
@@ -282,7 +282,7 @@ Peut être développé par :
 - séduction ;
 - commerce et négociation.
 
-### Terre
+## Terre
 
 Peut être développé par :
 

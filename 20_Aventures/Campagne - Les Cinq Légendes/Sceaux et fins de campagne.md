@@ -24,7 +24,7 @@ Les sceaux sont des **verrous**. Comme ils relient sa prison au monde des vivant
 
 Les actions des PJ ne sont pas bridées : un effort particulier pour sauver un porteur peut réussir.
 
-Si Wukong ne convainc pas les PJ de tuer Cheng Jiao, il les affronte en boss final.
+Le refus de tuer Cheng Jiao ne suffit pas à faire de Wukong le boss final : il ne le devient que si trois sceaux ou moins sont brisés et que les PJ refusent de briser les autres.
 
 ## Fins
 

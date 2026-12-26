@@ -24,7 +24,7 @@ Elle cherche à concilier :
 - Le **Jin** existe encore.
 - Les maisons **Zhao, Han et Wei** sont de puissantes familles du Jin, pas encore trois États indépendants.
 - Le [[🏯Qin]], le Chu, le Qi et le Yan constituent déjà de grandes puissances régionales.
-- Au nord, de nombreux peuples des steppes vivent au contact des États chinois, sans qu'une confédération historique appelée [[🏯Xiongnu]] existe encore sous sa forme connue des siècles suivants.
+- Au nord, de nombreux peuples des steppes vivent au contact des États chinois, sans qu'une confédération historique appelée [[🏯Xiongnu]] existe encore sous sa forme connue des siècles suivants. La campagne emploie néanmoins dès cette époque les noms de « Xiongnu » et de « Chanyu ».
 
 ### Les quatre personnages
 
@@ -47,9 +47,9 @@ Elle cherche à concilier :
 #### [[🏹Wei Song]]
 
 - Âge conseillé : **16 à 20 ans**.
-- Fille d'un puissant chef des **peuples des steppes du Nord**.
+- Fille du **Chanyu** des Xiongnu, puissant chef des peuples des steppes du Nord.
 - Excellente cavalière et archère grâce à son éducation, mais encore peu expérimentée hors de son milieu.
-- Les légendes beaucoup plus tardives la qualifieront de « princesse [[🏯Xiongnu]] » ; à cette date, il est historiquement préférable de parler simplement de son peuple, de sa tribu ou d'une confédération septentrionale fictive.
+- N'est pas encore mariée au seigneur de Zhao : cette alliance viendra plus tard.
 
 #### [[🍶Sima Zian]]
 
@@ -194,7 +194,7 @@ Ses missions et ses succès lui valent progressivement :
 
 🏹Wei Song devient un élément essentiel des relations entre son peuple et la maison Zhao.
 
-Une alliance matrimoniale avec un seigneur de Zhao peut être conservée telle quelle dans la campagne.
+Elle épouse le seigneur de Zhao, que les récits appellent son roi. Ce mariage a réellement eu lieu, même si beaucoup n'y voient plus qu'une légende à l'époque de la campagne.
 
 Les générations suivantes la transformeront en récit fondateur d'une « première alliance entre le [[🏯Zhao]] et les [[🏯Xiongnu]] ».
 
@@ -255,5 +255,4 @@ Lorsque l'histoire reprend autour de **−239**, plus de deux siècles ont pass�
 Cela permet de justifier naturellement les simplifications historiques présentes dans les traditions modernes :
 
 - ☄️Fu Hao est appelée « générale du Zhao » alors qu'elle servait d'abord la maison Zhao au sein du Jin ;
-- 🏹Wei Song est appelée « princesse Xiongnu » alors que la confédération xiongnu historique n'existait pas encore sous cette forme à son époque ;
 - la « fin des Zhou » désigne la fin de leur ordre politique, bien avant la disparition effective de la dynastie en −256.

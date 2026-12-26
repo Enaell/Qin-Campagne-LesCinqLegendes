@@ -4,19 +4,15 @@ statut: pret
 public: joueurs
 aventure: cinq-legendes
 ---
-# 📊 Soldat — Stat Bloc
+# 📊 Soldat
 
-### ⚖️ [[_🪷Aspects]] :
+## 🪷 Aspects
 
-- [[⚙️Métal]] : **5**
-- [[💧Eau]] : **3**
-- [[🌳Bois]] : **2**
-- [[🔥Feu]] : **4**
-- [[🪨Terre]] : **2**
+| [[⚙️Métal]] | [[💧Eau]] | [[🌳Bois]] | [[🔥Feu]] | [[🪨Terre]] |
+|:-:|:-:|:-:|:-:|:-:|
+| **5** | **3** | **2** | **4** | **2** |
 
----
-
-### ✨ [[_🪷Aspects]] secondaires :
+## ⚖️ Aspects secondaires
 
 - **Chi :** 24
 - **Souffle vital :** 27 — 11 / 7 / 6 / 2 / 1
@@ -27,16 +23,12 @@ aventure: cinq-legendes
 - **Corps :** 8
 - **Esprit :** 6
 
----
-
-### 🎭 Don & Faiblesse :
+## 🎭 Don et Faiblesse
 
 - **Don : [[Dons#Force du Buffle|Force du Buffle]]** — 1 fois par jour peut changer sa carte pour un test de [[⚙️Métal]] après révélation de la carte MJ.
 - **Faiblesse : [[Faiblesses#Loyauté du Chien|Loyauté du Chien]]** — extrêmement fidèle au groupe ; ne peut pas trahir un engagement.
 
----
-
-### 📚 _📚Talents :
+## 📚 Talents
 
 - [[⚙️Qiangshù (Armes d’hast)]] **4**
 - [[⚙️Jiànshù (Escrime)]] **3**
@@ -48,39 +40,25 @@ aventure: cinq-legendes
 - [[⚙️Boxe]] **1**
 - [[💧Équitation]] **1**
 
----
+## ⚔️ Manœuvres
 
-### ⚔️ Manœuvres :
+- **Qiangshù :** [[⚔️Mise à distance]], [[⚔️Coup double]], [[⚔️Harcèlement]]
+- **Jiànshù :** [[⚔️Bloquer]], [[⚔️Désarmer]]
 
-**[[⚙️Qiangshù (Armes d’hast)|Qiangshù]]**
-- [[⚔️Mise à distance]]
-- [[⚔️Coup double]]
-- [[⚔️Harcèlement]]
-
-**[[⚙️Jiànshù (Escrime)|Jiànshù]]**
-- [[⚔️Bloquer]]
-- [[⚔️Désarmer]]
-
----
-
-### [[_☯️Taos]] :
+## ☯️ Taos
 
 - [[☯️Tao du Corps renforcé]] **4**
 - [[☯️Tao du Souffle destructeur]] **3**
 - [[☯️Tao du Pas léger]] **2**
 - [[☯️Tao des Six Directions]] **1**
 
----
-
-### 🧾 Équipement :
+## 🧾 Équipement
 
 - **Protection 4**
 - [[⚙️Arme d'hast - Qiangshu|Qiang]] (lance) : **8 dégâts** (Métal 5 + arme 3)
 - [[⚙️Escrime - Jiànshù|Dao]] (sabre) : **8 dégâts** (Métal 5 + arme 3)
 
----
-
-### ⚔️ Repères de combat
+## 🎯 Repères de combat
 
 - **Initiative :** 3 + Carte
 - **Attaque — Qiangshù :** 9 + Carte

@@ -10,7 +10,7 @@ public: mj
 
 - **Capacités :** Bâton qui change de taille, peut s’embraser ; Changeforme ; maîtrise de la nature et des arts mystiques.
 
-- **[[🌳Histoire]] :** Chef des cinq héros, orgueilleux et rusé. C’est lui qui décida de briser volontairement son sceau afin d'affronter de nouveau Huò Shé et prouver sa supériorité. Dans la campagne, il peut devenir soit allié ambigu, soit ennemi final si les PJ se embrasser la cause du Serpent.
+- **[[🌳Histoire]] :** Chef des cinq héros, orgueilleux et rusé. C’est lui qui décida de briser volontairement son sceau afin d'affronter de nouveau Huò shé et prouver sa supériorité. Dans la campagne, il peut devenir soit allié ambigu, soit ennemi final si les PJ se embrasser la cause du Serpent.
 
 ---
 ### [[🏹Wei Song]] – L’Archère des Xiongnu

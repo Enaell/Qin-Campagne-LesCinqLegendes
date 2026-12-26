@@ -1,22 +1,18 @@
 ---
 type: stat-bloc
-statut: pret
+statut: relu
 public: joueurs
 aventure: cinq-legendes
 ---
-# 📊 Exorciste — Stat Bloc
+# 📊 Exorciste
 
-### ⚖️ [[_🪷Aspects]] :
+## 🪷 Aspects
 
-- [[⚙️Métal]] : **2**
-- [[💧Eau]] : **3**
-- [[🌳Bois]] : **3**
-- [[🔥Feu]] : **2**
-- [[🪨Terre]] : **5**
+| [[⚙️Métal]] | [[💧Eau]] | [[🌳Bois]] | [[🔥Feu]] | [[🪨Terre]] |
+|:-:|:-:|:-:|:-:|:-:|
+| **2** | **3** | **3** | **2** | **5** |
 
----
-
-### ✨ [[_🪷Aspects]] secondaires :
+## ⚖️ Aspects secondaires
 
 - **Chi :** 80
 - **Souffle vital :** 21 — 7 / 5 / 4 / 3 / 2
@@ -27,16 +23,12 @@ aventure: cinq-legendes
 - **Corps :** 5
 - **Esprit :** 5
 
----
-
-### 🎭 Don & Faiblesse :
+## 🎭 Don et Faiblesse
 
 - **Don : [[Dons#Respiration de la Tortue|Respiration de la Tortue]]** — régénération de Chi doublée lors de la [[🪨Méditation|méditation]] et du sommeil.
 - **Faiblesse : [[Faiblesses#Obnubilé|Obnubilé]]** — veut ramener l'harmonie dans les Royaumes ; doit changer sa carte à la demande du MJ.
 
----
-
-### 📚 _📚Talents :
+## 📚 Talents
 
 - [[🪨Alchimie interne]] **4**
 - [[🪨Méditation]] **3**
@@ -49,17 +41,17 @@ aventure: cinq-legendes
 - [[🌳Calligraphie]] **1**
 - [[🪨Légendes]] **1**
 
----
-
-### ⚔️ Manœuvres :
+## ⚔️ Manœuvres
 
 - Aucune manœuvre de combat explicitement listée sur la fiche.
 
----
+## ☯️ Taos
 
-### 🪄 Magie
+—
 
-#### [[🪨Alchimie interne]]
+## 🪄 Magie et recettes
+
+### [[🪨Alchimie interne]]
 
 - [[✨Le Chi est le Souffle de la Vie]]
 - [[✨Ranimer la Flamme de la Vie]]
@@ -67,7 +59,7 @@ aventure: cinq-legendes
 - [[✨Canaliser la Fureur des Éléments]]
 - [[✨Se placer sous la Protection des Éléments]]
 
-#### [[🪨Exorcisme]]
+### [[🪨Exorcisme]]
 
 - [[✨Bénédiction du Bois]]
 - [[✨Boussole à Esprits]]
@@ -75,17 +67,13 @@ aventure: cinq-legendes
 - [[✨Dissiper les Âmes spectrales]]
 - [[✨Talisman de protection contre les Âmes pécheresses]]
 
----
-
-### 🧾 Équipement :
+## 🧾 Équipement
 
 - **Protection 1**
 - Les techniques d'Exorcisme supposent notamment épée en bois, éventail, talismans et matériel rituel selon le sort.
 - Épée en bois : arme d'exorcisme, maniée avec [[⚙️Jiànshù (Escrime)|Jiànshù]] ; aucun dégât propre (Métal 2 seul)
 
----
-
-### ⚔️ Repères de combat
+## 🎯 Repères de combat
 
 - **Initiative :** 3 + Carte
 - **Attaque — Jiànshù :** 4 + Carte

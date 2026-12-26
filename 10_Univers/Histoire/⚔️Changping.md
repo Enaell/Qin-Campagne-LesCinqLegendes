@@ -15,7 +15,7 @@ aventure: commun
     - **Zhao** : commandé par le général Lian Po (puis remplacé par Zhao Kuo).
     - **Qin** : dirigé par le terrible général Bai Qi (surnommé le “boucher du Qin”).
 
-- **Issue** : après une longue guerre d’usure, le [[🏯Qin]] attire l’armée du [[🏯Zhao]] dans un piège. Zhao Kuo est tué, et environ **450 000 soldats Zhao se rendent**… puis sont **massacrés** sur ordre de Bai Qi.
+- **Issue** : après une longue guerre d’usure, le [[🏯Qin]] attire l’armée du [[🏯Zhao]] dans un piège. Zhao Kuo est tué, et environ **400 000 soldats Zhao se rendent**… puis sont **massacrés** sur ordre de Bai Qi.
 
 - **Conséquences** :
     - Le [[🏯Zhao]] perd l’essentiel de ses forces militaires expérimentées.

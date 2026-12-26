@@ -34,8 +34,22 @@ Référence courte. En cas de doute sur les dates : [[🗓️ Chronologie des Ci
 - Huò shé a besoin d'au moins 4 sceaux brisés sur 5 pour s'incarner ; à 4, il est affaibli.
 - Les sceaux sont des verrous ; ils rendent leurs porteurs plus faciles à atteindre pour Huò shé.
 - Campagne principale : autour de −239.
+- En −239, Ying Zheng a environ 20 ans et son demi-frère Cheng Jiao environ 17.
+- Wei Song est la fille du Chanyu des Xiongnu, dès la préquelle. Son mariage avec le seigneur (« roi ») de Zhao est réel et postérieur à la préquelle.
+- Fu Hao meurt âgée, entre 53 et 67 ans.
+- Les « épouses » de Fu Hao sont des femmes promises à des mariages diplomatiques avec les Xiongnu, qu'elle a enlevées et changées en mortes-vivantes.
+- Sung Cho-Kuan ignore qu'il descend de Sima Zian.
+- Le Brasier des Steppes est trouvé au Refuge pendant la préquelle. Après la mort de Wei Song, les premiers rois du Zhao l'offrent aux Xiongnu : pendant la campagne, le Chanyu le détient.
 - Le roi du Zhao a des héritiers officiels, mais aucun n’est de son sang, Hua Mingyue comprise : son sceau ne peut plus être transmis.
 - Commanditaire caché : Sung Cho-Kuan. Antagoniste apparent de l'Acte I : Cheng Jiao.
+
+## Variantes assumées
+
+Légendes et faits se mêlent, et la vérité exacte compte peu. Ne pas signaler comme incohérence :
+
+- les récits sur l'origine des armes ;
+- les deux versions de la mort de Fu Hao : Wei Song ordonne l'exécution (la plus probable) ou l'exécute elle-même (la plus tragique) ;
+- les récits qui, à l'époque de la campagne, tiennent un fait ancien pour une légende.
 
 ## Points à trancher
 

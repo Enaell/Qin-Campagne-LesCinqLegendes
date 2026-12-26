@@ -84,7 +84,7 @@ En revanche, à leur arrivée sur le site, les PJ ont récupéré toutes les car
 
 # 1. Là où il n'y a rien
 
-### 🎯 Fonction de la scène
+## 🎯 Fonction de la scène
 
 Cette scène doit permettre de :
 
@@ -93,7 +93,7 @@ Cette scène doit permettre de :
 - conduire naturellement les PJ vers les cinq bornes ;
 - préparer une énigme simple et rapide avant l'exploration proprement dite.
 
-### 📖 À lire aux PJ
+## 📖 À lire aux PJ
 
 > D'après vos calculs, vous devriez être arrivés.
 >
@@ -105,7 +105,7 @@ Cette scène doit permettre de :
 >
 > Ce n'est qu'en parcourant les environs que vous remarquez, dans une légère dépression, plusieurs formes de pierre dépassant à peine des hautes herbes.
 
-### 👁️ Ce que les PJ voient
+## 👁️ Ce que les PJ voient
 
 En s'approchant, les PJ découvrent cinq petits piliers de pierre disposés autour d'un espace vide. Ils mesurent approximativement entre un mètre et un mètre vingt. Ils sont extrêmement anciens mais pratiquement intacts.
 
@@ -128,7 +128,7 @@ Le cinquième leur est inconnu s'ils ne connaissent pas déjà son sens.
 
 ---
 
-### 🔎 Comprendre les piliers
+## 🔎 Comprendre les piliers
 
 Aucun test n'est nécessaire pour reconnaître les quatre premiers caractères : les PJ ont déjà dû les associer aux éléments pour résoudre l'énigme des cartes.
 
@@ -152,7 +152,7 @@ Même sans connaître le caractère, il ne reste qu'un élément possible :
 
 ---
 
-### 👁️ Les cavités
+## 👁️ Les cavités
 
 En examinant les piliers, quelques détails peuvent orienter les joueurs sans leur donner directement la solution :
 
@@ -164,7 +164,7 @@ En examinant les piliers, quelques détails peuvent orienter les joueurs sans le
 
 ---
 
-### 🧩 Résoudre l'énigme
+## 🧩 Résoudre l'énigme
 
 Chaque borne doit recevoir une représentation de son élément. Le sanctuaire reconnaît **le principe**, pas un objet précis.
 
@@ -182,7 +182,7 @@ Toute proposition cohérente doit être acceptée.
 
 ---
 
-### 🌫️ Réaction des piliers
+## 🌫️ Réaction des piliers
 
 Chaque pilier réagit immédiatement lorsque l'offrande correcte est déposée.
 
@@ -200,7 +200,7 @@ Il n'est pas nécessaire d'activer les cinq simultanément.
 
 ---
 
-### 🔀 Si les PJ cherchent une combinaison plus complexe
+## 🔀 Si les PJ cherchent une combinaison plus complexe
 
 Ils peuvent tenter :
 
@@ -333,7 +333,7 @@ Ils ne bénéficieront simplement pas de la protection supplémentaire accordée
 
 # 2. Le Vestibule du Silence
 
-### 🎯 Fonction de la scène
+## 🎯 Fonction de la scène
 
 Cette courte transition doit :
 
@@ -344,7 +344,7 @@ Cette courte transition doit :
 
 Cette scène ne doit pas devenir une longue exploration.
 
-### 📖 À lire aux PJ
+## 📖 À lire aux PJ
 
 > Au-delà de la porte s'étend un large corridor de pierre claire. Dès que vous franchissez le seuil, le vent de la steppe disparaît complètement derrière vous. L'air est frais mais parfaitement sec, sans l'odeur de poussière, d'humidité ou de renfermé que l'on attendrait d'un lieu resté caché pendant des siècles.
 >
@@ -354,7 +354,7 @@ Cette scène ne doit pas devenir une longue exploration.
 
 ---
 
-### 🔎 Informations accessibles
+## 🔎 Informations accessibles
 
 Un examen du lieu peut confirmer plusieurs éléments.
 
@@ -373,7 +373,7 @@ Un examen du lieu peut confirmer plusieurs éléments.
 
 ---
 
-### ➡️ Sortie de scène
+## ➡️ Sortie de scène
 
 Le corridor débouche rapidement sur une grande salle circulaire.
 
@@ -608,7 +608,7 @@ Au-delà de la porte commencent les véritables dépôts du sanctuaire.
 
 # 3. Les Dépôts célestes
 
-### 🎯 Fonction de la scène
+## 🎯 Fonction de la scène
 
 Cette scène doit permettre de :
 
@@ -624,7 +624,7 @@ Cette scène doit rester **courte et entièrement modulable**. Elle ne doit pas 
 
 ---
 
-### ⏮️ Situation
+## ⏮️ Situation
 
 Le Gardien vient d'estimer que les PJ ont suffisamment démontré leurs intentions.
 
@@ -640,7 +640,7 @@ Ils pensent toujours être venus chercher un ancien **Pilier céleste** suscepti
 
 ---
 
-### 📖 À lire aux PJ
+## 📖 À lire aux PJ
 
 > Les lourds battants s'écartent lentement et révèlent une salle bien différente du trésor que vous auriez pu imaginer. Aucun amas d'or, aucune montagne de joyaux. Devant vous s'étend au contraire un vaste dépôt silencieux, ordonné avec une précision presque cérémonielle. Des niches de pierre claire alternent avec des armoires de bronze, des socles de jade et de petites alcôves fermées par des treillis métalliques. Sur beaucoup d'entre eux sont fixées des tablettes couvertes d'une écriture ancienne.
 > 
@@ -650,7 +650,7 @@ Ils pensent toujours être venus chercher un ancien **Pilier céleste** suscepti
 
 ---
 
-### 👁️ Ce que les PJ voient
+## 👁️ Ce que les PJ voient
 
 Sans effectuer de Test, les PJ peuvent constater que :
 
@@ -672,7 +672,7 @@ Sans effectuer de Test, les PJ peuvent constater que :
 
 ---
 
-### 🔎 Points d'intérêt
+## 🔎 Points d'intérêt
 
 Les PJ peuvent examiner librement les dépôts. Les quatre points d'intérêt ci-dessous sont les éléments réellement utiles à la scène.
 
@@ -680,7 +680,7 @@ Il n'est normalement pas nécessaire de tous les jouer.
 
 ---
 
-#### 📜 Les registres du Refuge
+### 📜 Les registres du Refuge
 
 Une longue table de pierre rassemble des tablettes de jade, de bronze et de bois ancien portant de brèves notices.
 
@@ -713,7 +713,7 @@ Ces informations sont obtenues automatiquement si les PJ prennent réellement le
 
 Aucun Test ne doit être nécessaire.
 
-##### 🎲 Approfondir les registres
+#### 🎲 Approfondir les registres
 
 | Action                                | Test possible                           | Difficulté | Résultat                                                                                                        |
 | ------------------------------------- | --------------------------------------- | ---------- | --------------------------------------------------------------------------------------------------------------- |
@@ -739,7 +739,7 @@ Aucun Test ne doit être nécessaire.
 
 ---
 
-#### ⚙️ Les traces de transport
+### ⚙️ Les traces de transport
 
 De profondes rainures parallèles traversent une partie du sol avant de disparaître sous plusieurs plaques de bronze. Elles ont manifestement été provoquées par le déplacement d'un objet extrêmement lourd.
 
@@ -747,7 +747,7 @@ Un examen attentif permet de remarquer que les marques sont longues, régulière
 
 Plus étrange encore, les traces s'interrompent quelques mètres avant une porte dont l'ouverture est beaucoup trop étroite pour avoir laissé passer une telle masse.
 
-##### 🎲 Examiner les traces
+#### 🎲 Examiner les traces
 
 |Action|Test possible|Difficulté|Résultat|
 |---|---|---|---|
@@ -764,7 +764,7 @@ Le MJ ne doit pas confirmer laquelle de ces hypothèses est correcte.
 
 ---
 
-#### 🏺 Les reliques silencieuses
+### 🏺 Les reliques silencieuses
 
 Les dépôts abritent une multitude de reliques.
 
@@ -781,7 +781,7 @@ Ces objets n'ont pas besoin de posséder davantage d'histoire ou de règles.
 
 Leur fonction est de donner l'impression que le Refuge contient **des siècles de choses incompréhensibles, merveilleuses ou dangereuses**.
 
-##### ✋ Manipuler une relique
+#### ✋ Manipuler une relique
 
 Les PJ ont été autorisés à approcher et examiner ce qui se trouve dans les dépôts. Ils peuvent donc toucher ces objets. Rien de dangereux ne se produit.
 
@@ -799,11 +799,11 @@ Cette expérience doit permettre aux joueurs de comprendre concrètement ce que 
 
 ---
 
-#### 🗿 Le Gardien
+### 🗿 Le Gardien
 
 Le Gardien ne disparaît pas après les épreuves. Il demeure généralement près de l'entrée des dépôts et laisse les PJ circuler librement. Il ne raconte spontanément aucune histoire, mais répond aux questions concernant les règles et le fonctionnement du Refuge.
 
-### 💬 Si les PJ interrogent le Gardien
+## 💬 Si les PJ interrogent le Gardien
 
 **À qui appartiennent ces objets ?**
 
@@ -862,7 +862,7 @@ Le Gardien reste un instant silencieux.
 
 ---
 
-### 🔎 Informations accessibles
+## 🔎 Informations accessibles
 
 Selon les éléments examinés, les PJ peuvent comprendre progressivement que :
 
@@ -881,7 +881,7 @@ Elles permettent cependant de transformer la découverte future du Pilier en **c
 
 ---
 
-### 🧭 Interprétation MJ proposée
+## 🧭 Interprétation MJ proposée
 
 > [!note] Proposition d'interprétation  
 > Le principal intérêt de cette scène repose sur une évolution progressive de la compréhension des joueurs.
@@ -908,9 +908,9 @@ Les éléments étranges qu'il contient ne doivent jamais donner l'impression qu
 
 ---
 
-### 🔀 Si les PJ...
+## 🔀 Si les PJ...
 
-#### ...ignorent complètement les dépôts
+### ...ignorent complètement les dépôts
 
 Ils peuvent immédiatement poursuivre.
 
@@ -918,7 +918,7 @@ Ne pas les forcer à explorer.
 
 Les informations les plus importantes pourront être reformulées plus tard dans la chambre du Pilier, notamment l'idée que celui-ci fut séparé volontairement de son propriétaire.
 
-#### ...veulent fouiller systématiquement tout le dépôt
+### ...veulent fouiller systématiquement tout le dépôt
 
 Le nombre d'objets rend cette approche irréaliste.
 
@@ -927,7 +927,7 @@ Après quelques recherches, le MJ peut indiquer clairement que plusieurs heures,
 > [!tip] 💡 Aide au MJ  
 > Ramener alors leur attention vers les registres, les traces au sol ou la porte suivante plutôt que d'inventer de nouvelles reliques sans utilité.
 
-#### ...essaient d'emporter une relique silencieuse
+### ...essaient d'emporter une relique silencieuse
 
 Le premier geste n'entraîne aucune violence.
 
@@ -941,7 +941,7 @@ Le Gardien intervient alors pour récupérer la relique. Cette transgression peu
 
 ---
 
-### 🚫 À éviter
+## 🚫 À éviter
 
 > [!caution] 🚫 À éviter  
 > Ne pas transformer les dépôts en catalogue de dix ou quinze objets décrits successivement au groupe.
@@ -956,11 +956,11 @@ Le Gardien intervient alors pour récupérer la relique. Cette transgression peu
 
 ---
 
-### ⏱️ Rythme conseillé
+## ⏱️ Rythme conseillé
 
 La scène doit être **libre, mystérieuse et courte**.
 
-#### Si la séance est en retard — environ 3 à 5 minutes
+### Si la séance est en retard — environ 3 à 5 minutes
 
 Présenter brièvement les dépôts. Laisser le groupe choisir un seul élément à examiner.
 
@@ -968,7 +968,7 @@ Privilégier les **registres du Refuge**, afin de transmettre le fragment concer
 
 Passer ensuite immédiatement à la salle suivante.
 
-#### Rythme normal — environ 10 à 15 minutes
+### Rythme normal — environ 10 à 15 minutes
 
 Laisser les PJ examiner deux ou trois points d'intérêt.
 
@@ -985,7 +985,7 @@ Cela permet de transmettre successivement :
 
 **la règle → le mystère → le soupçon.**
 
-#### Si les joueurs avancent très vite
+### Si les joueurs avancent très vite
 
 Autoriser davantage de questions au Gardien ou un second tour d'exploration.
 
@@ -993,22 +993,22 @@ Autoriser davantage de questions au Gardien ou un second tour d'exploration.
 
 ---
 
-### 🔗 Ressources utiles
+## 🔗 Ressources utiles
 
-#### Personnages
+### Personnages
 
 - [[🐒Sun WuKong]]
 - [[☯️Guo Yun]]
 - [[🐍Huò shé]]
     
 
-#### Artefacts
+### Artefacts
 
 - [[🔱Bâton aux Dix Mille Formes]]
 - [[📊Stats Bâton aux Dix Mille Formes]]
     
 
-#### Talents pouvant être utiles
+### Talents pouvant être utiles
 
 - [[🌳Architecture]]
 - [[🌳Calligraphie]]
@@ -1022,11 +1022,11 @@ Autoriser davantage de questions au Gardien ou un second tour d'exploration.
 
 ---
 
-### ➡️ Sorties de scène
+## ➡️ Sorties de scène
 
 La scène peut se terminer dès que les PJ décident de poursuivre. Aucune découverte particulière n'est nécessaire pour ouvrir la porte suivante. Lorsqu'ils s'en approchent, les battants s'ouvrent d'eux-mêmes.
 
-### 📖 À lire aux PJ
+## 📖 À lire aux PJ
 
 > Après l'abondance silencieuse des dépôts, la porte suivante paraît presque austère. Deux battants de bronze parfaitement lisses s'écartent devant vous et révèlent une salle beaucoup plus petite, baignée d'une lumière douce.
 > 
@@ -1042,7 +1042,7 @@ La scène mène à la **Salle des Quatre Appels**, où les PJ découvriront :
 ---
 # 4. La Salle des Quatre Appels
 
-### 🎯 Fonction de la scène
+## 🎯 Fonction de la scène
 
 Cette scène doit permettre de :
 
@@ -1057,7 +1057,7 @@ Cette scène doit permettre de :
 
 ---
 
-### ⏮️ Situation
+## ⏮️ Situation
 
 Les PJ viennent de traverser les [[#3. Les Dépôts célestes|Dépôts célestes]].
 
@@ -1084,7 +1084,7 @@ Elle ne contient que **quatre artefacts**.
 
 ---
 
-### 📖 À lire aux PJ
+## 📖 À lire aux PJ
 
 > Après l'abondance silencieuse des dépôts, la pièce qui s'ouvre devant vous paraît presque vide. Elle est circulaire, haute de plafond, et quatre larges socles de pierre claire occupent son pourtour. Aucun coffre, aucune grille, aucun sceau ne protège ce qui repose dessus.
 > 
@@ -1094,7 +1094,7 @@ Elle ne contient que **quatre artefacts**.
 
 ---
 
-### 👁️ Ce que les PJ perçoivent
+## 👁️ Ce que les PJ perçoivent
 
 Chaque personnage ressent spontanément une attirance différente :
 
@@ -1130,7 +1130,7 @@ Il ressent simplement une **familiarité inexplicable**, comme si son corps perc
 
 ---
 
-### 🔎 Examiner les artefacts
+## 🔎 Examiner les artefacts
 
 Les quatre objets peuvent être approchés et manipulés librement.
 
@@ -1146,7 +1146,7 @@ Le scénario doit surtout gérer **leur comportement dans cette scène**.
 
 ---
 
-#### 🔱 Cœur-de-Montagne
+### 🔱 Cœur-de-Montagne
 
 La masse repose horizontalement sur un socle extrêmement bas. Elle paraît lourde, mais rien dans ses dimensions ne justifie entièrement la profondeur avec laquelle le support semble s'enfoncer dans la pierre. Un personnage peut poser les mains dessus sans danger.
 
@@ -1154,13 +1154,13 @@ Pour quelqu'un d'autre que [[☄️Fu Hao — Préquelle|☄️Fu Hao]], l'objet
 
 La difficulté n'est pas seulement physique. Même un personnage très puissant éprouve l'impression étrange que **la masse refuse de participer au mouvement**.
 
-##### Si Fu Hao la saisit
+#### Si Fu Hao la saisit
 
 La première sensation est exactement l'inverse. La masse reste lourde. Son poids ne disparaît pas. Mais ce poids devient soudain **compréhensible**.
 
 Fu Hao sait instinctivement comment placer ses pieds, comment équilibrer le manche et comment accompagner l'inertie de la tête de l'arme. Elle peut la soulever.
 
-### 📖 À lire à Fu Hao
+## 📖 À lire à Fu Hao
 
 > Lorsque tes doigts se referment sur le manche, tu t'attends à devoir lutter contre le poids monstrueux de l'arme. Il est bien là, pourtant quelque chose change presque aussitôt. La masse ne devient pas plus légère ; c'est ton corps qui semble soudain comprendre comment ce poids doit être porté. Tes épaules se placent naturellement, tes appuis s'ancrent dans le sol et, lorsque tu tires sur le manche, la masse quitte lentement son socle.
 > 
@@ -1170,17 +1170,17 @@ Aucune démonstration spectaculaire ne suit. Pas de séisme, pas de halo de lumi
 
 ---
 
-#### 🔱 Ailes Ecarlates
+### 🔱 Ailes Ecarlates
 
 Les deux éventails reposent l'un sur l'autre. Fermés, ils pourraient presque passer pour deux plaques de métal ouvragé.
 
 Lorsqu'un personnage autre que [[🦋Shen Tai — Préquelle|🦋Shen Tai]] tente de les ouvrir, les branches ne bougent pratiquement pas. Aucun mécanisme visible n'explique ce blocage. Forcer davantage ne produit aucun résultat.
 
-##### Si Shen Tai les saisit
+#### Si Shen Tai les saisit
 
 Sous ses doigts, l'articulation cède sans résistance. Les éventails s'ouvrent avec un claquement sec et parfaitement synchronisé. Leur poids et leur équilibre rendent immédiatement évident qu'ils ne sont pas de simples accessoires cérémoniels : chaque mouvement peut devenir parade, frappe ou déviation.
 
-### 📖 À lire à Shen Tai
+## 📖 À lire à Shen Tai
 
 > Tes doigts se referment sur les deux pièces de métal et, presque sans y penser, tes pouces trouvent exactement la pression nécessaire. Les éventails s'ouvrent d'un même mouvement dans un claquement net.
 > 
@@ -1192,19 +1192,19 @@ Avec n'importe quel autre personnage, ils redeviennent rigides et difficiles à 
 
 ---
 
-#### 🔱 Brasier des Steppes
+### 🔱 Brasier des Steppes
 
 L'arc semble construit dans une matière difficile à identifier, quelque part entre le bois ancien, la corne et le métal. Sa corde est déjà tendue.
 
 N'importe quel PJ peut le saisir. En revanche, lorsqu'un personnage autre que [[🏹Wei Song — Préquelle|🏹Wei Song]] tente de le bander, la branche refuse presque totalement de plier. Même plusieurs personnes tirant ensemble n'obtiennent qu'une réaction minime.
 
-##### Si Wei Song le saisit
+#### Si Wei Song le saisit
 
 L'arc reste puissant et exigeant.
 
 Mais dès que ses doigts trouvent la corde, sa tension lui paraît familière.
 
-### 📖 À lire à Wei Song
+## 📖 À lire à Wei Song
 
 > Lorsque tu prends l'arc, la première chose que tu ressens est sa tension. Elle est immense. Pourtant, lorsque tes doigts trouvent la corde et que tu commences à armer, les branches se courbent régulièrement sous ton effort.
 > 
@@ -1216,7 +1216,7 @@ L'artefact se contente de reconnaître sa manière de tirer.
 
 ---
 
-#### 🔱 Cape des Brumes
+### 🔱 Cape des Brumes
 
 La cape semble être le moins impressionnant des quatre objets.
 
@@ -1235,11 +1235,11 @@ Rien n'est suffisamment spectaculaire pour ressembler à une transformation magi
 
 Elle semble simplement **mal adaptée à tout le monde**.
 
-##### Si Sima Zian l'enfile
+#### Si Sima Zian l'enfile
 
 Le tissu tombe immédiatement en place.
 
-### 📖 À lire à Sima Zian
+## 📖 À lire à Sima Zian
 
 > Lorsque tu poses la cape sur tes épaules, le tissu glisse dans ton dos et trouve presque aussitôt sa place. Le col repose exactement où il devrait, les pans cessent de gêner tes mouvements et son poids, pourtant bien réel entre tes mains quelques instants plus tôt, semble se répartir sur tout ton corps.
 > 
@@ -1249,7 +1249,7 @@ Si quelqu'un d'autre la reprend ensuite, elle retrouve immédiatement son inconf
 
 ---
 
-### 🔎 Comprendre ce qui se produit
+## 🔎 Comprendre ce qui se produit
 
 Les PJ n'ont pas besoin de réussir un Test pour comprendre l'essentiel :
 
@@ -1259,7 +1259,7 @@ Cette constatation suffit.
 
 Les Tests servent uniquement à approfondir le phénomène.
 
-### 🎲 Tests possibles
+## 🎲 Tests possibles
 
 |Action|Test possible|Difficulté|Résultat|
 |---|---|---|---|
@@ -1275,7 +1275,7 @@ Les Tests servent uniquement à approfondir le phénomène.
 
 ---
 
-### 🔗 La première liaison
+## 🔗 La première liaison
 
 Lorsqu'un PJ accepte réellement l'artefact qui lui répond et décide de le conserver, la première liaison peut commencer.
 
@@ -1300,9 +1300,9 @@ et la fiche de statistiques concernée :
 
 ---
 
-### 🔀 Si les PJ...
+## 🔀 Si les PJ...
 
-#### ...essaient d'échanger leurs artefacts
+### ...essaient d'échanger leurs artefacts
 
 Ils le peuvent. L'objet fonctionne alors comme une relique silencieuse : il perd immédiatement la facilité particulière qu'il manifestait avec le personnage reconnu.
 
@@ -1312,7 +1312,7 @@ Cela permet aux joueurs de vérifier eux-mêmes la réalité de la reconnaissanc
 
 ---
 
-#### ...essaient de prendre plusieurs artefacts
+### ...essaient de prendre plusieurs artefacts
 
 Un personnage peut physiquement transporter l'artefact d'un autre s'il parvient à le déplacer. Mais seul l'objet qui l'a reconnu lui répond.
 
@@ -1324,7 +1324,7 @@ S'il repose la seconde relique, aucune conséquence ne suit.
 
 ---
 
-#### ...refusent leur artefact
+### ...refusent leur artefact
 
 Le Refuge ne les oblige pas à le prendre. L'objet reste sur son socle. Le personnage continue cependant à percevoir faiblement sa présence aussi longtemps qu'il demeure dans le sanctuaire. Il peut revenir le chercher tant que le Refuge n'a pas commencé son retrait.
 
@@ -1335,7 +1335,7 @@ Le Refuge ne les oblige pas à le prendre. L'objet reste sur son socle. Le perso
 
 ---
 
-#### ...pensent que les objets sont le but de leur mission
+### ...pensent que les objets sont le but de leur mission
 
 Les laisser parvenir eux-mêmes à cette conclusion avant de corriger leur raisonnement.
 
@@ -1359,7 +1359,7 @@ Ils doivent finir par réaliser que leur mission n'est pas terminée.
 
 ---
 
-### 💬 Si les PJ interrogent le Gardien
+## 💬 Si les PJ interrogent le Gardien
 
 Le Gardien peut se tenir dans les dépôts ou apparaître au seuil si les PJ l'appellent.
 
@@ -1399,7 +1399,7 @@ Si les PJ demandent alors où se trouve le Pilier :
 
 ---
 
-### 🧭 Interprétation MJ proposée
+## 🧭 Interprétation MJ proposée
 
 > [!note] Proposition d'interprétation  
 > Cette scène fonctionne mieux si la découverte est menée comme une **expérience collective**, et non comme quatre mini-scènes successives totalement séparées.
@@ -1423,7 +1423,7 @@ Si les PJ demandent alors où se trouve le Pilier :
 
 ---
 
-### 🔒 Secrets de la scène
+## 🔒 Secrets de la scène
 
 > [!danger] 🔒 MJ uniquement  
 > Le Refuge ne sait pas que ces quatre individus deviendront les Cinq Légendes.
@@ -1445,7 +1445,7 @@ Si les PJ demandent alors où se trouve le Pilier :
 
 ---
 
-### 🚫 À éviter
+## 🚫 À éviter
 
 > [!caution] 🚫 À éviter  
 > Ne pas utiliser :
@@ -1469,25 +1469,25 @@ Si les PJ demandent alors où se trouve le Pilier :
 
 ---
 
-### ⏱️ Rythme conseillé
+## ⏱️ Rythme conseillé
 
 Prévoir environ **15 à 20 minutes**.
 
 La scène fonctionne bien en trois temps.
 
-#### 1. L'appel — très court
+### 1. L'appel — très court
 
 Décrire la salle et donner séparément à chacun la sensation d'attirance.
 
 Ne pas expliquer immédiatement ce qu'elle signifie.
 
-#### 2. L'expérimentation — cœur de la scène
+### 2. L'expérimentation — cœur de la scène
 
 Laisser les joueurs approcher les objets, essayer ceux des autres et comprendre leur comportement.
 
 C'est ici que doit se produire l'essentiel du jeu.
 
-#### 3. L'acceptation
+### 3. L'acceptation
 
 Lorsque chaque personnage a identifié l'objet qui lui répond, lui laisser choisir s'il souhaite réellement le prendre.
 
@@ -1500,16 +1500,16 @@ Appliquer alors la première étape de la liaison.
 
 ---
 
-### 🔗 Ressources utiles
+## 🔗 Ressources utiles
 
-#### Personnages
+### Personnages
 - [[☄️Fu Hao — Préquelle|☄️Fu Hao]]
 - [[🦋Shen Tai — Préquelle|🦋Shen Tai]]
 - [[🏹Wei Song — Préquelle|🏹Wei Song]]
 - [[🍶Sima Zian — Préquelle|🍶Sima Zian]]
 - [[🐒Sun WuKong]]
 
-#### Artefacts
+### Artefacts
 - [[_🔱 Armes Légendaires]]
 - [[🔱Cœur-de-Montagne]]
 - [[📊Stats Cœur-de-Montagne - OneShot]]
@@ -1521,7 +1521,7 @@ Appliquer alors la première étape de la liaison.
 - [[📊Stats Cape des Brumes - OneShot]]
 - [[🔱Bâton aux Dix Mille Formes]]
 
-#### Règles / Talents
+### Règles / Talents
 - [[🪨Alchimie interne]]
 - [[🪨Divination]]
 - [[🪨Exorcisme]]
@@ -1529,13 +1529,13 @@ Appliquer alors la première étape de la liaison.
 
 ---
 
-### ➡️ Sorties de scène
+## ➡️ Sorties de scène
 
 La scène peut se terminer lorsque les PJ ont décidé quels artefacts ils emportent. À cet instant, quelque chose doit leur rappeler que leur mission initiale reste inachevée. Ils n'ont toujours pas trouvé le **Pilier céleste**.
 
 Au fond de la pièce, derrière les quatre socles, un passage étroit mène plus profondément dans le Refuge. Contrairement aux portes précédentes, son encadrement porte une inscription ancienne.
 
-### 📖 À lire aux PJ
+## 📖 À lire aux PJ
 
 > Alors que vos regards quittent enfin les quatre socles, vous remarquez derrière eux une ouverture que la disposition de la salle avait presque dissimulée. Un couloir beaucoup plus étroit s'enfonce dans la pierre, légèrement en pente.
 > 
@@ -1553,7 +1553,7 @@ Cette découverte mène à la **Chambre du Pilier**, où se trouve [[🔱Bâton 
 
 # 5. La Chambre du Pilier céleste
 
-### 🎯 Fonction de la scène
+## 🎯 Fonction de la scène
 
 Cette scène doit permettre de :
 
@@ -1565,7 +1565,7 @@ Cette scène doit permettre de :
 
 ---
 
-### ⏮️ Situation
+## ⏮️ Situation
 
 Les PJ viennent de découvrir quatre reliques qui ont chacune reconnu l'un d'entre eux.
 
@@ -1580,7 +1580,7 @@ Le contraste est essentiel : le Pilier va lui aussi **réagir**, mais pas pour l
 
 ---
 
-### 📖 À lire aux PJ
+## 📖 À lire aux PJ
 
 > Le passage débouche sur une dernière salle, entièrement vide. Aucun coffre, aucun autel, aucune autre relique n'en occupe les murs.
 >
@@ -1590,7 +1590,7 @@ Le contraste est essentiel : le Pilier va lui aussi **réagir**, mais pas pour l
 
 ---
 
-### 👁️ La réaction du Pilier
+## 👁️ La réaction du Pilier
 
 Plus un PJ s'approche, plus les vibrations deviennent perceptibles. S'il pose une main dessus, elles cessent brutalement pendant quelques secondes. Puis le Pilier répond par une nouvelle vibration, beaucoup plus nette. Cela peut facilement être interprété comme une forme de **reconnaissance**, surtout après la Salle des Quatre Appels.
 
@@ -1614,11 +1614,11 @@ Le Pilier réagit simplement à leur présence.
 
 ---
 
-### 🐒 Les images du Pilier
+## 🐒 Les images du Pilier
 
 Si un PJ garde le contact quelques instants ou examine attentivement sa surface, les reflets du métal commencent à se déplacer.
 
-### 📖 À lire aux PJ
+## 📖 À lire aux PJ
 
 > Sous votre regard, les marques qui parcourent le métal changent lentement de position. Ce que vous aviez pris pour des irrégularités forme bientôt des silhouettes.
 > 
@@ -1634,7 +1634,7 @@ Elles apparaissent directement dans les motifs de sa surface.
 
 ---
 
-### 🔎 Comprendre ce qu'ils regardent
+## 🔎 Comprendre ce qu'ils regardent
 
 Selon ce qu'ils ont découvert auparavant, les PJ peuvent faire immédiatement le rapprochement avec :
 
@@ -1649,7 +1649,7 @@ Un Test de [[🪨Légendes]] ou [[🌳Histoire]] peut simplement permettre de re
 
 ---
 
-### 🐒 Le nom
+## 🐒 Le nom
 
 À mesure que les PJ parlent du singe représenté sur le Pilier, celui-ci réagit.
 
@@ -1663,7 +1663,7 @@ Certains mots provoquent une vibration :
 
 Mais lorsqu'un personnage prononce :
 
-**« Sun Wukong »**  
+**« Sun WuKong »**  
 ou simplement  
 **« Wukong »**
 
@@ -1682,11 +1682,11 @@ Le bâton **veut qu'ils le prononcent**.
 
 ---
 
-### 🧨 Le réveil du Bâton
+## 🧨 Le réveil du Bâton
 
 Dès que le nom est prononcé :
 
-### 📖 À lire aux PJ
+## 📖 À lire aux PJ
 
 > La vibration s'interrompt et, pendant un battement de cœur, le silence revient. Puis les anneaux dorés du Pilier résonnent comme une immense cloche.
 >
@@ -1700,7 +1700,7 @@ Et pour le Refuge, **le vol vient d'avoir lieu**.
 
 ---
 
-### 🔒 Réaction du Refuge
+## 🔒 Réaction du Refuge
 
 > [!danger] 🔒 MJ uniquement  
 > La dangerosité particulière de cet artefact ne laisse aucune place à un avertissement supplémentaire.
@@ -1726,17 +1726,17 @@ Et pour le Refuge, **le vol vient d'avoir lieu**.
 
 ---
 
-### 🐒 La volonté du Bâton
+## 🐒 La volonté du Bâton
 
 Le bâton ne reste pas passivement au sol. Il veut sortir. S'il n'est pas immédiatement ramassé, il commence lentement à rouler en direction de la sortie.
 
 Au début, le phénomène peut presque passer pour une conséquence des tremblements. Puis il devient évident qu'il choisit sa direction.
 
-#### Si un PJ le ramasse
+### Si un PJ le ramasse
 
 Il se laisse transporter sans résistance. Il ne confère cependant aucun de ses pouvoirs au personnage. Il ne l'a pas reconnu comme porteur.
 
-#### Si les PJ refusent de le prendre
+### Si les PJ refusent de le prendre
 
 Le bâton continue à profiter du chaos. À la première occasion où les personnages cessent de le surveiller, il rapetisse jusqu'à prendre la taille d'une aiguille et disparaît.
 
@@ -1762,7 +1762,7 @@ Un peu plus tard, l'un des PJ peut découvrir qu'il s'est glissé :
 > [!danger] 🔒 MJ uniquement — le bâton sort toujours
 > Quoi que fassent les PJ, le bâton quitte le Refuge : la suite de l'histoire en dépend. S'ils ne l'emportent pas (Pilier jamais réveillé, bâton rendu ou repris par le Gardien), il réduit sa taille à celle d'une aiguille et se glisse sur un PJ, qui ne le découvre qu'au retour.
 
-### 🔀 Si les PJ repartent sans réveiller le Pilier
+## 🔀 Si les PJ repartent sans réveiller le Pilier
 
 S'ils ne découvrent pas son identité, ne prononcent jamais le nom de [[🐒Sun WuKong]] et décident finalement de partir, rien ne se produit en apparence. Au moment où ils quittent la chambre, le Pilier se réduit à la taille d'une aiguille et se glisse sur l'un d'eux, sans que personne le remarque.
 
@@ -1772,7 +1772,7 @@ Les défenses ne s'activent pas. Il n'y a donc **aucune séquence de fuite**. Le
 
 ---
 
-### ⏱️ Rythme conseillé
+## ⏱️ Rythme conseillé
 
 Cette scène doit être **très courte : environ 5 à 10 minutes**.
 
@@ -1782,7 +1782,7 @@ Son déroulement idéal est simplement :
 2. vibration étrange ;
 3. apparition du singe dans les motifs ;
 4. discussion entre les PJ ;
-5. quelqu'un prononce « Sun Wukong » ;
+5. quelqu'un prononce « Sun WuKong » ;
 6. le bâton rétrécit ;
 7. le Refuge s'active ;
 8. **fuite immédiate**.
@@ -2260,7 +2260,7 @@ C'est un excellent moyen de rendre la poursuite dynamique sans ajouter un nouvea
 
 ---
 
-## 🎬 Partie III — Les serviteurs de Huò Shé
+## 🎬 Partie III — Les serviteurs de Huò shé
 
 Lorsque les PJ atteignent la fin de la salle des Épreuves puis le vestibule, le sanctuaire s'est déjà profondément enfoncé. Les protections qui empêchaient les créatures démoniaques d'y pénétrer commencent à faiblir. Les serviteurs de [[🐍Huò shé]] saisissent l'occasion.
 

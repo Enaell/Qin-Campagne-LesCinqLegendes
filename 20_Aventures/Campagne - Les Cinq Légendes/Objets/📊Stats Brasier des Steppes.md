@@ -4,7 +4,9 @@ statut: pret
 public: mj
 aventure: cinq-legendes
 ---
-[[⚙️Gongshù (tir à l’arc)]]
+# 📊 Stats Brasier des Steppes
+
+**Talent d'arme :** [[⚙️Gongshù (tir à l’arc)]]
 ## 🔥 Statistiques Bonus
 
 - **Bonus d'[[_🪷Aspects]] :** [[🔥Feu]] (+2), [[🪨Terre]] (+1)
