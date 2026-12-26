@@ -27,7 +27,7 @@ L'ordre suit la règle retenue : finir l'harmonisation, puis travailler les scé
 
 ### 1. Finir l'harmonisation
 
-- [ ] Appliquer la [[Charte d'écriture]] aux textes à lire et aux passages narratifs, en commençant par la préquelle : [[01 - Arrivée à la Montagne des Cinq Éléments]], [[02 - Voyage vers le sanctuaire perdu]], [[03 - Le Sanctuaire perdu]], les énigmes, puis [[🛕Montagne du Tambour]] et l'acte 1. En cours : [[01 - Arrivée à la Montagne des Cinq Éléments]] fait ; [[02 - Voyage vers le sanctuaire perdu]] faits.
+- [ ] Appliquer la [[Charte d'écriture]] aux textes à lire et aux passages narratifs, en commençant par la préquelle : [[01 - Arrivée à la Montagne des Cinq Éléments]], [[02 - Voyage vers le sanctuaire perdu]], [[03 - Le Sanctuaire perdu]], les énigmes, puis [[🛕Montagne du Tambour]] et l'acte 1. En cours : [[01 - Arrivée à la Montagne des Cinq Éléments]] fait ; [[02 - Voyage vers le sanctuaire perdu]] faits ; [[03 - Le Sanctuaire perdu]] fait ; [[La Carte du Sanctuaire]] et [[Les Épreuves du Refuge]] à relire.
 - [ ] Mettre les fiches au format des gabarits : PNJ, lieux, blocs de statistiques.
 - [ ] Relire pour la cohérence ce qui ne l'a pas encore été en entier : orthographes, dates, faits contradictoires.
 

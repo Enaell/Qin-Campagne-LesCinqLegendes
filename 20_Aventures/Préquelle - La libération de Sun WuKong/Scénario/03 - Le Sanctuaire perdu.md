@@ -107,11 +107,7 @@ Cette scène doit permettre de :
 
 ### 👁️ Ce que les PJ voient
 
-En s'approchant, les PJ découvrent cinq petits piliers de pierre disposés autour d'un espace vide.
-
-Ils mesurent approximativement entre un mètre et un mètre vingt.
-
-Ils sont extrêmement anciens mais pratiquement intacts.
+En s'approchant, les PJ découvrent cinq petits piliers de pierre disposés autour d'un espace vide. Ils mesurent approximativement entre un mètre et un mètre vingt. Ils sont extrêmement anciens mais pratiquement intacts.
 
 Chaque pilier possède :
 
@@ -170,9 +166,7 @@ En examinant les piliers, quelques détails peuvent orienter les joueurs sans le
 
 ### 🧩 Résoudre l'énigme
 
-Chaque borne doit recevoir une représentation de son élément.
-
-Le sanctuaire reconnaît **le principe**, pas un objet précis.
+Chaque borne doit recevoir une représentation de son élément. Le sanctuaire reconnaît **le principe**, pas un objet précis.
 
 Des solutions possibles comprennent notamment :
 
@@ -243,9 +237,7 @@ Cette scène doit :
 >
 > Autour de la dépression, les hautes herbes se couchent en cercle. Des lignes apparaissent dans la terre, d'abord fines comme des craquelures, puis parfaitement droites, dessinant sous vos pieds une géométrie beaucoup trop régulière pour être naturelle.
 >
-> Le terrain commence alors à s'écarter.
->
-> Il ne s'effondre pas. De larges plaques de sol glissent lentement sur les côtés tandis qu'une première toiture de pierre sombre émerge des profondeurs. Viennent ensuite des corniches, des murs, un escalier monumental et enfin une vaste terrasse. Malgré la terre qui vient de s'ouvrir autour de lui, aucune motte ne reste accrochée aux bâtiments et aucune poussière ne tombe des toitures.
+> Le terrain commence alors à s'écarter sans s'effondrer : de larges plaques de sol glissent lentement sur les côtés tandis qu'une première toiture de pierre sombre émerge des profondeurs. Viennent ensuite des corniches, des murs, un escalier monumental et enfin une vaste terrasse. Malgré la terre qui vient de s'ouvrir autour de lui, aucune motte ne reste accrochée aux bâtiments et aucune poussière ne tombe des toitures.
 >
 > En quelques instants, un sanctuaire entier se dresse au milieu de la steppe, intact et silencieux, comme s'il n'avait jamais été enterré mais simplement absent du monde jusqu'à ce que vous l'appeliez.
 
@@ -275,11 +267,7 @@ Cette scène ne se produit que si les PJ ont obtenu le médaillon au [[02 - Voya
 
 ### 🌫️ Réaction du médaillon
 
-Lorsque le sanctuaire termine son ascension, le porteur ressent une chaleur contre sa poitrine ou dans sa sacoche.
-
-Le médaillon est devenu légèrement tiède.
-
-Le symbole gravé dessus est identique à celui visible sur la porte.
+Lorsque le sanctuaire termine son ascension, le porteur ressent une chaleur contre sa poitrine ou dans sa sacoche. Le médaillon est devenu légèrement tiède. Le symbole gravé dessus est identique à celui visible sur la porte.
 
 ### 📖 À lire aux PJ
 
@@ -295,21 +283,13 @@ Le symbole gravé dessus est identique à celui visible sur la porte.
 
 Aucun test n'est nécessaire pour comprendre le sens général.
 
-Les **cinq ombres** sont les cinq éléments réunis.
-
-Le **Refuge** désigne manifestement ce lieu.
-
-Le médaillon est donc lié à l'accès au sanctuaire.
+Les **cinq ombres** sont les cinq éléments réunis. Le **Refuge** désigne manifestement ce lieu. Le médaillon est donc lié à l'accès au sanctuaire.
 
 ---
 
 ### 🌫️ Utiliser le médaillon
 
-Si son porteur l'approche de la porte, le symbole de bronze répond immédiatement.
-
-Un léger son résonne dans la pierre.
-
-Puis les deux battants s'ouvrent lentement.
+Si son porteur l'approche de la porte, le symbole de bronze répond immédiatement. Un léger son résonne dans la pierre. Puis les deux battants s'ouvrent lentement.
 
 Une voix, sans origine visible, prononce :
 
@@ -418,31 +398,21 @@ Cette scène doit permettre de :
 
 ### ⏮️ Situation 
 
-Le corridor du [[#2. Le Vestibule du Silence|Vestibule du Silence]] débouche sur une vaste salle circulaire. 
+Le corridor du [[#2. Le Vestibule du Silence|Vestibule du Silence]] débouche sur une vaste salle circulaire. À l'opposé de l'entrée se dressent d'immenses battants de bronze qui constituent le dernier accès vers les profondeurs du Refuge et les dépôts célestes. Le Gardien se tient devant eux.
 
-À l'opposé de l'entrée se dressent d'immenses battants de bronze qui constituent le dernier accès vers les profondeurs du Refuge et les dépôts célestes. 
-
-Le Gardien se tient devant eux.
-
-Il n'est pas immédiatement hostile et ne demande pas aux PJ de déposer leurs armes. Il leur interdit simplement de poursuivre tant que le Refuge n'a pas éprouvé les intentions qui les ont conduits jusqu'ici. 
+Il n'est pas immédiatement hostile et ne demande pas aux PJ de déposer leurs armes. Il leur interdit simplement de poursuivre tant que le Refuge n'a pas éprouvé les intentions qui les ont conduits jusqu'ici.
 
 ---
 
 ### 📖 À lire aux PJ 
 
-> Le corridor débouche sur une vaste salle circulaire dont le plafond se perd plusieurs mètres au-dessus de vous dans une pénombre presque parfaite. De fines lignes de bronze parcourent le dallage et convergent vers un large disque gravé au centre de la pièce. À l'autre extrémité, deux immenses battants de métal ferment le seul passage permettant de poursuivre plus profondément dans le sanctuaire. 
-> 
-> Une silhouette se tient devant eux. Haute de près de trois mètres, elle semble avoir été sculptée dans une pierre gris pâle renforcée de plaques de bronze. Son visage disparaît derrière un masque parfaitement lisse, seulement percé de deux étroites ouvertures, tandis qu'une longue arme d'hast repose verticalement entre ses mains. 
-> 
-> Pendant quelques instants, rien ne se produit. Puis une lumière blanche apparaît derrière les fentes de son masque et sa tête pivote lentement dans votre direction. Son regard s'arrête successivement sur chacun d'entre vous, puis, si vous le portez encore, sur le médaillon découvert au cairn. 
-> 
-> « Quatre êtres vivants. Aucun souffle démoniaque dominant. » 
-> 
-> Une courte pause suit, avant qu'il n'ajoute : « Et le signe du Refuge accompagne encore ceux qui ont suivi l'ancien chemin. Vous pouvez être entendus. » 
-> 
-> Il incline alors légèrement son arme jusqu'à ce que son extrémité touche la pierre. 
-> 
-> « Mais être entendu n'est pas être autorisé à poursuivre. » 
+> Le corridor débouche sur une vaste salle circulaire dont le plafond se perd plusieurs mètres au-dessus de vous dans une pénombre presque parfaite. De fines lignes de bronze parcourent le dallage et convergent vers un large disque gravé au centre de la pièce. À l'autre extrémité, deux immenses battants de métal ferment le seul passage permettant de poursuivre plus profondément dans le sanctuaire.
+>
+> Une silhouette se tient devant ces battants. Haute de près de trois mètres, elle semble avoir été sculptée dans une pierre gris pâle renforcée de plaques de bronze. Son visage disparaît derrière un masque parfaitement lisse, seulement percé de deux étroites ouvertures, tandis qu'une longue arme d'hast repose verticalement entre ses mains.
+>
+> Pendant quelques instants, rien ne se produit. Puis une lumière blanche apparaît derrière les fentes de son masque et sa tête pivote lentement dans votre direction. Son regard s'arrête successivement sur chacun d'entre vous, puis, si vous le portez encore, sur le médaillon découvert au cairn.
+>
+> « Quatre êtres vivants. Aucun souffle démoniaque dominant. » Après une courte pause, il ajoute : « Et le signe du Refuge accompagne encore ceux qui ont suivi l'ancien chemin. Vous pouvez être entendus. » Il incline alors légèrement son arme jusqu'à ce que son extrémité touche la pierre. « Mais être entendu n'est pas être autorisé à poursuivre. »
 
 ---
 
@@ -450,13 +420,7 @@ Il n'est pas immédiatement hostile et ne demande pas aux PJ de déposer leurs a
 
 📊 Fiche technique : [[📊Stats Gardien du Refuge]]
 
-Le Gardien n'a pas besoin d'un nom humain.
-
-Il peut être désigné simplement comme **le Gardien du Refuge**.
-
-Il n'est ni une statue animée ordinaire ni un esprit humain enfermé dans la pierre.
-
-Sa nature exacte n'a pas besoin d'être expliquée.
+Le Gardien n'a pas besoin d'un nom humain. Il peut être désigné simplement comme **le Gardien du Refuge**. Il n'est ni une statue animée ordinaire ni un esprit humain enfermé dans la pierre. Sa nature exacte n'a pas besoin d'être expliquée.
 
 Il est capable :
 
@@ -517,7 +481,7 @@ Il refuse d'être plus précis.
 
 Dans les faits, la résonance ressentie plus tard sera suffisamment claire pour que les joueurs comprennent.
 
-Si les PJs approchent des portes : Voir [[Les Épreuves du Refuge]]
+Si les PJs approchent des portes, voir [[Les Épreuves du Refuge]]
 
 ---
 
@@ -620,7 +584,7 @@ Les autres conséquences dépendent directement de l'épreuve choisie et sont d�
 En particulier, les blessures subies durant l'Épreuve de la Protection ne sont pas de véritables blessures : le Souffle vital revient à son niveau initial lorsque la manifestation prend fin.
 
 > [!tip] 💡 Aide au MJ
-> Le détail de l'acquisition de la fatigue ou des conséquences des épreuves sont spécifiquement développer dans le fichier [[Les Épreuves du Refuge]] et il doit rester la référence pendant leur résolution.
+> Le détail de l'acquisition de la fatigue ou des conséquences des épreuves est développé dans [[Les Épreuves du Refuge]], qui doit rester la référence pendant leur résolution.
 
 ---
 
@@ -649,15 +613,10 @@ Au-delà de la porte commencent les véritables dépôts du sanctuaire.
 Cette scène doit permettre de :
 
 - faire comprendre que le Refuge n'est pas un simple trésor, mais un lieu où sont **conservés, protégés, saisis ou scellés** des objets surnaturels ;
-    
 - laisser aux PJ un court moment d'exploration libre après les [[Les Épreuves du Refuge|Épreuves du Refuge]] ;
-    
 - introduire par fragments les premières informations concernant [[🐒Sun WuKong]] et [[🔱Bâton aux Dix Mille Formes]] ;
-    
 - faire naître un doute sur la véritable nature du **Pilier céleste** recherché pour [[☯️Guo Yun]] ;
-    
 - permettre aux PJ d'expérimenter concrètement la règle énoncée par le Gardien : certaines reliques reconnaissent un porteur, d'autres demeurent silencieuses ;
-    
 - éventuellement fournir un petit avantage utilisable lors de la fuite finale.
     
 
@@ -703,9 +662,9 @@ Sans effectuer de Test, les PJ peuvent constater que :
 - le chemin conduisant à la salle suivante est parfaitement visible et n'est pas verrouillé.
 
 > [!tip] 💡 Aide au MJ  
-> Ne commence pas à présenter chaque relique.
+> Ne pas présenter chaque relique d'emblée.
 > 
-> Après la description générale, demande simplement :
+> Après la description générale, demander simplement :
 > 
 > **« Avant de poursuivre, qu'est-ce que vous voulez examiner ? »**
 > 
@@ -782,9 +741,7 @@ Aucun Test ne doit être nécessaire.
 
 #### ⚙️ Les traces de transport
 
-De profondes rainures parallèles traversent une partie du sol avant de disparaître sous plusieurs plaques de bronze.
-
-Elles ont manifestement été provoquées par le déplacement d'un objet extrêmement lourd.
+De profondes rainures parallèles traversent une partie du sol avant de disparaître sous plusieurs plaques de bronze. Elles ont manifestement été provoquées par le déplacement d'un objet extrêmement lourd.
 
 Un examen attentif permet de remarquer que les marques sont longues, régulières et rapprochées : l'objet transporté devait être **massif, allongé et approximativement cylindrique**.
 
@@ -826,15 +783,9 @@ Leur fonction est de donner l'impression que le Refuge contient **des siècles d
 
 ##### ✋ Manipuler une relique
 
-Les PJ ont été autorisés à approcher et examiner ce qui se trouve dans les dépôts.
+Les PJ ont été autorisés à approcher et examiner ce qui se trouve dans les dépôts. Ils peuvent donc toucher ces objets. Rien de dangereux ne se produit.
 
-Ils peuvent donc toucher ces objets.
-
-Rien de dangereux ne se produit.
-
-Ils ressentent simplement une absence totale de réponse : aucun changement de Chi, aucune sensation particulière, aucune réaction profonde.
-
-L'objet demeure **silencieux**.
+Ils ressentent simplement une absence totale de réponse : aucun changement de Chi, aucune sensation particulière, aucune réaction profonde. L'objet demeure **silencieux**.
 
 Si le Gardien est présent ou interrogé, il peut simplement déclarer :
 
@@ -850,11 +801,7 @@ Cette expérience doit permettre aux joueurs de comprendre concrètement ce que 
 
 #### 🗿 Le Gardien
 
-Le Gardien ne disparaît pas après les épreuves.
-
-Il demeure généralement près de l'entrée des dépôts et laisse les PJ circuler librement.
-
-Il ne raconte spontanément aucune histoire, mais répond aux questions concernant les règles et le fonctionnement du Refuge.
+Le Gardien ne disparaît pas après les épreuves. Il demeure généralement près de l'entrée des dépôts et laisse les PJ circuler librement. Il ne raconte spontanément aucune histoire, mais répond aux questions concernant les règles et le fonctionnement du Refuge.
 
 ### 💬 Si les PJ interrogent le Gardien
 
@@ -920,17 +867,11 @@ Le Gardien reste un instant silencieux.
 Selon les éléments examinés, les PJ peuvent comprendre progressivement que :
 
 - le Refuge conserve aussi des objets retirés volontairement à leurs propriétaires ;
-    
 - certaines reliques ont été enfermées parce qu'elles étaient dangereuses ou impossibles à détruire ;
-    
 - un objet appartenant à un ancien **Grand Sage** fut séparé volontairement d'un prisonnier ;
-    
 - cet objet ne reconnaissait aucun autre porteur ;
-    
 - quelque chose d'immense et de cylindrique fut transporté jusqu'au dépôt profond ;
-    
 - cet objet pourrait avoir été capable de modifier sa taille ;
-    
 - la capacité d'une relique à « reconnaître » son porteur semble être une réalité concrète et non une simple formule cérémonielle.
     
 
@@ -973,7 +914,7 @@ Les éléments étranges qu'il contient ne doivent jamais donner l'impression qu
 
 Ils peuvent immédiatement poursuivre.
 
-Ne les force pas à explorer.
+Ne pas les forcer à explorer.
 
 Les informations les plus importantes pourront être reformulées plus tard dans la chambre du Pilier, notamment l'idée que celui-ci fut séparé volontairement de son propriétaire.
 
@@ -984,7 +925,7 @@ Le nombre d'objets rend cette approche irréaliste.
 Après quelques recherches, le MJ peut indiquer clairement que plusieurs heures, voire plusieurs jours, seraient nécessaires pour inventorier l'ensemble.
 
 > [!tip] 💡 Aide au MJ  
-> Ramène alors leur attention vers les registres, les traces au sol ou la porte suivante plutôt que d'inventer de nouvelles reliques sans utilité.
+> Ramener alors leur attention vers les registres, les traces au sol ou la porte suivante plutôt que d'inventer de nouvelles reliques sans utilité.
 
 #### ...essaient d'emporter une relique silencieuse
 
@@ -994,13 +935,9 @@ Le Gardien avertit simplement le personnage :
 
 > « Cela ne t'a pas reconnu. Repose-le. »
 
-Si le personnage obéit, l'incident s'arrête là.
+Si le personnage obéit, l'incident s'arrête là. S'il tente consciemment de quitter les dépôts avec l'objet après cet avertissement, il enfreint volontairement la loi du Refuge.
 
-S'il tente consciemment de quitter les dépôts avec l'objet après cet avertissement, il enfreint volontairement la loi du Refuge.
-
-Le Gardien intervient alors pour récupérer la relique.
-
-Cette transgression peut également rendre sa réaction ultérieure au vol du Pilier plus rapide et moins tolérante.
+Le Gardien intervient alors pour récupérer la relique. Cette transgression peut également rendre sa réaction ultérieure au vol du Pilier plus rapide et moins tolérante.
 
 ---
 
@@ -1025,9 +962,7 @@ La scène doit être **libre, mystérieuse et courte**.
 
 #### Si la séance est en retard — environ 3 à 5 minutes
 
-Présenter brièvement les dépôts.
-
-Laisser le groupe choisir un seul élément à examiner.
+Présenter brièvement les dépôts. Laisser le groupe choisir un seul élément à examiner.
 
 Privilégier les **registres du Refuge**, afin de transmettre le fragment concernant le Grand Sage et la séparation entre le prisonnier et son instrument.
 
@@ -1063,35 +998,25 @@ Autoriser davantage de questions au Gardien ou un second tour d'exploration.
 #### Personnages
 
 - [[🐒Sun WuKong]]
-    
 - [[☯️Guo Yun]]
-    
 - [[🐍Huò shé]]
     
 
 #### Artefacts
 
 - [[🔱Bâton aux Dix Mille Formes]]
-    
 - [[📊Stats Bâton aux Dix Mille Formes]]
     
 
 #### Talents pouvant être utiles
 
 - [[🌳Architecture]]
-    
 - [[🌳Calligraphie]]
-    
 - [[🌳Histoire]]
-    
 - [[🌳Investigation]]
-    
 - [[🌳Perception]]
-    
 - [[💧Forge]]
-    
 - [[🪨Légendes]]
-    
 - [[🪨Taoïsme]]
     
 
@@ -1099,11 +1024,7 @@ Autoriser davantage de questions au Gardien ou un second tour d'exploration.
 
 ### ➡️ Sorties de scène
 
-La scène peut se terminer dès que les PJ décident de poursuivre.
-
-Aucune découverte particulière n'est nécessaire pour ouvrir la porte suivante.
-
-Lorsqu'ils s'en approchent, les battants s'ouvrent d'eux-mêmes.
+La scène peut se terminer dès que les PJ décident de poursuivre. Aucune découverte particulière n'est nécessaire pour ouvrir la porte suivante. Lorsqu'ils s'en approchent, les battants s'ouvrent d'eux-mêmes.
 
 ### 📖 À lire aux PJ
 
@@ -1114,11 +1035,8 @@ Lorsqu'ils s'en approchent, les battants s'ouvrent d'eux-mêmes.
 La scène mène à la **Salle des Quatre Appels**, où les PJ découvriront :
 
 - [[🔱Cœur-de-Montagne]] ;
-    
 - [[🔱Ailes Ecarlates]] ;
-    
 - [[🔱Brasier des Steppes]] ;
-    
 - [[🔱Cape des Brumes]].
 
 ---
@@ -1129,17 +1047,11 @@ La scène mène à la **Salle des Quatre Appels**, où les PJ découvriront :
 Cette scène doit permettre de :
 
 - faire découvrir aux quatre PJ les artefacts qui deviendront plus tard leurs armes légendaires ;
-    
 - montrer concrètement ce que le Gardien entendait par **« ce qui vous appelle peut être porté »** ;
-    
 - créer un moment personnel pour chacun sans présenter les PJ comme des élus ou des êtres prédestinés ;
-    
 - établir que la reconnaissance d'une relique repose sur une **compatibilité réelle avec le Chi de son porteur** ;
-    
 - offrir aux PJ leurs premiers artefacts sans dévoiler immédiatement leur plein potentiel ;
-    
 - créer un contraste important avec le [[🔱Bâton aux Dix Mille Formes]], qui demeurera totalement silencieux face aux quatre PJ ;
-    
 - rappeler enfin que leur véritable mission n'est toujours pas accomplie : le **Pilier céleste** reste à trouver.
     
 
@@ -1152,11 +1064,8 @@ Les PJ viennent de traverser les [[#3. Les Dépôts célestes|Dépôts célestes
 Selon leurs recherches, ils peuvent déjà avoir compris que :
 
 - certaines reliques du Refuge reconnaissent un porteur ;
-    
 - d'autres ont été confiées, saisies ou scellées ;
-    
 - un instrument appartenant à un ancien prisonnier fut conservé dans le dépôt profond ;
-    
 - cet instrument pourrait être le mystérieux Pilier céleste recherché pour [[☯️Guo Yun]].
     
 
@@ -1190,11 +1099,8 @@ Elle ne contient que **quatre artefacts**.
 Chaque personnage ressent spontanément une attirance différente :
 
 - [[☄️Fu Hao — Préquelle|☄️Fu Hao]] vers [[🔱Cœur-de-Montagne]] ;
-    
 - [[🦋Shen Tai — Préquelle|🦋Shen Tai]] vers [[🔱Ailes Ecarlates]] ;
-    
 - [[🏹Wei Song — Préquelle|🏹Wei Song]] vers [[🔱Brasier des Steppes]] ;
-    
 - [[🍶Sima Zian — Préquelle|🍶Sima Zian]] vers [[🔱Cape des Brumes]].
     
 
@@ -1203,28 +1109,24 @@ Cette sensation n'est pas une contrainte mentale.
 Un personnage peut parfaitement :
 
 - ignorer l'objet ;
-    
 - commencer par examiner un autre artefact ;
-    
 - demander à un compagnon d'approcher le sien ;
-    
 - refuser de le toucher ;
-    
 - quitter la pièce sans l'emporter.
     
 
 Il ressent simplement une **familiarité inexplicable**, comme si son corps percevait quelque chose que son esprit ne comprend pas encore.
 
 > [!tip] 💡 Aide au MJ  
-> Évite d'annoncer directement :
+> Éviter d'annoncer directement :
 > 
 > **« Fu Hao, cette masse est pour toi. »**
 > 
-> Adresse plutôt les sensations aux joueurs séparément :
+> Adresser plutôt les sensations aux joueurs séparément :
 > 
 > **« Parmi les quatre objets, ton regard revient malgré toi vers la masse. »**
 > 
-> Laisse-les ensuite comparer leurs impressions et comprendre eux-mêmes que chacun ressent quelque chose de différent.
+> Les laisser ensuite comparer leurs impressions et comprendre eux-mêmes que chacun ressent quelque chose de différent.
 
 ---
 
@@ -1235,11 +1137,8 @@ Les quatre objets peuvent être approchés et manipulés librement.
 Leur apparence détaillée et leurs futures capacités sont décrites dans leurs fiches respectives :
 
 - [[🔱Cœur-de-Montagne]]
-    
 - [[🔱Ailes Ecarlates]]
-    
 - [[🔱Brasier des Steppes]]
-    
 - [[🔱Cape des Brumes]]
     
 
@@ -1249,29 +1148,17 @@ Le scénario doit surtout gérer **leur comportement dans cette scène**.
 
 #### 🔱 Cœur-de-Montagne
 
-La masse repose horizontalement sur un socle extrêmement bas.
-
-Elle paraît lourde, mais rien dans ses dimensions ne justifie entièrement la profondeur avec laquelle le support semble s'enfoncer dans la pierre.
-
-Un personnage peut poser les mains dessus sans danger.
+La masse repose horizontalement sur un socle extrêmement bas. Elle paraît lourde, mais rien dans ses dimensions ne justifie entièrement la profondeur avec laquelle le support semble s'enfoncer dans la pierre. Un personnage peut poser les mains dessus sans danger.
 
 Pour quelqu'un d'autre que [[☄️Fu Hao — Préquelle|☄️Fu Hao]], l'objet paraît presque absurdement lourd. Il peut éventuellement être déplacé de quelques millimètres ou incliné avec beaucoup d'efforts, mais le manier réellement est impossible.
 
-La difficulté n'est pas seulement physique.
-
-Même un personnage très puissant éprouve l'impression étrange que **la masse refuse de participer au mouvement**.
+La difficulté n'est pas seulement physique. Même un personnage très puissant éprouve l'impression étrange que **la masse refuse de participer au mouvement**.
 
 ##### Si Fu Hao la saisit
 
-La première sensation est exactement l'inverse.
+La première sensation est exactement l'inverse. La masse reste lourde. Son poids ne disparaît pas. Mais ce poids devient soudain **compréhensible**.
 
-La masse reste lourde. Son poids ne disparaît pas.
-
-Mais ce poids devient soudain **compréhensible**.
-
-Fu Hao sait instinctivement comment placer ses pieds, comment équilibrer le manche et comment accompagner l'inertie de la tête de l'arme.
-
-Elle peut la soulever.
+Fu Hao sait instinctivement comment placer ses pieds, comment équilibrer le manche et comment accompagner l'inertie de la tête de l'arme. Elle peut la soulever.
 
 ### 📖 À lire à Fu Hao
 
@@ -1279,33 +1166,19 @@ Elle peut la soulever.
 > 
 > Pendant un bref instant, tu éprouves une sensation profonde de stabilité, comme si le sol sous tes pieds s'étendait bien au-delà des murs de cette salle.
 
-Aucune démonstration spectaculaire ne suit.
-
-Pas de séisme, pas de halo de lumière.
-
-L'objet a simplement **répondu**.
+Aucune démonstration spectaculaire ne suit. Pas de séisme, pas de halo de lumière. L'objet a simplement **répondu**.
 
 ---
 
 #### 🔱 Ailes Ecarlates
 
-Les deux éventails reposent l'un sur l'autre.
+Les deux éventails reposent l'un sur l'autre. Fermés, ils pourraient presque passer pour deux plaques de métal ouvragé.
 
-Fermés, ils pourraient presque passer pour deux plaques de métal ouvragé.
-
-Lorsqu'un personnage autre que [[🦋Shen Tai — Préquelle|🦋Shen Tai]] tente de les ouvrir, les branches ne bougent pratiquement pas.
-
-Aucun mécanisme visible n'explique ce blocage.
-
-Forcer davantage ne produit aucun résultat.
+Lorsqu'un personnage autre que [[🦋Shen Tai — Préquelle|🦋Shen Tai]] tente de les ouvrir, les branches ne bougent pratiquement pas. Aucun mécanisme visible n'explique ce blocage. Forcer davantage ne produit aucun résultat.
 
 ##### Si Shen Tai les saisit
 
-Sous ses doigts, l'articulation cède sans résistance.
-
-Les éventails s'ouvrent avec un claquement sec et parfaitement synchronisé.
-
-Leur poids et leur équilibre rendent immédiatement évident qu'ils ne sont pas de simples accessoires cérémoniels : chaque mouvement peut devenir parade, frappe ou déviation.
+Sous ses doigts, l'articulation cède sans résistance. Les éventails s'ouvrent avec un claquement sec et parfaitement synchronisé. Leur poids et leur équilibre rendent immédiatement évident qu'ils ne sont pas de simples accessoires cérémoniels : chaque mouvement peut devenir parade, frappe ou déviation.
 
 ### 📖 À lire à Shen Tai
 
@@ -1321,15 +1194,9 @@ Avec n'importe quel autre personnage, ils redeviennent rigides et difficiles à 
 
 #### 🔱 Brasier des Steppes
 
-L'arc semble construit dans une matière difficile à identifier, quelque part entre le bois ancien, la corne et le métal.
+L'arc semble construit dans une matière difficile à identifier, quelque part entre le bois ancien, la corne et le métal. Sa corde est déjà tendue.
 
-Sa corde est déjà tendue.
-
-N'importe quel PJ peut le saisir.
-
-En revanche, lorsqu'un personnage autre que [[🏹Wei Song — Préquelle|🏹Wei Song]] tente de le bander, la branche refuse presque totalement de plier.
-
-Même plusieurs personnes tirant ensemble n'obtiennent qu'une réaction minime.
+N'importe quel PJ peut le saisir. En revanche, lorsqu'un personnage autre que [[🏹Wei Song — Préquelle|🏹Wei Song]] tente de le bander, la branche refuse presque totalement de plier. Même plusieurs personnes tirant ensemble n'obtiennent qu'une réaction minime.
 
 ##### Si Wei Song le saisit
 
@@ -1358,13 +1225,9 @@ Son tissu gris pâle est extrêmement fin et ne porte presque aucune décoration
 Lorsqu'un autre personnage l'enfile, quelque chose paraît toujours incorrect :
 
 - le col tombe trop bas ;
-    
 - les pans gênent les jambes ;
-    
 - le tissu tire sur une épaule ;
-    
 - la cape paraît trop longue ou trop courte ;
-    
 - son poids se répartit de manière désagréable.
     
 
@@ -1423,11 +1286,8 @@ Utiliser les règles correspondantes dans :
 et la fiche de statistiques concernée :
 
 - [[📊Stats Cœur-de-Montagne - OneShot|📊Stats Cœur-de-Montagne]]
-    
 - [[📊Stats Ailes Ecarlates - OneShot|📊Stats Ailes Ecarlates]]
-    
 - [[📊Stats Brasier des Steppes - OneShot|📊Stats Brasier des Steppes]]
-    
 - [[📊Stats Cape des Brumes - OneShot|📊Stats Cape des Brumes]]
     
 
@@ -1444,17 +1304,9 @@ et la fiche de statistiques concernée :
 
 #### ...essaient d'échanger leurs artefacts
 
-Ils le peuvent.
+Ils le peuvent. L'objet fonctionne alors comme une relique silencieuse : il perd immédiatement la facilité particulière qu'il manifestait avec le personnage reconnu.
 
-L'objet fonctionne alors comme une relique silencieuse : il perd immédiatement la facilité particulière qu'il manifestait avec le personnage reconnu.
-
-La masse redevient presque impossible à déplacer.
-
-Les éventails résistent à l'ouverture.
-
-L'arc devient presque impossible à bander.
-
-La cape tombe maladroitement.
+La masse redevient presque impossible à déplacer. Les éventails résistent à l'ouverture. L'arc devient presque impossible à bander. La cape tombe maladroitement.
 
 Cela permet aux joueurs de vérifier eux-mêmes la réalité de la reconnaissance sans intervention du MJ.
 
@@ -1462,13 +1314,9 @@ Cela permet aux joueurs de vérifier eux-mêmes la réalité de la reconnaissanc
 
 #### ...essaient de prendre plusieurs artefacts
 
-Un personnage peut physiquement transporter l'artefact d'un autre s'il parvient à le déplacer.
+Un personnage peut physiquement transporter l'artefact d'un autre s'il parvient à le déplacer. Mais seul l'objet qui l'a reconnu lui répond.
 
-Mais seul l'objet qui l'a reconnu lui répond.
-
-S'il tente consciemment d'emporter en plus un artefact qui demeure silencieux, il entre dans le cadre de l'avertissement du Gardien.
-
-Celui-ci peut apparaître à l'entrée de la salle et déclarer simplement :
+S'il tente consciemment d'emporter en plus un artefact qui demeure silencieux, il entre dans le cadre de l'avertissement du Gardien. Celui-ci peut apparaître à l'entrée de la salle et déclarer simplement :
 
 > « Un seul objet t'a reconnu. »
 
@@ -1478,33 +1326,25 @@ S'il repose la seconde relique, aucune conséquence ne suit.
 
 #### ...refusent leur artefact
 
-Le Refuge ne les oblige pas à le prendre.
-
-L'objet reste sur son socle.
-
-Le personnage continue cependant à percevoir faiblement sa présence aussi longtemps qu'il demeure dans le sanctuaire.
-
-Il peut revenir le chercher tant que le Refuge n'a pas commencé son retrait.
+Le Refuge ne les oblige pas à le prendre. L'objet reste sur son socle. Le personnage continue cependant à percevoir faiblement sa présence aussi longtemps qu'il demeure dans le sanctuaire. Il peut revenir le chercher tant que le Refuge n'a pas commencé son retrait.
 
 > [!note] Proposition d'interprétation  
 > Il est préférable de respecter réellement ce choix.
 > 
-> Si un joueur refuse l'artefact par prudence ou conviction, ne crée pas artificiellement une nécessité immédiate de le récupérer. Son absence pourra simplement avoir des conséquences ultérieures.
+> Si un joueur refuse l'artefact par prudence ou conviction, ne pas créer artificiellement une nécessité immédiate de le récupérer. Son absence pourra simplement avoir des conséquences ultérieures.
 
 ---
 
 #### ...pensent que les objets sont le but de leur mission
 
-Laisse-les parvenir eux-mêmes à cette conclusion avant de corriger leur raisonnement.
+Les laisser parvenir eux-mêmes à cette conclusion avant de corriger leur raisonnement.
 
 Aucune des quatre reliques ne ressemble à un pilier.
 
 Les PJ peuvent également se souvenir :
 
 - des traces gigantesques découvertes dans les dépôts ;
-    
 - des mentions d'un **instrument saisi** ;
-    
 - du fait que l'objet recherché fut placé dans le **dépôt profond**.
     
 
@@ -1564,7 +1404,7 @@ Si les PJ demandent alors où se trouve le Pilier :
 > [!note] Proposition d'interprétation  
 > Cette scène fonctionne mieux si la découverte est menée comme une **expérience collective**, et non comme quatre mini-scènes successives totalement séparées.
 > 
-> Laisse les joueurs :
+> Laisser les joueurs :
 > 
 > - comparer leurs sensations ;
 >     
@@ -1691,15 +1531,9 @@ Appliquer alors la première étape de la liaison.
 
 ### ➡️ Sorties de scène
 
-La scène peut se terminer lorsque les PJ ont décidé quels artefacts ils emportent.
+La scène peut se terminer lorsque les PJ ont décidé quels artefacts ils emportent. À cet instant, quelque chose doit leur rappeler que leur mission initiale reste inachevée. Ils n'ont toujours pas trouvé le **Pilier céleste**.
 
-À cet instant, quelque chose doit leur rappeler que leur mission initiale reste inachevée.
-
-Ils n'ont toujours pas trouvé le **Pilier céleste**.
-
-Au fond de la pièce, derrière les quatre socles, un passage étroit mène plus profondément dans le Refuge.
-
-Contrairement aux portes précédentes, son encadrement porte une inscription ancienne.
+Au fond de la pièce, derrière les quatre socles, un passage étroit mène plus profondément dans le Refuge. Contrairement aux portes précédentes, son encadrement porte une inscription ancienne.
 
 ### 📖 À lire aux PJ
 
@@ -1724,11 +1558,8 @@ Cette découverte mène à la **Chambre du Pilier**, où se trouve [[🔱Bâton 
 Cette scène doit permettre de :
 
 - révéler que le Pilier céleste est en réalité [[🔱Bâton aux Dix Mille Formes]] ;
-    
 - laisser planer brièvement le doute sur la nature de sa réaction aux PJ ;
-    
 - faire comprendre qu'il possède une volonté propre et cherche à retrouver [[🐒Sun WuKong]] ;
-    
 - déclencher immédiatement la fuite du Refuge dès qu'il retrouve une forme transportable.
     
 
@@ -1752,31 +1583,21 @@ Le contraste est essentiel : le Pilier va lui aussi **réagir**, mais pas pour l
 ### 📖 À lire aux PJ
 
 > Le passage débouche sur une dernière salle, entièrement vide. Aucun coffre, aucun autel, aucune autre relique n'en occupe les murs.
-> 
-> Seul un immense pilier se dresse en son centre, large comme le tronc d'un arbre ancien et presque assez haut pour toucher la voûte. Sa matière sombre est parcourue de reflets rouge profond, tandis que plusieurs anneaux dorés encerclent ses extrémités.
-> 
-> Il ne soutient pourtant rien.
-> 
+>
+> Seul un immense pilier se dresse en son centre, large comme le tronc d'un arbre ancien et presque assez haut pour toucher la voûte. Sa matière sombre est parcourue de reflets rouge profond, tandis que plusieurs anneaux dorés encerclent ses extrémités, et pourtant il ne soutient rien.
+>
 > Lorsque vous franchissez le seuil, un grondement sourd traverse soudain le métal. Très léger d'abord, presque semblable à une vibration du sol, il devient impossible à confondre lorsque vous approchez : **le Pilier tremble.**
 
 ---
 
 ### 👁️ La réaction du Pilier
 
-Plus un PJ s'approche, plus les vibrations deviennent perceptibles.
-
-S'il pose une main dessus, elles cessent brutalement pendant quelques secondes.
-
-Puis le Pilier répond par une nouvelle vibration, beaucoup plus nette.
-
-Cela peut facilement être interprété comme une forme de **reconnaissance**, surtout après la Salle des Quatre Appels.
+Plus un PJ s'approche, plus les vibrations deviennent perceptibles. S'il pose une main dessus, elles cessent brutalement pendant quelques secondes. Puis le Pilier répond par une nouvelle vibration, beaucoup plus nette. Cela peut facilement être interprété comme une forme de **reconnaissance**, surtout après la Salle des Quatre Appels.
 
 Mais aucune des sensations éprouvées avec leurs propres artefacts n'est présente :
 
 - aucune harmonie du Chi ;
-    
 - aucune impression de familiarité ;
-    
 - aucune facilité particulière à le manier.
     
 
@@ -1818,9 +1639,7 @@ Elles apparaissent directement dans les motifs de sa surface.
 Selon ce qu'ils ont découvert auparavant, les PJ peuvent faire immédiatement le rapprochement avec :
 
 - le **Grand Sage** mentionné dans les [[#3. Les Dépôts célestes|Dépôts célestes]] ;
-    
 - le prisonnier auquel une arme fut retirée ;
-    
 - l'instrument qui ne devait jamais être réuni avec son propriétaire.
     
 
@@ -1837,11 +1656,8 @@ Un Test de [[🪨Légendes]] ou [[🌳Histoire]] peut simplement permettre de re
 Certains mots provoquent une vibration :
 
 - **Grand Sage** ;
-    
 - **prisonnier** ;
-    
 - **singe** ;
-    
 - **Montagne des Cinq Éléments**.
     
 
@@ -1872,17 +1688,11 @@ Dès que le nom est prononcé :
 
 ### 📖 À lire aux PJ
 
-> La vibration s'interrompt.
-> 
-> Pendant un battement de cœur, le silence revient.
-> 
-> Puis les anneaux dorés du Pilier résonnent comme une immense cloche.
-> 
+> La vibration s'interrompt et, pendant un battement de cœur, le silence revient. Puis les anneaux dorés du Pilier résonnent comme une immense cloche.
+>
 > Sa masse commence brusquement à diminuer. Le colossal cylindre se contracte sans se plier ni se briser, toujours plus vite, jusqu'à ce qu'une longue barre sombre cerclée d'or tombe lourdement sur le sol.
-> 
-> Au même instant, tout le Refuge tremble.
-> 
-> Quelque part derrière vous, des portes monumentales commencent à se refermer.
+>
+> Au même instant, tout le Refuge tremble, et quelque part derrière vous, des portes monumentales commencent à se refermer.
 
 Le Pilier vient de redevenir [[🔱Bâton aux Dix Mille Formes]].
 
@@ -1918,29 +1728,17 @@ Et pour le Refuge, **le vol vient d'avoir lieu**.
 
 ### 🐒 La volonté du Bâton
 
-Le bâton ne reste pas passivement au sol.
+Le bâton ne reste pas passivement au sol. Il veut sortir. S'il n'est pas immédiatement ramassé, il commence lentement à rouler en direction de la sortie.
 
-Il veut sortir.
-
-S'il n'est pas immédiatement ramassé, il commence lentement à rouler en direction de la sortie.
-
-Au début, le phénomène peut presque passer pour une conséquence des tremblements.
-
-Puis il devient évident qu'il choisit sa direction.
+Au début, le phénomène peut presque passer pour une conséquence des tremblements. Puis il devient évident qu'il choisit sa direction.
 
 #### Si un PJ le ramasse
 
-Il se laisse transporter sans résistance.
-
-Il ne confère cependant aucun de ses pouvoirs au personnage.
-
-Il ne l'a pas reconnu comme porteur.
+Il se laisse transporter sans résistance. Il ne confère cependant aucun de ses pouvoirs au personnage. Il ne l'a pas reconnu comme porteur.
 
 #### Si les PJ refusent de le prendre
 
-Le bâton continue à profiter du chaos.
-
-À la première occasion où les personnages cessent de le surveiller, il rapetisse jusqu'à prendre la taille d'une aiguille et disparaît.
+Le bâton continue à profiter du chaos. À la première occasion où les personnages cessent de le surveiller, il rapetisse jusqu'à prendre la taille d'une aiguille et disparaît.
 
 Un peu plus tard, l'un des PJ peut découvrir qu'il s'est glissé :
 
@@ -1966,17 +1764,9 @@ Un peu plus tard, l'un des PJ peut découvrir qu'il s'est glissé :
 
 ### 🔀 Si les PJ repartent sans réveiller le Pilier
 
-S'ils ne découvrent pas son identité, ne prononcent jamais le nom de [[🐒Sun WuKong]] et décident finalement de partir, rien ne se produit en apparence.
+S'ils ne découvrent pas son identité, ne prononcent jamais le nom de [[🐒Sun WuKong]] et décident finalement de partir, rien ne se produit en apparence. Au moment où ils quittent la chambre, le Pilier se réduit à la taille d'une aiguille et se glisse sur l'un d'eux, sans que personne le remarque.
 
-Au moment où ils quittent la chambre, le Pilier se réduit à la taille d'une aiguille et se glisse sur l'un d'eux, sans que personne le remarque.
-
-Les défenses ne s'activent pas.
-
-Il n'y a donc **aucune séquence de fuite**.
-
-Les PJ ressortent normalement du sanctuaire.
-
-Cependant, les créatures de [[🐍Huò shé]] qui les ont suivis peuvent les attendre à l'extérieur.
+Les défenses ne s'activent pas. Il n'y a donc **aucune séquence de fuite**. Les PJ ressortent normalement du sanctuaire. Cependant, les créatures de [[🐍Huò shé]] qui les ont suivis peuvent les attendre à l'extérieur.
 
 ➡️ Jouer directement la confrontation avec les démons.
 
@@ -2047,13 +1837,10 @@ Cette séquence doit permettre de :
 
 ## ⏮️ Situation
 
-[[🔱Bâton aux Dix Mille Formes]] vient de rétrécir.
+[[🔱Bâton aux Dix Mille Formes]] vient de rétrécir. Le Refuge réagit immédiatement. Le Gardien ne négocie plus.
 
-Le Refuge réagit immédiatement.
-
-Le Gardien ne négocie plus.
-
-> [!danger] 🔒 MJ uniquement Le [[#Le Gardien du Refuge|Gardien du Refuge]] possède désormais un objectif unique :
+> [!danger] 🔒 MJ uniquement
+> Le [[#Le Gardien du Refuge|Gardien du Refuge]] possède désormais un objectif unique :
 > 
 > **récupérer le bâton avant qu'il ne quitte le Refuge.**
 > 
@@ -2068,14 +1855,8 @@ Le Gardien ne négocie plus.
 ### 📖 À lire aux PJ
 
 > À peine le Pilier a-t-il retrouvé la taille d'un bâton qu'un grondement profond traverse le sanctuaire. Les lampes s'embrasent d'une lumière blanche et le sol vibre sous vos pieds.
-> 
-> Puis les premiers mécanismes se mettent en mouvement. Au loin, des battants de pierre se referment, le bronze grince contre la roche et les murs semblent lentement changer de position.
-> 
-> Ce n'est pas un effondrement.
-> 
-> Le Refuge est en train de disparaître à nouveau sous terre.
-> 
-> Et cette fois, il ne compte pas vous laisser partir avec ce que vous venez de réveiller.
+>
+> Puis les premiers mécanismes se mettent en mouvement : au loin, des battants de pierre se referment, le bronze grince contre la roche et les murs semblent lentement changer de position. Ce n'est pas un effondrement. Le Refuge est en train de disparaître à nouveau sous terre, et cette fois, il ne compte pas vous laisser partir avec ce que vous venez de réveiller.
 
 ---
 
@@ -2088,7 +1869,8 @@ Chaque partie possède :
 - un ou plusieurs **événements principaux** ;
 - plusieurs **obstacles optionnels** que le MJ peut ajouter ou retirer selon le temps disponible.
 
-> [!tip] 💡 Aide au MJ Pour chaque obstacle :
+> [!tip] 💡 Aide au MJ
+> Pour chaque obstacle :
 > 
 > 1. décrire clairement le danger ;
 > 2. demander immédiatement **« Que faites-vous ? »** ;
@@ -2125,33 +1907,17 @@ Les protections restent cohérentes avec sa nature : elles cherchent surtout à 
 
 ## 1. 🚪 La première porte
 
-Cet obstacle est normalement **toujours joué**.
-
-Les lourds battants séparant la Salle des Quatre Appels des dépôts commencent à se refermer presque immédiatement.
-
-Les PJ disposent de quelques secondes.
+Cet obstacle est normalement **toujours joué**. Les lourds battants séparant la Salle des Quatre Appels des dépôts commencent à se refermer presque immédiatement. Les PJ disposent de quelques secondes.
 
 ### 🐒 Intervention du Bâton
 
-[[🔱Bâton aux Dix Mille Formes]] comprend immédiatement le danger.
-
-S'il se trouve au sol, il roule vers la porte.
-
-S'il est porté, il peut soudain devenir plus lourd, échapper aux mains de son porteur puis tomber dans sa direction.
+[[🔱Bâton aux Dix Mille Formes]] comprend immédiatement le danger. S'il se trouve au sol, il roule vers la porte. S'il est porté, il peut soudain devenir plus lourd, échapper aux mains de son porteur puis tomber dans sa direction.
 
 ### 📖 À lire aux PJ
 
-> Le bâton vous échappe soudain et roule sur la pierre.
-> 
-> Avant que vous puissiez le rattraper, il atteint l'ouverture au moment où les deux battants commencent à se rejoindre. Ses anneaux dorés vibrent.
-> 
-> Puis il grandit.
-> 
-> En un instant, la simple barre devient une poutre gigantesque qui se bloque en travers du passage. Les deux portes viennent frapper ses extrémités dans un grondement assourdissant.
-> 
-> Elles continuent de pousser.
-> 
-> Le bâton ne bouge pas.
+> Le bâton vous échappe soudain et roule sur la pierre. Avant que vous puissiez le rattraper, il atteint l'ouverture au moment où les deux battants commencent à se rejoindre, ses anneaux dorés vibrent, puis il grandit.
+>
+> En un instant, la simple barre devient une poutre gigantesque qui se bloque en travers du passage. Les deux portes viennent frapper ses extrémités dans un grondement assourdissant et continuent de pousser. Le bâton ne bouge pas.
 
 Le bâton maintient le passage ouvert jusqu'au dernier personnage.
 
@@ -2163,7 +1929,8 @@ Il peut :
 - bondir légèrement vers lui ;
 - prendre la taille d'une aiguille et se glisser dans une manche, une ceinture ou une botte.
 
-> [!danger] 🔒 MJ uniquement Le bâton ne protège pas les PJ par affection.
+> [!danger] 🔒 MJ uniquement
+> Le bâton ne protège pas les PJ par affection.
 > 
 > Leurs objectifs sont simplement identiques :
 > 
@@ -2181,11 +1948,7 @@ Pour une fuite normale, utiliser **deux obstacles** parmi ceux-ci.
 
 ### 🏹 Menace
 
-Une lourde grille descend devant le prochain passage.
-
-Le mécanisme d'arrêt est encore visible, mais son levier se trouve sur une passerelle de maintenance plusieurs mètres au-dessus du sol.
-
-Les escaliers permettant de l'atteindre se sont déjà rétractés.
+Une lourde grille descend devant le prochain passage. Le mécanisme d'arrêt est encore visible, mais son levier se trouve sur une passerelle de maintenance plusieurs mètres au-dessus du sol. Les escaliers permettant de l'atteindre se sont déjà rétractés.
 
 ### 🔀 Solutions possibles
 
@@ -2199,7 +1962,8 @@ Le passage n'est pas condamné, mais il devient extrêmement étroit.
 
 Les PJ doivent se glisser dessous ou abandonner un objet encombrant.
 
-> [!tip] 💡 Mise en avant de Shen Tai Décrire simplement le levier et sa position.
+> [!tip] 💡 Mise en avant de Shen Tai
+> Décrire simplement le levier et sa position.
 > 
 > Ne jamais annoncer que l'obstacle « appartient » à Shen Tai. Son agilité devrait naturellement en faire un excellent candidat.
 
@@ -2318,11 +2082,7 @@ Cela peut suffire à permettre au Gardien de les rattraper plus tôt dans la par
 
 Lorsque les PJ atteignent l'entrée des [[#3. Les Dépôts célestes|Dépôts célestes]] puis la salle des [[Les Épreuves du Refuge|Épreuves du Refuge]], les mécanismes continuent de fonctionner.
 
-Mais la principale menace devient maintenant le [[#Le Gardien du Refuge|Gardien du Refuge]].
-
-Il connaît parfaitement les passages du sanctuaire et peut utiliser des accès que les PJ n'ont jamais vus.
-
-**Il ne les poursuit donc pas nécessairement : il les devance.**
+Mais la principale menace devient maintenant le [[#Le Gardien du Refuge|Gardien du Refuge]]. Il connaît parfaitement les passages du sanctuaire et peut utiliser des accès que les PJ n'ont jamais vus. **Il ne les poursuit donc pas nécessairement : il les devance.**
 
 ---
 
@@ -2332,16 +2092,10 @@ Cet événement est normalement **toujours joué**.
 
 ### 📖 À lire aux PJ
 
-> Vous retrouvez enfin la grande salle des Épreuves.
-> 
-> Le sol tremble désormais suffisamment pour faire vibrer les mécanismes autour de vous. Plusieurs passages ont déjà disparu derrière des murs de pierre.
-> 
-> Puis une silhouette se détache devant la sortie.
-> 
-> Le Gardien vous attend.
-> 
-> Son arme d'hast s'abaisse lentement et son masque se tourne vers celui d'entre vous qui porte le bâton.
-> 
+> Vous retrouvez enfin la grande salle des Épreuves. Le sol tremble désormais assez fort pour faire vibrer les mécanismes autour de vous, et plusieurs passages ont déjà disparu derrière des murs de pierre.
+>
+> Puis une silhouette se détache devant la sortie : le Gardien vous attend. Son arme d'hast s'abaisse lentement et son masque se tourne vers celui d'entre vous qui porte le bâton.
+>
 > **« Restituez-le. »**
 
 Il n'y a plus de négociation.
@@ -2372,7 +2126,8 @@ Il ne perd pas son temps à poursuivre un PJ qui ne représente aucune menace im
 
 ### 🎯 Le porteur du bâton
 
-> [!danger] 🔒 MJ uniquement Le porteur du bâton est toujours la cible principale du Gardien.
+> [!danger] 🔒 MJ uniquement
+> Le porteur du bâton est toujours la cible principale du Gardien.
 > 
 > Dès que le bâton change de mains, sa priorité change également.
 
@@ -2399,7 +2154,8 @@ Il peut :
 - s'allonger entre deux structures ;
 - tomber puis rouler vers un autre PJ.
 
-> [!tip] 💡 Aide au MJ Utiliser cette intervention comme une seconde chance, pas comme une solution automatique.
+> [!tip] 💡 Aide au MJ
+> Utiliser cette intervention comme une seconde chance, pas comme une solution automatique.
 > 
 > Le bâton veut sortir, mais il ne doit pas gagner la poursuite à la place des PJ.
 
@@ -2456,7 +2212,8 @@ Les mécanismes déjà rencontrés dans [[Les Épreuves du Refuge]] reprennent v
 
 Le groupe est séparé sur plusieurs niveaux ou doit emprunter une voie moins directe.
 
-> [!tip] 💡 Aide au MJ Cet obstacle fonctionne particulièrement bien si tu réutilises un mécanisme réellement rencontré plus tôt.
+> [!tip] 💡 Aide au MJ
+> Cet obstacle fonctionne particulièrement bien en réutilisant un mécanisme réellement rencontré plus tôt.
 > 
 > Les joueurs ont alors l'impression que leur connaissance du Refuge compte réellement.
 
@@ -2484,13 +2241,9 @@ Les PJ tombent sur un niveau inférieur et doivent remonter par un chemin second
 
 ## 🎯 Le changement de porteur
 
-Cette complication ne nécessite aucun mécanisme particulier.
+Cette complication ne nécessite aucun mécanisme particulier. Le Gardien est sur le point de rattraper celui qui transporte le bâton.
 
-Le Gardien est sur le point de rattraper celui qui transporte le bâton.
-
-Demander simplement :
-
-**« Il est presque sur toi. Que fais-tu du bâton ? »**
+Demander simplement : **« Il est presque sur toi. Que fais-tu du bâton ? »**
 
 Le personnage peut :
 
@@ -2509,11 +2262,7 @@ C'est un excellent moyen de rendre la poursuite dynamique sans ajouter un nouvea
 
 ## 🎬 Partie III — Les serviteurs de Huò Shé
 
-Lorsque les PJ atteignent la fin de la salle des Épreuves puis le vestibule, le sanctuaire s'est déjà profondément enfoncé.
-
-Les protections qui empêchaient les créatures démoniaques d'y pénétrer commencent à faiblir.
-
-Les serviteurs de [[🐍Huò shé]] saisissent l'occasion.
+Lorsque les PJ atteignent la fin de la salle des Épreuves puis le vestibule, le sanctuaire s'est déjà profondément enfoncé. Les protections qui empêchaient les créatures démoniaques d'y pénétrer commencent à faiblir. Les serviteurs de [[🐍Huò shé]] saisissent l'occasion.
 
 ---
 
@@ -2523,17 +2272,9 @@ Cet événement est normalement **toujours joué**, mais son importance dépend 
 
 ### 📖 À lire aux PJ
 
-> Un cri aigu retentit devant vous.
-> 
-> Il ne vient ni du Gardien ni des mécanismes du Refuge.
-> 
-> Une petite silhouette difforme apparaît dans le passage menant au vestibule, puis une seconde derrière elle. Leurs griffes raclent la pierre tandis qu'elles avancent précipitamment dans un lieu où elles n'auraient jamais dû pouvoir entrer.
-> 
-> Derrière vous, le Gardien s'immobilise un bref instant.
-> 
-> Son masque quitte le bâton.
-> 
-> Pour la première fois depuis le début de la fuite, son attention se porte ailleurs.
+> Un cri aigu retentit devant vous, et il ne vient ni du Gardien ni des mécanismes du Refuge. Une petite silhouette difforme apparaît dans le passage menant au vestibule, puis une seconde derrière elle. Leurs griffes raclent la pierre tandis qu'elles avancent précipitamment dans un lieu où elles n'auraient jamais dû pouvoir entrer.
+>
+> Derrière vous, le Gardien s'immobilise un bref instant. Son masque quitte le bâton : pour la première fois depuis le début de la fuite, son attention se porte ailleurs.
 
 ---
 
@@ -2561,11 +2302,7 @@ Cela crée naturellement une ouverture pour les PJ.
 
 ### 🏹 Menace
 
-Les PJ approchent du vestibule.
-
-Les démons arrivent en sens inverse tandis que le Gardien progresse derrière eux.
-
-Le groupe se retrouve momentanément pris entre les deux.
+Les PJ approchent du vestibule. Les démons arrivent en sens inverse tandis que le Gardien progresse derrière eux. Le groupe se retrouve momentanément pris entre les deux.
 
 ### 🔀 Solutions possibles
 
@@ -2615,39 +2352,23 @@ Cela crée un dilemme : les laisser passer facilite la fuite, mais abandonne les
 
 ### ⚠️ En cas d'échec
 
-Des créatures progressent vers les dépôts.
-
-Le Gardien abandonne alors immédiatement la poursuite des PJ pour les intercepter.
-
-L'échec peut donc paradoxalement faciliter la fuite.
+Des créatures progressent vers les dépôts. Le Gardien abandonne alors immédiatement la poursuite des PJ pour les intercepter. L'échec peut donc paradoxalement faciliter la fuite.
 
 ---
 
 ## 🚪 La sortie du Refuge
 
-La grande porte d'entrée ne se ferme pas.
-
-Le problème est plus simple :
-
-**le sanctuaire s'enfonce dans la terre.**
-
-La roche extérieure recouvre progressivement l'ouverture.
+La grande porte d'entrée ne se ferme pas. Le problème est plus simple : **le sanctuaire s'enfonce dans la terre.** La roche extérieure recouvre progressivement l'ouverture.
 
 ---
 
 ### 📖 À lire aux PJ
 
-> Lorsque vous atteignez enfin le vestibule, la lumière du jour apparaît devant vous.
-> 
-> La grande porte est toujours ouverte.
-> 
-> Pourtant, le passage se réduit.
-> 
-> Le Refuge descend lentement dans la terre et la paroi rocheuse qui entourait autrefois son entrée remonte maintenant devant l'ouverture. Elle atteint déjà le bas de la porte, puis vos genoux.
-> 
-> Dehors, le ciel reste parfaitement visible.
-> 
-> Mais dans quelques instants, il ne restera plus qu'une fente entre la pierre et le sommet du portail.
+> Lorsque vous atteignez enfin le vestibule, la lumière du jour apparaît devant vous. La grande porte est toujours ouverte, et pourtant le passage se réduit.
+>
+> Le Refuge descend lentement dans la terre, et la paroi rocheuse qui entourait autrefois son entrée remonte maintenant devant l'ouverture. Elle atteint déjà le bas de la porte, puis vos genoux.
+>
+> Dehors, le ciel reste parfaitement visible, mais dans quelques instants, il ne restera plus qu'une fente entre la pierre et le sommet du portail.
 
 ---
 
@@ -2693,7 +2414,8 @@ Selon les circonstances, il peut :
 - servir de passerelle ou de point d'appui ;
 - grandir suffisamment pour bloquer une porte.
 
-> [!danger] 🔒 MJ uniquement Plus la fuite progresse, plus les manifestations de son autonomie peuvent devenir évidentes.
+> [!danger] 🔒 MJ uniquement
+> Plus la fuite progresse, plus les manifestations de son autonomie peuvent devenir évidentes.
 > 
 > Dans la Chambre du Pilier, il s'est réveillé.
 > 
@@ -2720,53 +2442,35 @@ Les PJ peuvent décider qu'ils ne veulent pas le transporter.
 
 ## 🔀 Si le Gardien récupère le bâton
 
-Si le Gardien réussit réellement à reprendre [[🔱Bâton aux Dix Mille Formes]], il cesse immédiatement de poursuivre les PJ.
+Si le Gardien réussit réellement à reprendre [[🔱Bâton aux Dix Mille Formes]], il cesse immédiatement de poursuivre les PJ. Il cherche à sécuriser l'artefact puis à protéger le Refuge contre les démons.
 
-Il cherche à sécuriser l'artefact puis à protéger le Refuge contre les démons.
-
-Les PJ peuvent utiliser cette occasion pour fuir.
-
-Pendant que le Gardien affronte les démons, le bâton lui échappe, rapetisse et se glisse sur l'un des PJ avant qu'ils franchissent la sortie.
+Les PJ peuvent utiliser cette occasion pour fuir. Pendant que le Gardien affronte les démons, le bâton lui échappe, rapetisse et se glisse sur l'un des PJ avant qu'ils franchissent la sortie.
 
 ---
 
 ## 🔀 Si les PJ rendent volontairement le bâton
 
-Le Gardien cesse immédiatement de les considérer comme les responsables prioritaires du vol.
+Le Gardien cesse immédiatement de les considérer comme les responsables prioritaires du vol. Le Refuge continue néanmoins son retrait.
 
-Le Refuge continue néanmoins son retrait.
-
-Les PJ doivent toujours sortir, mais ses protections ne cherchent plus spécifiquement à les retenir.
-
-Au dernier moment, le bâton rapetisse, échappe au Gardien et se glisse sur l'un des PJ.
+Les PJ doivent toujours sortir, mais ses protections ne cherchent plus spécifiquement à les retenir. Au dernier moment, le bâton rapetisse, échappe au Gardien et se glisse sur l'un des PJ.
 
 ---
 
 ## 🗿 Le Gardien à la sortie
 
-Le Gardien ne quitte jamais le Refuge.
+Le Gardien ne quitte jamais le Refuge. S'il n'est pas occupé par les démons, il peut tenter une dernière fois de récupérer le bâton avant que les PJ franchissent l'ouverture.
 
-S'il n'est pas occupé par les démons, il peut tenter une dernière fois de récupérer le bâton avant que les PJ franchissent l'ouverture.
-
-S'il combat les serviteurs de [[🐍Huò shé]], il peut simplement voir les PJ partir.
-
-Il n'est pas nécessaire qu'il prononce une dernière menace.
+S'il combat les serviteurs de [[🐍Huò shé]], il peut simplement voir les PJ partir. Il n'est pas nécessaire qu'il prononce une dernière menace.
 
 ---
 
 ### 📖 À lire aux PJ
 
-> Vous franchissez enfin l'ouverture et retrouvez l'air libre.
-> 
-> Derrière vous, le Refuge continue sa lente descente. La roche recouvre maintenant la moitié de la grande porte, puis presque toute sa hauteur.
-> 
-> Pendant quelques secondes, vous apercevez encore l'intérieur : les lumières blanches, les silhouettes démoniaques et, quelque part derrière elles, la masse imposante du Gardien.
-> 
-> Puis la dernière bande de lumière disparaît.
-> 
-> La terre tremble une ultime fois.
-> 
-> Lorsque le silence revient, il n'y a plus devant vous qu'une paroi de roche intacte.
+> Vous franchissez enfin l'ouverture et retrouvez l'air libre. Derrière vous, le Refuge continue sa lente descente : la roche recouvre maintenant la moitié de la grande porte, puis presque toute sa hauteur.
+>
+> Pendant quelques secondes, vous apercevez encore l'intérieur, les lumières blanches, les silhouettes démoniaques et, quelque part derrière elles, la masse imposante du Gardien. Puis la dernière bande de lumière disparaît.
+>
+> La terre tremble une ultime fois. Lorsque le silence revient, il n'y a plus devant vous qu'une paroi de roche intacte.
 
 ---
 
@@ -2792,11 +2496,7 @@ Qu'ils l'aient rendu, perdu ou refusé, le bâton est parti avec eux sous la for
 
 ### ➡️ Si le bâton n'a jamais été réveillé
 
-Cette séquence n'a pas lieu.
-
-Les PJ quittent normalement le Refuge, sans savoir que le Pilier s'est glissé sur l'un d'eux.
-
-Les serviteurs de [[🐍Huò shé]] peuvent néanmoins les attaquer à l'extérieur.
+Cette séquence n'a pas lieu. Les PJ quittent normalement le Refuge, sans savoir que le Pilier s'est glissé sur l'un d'eux. Les serviteurs de [[🐍Huò shé]] peuvent néanmoins les attaquer à l'extérieur.
 
 ---
 
@@ -2851,13 +2551,15 @@ Jouer :
 |**Tout le groupe**|Gardien, changement de porteur, collision avec les démons|
 |[[🔱Bâton aux Dix Mille Formes]]|Première porte, passerelle, résistance au Gardien, rampe finale|
 
-> [!tip] 💡 Aide au MJ Cette table ne désigne jamais une solution obligatoire.
+> [!tip] 💡 Aide au MJ
+> Cette table ne désigne jamais une solution obligatoire.
 > 
 > Elle sert uniquement à choisir un obstacle susceptible de mettre momentanément en valeur un personnage qui a moins participé jusque-là.
 
 ---
 
-> [!caution] 🚫 À éviter Ne pas transformer la fuite en succession de Tests prédéterminés.
+> [!caution] 🚫 À éviter
+> Ne pas transformer la fuite en succession de Tests prédéterminés.
 > 
 > Chaque obstacle doit poser un **problème physique immédiatement compréhensible**, puis laisser les joueurs décider comment le résoudre.
 > 
