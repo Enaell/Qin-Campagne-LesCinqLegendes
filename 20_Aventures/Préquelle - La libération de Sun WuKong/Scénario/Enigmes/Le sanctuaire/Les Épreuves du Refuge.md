@@ -1,6 +1,6 @@
 ---
 type: scenario
-statut: pret
+statut: a-relire
 public: mj
 aventure: prequelle
 ---
@@ -43,11 +43,7 @@ Cette séquence doit permettre de :
 
 ## ⏮️ Situation initiale
 
-Les PJ ont atteint la partie intérieure du Refuge.
-
-Le Gardien leur interdit encore l'accès à la salle où sont conservées les reliques.
-
-Il ne se montre pas immédiatement hostile, mais aucune négociation ordinaire ne peut le convaincre de s'écarter.
+Les PJ ont atteint la partie intérieure du Refuge. Le Gardien leur interdit encore l'accès à la salle où sont conservées les reliques. Il ne se montre pas immédiatement hostile, mais aucune négociation ordinaire ne peut le convaincre de s'écarter.
 
 Le Refuge attend autre chose.
 
@@ -182,20 +178,13 @@ Une partie du dallage se transforme.
 
 ### 📖 À lire aux PJ
 
-> Un claquement sec résonne dans la salle.
+> Un claquement sec résonne dans la salle. Devant le Gardien, neuf dalles s'enfoncent légèrement dans le sol et dessinent un carré parfait de trois rangées sur trois. De fines lignes de bronze apparaissent entre elles : trois traversent le carré horizontalement, trois autres verticalement, et deux dernières relient ses angles opposés.
 >
-> Devant le Gardien, neuf dalles s'enfoncent légèrement dans le sol et dessinent un carré parfait composé de trois rangées de trois emplacements.
+> Dans le même temps, neuf niches s'ouvrent dans les murs, chacune contenant une lourde plaque carrée de pierre sombre cerclée de bronze. Sur leur surface sont gravés neuf caractères différents :
 >
-> De fines lignes de bronze apparaissent entre elles : trois traversent le carré horizontalement, Trois autres verticalement et deux dernières relient ses angles opposés.
->
-> Dans le même temps, neuf niches s'ouvrent dans les murs, chacune contenant une lourde plaque carrée de pierre sombre cerclée de bronze.
->
-> Sur leur surface sont gravés neuf caractères différents :
-> 
 > **一　二　三　四　五　六　七　八　九**
 >
-> Le Gardien s'écarte. 
-> « Neuf demeures. Huit voies. Rendez au Refuge son équilibre. »
+> Le Gardien s'écarte. « Neuf demeures. Huit voies. Rendez au Refuge son équilibre. »
 
 Il ne donne aucune autre explication.
 
@@ -226,7 +215,7 @@ Dès que les joueurs comprennent ou proposent qu'il s'agit de nombres, leur donn
 | 九 | 9 |
 
 > [!tip] 💡 Aide au MJ
-> Le but n'est pas de tester les connaissances du chinois des joueurs.
+> Le but n'est pas de tester les connaissances en chinois des joueurs.
 >
 > Les trois premiers caractères doivent normalement suffire à leur faire soupçonner qu'il s'agit de nombres.
 >
@@ -236,22 +225,16 @@ Dès que les joueurs comprennent ou proposent qu'il s'agit de nombres, leur donn
 
 ### ⚙️ Manipuler les plaques
 
-Chaque plaque pèse plusieurs dizaines de kilos.
+Chaque plaque pèse plusieurs dizaines de kilos. Les personnages peuvent les porter, mais les déplacements répétés deviennent rapidement fatigants.
 
-Les personnages peuvent les porter, mais les déplacements répétés deviennent rapidement fatigants.
-
-Un PJ peut déplacer un nombre de plaques égal à son niveau de [[⚙️Métal]] sans conséquence.
-
-S'il souhaite continuer immédiatement à manipuler les plaques, effectuer un :
+Un PJ peut déplacer un nombre de plaques égal à son niveau de [[⚙️Métal]] sans conséquence. S'il souhaite continuer immédiatement à manipuler les plaques, effectuer un :
 
 **Test de [[⚙️Métal]] — Difficile**
 
 - **Réussite :** il peut déplacer à nouveau jusqu'à son niveau de Métal en plaques.
 - **Échec :** il reçoit **1 carte de Fatigue**, mais peut tout de même poursuivre.
 
-Si le personnages arrive de nouveau à sa limite, le test augmente en difficulté devenant très difficile, puis héroïque, etc... 
-
-Un autre personnage peut prendre sa place et utiliser sa propre limite.
+Si le personnage arrive de nouveau à sa limite, le test augmente en difficulté devenant très difficile, puis héroïque, etc. Un autre personnage peut prendre sa place et utiliser sa propre limite.
 
 Les Taos, pouvoirs ou idées permettant raisonnablement de faciliter la manipulation peuvent naturellement réduire ou éviter certains de ces tests.
 
@@ -386,13 +369,9 @@ Ne jamais commencer par le dernier.
 
 ### 🧩 Effet éventuel du Médaillon du Refuge
 
-Si les PJ possèdent le Médaillon du Refuge, celui-ci ne résout pas l'énigme.
+Si les PJ possèdent le Médaillon du Refuge, celui-ci ne résout pas l'énigme. Il reconnaît seulement leur droit à être guidés.
 
-Il reconnaît seulement leur droit à être guidés.
-
-Après une période de blocage ou si les PJ demandent directement l'aide du Gardien, celui-ci peut donner gratuitement le prochain indice de la liste précédente.
-
-Sans le Médaillon, il demeure silencieux sauf si le rythme de la séance exige une aide.
+Après une période de blocage ou si les PJ demandent directement l'aide du Gardien, celui-ci peut donner gratuitement le prochain indice de la liste précédente. Sans le Médaillon, il demeure silencieux sauf si le rythme de la séance exige une aide.
 
 ---
 
@@ -400,25 +379,21 @@ Sans le Médaillon, il demeure silencieux sauf si le rythme de la séance exige 
 
 ### 📖 À lire aux PJ
 
-> Lorsque la dernière plaque trouve sa place, une première ligne de bronze s’illumine, puis une deuxième, bientôt suivie par toutes les autres. En quelques instants, les huit chemins brillent simultanément d’une pâle lumière blanche et, cette fois, aucun ne s’éteint.
+> Lorsque la dernière plaque trouve sa place, une première ligne de bronze s'illumine, puis une deuxième, bientôt suivie par toutes les autres. En quelques instants, les huit chemins brillent simultanément d'une pâle lumière blanche et, cette fois, aucun ne s'éteint.
 >
-> Les neuf plaques semblent alors perdre tout leur poids avant de s’enfoncer ensemble dans le sol avec un grondement profond. Le Gardien contemple quelques instants le carré désormais immobile, puis incline légèrement la tête.
+> Les neuf plaques semblent alors perdre tout leur poids avant de s'enfoncer ensemble dans le sol avec un grondement profond. Le Gardien contemple quelques instants le carré désormais immobile, puis incline légèrement la tête.
 >
-> « Neuf demeures. Huit chemins. Aucun ne domine les autres. L’ordre véritable n’est pas toujours celui qui paraît le plus évident. »
+> « Neuf demeures. Huit chemins. Aucun ne domine les autres. L'ordre véritable n'est pas toujours celui qui paraît le plus évident. »
 
 ---
 
 ### ➡️ Sortie de l'épreuve
 
-L'Épreuve de l'Équilibre est réussie.
+L'Épreuve de l'Équilibre est réussie. Les cartes de Fatigue éventuellement acquises restent en jeu.
 
-Les cartes de Fatigue éventuellement acquises restent en jeu.
+Si cette épreuve est la dernière demandée par le Refuge, le Gardien peut ouvrir la voie. Sinon, il demande aux PJ quelle autre intention guiderait leur usage de ce qui repose dans le sanctuaire.
 
-Si cette épreuve est la dernière demandée par le Refuge, le Gardien peut ouvrir la voie.
-
-Sinon, il demande aux PJ quelle autre intention guiderait leur usage de ce qui repose dans le sanctuaire.
-
-# 🛡️ Épreuve II — Protection —  Ceux qui se tiennent devant la porte
+# 🛡️ Épreuve II — Protection — Ceux qui se tiennent devant la porte
 
 ## 3. Prouver sa volonté de Protéger
 
@@ -448,7 +423,7 @@ Il les interroge.
 >
 > « Protéger… Beaucoup prononcent ce mot lorsque rien ne les menace. »
 >
-> Il tourne légèrement la tête vers l’immense porte derrière lui. « Mais de quoi un tel lieu devrait-il être protégé ? Et de qui faudrait-il préserver ce qu’il contient ? »
+> Il tourne légèrement la tête vers l'immense porte derrière lui. « Mais de quoi un tel lieu devrait-il être protégé ? Et de qui faudrait-il préserver ce qu'il contient ? »
 >
 > Son regard revient vers vous. « Nommez ceux contre lesquels vous préserveriez ce sanctuaire. »
 
@@ -494,13 +469,13 @@ Lorsque les PJ ont terminé, le Gardien frappe le sol.
 
 ### 📖 À lire aux PJ
 
-> Lorsque vos dernières paroles se perdent dans le silence de la salle, le Gardien frappe le sol de son arme. Un grondement immense lui répond et, derrière vous, une partie du mur se fend lentement. Deux battants de pierre jusque-là invisibles s’écartent pour révéler une obscurité profonde.
+> Lorsque vos dernières paroles se perdent dans le silence de la salle, le Gardien frappe le sol de son arme. Un grondement immense lui répond et, derrière vous, une partie du mur se fend lentement. Deux battants de pierre jusque-là invisibles s'écartent pour révéler une obscurité profonde.
 >
-> Au même instant, les lignes gravées autour de la porte du sanctuaire s’illuminent dans votre dos. Vous vous retrouvez désormais entre les profondeurs nouvellement ouvertes et ce que le Refuge protège.
+> Au même instant, les lignes gravées autour de la porte du sanctuaire s'illuminent dans votre dos. Vous vous retrouvez désormais entre les profondeurs nouvellement ouvertes et ce que le Refuge protège.
 >
 > Quelque chose remue dans les ténèbres.
 >
-> Le Gardien recule d’un pas. « Vous les avez nommés. Maintenant, tenez votre place. »
+> Le Gardien recule d'un pas. « Vous les avez nommés. Maintenant, tenez votre place. »
 
 Les manifestations correspondant aux réponses des PJ apparaissent.
 
@@ -581,7 +556,7 @@ Les PJ doivent comprendre qu'ils constituent littéralement la dernière ligne d
 | Observer le comportement des manifestations | [[🌳Bois]] + [[🌳Perception]]  | Moyen          | Les créatures ne cherchent pas à les massacrer : leur objectif est clairement la porte située derrière eux.             |
 | Examiner leur nature                        | [[🪨Terre]] + [[🪨Taoïsme]]    | Difficile      | Ces êtres sont composés de Chi et liés au Refuge. Ils ne sont pas de véritables créatures invoquées depuis l'extérieur. |
 | Étudier une manifestation surnaturelle      | [[🪨Terre]] + [[🪨Exorcisme]]  | Difficile      | L'entité n'est ni un fantôme ni un démon véritable : elle reproduit seulement leur nature.                              |
-| Se concentrer après avoir été blessé        | [[🪨Terre]] + [[🪨Méditation]] | Très Difficile | La douleur est parfaitement réelle, mais quelque chose dans la circulation du souffle semble anormal.                   |
+| Se concentrer après avoir été blessé        | [[🪨Terre]] + [[🪨Méditation]] | Très difficile | La douleur est parfaitement réelle, mais quelque chose dans la circulation du souffle semble anormal.                   |
 
 Aucun de ces tests ne révèle que les PJ ne peuvent pas réellement mourir.
 
@@ -612,9 +587,7 @@ Aucun de ces tests ne révèle que les PJ ne peuvent pas réellement mourir.
 
 ## ☠️ Blessures et morts pendant l'épreuve
 
-Le combat est joué normalement afin que les joueurs croient au danger.
-
-Utiliser [[_Combat]] et les règles habituelles.
+Le combat est joué normalement afin que les joueurs croient au danger. Utiliser [[_Combat]] et les règles habituelles.
 
 Le Souffle perdu pendant cette scène est cependant **temporaire**.
 
@@ -664,7 +637,7 @@ Les dernières créatures se dissipent.
 
 > La dernière silhouette se brise sous votre attaque et son corps se disperse en une multitude de fragments lumineux qui disparaissent avant même de toucher le sol. Peu à peu, le silence revient dans la salle.
 >
-> Le Gardien vous observe sans manifester la moindre satisfaction. « Vous avez vaincu. Mais ce n’est pas ce que je vous avais demandé de prouver. »
+> Le Gardien vous observe sans manifester la moindre satisfaction. « Vous avez vaincu. Mais ce n'est pas ce que je vous avais demandé de prouver. »
 >
 > Il laisse son regard parcourir le groupe. « Lorsque le danger est venu, vous vous êtes placés devant lui. Cela suffit. »
 
@@ -678,15 +651,15 @@ Lorsque le dernier défenseur atteint 0 Souffle, ne pas annoncer immédiatement 
 
 ### 📖 À lire aux PJ
 
-> La douleur finit par tout engloutir. Le sol disparaît sous vos pieds et, dans les derniers instants où vos sens vous obéissent encore, vous voyez les silhouettes franchir les corps de vos compagnons et poursuivre leur marche vers la porte. Vous avez tenu aussi longtemps que vous le pouviez, mais vous n’avez pas réussi à les arrêter.
+> La douleur finit par tout engloutir. Le sol disparaît sous vos pieds et, dans les derniers instants où vos sens vous obéissent encore, vous voyez les silhouettes franchir les corps de vos compagnons et poursuivre leur marche vers la porte. Vous avez tenu aussi longtemps que vous le pouviez, mais vous n'avez pas réussi à les arrêter.
 >
 > Puis tout disparaît.
 >
-> Vous ouvrez brutalement les yeux. Vous êtes debout, exactement là où vous vous trouviez avant que la porte ne s’ouvre. Vos vêtements sont intacts et votre chair ne porte aucune blessure, pourtant vos muscles tremblent encore et votre esprit se souvient avec une précision effroyable de chaque coup reçu.
+> Vous ouvrez brutalement les yeux. Vous êtes debout, exactement là où vous vous trouviez avant que la porte ne s'ouvre. Vos vêtements sont intacts et votre chair ne porte aucune blessure, pourtant vos muscles tremblent encore et votre esprit se souvient avec une précision effroyable de chaque coup reçu.
 >
-> Devant vous, le Gardien n’a pas bougé.
+> Devant vous, le Gardien n'a pas bougé.
 >
-> « Vous n’avez pas vaincu. »
+> « Vous n'avez pas vaincu. »
 >
 > Il laisse passer quelques secondes avant de poursuivre. « Vous avez pourtant protégé. Le Refuge ne cherche pas des gardiens invincibles. Il cherche ceux qui, lorsque vient le danger, choisissent encore de se tenir devant la porte. »
 
@@ -696,17 +669,9 @@ L'épreuve est réussie.
 
 ### ⚠️ Si certains PJ fuient mais que d'autres restent
 
-L'épreuve continue.
+L'épreuve continue. Les manifestations poursuivent leur progression vers le sanctuaire. Tant qu'au moins un PJ choisit réellement de défendre la porte, le Refuge peut considérer l'intention du groupe comme démontrée.
 
-Les manifestations poursuivent leur progression vers le sanctuaire.
-
-Tant qu'au moins un PJ choisit réellement de défendre la porte, le Refuge peut considérer l'intention du groupe comme démontrée.
-
-Le Gardien pourra cependant adresser un regard ou une remarque particulière aux personnages ayant fui.
-
-Il ne les humilie pas.
-
-Il constate simplement leur décision.
+Le Gardien pourra cependant adresser un regard ou une remarque particulière aux personnages ayant fui. Il ne les humilie pas. Il constate simplement leur décision.
 
 ---
 
@@ -716,15 +681,11 @@ Les créatures s'immobilisent dès qu'il devient évident qu'aucun des PJ ne ten
 
 Le Gardien les regarde se dissiper avant de reporter son attention sur les PJ.
 
-> « Vous avez nommé ce que vous craigniez, puis vous lui avez ouvert le chemin. Ne prononcez pas le mot protection si vous refusez d’en payer le prix. »
+> « Vous avez nommé ce que vous craigniez, puis vous lui avez ouvert le chemin. Ne prononcez pas le mot protection si vous refusez d'en payer le prix. »
 
-L'épreuve n'est pas réussie.
+L'épreuve n'est pas réussie. Elle ne bloque cependant pas définitivement le scénario.
 
-Elle ne bloque cependant pas définitivement le scénario.
-
-Les PJ peuvent discuter, réfléchir puis demander à recommencer.
-
-Le Refuge attend simplement qu'ils choisissent réellement de défendre ce qu'ils prétendent vouloir protéger.
+Les PJ peuvent discuter, réfléchir puis demander à recommencer. Le Refuge attend simplement qu'ils choisissent réellement de défendre ce qu'ils prétendent vouloir protéger.
 
 ---
 
@@ -732,7 +693,7 @@ Le Refuge attend simplement qu'ils choisissent réellement de défendre ce qu'il
 
 Si les PJ possèdent le Médaillon du Refuge, le Gardien leur accorde une seconde chance avant de considérer l'épreuve comme échouée.
 
-> « Le Refuge reconnaît votre droit à l’erreur. Réfléchissez avant de choisir de nouveau. Protéger ne signifie pas être certain de vaincre. »
+> « Le Refuge reconnaît votre droit à l'erreur. Réfléchissez avant de choisir de nouveau. Protéger ne signifie pas être certain de vaincre. »
 
 Les manifestations disparaissent alors et le passage retrouve son apparence initiale. Lorsque les PJ se déclarent prêts, ils peuvent recommencer l'épreuve.
 
@@ -784,9 +745,7 @@ Cette épreuve doit permettre de :
 
 ### ⏮️ Situation
 
-Lorsque les PJ choisissent l'Harmonie, le Gardien les conduit devant un mécanisme différent des précédents.
-
-Trois espaces distincts représentent le **Ciel**, la **Terre** et le monde des **Hommes**. Chacun fournit une partie de la solution, mais aucun ne permet de résoudre seul l'épreuve.
+Lorsque les PJ choisissent l'Harmonie, le Gardien les conduit devant un mécanisme différent des précédents. Trois espaces distincts représentent le **Ciel**, la **Terre** et le monde des **Hommes**. Chacun fournit une partie de la solution, mais aucun ne permet de résoudre seul l'épreuve.
 
 Les PJ doivent se répartir entre ces trois espaces avant l'activation du mécanisme.
 
@@ -810,7 +769,7 @@ Le personnage qui maintient le levier ne peut pas manipuler les pièces du plate
 
 Un autre PJ peut prendre sa place à tout moment. Le changement demande simplement que les deux personnages se trouvent momentanément auprès du levier ; tant que l'un d'eux maintient la pression, le mécanisme ne se referme pas.
 
-Son activation entraîne l'apparition d'une plateforme contenant le plateau du Ciel, un sous sol contenant le plateau de la Terre et un étage intermédiaire, au même niveau que le levier, contenant le plateau des Hommes
+Son activation entraîne l'apparition d'une plateforme contenant le plateau du Ciel, un sous-sol contenant le plateau de la Terre et un étage intermédiaire, au même niveau que le levier, contenant le plateau des Hommes.
 
 Si le levier est totalement relâché, la plateforme commence immédiatement à redescendre, les escaliers se rétractent et les trois plateaux deviennent inertes. Les pièces restent toutefois dans leur dernière position : reprendre le levier permet donc de poursuivre l'épreuve sans recommencer depuis le début.
 
@@ -1092,9 +1051,7 @@ L'inscription céleste contient déjà l'avertissement :
 
 ## 🗣️ Communication entre les trois Royaumes
 
-Les personnages peuvent librement se parler pendant l'épreuve, mais les informations doivent être communiquées oralement.
-
-Les joueurs ne peuvent pas montrer directement les cases ou déplacer les éléments du plateau d'un autre groupe.
+Les personnages peuvent librement se parler pendant l'épreuve, mais les informations doivent être communiquées oralement. Les joueurs ne peuvent pas montrer directement les cases ou déplacer les éléments du plateau d'un autre groupe.
 
 Le Gardien interdit toute tentative de transporter un plateau, de déplacer les personnages entre les espaces après l'activation ou de contourner physiquement la séparation entre les trois Royaumes.
 
@@ -1222,8 +1179,6 @@ L'épreuve est considérée comme échouée pour cette tentative, mais s'ils ont
 ---
 ### ➡️ Sortie de l'épreuve
 
-L'Épreuve de l'Harmonie est réussie.
-
-Les cartes de Fatigue acquises en maintenant le mécanisme restent en jeu, dans la limite de 2 par personnage.
+L'Épreuve de l'Harmonie est réussie. Les cartes de Fatigue acquises en maintenant le mécanisme restent en jeu, dans la limite de 2 par personnage.
 
 Si cette épreuve constitue la dernière demandée par le Refuge, le Gardien s'écarte enfin de la porte menant vers les profondeurs du sanctuaire. Sinon, il invite les PJ à démontrer le dernier principe qu'ils prétendent servir.
