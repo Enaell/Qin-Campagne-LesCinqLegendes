@@ -59,33 +59,17 @@ Cette position explique les contacts réguliers de la communauté avec des voyag
 > Malgré la beauté du lieu, quelque chose semble peser sur la montagne. Les oiseaux sont rares. Les chiens des villages voisins refusent parfois de regarder vers les sommets et, lorsque le vent tombe, le silence devient presque oppressant.
 
 
-### 📖 À lire aux PJ
+### 🏯 La porte et le monastère
 
-> Après la dernière volée de marches, le sentier débouche brusquement sur une large terrasse taillée directement dans la roche.
-> 
-> Devant vous se dresse la **Porte du Versant Sud**, monumentale sans être ostentatoire : deux piliers massifs de pierre sombre soutiennent une lourde charpente de bois patinée par le vent et les années.
-> 
-> Cinq plaques verticales sont enchâssées dans la porte et les murs qui l’encadrent. Chacune est faite d’une matière différente : métal clair, pierre noire, bois sombre, argile rouge et roche jaune. Les symboles des [[_🪷Aspects#Les cinq _🪷Aspects|Cinq Éléments]] y sont gravés avec une simplicité presque austère.
-> 
-> Au-delà du portail, le monastère apparaît enfin dans son ensemble.
-> 
-> Il ne s’agit pas d’un bâtiment unique, mais d’un **complexe entier construit à flanc de montagne**. Des pavillons aux murs clairs et aux toits sombres s’accrochent aux différentes terrasses naturelles du versant. De longs escaliers relient les cours entre elles, tandis que des passerelles de bois franchissent les ravins les plus étroits.
-> 
-> Plus haut, certains sanctuaires semblent presque suspendus au-dessus du vide. D’autres disparaissent partiellement derrière les pins ou s’enfoncent dans la roche.
-> 
-> Des bannières blanches, noires, vertes, rouges et jaunes flottent entre les bâtiments. Ici pourtant, contrairement au village, elles sont rares, soigneusement disposées et couvertes d’idéogrammes rituels.
-> 
-> Vous distinguez des disciples transportant des paniers, balayant une cour ou montant silencieusement les marches. Quelques-uns interrompent brièvement leur tâche pour vous observer avant de reprendre leur activité.
-> 
-> Malgré la taille du lieu, le monastère est étrangement silencieux.
-> 
-> Pas de cris.
-> 
-> Pas d’ordres.
-> 
-> Seulement le bruit du vent, le clapotement d’une source coulant dans un bassin de pierre et, quelque part plus haut dans la montagne, le son grave d’une cloche.
-> 
-> Très loin au-dessus des toits, le sommet central disparaît dans les nuages.
+Repères pour le MJ. Le texte à lire à l'arrivée des PJ se trouve dans [[01 - Arrivée à la Montagne des Cinq Éléments]].
+
+- **La Porte du Versant Sud** : monumentale sans ostentation, avec deux piliers massifs de pierre sombre qui portent une lourde charpente de bois patinée.
+- **Les cinq plaques** : enchâssées dans la porte et les murs qui l'encadrent (métal poli, pierre noire, bois sombre, argile rouge, roche jaune), elles portent les symboles des [[_🪷Aspects#Les cinq _🪷Aspects|Cinq Éléments]], gravés avec une simplicité presque austère.
+- **Le monastère** : un complexe entier à flanc de montagne. Les pavillons aux murs clairs et aux toits sombres occupent les terrasses naturelles, reliés par de longs escaliers et par des passerelles de bois au-dessus des ravins les plus étroits.
+- **Les hauteurs** : certains sanctuaires semblent suspendus au-dessus du vide, d'autres disparaissent derrière les pins ou s'enfoncent dans la roche.
+- **Les bannières** : aux cinq couleurs comme au village, mais rares, soigneusement disposées et couvertes d'idéogrammes rituels.
+- **La vie** : des disciples portent des paniers, balaient une cour ou montent les marches en silence ; quelques-uns s'arrêtent pour observer les visiteurs.
+- **L'ambiance** : le lieu est étrangement silencieux pour sa taille, sans cris ni ordres. On n'entend que le vent, une source qui coule dans un bassin de pierre et, plus haut, le son grave d'une cloche. Le sommet central disparaît dans les nuages.
 
 ### 👁️ Ce que l'on peut immédiatement remarquer
 

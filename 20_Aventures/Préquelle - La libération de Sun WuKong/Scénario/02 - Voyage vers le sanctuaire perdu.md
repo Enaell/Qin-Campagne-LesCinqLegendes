@@ -19,9 +19,9 @@ Un résultat correspondant à une aventure déjà jouée est relancé.
 Normalement, **quatre parmi les six aventures sont jouées**, une par PJ.
 
 - [[#1. 🏔️ Le Passage de la Gorge Brisée]]
-- [[#2. 🐎 Le Cheval qui refuse d’avancer]]
+- [[#2. 🐎 Le Cheval qui refuse d'avancer]]
 - [[#3. 🏕️ Les Cavaliers du vent du Nord]]
-- [[#4. ⛈️ L’Orage sur la steppe]]
+- [[#4. ⛈️ L'Orage sur la steppe]]
 - [[#5. 🐺 Le troupeau en fuite]]
 - [[#6. 🪨 Le Cairn des voyageurs]]
 
@@ -196,6 +196,8 @@ Un ancien éboulement a détruit une portion importante de la voie.
 
 ### 👁️ Ce que le MJ sait du terrain
 
+Repères : le torrent coule une douzaine de mètres sous la piste, l'éboulement a emporté près de trente mètres de route et le gué se trouve à deux ou trois cents mètres en aval.
+
 Le passage direct le long de la falaise est praticable **uniquement par des humains**.
 
 Les chevaux ne peuvent pas être raisonnablement hissés, descendus en rappel ou forcés sur cette corniche avec le matériel dont dispose normalement le groupe.
@@ -357,18 +359,16 @@ Lorsque tous les PJ, chevaux et bagages sont de nouveau réunis sur l'ancienne p
 Quelques heures plus tard, les reliefs commencent à s'abaisser et la steppe réapparaît devant eux.
 
 --- 
-# 2. 🐎 Le Cheval qui refuse d’avancer
+# 2. 🐎 Le Cheval qui refuse d'avancer
 
 **Durée cible : 10 à 15 min**  
 **Rôle : mystère / première trace directe de l'activité de Huò Shé.**
 
 ### 📖 À lire aux PJ
 
-> Sans avertissement, la monture du personnage ouvrant la marche s'arrête brutalement.  Elle relève la tête, souffle bruyamment puis recule d'un pas.
-> 
-> Lorsque vous tentez de la faire avancer, ses oreilles se couchent et ses muscles se tendent. De plus, Les autres chevaux commencent à leur tour à s'agiter.
-> 
-> Devant vous, cependant, la steppe semble parfaitement ordinaire.
+> Sans avertissement, la monture du personnage qui ouvre la marche s'arrête net, relève la tête, souffle bruyamment et recule d'un pas. Lorsque vous essayez de la faire avancer, ses oreilles se couchent et ses muscles se tendent, et bientôt les autres chevaux commencent à s'agiter à leur tour.
+>
+> Devant vous, pourtant, la steppe semble parfaitement ordinaire.
 
 ### 👁️ Ce que les PJ peuvent découvrir
 
@@ -545,13 +545,9 @@ Quelques personnes commencent immédiatement à déplacer les bols et les couver
 
 ### 📖 À lire aux PJ
 
-> Un jeune cavalier s'assoit face à vous avec un sourire beaucoup trop assuré et pose entre ses doigts un petit os de mouton poli par des années de manipulation. Une de ses faces a été noircie au feu.
+> Un jeune cavalier s'assoit face à vous avec un sourire beaucoup trop assuré, tenant entre ses doigts un petit os de mouton poli par des années de manipulation, dont une face a été noircie au feu. Il le montre à tout le monde, referme les deux mains dessus et les passe derrière son dos. Lorsqu'elles réapparaissent, ses poings sont fermés.
 >
-> Il le montre à tout le monde, referme les deux mains et les place derrière son dos. Lorsqu'elles réapparaissent, ses poings sont fermés.
->
-> Autour du feu, plusieurs personnes commencent déjà à rire.
->
-> L'un des anciens vous explique le principe d'un geste : trouver où se cache le renard.
+> Autour du feu, on rit déjà, et l'un des anciens vous résume la règle d'un geste : il faut trouver où se cache le renard.
 
 ---
 
@@ -590,7 +586,7 @@ Si un test est nécessaire, accepter différentes approches :
 | Mentir lorsqu'on possède l'os               | [[🔥Feu]] + [[🔥Comédie]]     |
 | Créer volontairement une diversion          | talent approprié selon l'idée |
 
-Le SR peut rester faible, autour de **moyen  à difficile**.
+Le SR peut rester faible, autour de **Moyen à Difficile**.
 
 > [!tip] 💡 Présentiel
 > Le MJ peut réellement utiliser une petite pièce, un osselet ou n'importe quel jeton et faire jouer une ou deux manches physiquement.
@@ -713,18 +709,18 @@ Ils ignorent totalement l'existence du sanctuaire.
 >
 > Si les joueurs aiment le rôleplay avec les cavaliers et le jeu autour du feu, laisser respirer la scène.
 >
-> Si la partie est en retard, les cavaliers peuvent simplement partager un repas, donner leurs informations puis laisser les PJ dormir : cinq minutes suffisent
+> Si la partie est en retard, les cavaliers peuvent simplement partager un repas, donner leurs informations puis laisser les PJ dormir : cinq minutes suffisent.
 
-# 4. ⛈️ L’Orage sur la steppe
+# 4. ⛈️ L'Orage sur la steppe
 
 **Durée cible : 8 à 12 min**  
 **Rôle : survie / gestion des ressources.**
 
 ### 📖 À lire aux PJ
 
-> Le personnage qui ouvre la marche remarque d’abord un changement presque imperceptible : les oiseaux ont disparu et le vent ne souffle plus tout à fait dans la même direction. Une rafale sèche balaie soudain les herbes, puis une autre, plus forte, soulève la poussière autour des chevaux.
+> Le personnage qui ouvre la marche remarque d'abord un changement presque imperceptible : les oiseaux ont disparu et le vent ne souffle plus tout à fait dans la même direction. Une rafale sèche balaie soudain les herbes, puis une autre, plus forte, soulève la poussière autour des chevaux.
 > 
-> À l’horizon, une longue masse sombre s’étire d’une colline à l’autre. Un éclair la traverse brièvement, suivi quelques secondes plus tard par un grondement de tonnerre. La tempête approche vite, bien plus vite que ne le laisse penser la distance, et vous n’avez probablement que quelques minutes pour décider quoi faire.
+> À l'horizon, une longue masse sombre s'étire d'une colline à l'autre. Un éclair la traverse brièvement, suivi quelques secondes plus tard par un grondement de tonnerre. La tempête approche vite, bien plus vite que ne le laisse penser la distance, et vous n'avez probablement que quelques minutes pour décider quoi faire.
 
 ### 👁️ Le danger
 
@@ -793,9 +789,9 @@ Le groupe perd du temps pour récupérer ce qui peut l'être.
 
 ### 📖 À lire aux PJ
 
-> Le personnage en tête ressent d’abord de légères vibrations transmises par le sol et par sa monture. Puis vient un grondement sourd, régulier, qui enfle rapidement jusqu’à couvrir le bruit du vent.
+> Le personnage en tête ressent d'abord de légères vibrations transmises par le sol et par sa monture. Puis vient un grondement sourd, régulier, qui enfle rapidement jusqu'à couvrir le bruit du vent.
 > 
-> Quelques silhouettes apparaissent sur une hauteur devant vous, bientôt suivies de dizaines d’autres. En quelques instants, c’est un immense troupeau d’animaux sauvages qui franchit la crête au galop, soulevant derrière lui un nuage de poussière. Ils ne se dirigent pas exactement vers vous, mais ils sont assez nombreux et leur trajectoire assez large pour que cela ne fasse bientôt plus beaucoup de différence.
+> Quelques silhouettes apparaissent sur une hauteur devant vous, bientôt suivies de dizaines d'autres. En quelques instants, c'est un immense troupeau d'animaux sauvages qui franchit la crête au galop, soulevant derrière lui un nuage de poussière. Ils ne se dirigent pas exactement vers vous, mais ils sont assez nombreux et leur trajectoire assez large pour que cela ne fasse bientôt plus beaucoup de différence.
 
 ### 👁️ Situation
 
@@ -812,7 +808,7 @@ Quelques possibilités :
 - rejoindre une hauteur ;
 - utiliser un escarpement ;
 - traverser avant que le troupeau arrive ;
-- calmer les propres montures ;
+- calmer leurs montures ;
 - se séparer pour éviter la masse.
 
 ### 🎲 Tests
@@ -822,7 +818,7 @@ Quelques possibilités :
 | Lire le mouvement du troupeau | Eau + Survie             | Moyen          |
 | Maîtriser les chevaux        | Eau + Équitation         | Difficile      |
 | Atteindre rapidement un abri  | Eau + Acrobatie          | Difficile      |
-| Protéger un autre PJ renversé | Métal + talent approprié | Très Difficile |
+| Protéger un autre PJ renversé | Métal + talent approprié | Très difficile |
 
 ### 🔎 Après le passage
 
@@ -856,7 +852,7 @@ Aucune conséquence.
 - perte d'un objet mal attaché à une selle.
 
 > [!tip] 💡 Aide au MJ  
-> Ne joue pas des centaines d'animaux comme des adversaires.
+> Ne pas jouer des centaines d'animaux comme des adversaires.
 > 
 > La scène porte sur **quelques décisions rapides**, puis le troupeau passe.
 
@@ -869,9 +865,9 @@ Aucune conséquence.
 
 ### 📖 À lire aux PJ
 
-> Un éclat attire l’œil du personnage qui ouvre la marche. Sur une petite hauteur, à quelques centaines de mètres de la piste, se dresse un amas de pierres trop régulier pour être naturel.
+> Un éclat attire l'œil du personnage qui ouvre la marche. Sur une petite hauteur, à quelques centaines de mètres de la piste, se dresse un amas de pierres trop régulier pour être naturel.
 > 
-> Lorsque vous approchez, vous comprenez qu’il s’agit d’un ancien cairn que des générations de voyageurs ont entretenu et agrandi. Des morceaux de tissu délavés pendent entre les pierres, mêlés à quelques plumes, des os gravés et de petites offrandes laissées aux esprits de la route. Au pied de l’amas, pourtant, un détail tranche avec tout le reste : entre deux blocs dépasse un fragment de bronze parfaitement lisse, beaucoup trop travaillé pour appartenir à ces modestes présents.
+> Lorsque vous approchez, vous comprenez qu'il s'agit d'un ancien cairn que des générations de voyageurs ont entretenu et agrandi. Des morceaux de tissu délavés pendent entre les pierres, mêlés à quelques plumes, des os gravés et de petites offrandes laissées aux esprits de la route. Au pied de l'amas, pourtant, un détail tranche avec tout le reste : entre deux blocs dépasse un fragment de bronze parfaitement lisse, beaucoup trop travaillé pour appartenir à ces modestes présents.
 
 ### 🔎 Le fragment de bronze
 
@@ -947,7 +943,7 @@ Garder les conséquences suffisamment légères pour que le voyage **use** les p
 À la fin des quatre aventures, le groupe peut raisonnablement avoir :
 
 - perdu **0 à 4 cases de Souffle vital** au total par personnage dans un trajet difficile ;
-- subi éventuellement **1 Fatigue : carte** ;
+- subi éventuellement **Fatigue : 1 carte** ;
 - perdu quelques provisions ;
 - gagné un ou deux avantages ;
 - obtenu le Médaillon du Refuge ;

@@ -35,6 +35,7 @@ Ce qui suit vaut pour toutes les notes. La manière de rédiger est dans [[Chart
 | `type` | pj, pnj, personnage, heritage, stat-bloc, lieu, faction, creature, arme-legendaire, pouvoir, regle, regle-de-campagne, scenario, acte, chronologie, index, convention, aide-de-jeu, accueil |
 | `statut` | brouillon, a-relire, relu, pret, actif |
 | `public` | mj, joueurs |
+| `aventure` | `prequelle` ou `cinq-legendes` pour les notes d’une aventure ; `commun` ou absente ailleurs |
 | `aliases`, `tags` | listes ; `tags` sans crochets |
 | `source` | « LdB p. N » si la note en dérive |
 

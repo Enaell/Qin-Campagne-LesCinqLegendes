@@ -6,6 +6,7 @@ Vault Obsidian d'une campagne du jeu de rôle **Qin** : règles adaptées, lore,
 
 | Pour | Lire |
 |---|---|
+| Savoir où en est le travail et ce qui vient ensuite | `99_Atelier/Feuille de route.md` (à mettre à jour après chaque étape) |
 | Nommer un fichier, poser un lien | `99_Atelier/Conventions/Nommage et liens.md` |
 | Mettre en forme une note | `99_Atelier/Conventions/Charte éditoriale.md` |
 | Écrire un scénario, une description, un PNJ | `99_Atelier/Conventions/Charte d'écriture.md` |
