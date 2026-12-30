@@ -59,8 +59,4 @@ L'ordre suit la règle retenue : finir l'harmonisation, puis travailler les scé
 
 ## Points à trancher
 
-Ils restent dans leur note. Les principaux :
-
-- Intrigue : [[Synopsis_Global#Points à trancher|synopsis]], [[🐍Huò shé]], [[🦊Daji]].
-- PNJ : [[👑Cheng Jiao]], [[👤Fan Yuqi]], [[👤Fen Shudi]], [[🎭Hua Mingyue]], [[🎭Sargaï]], [[Chef de la Griffe Brisée]].
-- À éprouver en jeu : [[Épouse de Fu Hao - Revenante nuptiale]].
+La liste complète est dans [[Points à trancher]].

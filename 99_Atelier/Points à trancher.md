@@ -1,0 +1,64 @@
+---
+type: convention
+statut: a-relire
+public: mj
+---
+# Points à trancher
+
+*Relevé du 30 décembre 2026.* Toutes les notes où une décision ou une écriture reste ouverte, classées par moment où elle sera utile. Le détail reste dans chaque note : une fois un point réglé, le retirer de sa note et d'ici ; tout nouveau point s'ajoute aux deux.
+
+## Avant ou pendant l'acte 2
+
+| Note | Ce qui reste ouvert |
+|---|---|
+| [[Synopsis_Global]] | Rôle de Daji ; rituel de Sung pour briser son sceau ; forme de son plan de secours contre Cheng Jiao ; qui sait que les héritiers du roi ne sont pas de son sang ; anciennes pistes ni confirmées ni écartées ; termes du brouillon de l'acte 2 à aligner ; détail des actes II et III à écrire. |
+| [[👤Qiao Wen]] | Sa cachette et la façon de le trouver. |
+| [[🛕Palais de Quzhi]] | Plan, garde et pièges de la chambre mortuaire. |
+| [[👑Cheng Jiao]] | Adopter ou non la proposition « Faveur empoisonnée de Huò shé ». |
+| [[👤Fan Yuqi]] | Jusqu'où il suit Cheng Jiao quand l'influence de Huò shé devient visible. |
+| [[👤Fen Shudi]] | Veut-il reprendre sa place ou seulement survivre au prince ? |
+| [[🎭Hua Mingyue]] | Sa réaction au remplacement de Djarga par Sargaï. |
+| [[🎭Sargaï]] | Son avis sur le mariage ; sait-il pour Jin Hang ? |
+
+## Griffe Brisée et camp
+
+| Note | Ce qui reste ouvert |
+|---|---|
+| [[Chef de la Griffe Brisée]] | Son nom. Même point dans [[Clan de la griffe brisée]], [[Mission - Le camp de la Griffe Brisée]] et [[Canon]]. |
+| [[Camp de la Griffe Brisée]] | Nom du chef ; distance jusqu'à l'avant-poste et dimensions de la vallée. |
+| [[Camp des Faucons du Désert]] | Dimensions de la cuvette et nombre de guerriers. |
+| [[Guerrier xiongnu]] | Créer ou non une variante « cavalier-archer », si le besoin se présente. |
+| [[Xiao Mei]] | Sort de sa mère, à relier ou non à Fu Hao. |
+| [[👤Djarga]] | Âge, caractère, compétences, liens : utiles seulement pour des souvenirs ou témoignages. |
+
+## Combat contre Fu Hao
+
+| Note | Ce qui reste ouvert |
+|---|---|
+| [[Combat_Fu_Hao]] | Statistiques, phases, revenantes, terrain, exorcisme, obtention de Cœur-de-Montagne : refonte prévue. |
+| [[☄️Fu Hao — Démone]] | Mécaniques du combat et manières de rompre ou d'apaiser la malédiction. |
+| [[📊Fu Hao — Démone]] | Souffle vital. |
+| [[Épouse de Fu Hao - Revenante nuptiale]] | Fascination funèbre et seuil de fuite, à éprouver en jeu. |
+
+## Acte 3
+
+| Note | Ce qui reste ouvert |
+|---|---|
+| [[📊Sung Cho-Kuan (Lettré, manipulateur)]] | Fiche à retravailler en homme possédé ; valeur de Terre. |
+| [[📊Sung Cho-Kuan (Corrompu, Avatar de Huò shé)]] | Fiche à retravailler en homme possédé. |
+| [[📊Zhao Daoxiangwang]] | Fiche à refaire. |
+
+## Univers
+
+| Note | Ce qui reste ouvert |
+|---|---|
+| [[🐍Huò shé]] | Lien entre sa prison et celle de Sun WuKong ; capacités et faiblesses sous sa vraie forme. |
+| [[🦊Daji]] | Que faire d'elle ; démone de la légende ou autre renarde ? |
+| [[☄️Fu Hao]], [[🍶Sima Zian]], [[🏹Wei Song]], [[🦋Shen Tai]] | Ce que la légende raconte dans le monde, face à ce qui s'est passé. |
+
+## Règles
+
+| Note | Ce qui reste ouvert |
+|---|---|
+| [[Dons]] | Respiration de la Tortue, avec les règles propres à l'Exorciste. |
+| [[Objets de légende]] | Dons « Main du Singe » et « Pondération de la Tortue » sans fiche. |

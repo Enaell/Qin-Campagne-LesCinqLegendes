@@ -56,6 +56,7 @@ Pour le reste, chercher par nom de fichier : il est identique au nom affiché da
 ## Toujours
 
 - **Ne rien inventer en silence.** Ce qui manque va dans une section « Points à trancher ». Une proposition est marquée « Proposition ».
+- **Tenir la liste des points ouverts à jour** : dès qu'un point est fixé ou ajouté dans une note, mettre à jour `99_Atelier/Points à trancher.md`.
 - **Une information, une seule note.** Ailleurs, on lie au lieu de recopier.
 - **Vérifier avant de rendre** : `python3 "99_Atelier/Utils/Scripts/verifier_vault.py"`, et ne pas ajouter d'erreur.
 - **Travailler par petits lots** (un dossier ou un sujet), pour que le diff git reste lisible.

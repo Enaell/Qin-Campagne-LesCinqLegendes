@@ -58,7 +58,4 @@ Légendes et faits se mêlent, et la vérité exacte compte peu. Ne pas signaler
 
 ## Points à trancher
 
-> [!question]
-> - Fiches Daji, Quzhi, Handan, Lü Buwei, Qiao Wen écrites (à relire).
-> - Identité du chef actuel de la Griffe Brisée.
-> - Détail des Actes II et III (grandes lignes dans [[Synopsis_Global]]).
+La liste complète est dans [[Points à trancher]]. La mettre à jour dès qu'un point est fixé (le retirer de la liste et de sa note) ou ajouté.
