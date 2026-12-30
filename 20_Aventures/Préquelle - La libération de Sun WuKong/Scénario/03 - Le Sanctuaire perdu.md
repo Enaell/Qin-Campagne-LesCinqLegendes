@@ -1080,7 +1080,7 @@ Elle ne contient que **quatre artefacts**.
 > 
 > C'est leur compatibilité exceptionnelle avec le Chi actuel des quatre personnages qui provoque aujourd'hui leur réaction.
 > 
-> Leur acquisition et les actions futures des PJ feront progressivement de ces objets les armes qui seront associées aux Cinq Légendes plusieurs décennies plus tard.
+> Leur acquisition et les actions futures des PJ feront progressivement de ces objets les armes qui seront associées aux Cinq Légendes près de vingt ans plus tard.
 
 ---
 

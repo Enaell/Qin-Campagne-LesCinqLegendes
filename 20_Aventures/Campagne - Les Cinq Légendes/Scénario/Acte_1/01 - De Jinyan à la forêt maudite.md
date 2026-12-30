@@ -139,7 +139,7 @@ La composition exacte du premier convoi dépend des demandes formulées pendant 
 > - Cheng Jiao a fait financer le sabotage de l'alliance. Ses intermédiaires ont recruté des membres du [[Clan de la griffe brisée|Clan de la Griffe Brisée]] et ont acheté la coopération de [[Mok Shi Min]].
 > - **Mok Shi Min est le seul responsable de Yanshan impliqué dans le complot.** Le commandant de la ville est loyal au Zhao. Il a été éloigné avec l'essentiel de ses troupes par une fausse menace militaire dirigée vers la commanderie de NaoHan.
 > - Mok Shi Min a étouffé les rapports sur la brume et les disparitions. Il a constitué l'escorte avec des mercenaires présentés comme des soldats ou des auxiliaires locaux.
-> - [[Wan Yei]] doit attendre que le convoi soit isolé dans la forêt, tuer la princesse si possible et faire passer l'attaque pour une conséquence du brigandage ou de la malédiction locale.
+> - [[Wan Yei]] doit attendre que le convoi soit isolé dans la forêt, capturer la princesse, ou la tuer s'il ne peut pas la prendre, et faire passer l'attaque pour une conséquence du brigandage ou de la malédiction locale.
 > - [[☄️Fu Hao — Démone|Fu Hao]] n'est alliée ni à Cheng Jiao, ni à Mok Shi Min, ni aux brigands. Elle perçoit en Hua Mingyue une femme sacrifiée à un mariage politique et veut la soustraire à cette union en la conservant auprès d'elle.
 > - [[👤Jin Hang]] part officiellement vers Jinyan, mais son inquiétude et les incohérences observées dans l'escorte le poussent à revenir sur ses pas et à suivre le convoi à distance.
 
@@ -314,6 +314,9 @@ Les informations indispensables ne doivent pas dépendre d'un seul test :
 
 > [!info] 🔎 Indice important — La marque du clan
 > L'un des brigands porte sur l'avant-bras, le cou ou une pièce d'équipement une **griffe brisée stylisée**. Tout PJ qui l'observe de près peut mémoriser le signe. Un test réussi permet surtout de le remarquer plus tôt, de le relier à d'autres détails ou de le décrire avec précision.
+
+> [!note] 👤 Espionne — un espoir
+> L'[[👤 Espionne]] reconnaît ce signe sans test : c'est celui qu'elle garde depuis le massacre de sa famille. C'est l'occasion de lui faire sentir qu'une piste qu'elle croyait perdue peut encore mener quelque part. Si elle interroge un prisonnier à ce sujet, il sait seulement que les plus anciens du clan restent auprès du chef, au grand camp.
 
 ### 🎲 Tests possibles
 
@@ -557,7 +560,7 @@ Mettre particulièrement en valeur :
 - des habitants qui observent le convoi avec curiosité et inquiétude ;
 - des préparatifs cérémoniels soigneusement organisés, contrastant avec le désordre militaire.
 
-Les PJs sont très vite dirigés vers la [[Yanshan#Maison administrative|Maison administrative]] où les attend [[Mok Shi Min#👁️ Apparence et comportement visible|Mok Shi Min]] 
+Les PJs sont très vite dirigés vers la [[Yanshan#Maison administrative|Maison administrative]] où les attend [[Mok Shi Min#👁️ Apparence et comportement visible|Mok Shi Min]]. 
 
 ### 🎭 PNJ présents
 

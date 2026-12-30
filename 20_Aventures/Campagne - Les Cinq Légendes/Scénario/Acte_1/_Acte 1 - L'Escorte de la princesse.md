@@ -45,7 +45,8 @@ L'Acte I doit faire passer les PJ par trois perceptions successives :
 | #   | Scénario                                        | Début                                  | Fin                                | Révélation principale                                                                       |
 | --- | ----------------------------------------------- | -------------------------------------- | ---------------------------------- | ------------------------------------------------------------------------------------------- |
 | 1   | [[01 - De Jinyan à la forêt maudite]]           | Audience à Jinyan                      | Fuite de l'embuscade dans la forêt | L'escorte a été infiltrée et une force surnaturelle vise la princesse                       |
-| 2   | [[02 - L'avant-poste et les Faucons du Désert]] | Arrivée au fortin                      | Départ pour Quzhi                  | Cheng Jiao est lié à l'attaque ; Fu Hao et les Cinq Légendes sont au cœur de la malédiction |
+| 2   | [[02 - L'avant-poste et les Faucons du Désert]] | Arrivée au fortin                      | Mission confiée par Chagok         | Cheng Jiao est lié à l'attaque ; Fu Hao et les Cinq Légendes sont au cœur de la malédiction |
+| —   | [[Mission - Le camp de la Griffe Brisée]]       | Avant l'audience, ou au début de l'acte II | Retour avec les preuves | Cheng Jiao a financé l'opération ; un nom pour l'Espionne |
 | —   | [[Combat_Fu_Hao]]                               | Rencontre optionnelle dans le mausolée | Fuite / collecte d'informations    | Fu Hao ne peut pas encore être résolue par un simple combat                                 |
 
 ---
@@ -95,10 +96,10 @@ L'Acte I doit faire passer les PJ par trois perceptions successives :
 - [[🎭Sargaï]] est devenu l'héritier de [[👑Chagok]].
 - Le mariage de [[🎭Hua Mingyue]] est renégocié avec Sargaï.
 - Les PJ savent que [[👑Cheng Jiao]] est impliqué dans l'attaque, idéalement grâce à une preuve écrite.
-- [[👑Chagok]] exige que le commanditaire et le chef de l'embuscade lui soient remis morts ou vifs.
+- [[👑Chagok]] charge les PJ de pacifier la forêt, de retrouver tous les responsables de la mort de Djarga pour leur appliquer la vengeance xiongnu, et de ramener mort ou vif celui qui est à leur tête.
 - Les PJ savent qu'une puissance surnaturelle liée à une ancienne trahison hante la forêt.
 - Ils ont pu découvrir que cette puissance est [[☄️Fu Hao — Démone|☄️Fu Hao]] et qu'elle appartient à l'histoire des [[_Héros de la légende|Cinq Légendes]].
 - Ils disposent d'un contact Xiongnu à [[🏰Quzhi]] : **L'Hospitalité des Steppes**.
 - L'arc légendaire [[🔱Brasier des Steppes]] est introduit visuellement chez [[👑Chagok]], sans être nécessairement acquis.
 
-Le passage à l'Acte II doit donc paraître naturel : **les PJ ne se rendent pas à Quzhi parce que le scénario leur ordonne de le faire, mais parce que Cheng Jiao est désormais la piste politique la plus solide dont ils disposent.**
+**L'Acte II commence avec cette mission.** Selon leurs choix, les PJ auront fouillé le camp de la Griffe Brisée avant l'audience, ou le feront en ouverture de l'acte II. Le passage doit paraître naturel : **les PJ ne se rendent pas à Quzhi parce que le scénario leur ordonne de le faire, mais parce que Cheng Jiao est désormais la piste politique la plus solide dont ils disposent.**

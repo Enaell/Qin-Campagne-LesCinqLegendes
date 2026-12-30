@@ -23,7 +23,7 @@ public: mj
 
 La **Montagne des Cinq Éléments** est un massif isolé situé sur les marches septentrionales du **Jin**, dans une région placée sous l'influence de la maison Zhao, à la limite entre les terres densément peuplées du [[🌏Zhongguo]] et les territoires parcourus par les peuples des steppes. Une ancienne communauté taoïste y entretient temples, sanctuaires et sceaux depuis des générations. Officiellement, ses membres protègent la région contre les déséquilibres spirituels de la montagne.
 
-En réalité, leur mission originelle est de garder la prison de [[🐒Sun WuKong]], enfermé sous la montagne depuis des siècles. À l'époque du [[One-shot — La libération de Sun Wu Kong]], cette vérité s'est presque entièrement perdue et le dirigeant de la communauté est secrètement influencé par [[🐍Huò shé]].
+En réalité, leur mission originelle est de garder la prison de [[🐒Sun WuKong]], enfermé sous la montagne depuis des siècles. À l'époque du [[One-shot — La libération de Sun WuKong]], cette vérité s'est presque entièrement perdue et le dirigeant de la communauté est secrètement influencé par [[🐍Huò shé]].
 
 ---
 
@@ -143,7 +143,7 @@ La communauté entretient depuis plusieurs générations une ancienne alliance a
 - accueil des membres de l'autre communauté ;
 - transmission d'informations concernant des phénomènes pouvant menacer l'équilibre du [[🌏Zhongguo]].
 
-Le [[🛕Montagne du Tambour|Monastère de la Montagne du Tambour]] connaît l'existence de certains secrets sous la montagne, mais ne possède pas nécessairement toute la vérité sur [[🐒Sun WuKong]]. À l'époque du [[One-shot — La libération de Sun Wu Kong]], plusieurs informations inquiétantes sont remontées jusqu'au Tambour :
+Le [[🛕Montagne du Tambour|Monastère de la Montagne du Tambour]] connaît l'existence de certains secrets sous la montagne, mais ne possède pas nécessairement toute la vérité sur [[🐒Sun WuKong]]. À l'époque du [[One-shot — La libération de Sun WuKong]], plusieurs informations inquiétantes sont remontées jusqu'au Tambour :
 
 - certains rites traditionnels ont été modifiés ;
 - des zones autrefois accessibles sont désormais interdites ;
@@ -276,7 +276,7 @@ Plus les voyageurs descendent, plus le Chi devient lourd et instable. Certains m
 >
 > Son corps est partiellement fusionné avec la roche et maintenu par un système de cinq ancres liées aux [[_🪷Aspects|Cinq Éléments]]. La majorité de la communauté ignore son identité exacte.
 
-Cette zone ne doit normalement devenir accessible qu'à la fin du [[One-shot — La libération de Sun Wu Kong]].
+Cette zone ne doit normalement devenir accessible qu'à la fin du [[One-shot — La libération de Sun WuKong]].
 
 ---
 
@@ -410,4 +410,4 @@ Le lieu doit alors donner aux joueurs la sensation qu'ils comprennent enfin des 
 - [[_🔱 Armes Légendaires]]
 
 ### Scénario
-- [[One-shot — La libération de Sun Wu Kong]]
+- [[One-shot — La libération de Sun WuKong]]

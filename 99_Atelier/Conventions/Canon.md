@@ -29,8 +29,13 @@ Référence courte. En cas de doute sur les dates : [[🗓️ Chronologie des Ci
 - Les récits sur l'origine des quatre armes sont la légende. En vérité, les héros les ont trouvées au Refuge pendant la préquelle.
 - La préquelle a déjà été jouée une fois.
 - Fu Hao est un démon indépendant : elle ne sert ni Huò shé ni personne.
-- Fu Hao n'est vaincue que si sa vengeance est accomplie (Cheng Jiao mort ou livré). L'apaiser demande Cheng Jiao présent pour qu'elle lui pardonne (plus difficile s'il est mort). Une victoire temporaire ne brise pas son sceau. (La fiche Combat_Fu_Hao, non traitée, dit encore le contraire.)
-- Qiao Wen est vivant et doit le rester : témoin contre Cheng Jiao et lien entre Sung et le passé de l'Espionne.
+- Les PJ ont une réelle chance de vaincre Fu Hao si sa vengeance est accomplie (Cheng Jiao mort ou livré). L'apaiser demande Cheng Jiao présent pour qu'elle lui pardonne (plus difficile s'il est mort). Sans lui, ni mort ni vivant, le combat et l'exorcisme sont extrêmement difficiles sans être impossibles : avec lui l'Exorciste pense pouvoir réussir, sans lui il peut essayer mais ignore si c'est seulement possible. Une victoire temporaire ne brise pas son sceau. (La fiche Combat_Fu_Hao, non traitée, sera revue.)
+- Qiao Wen est vivant et doit le rester : lien entre Sung et le passé de l'Espionne. Il n'est pas responsable de la mort de Djarga.
+- L'acte II commence quand Chagok confie aux PJ leur nouvelle mission : pacifier la forêt, retrouver tous les responsables de la mort de Djarga pour leur appliquer la vengeance xiongnu, ramener mort ou vif celui qui est à leur tête.
+- Le camp de la Griffe Brisée est transversal (fin de l'acte I ou début de l'acte II). L'Espionne y relève le nom de Qiao Wen dans de vieux contrats cachés, premier maillon vers Sung, qui n'y est pas nommé.
+- Les deux enquêtes du camp sont indépendantes. Responsables de la mort de Djarga : la Griffe Brisée, surtout les brigands de l'attaque, et la chaîne de commandement jusqu'à Cheng Jiao.
+- Cheng Jiao croit avoir eu seul l'idée de retourner les Xiongnu contre le Zhao (paranoïa attisée par Huò shé, informations de Sung transmises par Qiao Wen). Aucun acteur ne relie Sung à l'attaque.
+- Qiao Wen a glissé le nom de la bande à l'entourage de Cheng Jiao sans mettre les deux en contact. Le chef actuel, alors jeune recrue, a participé au massacre de la troupe de l'Espionne.
 - Huò shé a besoin d'au moins 4 sceaux brisés sur 5 pour s'incarner ; à 4, il est affaibli.
 - Les sceaux sont des verrous ; ils rendent leurs porteurs plus faciles à atteindre pour Huò shé.
 - Campagne principale : autour de −239.

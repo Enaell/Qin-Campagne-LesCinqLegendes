@@ -4,9 +4,9 @@ statut: actif
 public: joueurs
 source: "LdB p. 258-260"
 ---
-# Escrime - [[⚙️Jiànshù (Escrime)|⚙️Jiànshù]]
+# Escrime - ⚙️Jiànshù
 
-Talent consacré aux épées et sabres.
+Talent [[⚙️Jiànshù (Escrime)|⚙️Jiànshù]], consacré aux épées et sabres.
 
 | Arme | Dégâts | Solidité | Prix |
 |---|---:|---:|---:|

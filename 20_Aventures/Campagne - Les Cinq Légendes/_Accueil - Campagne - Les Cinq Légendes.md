@@ -18,7 +18,7 @@ Des générations après la [[_Accueil - Préquelle - La libération de Sun WuKo
 | [[Synopsis_Global\|Acte II — Quzhi et Fu Hao]] | capture de Cheng Jiao, affrontement avec Fu Hao | brouillon Word dans `Acte_2`, à retravailler |
 | [[Complot_Capitale_Zhao\|Acte III — Complot dans la capitale]] | enquête au Zhao | à écrire |
 | [[Combat_Final_Huo_She\|Acte III — Combat final]] | affrontement avec Huò shé ou Sun WuKong | à écrire |
-| Transversal, actes I et II | [[Mission - Le Mausolée de Fu Hao]] · [[Combat_Fu_Hao\|Rencontre avec Fu Hao]] | combat à revoir |
+| Transversal, actes I et II | [[Mission - Le camp de la Griffe Brisée]] · [[Mission - Le Mausolée de Fu Hao]] · [[Combat_Fu_Hao\|Rencontre avec Fu Hao]] | combat à revoir |
 
 ## Personnages joueurs
 

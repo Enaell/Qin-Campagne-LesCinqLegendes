@@ -10,7 +10,6 @@ source: "LdB p. 187"
 - [[Somnifère]]
 - [[Cinabre]]
 - [[Arsenic]]
-- [[Venins divers]]
 - [[Le Voile noir]]
 - [[Le Souffle de Feu]]
 

@@ -50,11 +50,13 @@ Le détail PJ par PJ : [[_ 🔒Révélations Histoires et Secrets PJs]].
 
 ### Acte I — L’escorte de la princesse (écrit)
 
-Les PJ escortent [[🎭Hua Mingyue]] vers son mariage avec [[👤Djarga]]. L’escorte est infiltrée par la [[Clan de la griffe brisée|Griffe Brisée]], les revenantes de Fu Hao s’éveillent, Djarga meurt. [[🎭Sargaï]] devient héritier et nouveau fiancé. [[👑Chagok]] maintient l’alliance, ou accorde un délai, et exige les responsables de l’embuscade, morts ou vifs, et la purification de la forêt. La piste mène à Cheng Jiao, à [[🏰Quzhi]].
+Les PJ escortent [[🎭Hua Mingyue]] vers son mariage avec [[👤Djarga]]. L’escorte est infiltrée par la [[Clan de la griffe brisée|Griffe Brisée]], les revenantes de Fu Hao s’éveillent, Djarga meurt. [[🎭Sargaï]] devient héritier et nouveau fiancé. [[👑Chagok]] maintient l’alliance, ou accorde un délai, et confie aux PJ une nouvelle mission, qui ouvre l’acte II.
 
 Détail : [[_Acte 1 - L'Escorte de la princesse]].
 
 ### Acte II — Quzhi et Fu Hao (écrit en grande partie, à retravailler et intégrer)
+
+Il commence avec la mission de Chagok : pacifier la forêt, retrouver tous les responsables de la mort de Djarga pour leur appliquer la vengeance des Xiongnu, et ramener mort ou vif celui qui est à leur tête.
 
 L’essentiel : retrouver et capturer Cheng Jiao dans la ville de [[🏰Quzhi]], puis affronter Fu Hao. C’est là que se jouent leurs deux sceaux. Les PJ commencent aussi à comprendre qu’un complot plus vaste, mené par Sung, menace au moins le Zhao.
 
@@ -62,14 +64,18 @@ Brouillon : `Scénario/Acte_2/Acte_II - brouillon.docx`. Éléments repris des f
 
 - **Quzhi :** Cheng Jiao y est retranché, protégé par [[👤Fan Yuqi]]. Les Xiongnu y offrent un contact. Le corps de Shen Tai et les [[🔱Ailes Ecarlates|Ailes Écarlates]] reposent au fond du [[🛕Palais de Quzhi]].
 - **La cape :** Sung envoie la [[🔱Cape des Brumes|Cape des Brumes]] à Cheng Jiao ; le convoi cache des assassins, au cas où les PJ échoueraient. Ce plan avance en parallèle et les PJ doivent pouvoir le déjouer. Si les PJ ignorent l’affaire, Sun WuKong dérobe la cape et la leur remet plus tard.
-- **La Griffe Brisée :** ses contrats passent par des intermédiaires marchands ; le nom de [[👤Qiao Wen]] reparaît.
+- **La Griffe Brisée :** ses contrats passent par des intermédiaires marchands ; la piste de l'Espionne vers [[👤Qiao Wen]] se poursuit, à part de la mort de Djarga.
 
 > [!note] À aligner à la reprise du brouillon
 > Le sceau de Cheng Jiao y est dit « mineur » (il est l’un des cinq), Fu Hao « Fang Shi » (c’est un jiang shi), et Fan Yuqi y est parfois écrit « Yan Fuqi ».
 
+### Le camp de la Griffe Brisée (transversal)
+
+Les PJ le visitent à la fin de l’acte I, avant l’audience, ou au début de l’acte II. Ils y trouvent la lettre de Cheng Jiao. L’Espionne découvre dans de vieux contrats le nom de Qiao Wen, sur une piste indépendante ([[Mission - Le camp de la Griffe Brisée]]). Cheng Jiao croit avoir eu seul l’idée de l’attaque : Huò shé attise sa paranoïa, et Sung l’a renseigné par Qiao Wen. Personne ne relie Sung à cette attaque.
+
 ### Le mausolée de Fu Hao (transversal)
 
-Les PJ peuvent le visiter dès l’acte I, mais rien ne peut s’y résoudre avant l’acte II : sans Cheng Jiao, Fu Hao ne peut être ni détruite ni libérée ([[Mission - Le Mausolée de Fu Hao]] ; combat à revoir).
+Les PJ peuvent le visiter dès l’acte I, mais rien ne peut s’y résoudre avant l’acte II. Avec Cheng Jiao, vivant ou mort, ils ont alors une réelle chance de détruire ou de libérer Fu Hao ; sans lui, la tentative est extrêmement difficile et son succès incertain ([[Mission - Le Mausolée de Fu Hao]] ; combat à revoir).
 
 ### Acte III — Affrontement final (à écrire)
 
@@ -82,7 +88,7 @@ Il commence après les actions qui mènent à la destruction des deux sceaux, ou
 
 ## La chaîne des révélations
 
-1. La Griffe Brisée attaque la princesse.
+1. La Griffe Brisée attaque la princesse ; à son camp, l'Espionne trouve sur une piste distincte le nom de Qiao Wen.
 2. Cheng Jiao est impliqué.
 3. Cadeaux et lettres le relient à des intermédiaires marchands.
 4. De retour sur les terres de Fu Hao, les PJ découvrent les sceaux.

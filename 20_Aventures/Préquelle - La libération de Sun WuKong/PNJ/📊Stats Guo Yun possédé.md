@@ -22,13 +22,13 @@ aventure: prequelle
 | 💧 Eau                    |                    3 |                   4 |                        6 |
 | 🌳 Bois                   |                    5 |                   5 |                        4 |
 | 🔥 Feu                    |                    3 |                   2 |                        1 |
-| 🪨 Terre                  |                    5 |                   5 |                    **6** |
+| 🪨 Terre                  |                    5 |                   5 |                    **5** |
 | Corps / Esprit            |                6 / 8 |               8 / 7 |                   12 / 5 |
 | Équilibre / Résistance    |                2 / 8 |               1 / 9 |                   7 / 11 |
 | Chi                       |                aucun |               aucun |                    aucun |
 | Défense passive           |               **10** |              **11** |                   **12** |
 | Souffle vital maximal     |               **21** |              **28** |                   **34** |
-| Arme naturelle            |                **1** |               **3** |                    **4** |
+| Arme naturelle            |                **1** |               **2** |                    **4** |
 | Armure naturelle          |                **0** |               **1** |                    **2** |
 | Terreur                   |                **7** |               **9** |                   **11** |
 | Possession brève          |                **4** |               **6** |                    **8** |
@@ -104,8 +104,7 @@ Son dos se cambre. Les coutures de la robe cèdent ; le bas du vêtement se déc
 - **Secondaires :** Corps **8** · Esprit **7** · Équilibre **1** · Résistance **9** · Défense passive **8 + carte** (base 11) · Chi **aucun**.
 - **Souffle vital maximal :** **28** — **10 / 6 / 6 / 4 / 2**. Il repart intact.
 - **Talents utiles :** **Canalisation corrompue 5**, **Constriction 3**, **Mordre 2**, **Griffer 2**, **Esquive 2**. La mémoire de Taoïsme **5** et de Calligraphie **4** subsiste pour l'interprétation des inscriptions, sans accès à la magie humaine.
-- **Pouvoirs :** [[🌑Terreur]] 
-- **9** ; [[🌑Arme naturelle]] **2** (crocs ou griffes) ; [[🌑Armure naturelle]] **1** (écailles du tronc et de la queue) ; **Possession brève 6**.
+- **Pouvoirs :** [[🌑Terreur]] **9** ; [[🌑Arme naturelle]] **2** (crocs ou griffes) ; [[🌑Armure naturelle]] **1** (écailles du tronc et de la queue) ; **Possession brève 6**.
 - **Passes d'armes :** 5 par tour, **2 actions** par passe, dont une seule attaque directe.
 
 ### 🎭 Comportement
@@ -144,7 +143,7 @@ Les écailles remontent jusqu'à son cou et gagnent ses épaules. Le haut de son
 
 Cette forme peut tenir à distance plusieurs PJ, mais Huò shé a toujours besoin de Guo Yun près de Sun pour établir le lien d'autorité. Il protège donc l'aire rituelle et ne traverse le pont que si les PJ l'ont privé de tout moyen de continuer. Il peut perdre de vue un adversaire pour achever une étape de canalisation : annoncer alors que ses mains se fixent sur le sceau et que son attention se retire du combat.
 
-**Action propre au combat — Écrasement des anneaux :** s'il maintient déjà un personnage avec **Constriction**, il peut consacrer son action suivante à resserrer son corps et infliger les dégâts normaux d'une attaque au corps à corps, avec l'[[🌑Arme naturelle]] de cette forme, au lieu de progresser dans la canalisation. D'autres PJ peuvent aider la cible, frapper la queue ou lui faire lâcher prise en déstabilisant un ancrage. Il ne cumule pas, dans le même geste, dégâts de morsure et dégâts de constriction. Cette action est gratuite
+**Action propre au combat — Écrasement des anneaux :** s'il maintient déjà un personnage avec **Constriction**, il peut consacrer son action suivante à resserrer son corps et infliger les dégâts normaux d'une attaque au corps à corps, avec l'[[🌑Arme naturelle]] de cette forme, au lieu de progresser dans la canalisation. D'autres PJ peuvent aider la cible, frapper la queue ou lui faire lâcher prise en déstabilisant un ancrage. Il ne cumule pas, dans le même geste, dégâts de morsure et dégâts de constriction.
 
 **Une fois par combat — Onde de mue :** au moment où cette forme apparaît, sa queue heurte l'aire rituelle ; des éclats de roche courent vers le pont. Annoncer d'abord le choc et la direction de l'onde. Les personnages exposés choisissent de se jeter à couvert, de s'agripper au relief ou d'encaisser la poussée ; résoudre les oppositions adaptées. L'onde peut séparer les PJ ou les forcer à lâcher un objet, **sans précipiter automatiquement quelqu'un dans l'abîme**. Elle remplace l'action offensive de Guo Yun pour ce tour et ne fait pas progresser la canalisation.
 

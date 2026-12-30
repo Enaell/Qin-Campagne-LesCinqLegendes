@@ -8,7 +8,7 @@ aventure: prequelle
 
 > [!danger] MJ uniquement
 
-Un one-shot de 4 à 8 heures pour les quatre futurs héros. Résumé, secrets et suites : [[One-shot — La libération de Sun Wu Kong]].
+Un one-shot de 4 à 8 heures pour les quatre futurs héros. Résumé, secrets et suites : [[One-shot — La libération de Sun WuKong]].
 
 ## Point de départ
 
@@ -29,6 +29,10 @@ L’aventure commence par l’[[Ordre de mission de Shen Tai]], remis au seul jo
 | Joueurs | Adversaire |
 |---|---|
 | [[☄️Fu Hao — Préquelle\|Fu Hao]] · [[🦋Shen Tai — Préquelle\|Shen Tai]] · [[🏹Wei Song — Préquelle\|Wei Song]] · [[🍶Sima Zian — Préquelle\|Sima Zian]] | [[☯️Guo Yun]] |
+
+## Créatures de la préquelle
+
+- Serpents mineurs du combat final : [[👹 Míngshé]] · [[👹 Gōushé]]
 
 ## Objets et pouvoirs
 

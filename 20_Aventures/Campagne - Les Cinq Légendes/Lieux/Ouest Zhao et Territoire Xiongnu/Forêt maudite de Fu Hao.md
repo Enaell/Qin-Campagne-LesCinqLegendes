@@ -22,6 +22,7 @@ La brume, les fantômes et les disparitions ont fait de la forêt un endroit red
 
 - **Type :** forêt ancienne et maudite.
 - **Région :** marge septentrionale du Zhao.
+- **Étendue :** les bois contournent la colline du fortin puis s'étendent loin vers le nord, jusqu'au mausolée de Fu Hao.
 - **Influence surnaturelle :** [[☄️Fu Hao — Démone|☄️Fu Hao]].
 - **Accès principaux :**
   - depuis [[Yanshan]] ;

@@ -28,7 +28,7 @@ Charognard devenu bretteur de génie après avoir vu un duelliste d’exception.
 
 ## 🎭 Don et Faiblesse
 
-- **Don :** Griffe du Tigre
+- **Don :** [[Dons#Griffes du Tigre|Griffes du Tigre]]
 - **Faiblesse :** [[Faiblesses#Obnubilé|Obnubilé]] (l’excitation du duel)
 
 ## 📚 Talents

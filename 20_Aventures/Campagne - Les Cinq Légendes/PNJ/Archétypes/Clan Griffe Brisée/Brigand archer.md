@@ -49,9 +49,8 @@ Pas de rôle fixé.
 
 ## 🔒 Secrets
 
-🔒 MJ uniquement
-
-Connaît peu de choses du complot.
+> [!danger] 🔒 MJ uniquement
+> Connaît peu de choses du complot.
 
 ## 🧭 Interprétation MJ proposée
 

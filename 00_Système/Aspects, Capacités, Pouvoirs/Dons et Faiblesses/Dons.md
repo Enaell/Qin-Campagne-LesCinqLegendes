@@ -158,7 +158,7 @@ Don maison de l’Exorciste : sa récupération de Chi est doublée lorsqu’il 
 
 ### Héritier des Nymphes célestes
 
-Réservé aux descendants d’une [[👼 Tiàn nü]].
+Réservé aux descendants d’une [[👼 Tiàn nü]]. Une fois par séance, le personnage peut refaire aussitôt un Test impliquant sa Terre et choisir le résultat.
 
 ## À faire plus tard
 

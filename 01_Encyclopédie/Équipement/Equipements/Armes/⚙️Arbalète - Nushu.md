@@ -4,9 +4,9 @@ statut: actif
 public: joueurs
 source: "LdB p. 258-260"
 ---
-# Arbalète - [[⚙️Nushù (Arbalète)|⚙️Nushù]]
+# Arbalète - ⚙️Nushù
 
-Talent consacré à l’arbalète.
+Talent [[⚙️Nushù (Arbalète)|⚙️Nushù]], consacré à l’arbalète.
 
 | Arme | Dégâts | Portée C | Portée M | Portée L | Portée E | Solidité | Prix |
 | ---- | -----: | -------: | -------: | -------: | -------: | -------: | ---: |

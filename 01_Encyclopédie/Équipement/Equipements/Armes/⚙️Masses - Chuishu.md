@@ -4,9 +4,9 @@ statut: actif
 public: joueurs
 source: "LdB p. 258-260"
 ---
-# Masses - [[⚙️Masses - Chuishu|⚙️Chuishu]]
+# Masses - ⚙️Chuishù
 
-Talent consacré aux masses.
+Talent [[⚙️ChuiShù (Masse d'arme)|⚙️Chuishù]], consacré aux masses.
 
 | Arme | Dégâts | Solidité | Prix |
 |---|---:|---:|---:|

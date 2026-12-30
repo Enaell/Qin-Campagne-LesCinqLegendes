@@ -21,7 +21,7 @@ La piste politique peut leur permettre de récupérer une lettre compromettant d
 
 Après avoir quitté l'avant-poste, les survivants chevauchent jusqu'au [[Camp des Faucons du Désert]]. Ils découvrent alors que le « clan mineur » décrit à Jinyan rassemble en réalité plusieurs milliers de tentes et une force militaire considérable. Devant Chagok et les chefs xiongnu, ils doivent prouver que le Zhao n'a pas organisé le massacre, empêcher une guerre et renégocier une alliance bouleversée par la mort de Djarga.
 
-Le scénario se termine lorsque Chagok maintient l'alliance — ou accorde au moins un délai avant les représailles — et charge les PJ de retrouver Cheng Jiao et de purifier la forêt.
+Le scénario, et avec lui l'acte I, se termine lorsque Chagok maintient l'alliance — ou accorde au moins un délai avant les représailles — et confie aux PJ une nouvelle mission : pacifier la forêt, retrouver les responsables de la mort de Djarga et ramener mort ou vif celui qui est à leur tête. Cette mission ouvre l'acte II.
 
 ---
 
@@ -99,7 +99,7 @@ Il peut arriver plus tard en suivant leurs traces, être blessé en couvrant leu
 | --------------------------------- | ------------------------------------------------ | ------------------------- |
 | **I — Le fortin**                 | Massacre, Sargaï, Djarga, enquête et fresque     | Nécessaire                |
 | **II — La nuit sous pression**    | Premier assaut, ultimatum, brume et choix des PJ | Nécessaire mais ouvert    |
-| **III-A — La preuve politique**   | Infiltration du camp de la Griffe Brisée         | Fortement recommandée     |
+| **III-A — La preuve politique**   | Camp de la Griffe Brisée (mission transversale)  | Recommandée ou reportée   |
 | **III-B — La piste surnaturelle** | Forêt, tertres, Bagua et seuil du mausolée       | Facultative ou reportable |
 | **IV — Les Faucons du Désert**    | Arrivée, découverte du camp et temps libre       | Nécessaire                |
 | **V — L'audience**                | Accusation, preuves et renégociation             | Nécessaire                |
@@ -107,7 +107,7 @@ Il peut arriver plus tard en suivant leurs traces, être blessé en couvrant leu
 > [!tip] 💡 Ordre recommandé
 > **Avant-poste → premier assaut → ultimatum → récupération de la preuve au camp des brigands → départ vers les Xiongnu → audience de Chagok.**
 >
-> La première exploration du mausolée peut avoir lieu pendant la nuit, après l'audience ou lors d'un retour ultérieur. Elle doit enrichir la campagne, pas retarder artificiellement le retour de Djarga auprès des siens.
+> La visite du camp peut attendre le début de l'acte II, au prix d'une audience plus tendue. La première exploration du mausolée peut avoir lieu pendant la nuit, après l'audience ou lors d'un retour ultérieur. Elle doit enrichir la campagne, pas retarder artificiellement le retour de Djarga auprès des siens.
 
 > [!example] Version condensée
 > Si le temps de jeu est limité, conserver cinq séquences :
@@ -813,169 +813,9 @@ Sargaï connaît une route vers les steppes. Les postes d'éclaireurs rendent la
 
 ## 10. Le camp de la Griffe Brisée
 
-### 🎯 Fonction de la scène
+Les feux de la vallée désignent le camp des brigands, où se trouve la preuve qui manque aux PJ. La visite est traitée à part, car elle peut se jouer **maintenant, avant l'audience**, ou **au début de l'acte II**, sur mandat de Chagok. Toute la mission : [[Mission - Le camp de la Griffe Brisée]].
 
-- permettre aux PJ d'obtenir une preuve solide contre Cheng Jiao ;
-- transformer leur découverte du village de pêcheurs et de Yanshan en piste cohérente ;
-- offrir une opération d'infiltration, de diversion ou de négociation plutôt qu'un combat frontal contre une armée.
-
-### ⏮️ Situation
-
-Le groupe de la Griffe Brisée impliqué dans l'opération compte près d'une centaine d'hommes au total. Ils ne sont jamais tous rassemblés au même endroit :
-
-- dix ont participé au premier assaut contre le fort ;
-- une trentaine accompagne le chef pendant l'ultimatum ;
-- plusieurs petits groupes surveillent les routes vers la forêt et les steppes ;
-- quarante à soixante hommes restent généralement dans le camp de la vallée ;
-- jusqu'à cinquante combattants peuvent être rassemblés pour l'assaut de l'aube.
-
-Ainsi, les PJ peuvent affaiblir la force ennemie, profiter de ses déplacements ou infiltrer le camp sans devoir vaincre cent adversaires.
-
-### 👁️ Découvrir le camp
-
-Utiliser la fiche : [[Camp de la Griffe Brisée|📖 Camp de la Griffe Brisée]].
-
-### 📖 À lire aux PJ
-
-> La vallée s'ouvre entre deux collines isolées. Des tentes de tailles et de couleurs différentes y ont été installées sans véritable ordre, formant un labyrinthe de passages étroits autour d'une dizaine de feux.
->
-> Certaines structures ne sont que des bâches tendues sur du bois récupéré. D'autres ont été récemment renforcées. Au centre se dresse une tente plus vaste, décorée de tissus colorés et de quelques plaques de métal précieux qui jurent avec la pauvreté du reste du camp.
->
-> Partout apparaissent les signes d'une richesse nouvelle : armes récemment achetées, chevaux supplémentaires, jarres encore scellées et hommes qui parlent déjà des terres qu'on leur a promises.
-
-### 🗺️ Organisation pratique
-
-| Zone | Surveillance | Intérêt |
-|---|---|---|
-| Sentiers d'accès | Éclaireurs isolés et signaux sonores | Entrer sans être vu ou neutraliser les alertes. |
-| Périphérie | Tentes pauvres, animaux et matériel | Déguisement, incendie ou diversion. |
-| Feux centraux | Brigands qui mangent, boivent et jouent | Rumeurs, déplacements nombreux, couverture sociale. |
-| Réserve d'armes | Quelques gardes | Épées, lances, arcs, arbalètes et huile. |
-| Tente du chef | Deux à quatre gardes selon l'heure | Butin, promesses de terres, talisman et lettre. |
-| Sortie opposée | Chevaux prêts à partir | Fuite du chef ou voie d'exfiltration. |
-
-### 🎯 Objectifs possibles
-
-Les PJ peuvent chercher à :
-
-- voler la lettre ;
-- capturer le chef ou un lieutenant ;
-- libérer Hua Mingyue si elle a été amenée au camp ;
-- détruire les réserves ou les armes destinées à l'assaut ;
-- libérer ou disperser les chevaux ;
-- provoquer une dispute entre les hommes ;
-- faire rappeler au camp les groupes qui encerclent le fort ;
-- ouvrir un passage pour l'évacuation de Sargaï.
-
-### 🧭 Approches possibles
-
-#### Infiltration nocturne
-
-La diversité des vêtements et l'organisation relâchée facilitent l'usage d'un déguisement. Les contrôles se concentrent surtout sur les accès extérieurs, pas entre les tentes.
-
-Tests utiles : [[💧Discrétion]], [[🔥Comédie]], [[💧Larcins]], [[🌳Perception]].
-
-#### Diversion
-
-Un feu en périphérie, des chevaux libérés, une fausse alerte venant du fort ou l'apparition de la brume peuvent éloigner les gardes de la tente centrale.
-
-La diversion doit ouvrir une fenêtre d'action plutôt que résoudre toute la scène à elle seule.
-
-#### Capture d'un officier
-
-Un lieutenant isolé connaît l'existence de la lettre et peut indiquer où elle se trouve. Il peut aussi fournir un mot de passe ou l'heure des relèves.
-
-#### Négociation ou corruption
-
-Certains hommes comprennent que leur commanditaire les sacrifiera si l'opération échoue. Une promesse de clémence, d'argent ou de protection peut provoquer une défection.
-
-#### Assaut ciblé
-
-Une attaque directe contre la tente du chef reste possible si les forces principales se trouvent devant le fort. Elle doit viser un objectif précis et une retraite rapide, pas la conquête complète du camp.
-
-### 🎲 Complications possibles
-
-| Complication                              | Effet                                                                     |
-| ----------------------------------------- | ------------------------------------------------------------------------- |
-| Un éclaireur revient plus tôt que prévu.  | Il faut improviser une couverture ou l'empêcher de donner l'alerte.       |
-| La brume pénètre dans la vallée.          | Les brigands paniquent, mais les déplacements deviennent plus difficiles. |
-| Un prisonnier reconnaît l'un des PJ.      | Le groupe doit agir avant que le doute ne se propage.                     |
-| Le chef décide de déplacer ses documents. | La lettre quitte momentanément la tente sous bonne garde.                 |
-| Les chevaux prennent peur.                | Une diversion involontaire ouvre et ferme de nouvelles routes.            |
-
-### ⛺ La tente du chef
-
-La tente est plus confortable que tout autre abri du camp. Elle contient :
-
-- une partie du butin récent ;
-- des coffres de monnaies et des objets volés ;
-- des cartes sommaires de la région ;
-- une liste de paiements ;
-- des promesses de terres portant des marques du Qin ;
-- un talisman de jade représentant un dragon ;
-- une lettre protégée dans un étui de bois laqué.
-
-### 🔎 Preuve majeure — La lettre de Cheng Jiao
-
-La lettre est rédigée par un secrétaire de haut rang et porte le sceau personnel de [[👑Cheng Jiao]]. Son authenticité peut être confirmée par l'écriture administrative, le sceau, les documents de paiement et le talisman au dragon.
-
-> [!quote] Texte proposé de la lettre
-> « La fille du roi ne doit pas atteindre le camp de Chagok.
->
-> Les fils du Chanyu et leurs hommes doivent disparaître à l'ancien fort. Ce qui sera laissé sur place devra convaincre les tribus que le Zhao les a conduits à la mort.
->
-> Si la femme peut être prise, elle sera conservée jusqu'à nouvel ordre. Si elle ne peut l'être, qu'elle ne voie jamais le jour du mariage.
->
-> Lorsque la colère des steppes se tournera vers Jinyan, les terres et les charges promises seront accordées.
->
-> Que nul survivant ne puisse contredire cette histoire. »
-
-La lettre ne mentionne pas Sung Cho-Kuan. Elle conduit directement à Cheng Jiao et à Quzhi.
-
-### 🔎 Valeur des autres preuves
-
-- Les promesses de terres montrent que le paiement dépasse les moyens ordinaires d'un chef brigand.
-- Le talisman au dragon relie le messager à une maison puissante du Qin.
-- Les listes de paiement peuvent comporter une mention codée de Yanshan ou de Mok Shi Min.
-- Un lieutenant capturé peut identifier le messager qui a remis les ordres.
-- La présence de Hua Mingyue dans le camp, si elle a été capturée, confirme directement l'objectif de l'opération.
-
-### 🔀 Si les PJ...
-
-#### ...récupèrent seulement une copie ou une partie de la lettre
-
-Le fragment, le sceau, les témoignages et Sargaï forment ensemble un dossier convaincant. La campagne ne doit pas dépendre d'une feuille unique restée intacte.
-
-#### ...détruisent la tente
-
-Le talisman de jade, un coffret métallique ou un secrétaire capturé peut survivre. Un ordre secondaire conservé par un lieutenant fournit une autre piste vers Cheng Jiao.
-
-#### ...tuent le chef
-
-Le clan perd sa coordination. Wan Yei ou un lieutenant survivant peut reprendre une partie des hommes, mais l'assaut massif contre le fort devient beaucoup moins probable.
-
-#### ...capturent le chef
-
-Il connaît le nom de Cheng Jiao et l'implication de Mok Shi Min. Il tente d'échanger son témoignage contre sa vie, tout en minimisant sa responsabilité dans le massacre.
-
-#### ...ne peuvent pas atteindre la tente
-
-Ils peuvent revenir avec un prisonnier, faire suivre un messager, marquer le camp pour les Xiongnu ou quitter la région avec les indices déjà réunis. Chagok pourra exiger la récupération ultérieure d'une preuve plus forte.
-
-### 🎁 Gains possibles
-
-- lettre et sceau de Cheng Jiao ;
-- talisman de jade au dragon ;
-- registres de paiement ;
-- prisonnier capable de témoigner ;
-- armes et montures en quantité raisonnable ;
-- désorganisation de la force qui assiège le fort.
-
-Le butin ordinaire ne doit pas ralentir la fuite ni faire oublier Sargaï et Djarga.
-
-### ➡️ Sorties de scène
-
-Après avoir obtenu leur preuve ou rendu le camp incapable d'attaquer, les PJ peuvent revenir au fort, rejoindre directement les survivants à un point convenu ou partir vers les steppes.
+Jouée maintenant, elle permet d'obtenir la lettre, de désorganiser l'assaut de l'aube et d'arriver devant Chagok avec une preuve décisive. Si les PJ ne s'y rendent pas, l'audience reste possible, et le camp devient l'une de leurs premières pistes à l'acte II.
 
 ---
 
@@ -991,15 +831,14 @@ Cette phase est facultative à ce moment du scénario. Elle peut servir :
 > [!caution] 🚫 À éviter
 > Ne pas obliger les PJ à affronter Fu Hao avant de rencontrer Chagok. Ils peuvent comprendre la nature de la malédiction grâce à la fresque, à la survivante et à la chamane, puis revenir mieux préparés.
 
- Toute cette scène est décrite en détail dans le scénario :
-## [[Mission - Le Mausolée de Fu Hao]]
+Toute cette scène est décrite en détail dans la mission : [[Mission - Le Mausolée de Fu Hao]].
 
 ## ⚠️ Rencontrer Fu Hao
 
 Fu Hao croit que les PJ servent l'homme qui l'a trahie ou sa descendance. Elle peut les provoquer, les accuser puis les attaquer. Elle combat avec [[🔱Cœur-de-Montagne]], mais reste liée au mausolée et ne peut pas les poursuivre hors de la caverne.
 
 > [!danger] 🔒 MJ uniquement
-> A ce stade, Les PJ ne peuvent pas la vaincre définitivement. Ils doivent pouvoir fuir ou partir après avoir recueilli des informations. La piste de [[👑Cheng Jiao]], descendant de la lignée qui porte la faute de son ancien amant, offre une future manière d'affronter sa vengeance ou de la conduire vers une résolution.
+> À ce stade, les PJ ne peuvent pas la vaincre définitivement. Ils doivent pouvoir fuir ou partir après avoir recueilli des informations. La piste de [[👑Cheng Jiao]], descendant de la lignée qui porte la faute de son ancien amant, offre une future manière d'affronter sa vengeance ou de la conduire vers une résolution.
 
 ## 🎁 Ce qu'une reconnaissance peut apporter
 
@@ -1419,7 +1258,7 @@ Si Chagok accepte que le Zhao n'a pas organisé le massacre, il préserve l'alli
 | **Sargaï devient héritier et épouse Hua Mingyue**   | Non négociable tant que le mariage reste au cœur de l'accord | Le calendrier et certains rites peuvent être différés.                                                     |
 | **Aucun fils de Chagok ne part comme hôte au Zhao** | Refus initial catégorique                                    | Un ambassadeur d'un autre clan, un échange d'émissaires ou des séjours alternés peuvent remplacer l'otage. |
 | **Tous les présents promis sont remis**             | Non négociable                                               | Les objets perdus pendant l'attaque peuvent être remplacés dans un délai fixé.                             |
-| **Les responsables sont livrés morts ou vifs**      | Non négociable                                               | Une preuve certaine de leur mort peut suffire ; l'ordre de capture peut être discuté.                      |
+| **Vengeance sur les responsables, leur chef ramené** | Non négociable                                              | Pour les exécutants, une preuve certaine de leur mort suffit ; celui qui a tout ordonné doit être ramené.  |
 | **Les terres du nord sont purifiées**               | Non négociable                                               | Chagok peut accorder du temps et des guides si les PJ expliquent le lien avec Cheng Jiao.                  |
 | **Les accords commerciaux sont maintenus**          | Souhaité si le Zhao est innocent                             | Les modalités précédemment données par [[Yuan Shu]] restent la base.                                       |
 | **Concession territoriale**                         | Toujours utile à l'alliance                                  | Les limites exactes peuvent rester à fixer après la purification.                                          |
@@ -1448,7 +1287,7 @@ Les cadeaux doivent être remis intégralement. Si certains ont été perdus, Ch
 
 ### 4. Les responsables
 
-Chagok exige le commanditaire et le chef opérationnel morts ou vifs, quel que soit leur rang. Selon les découvertes des PJ, cela peut viser :
+Chagok charge les PJ de retrouver tous les responsables de la mort de son fils et de leur appliquer la vengeance des Xiongnu ; celui qui est à leur tête doit être ramené, mort ou vif, quel que soit son rang. Selon les découvertes des PJ, cela peut viser :
 
 - [[👑Cheng Jiao]] ;
 - le [[Chef de la Griffe Brisée]] ;
@@ -1569,6 +1408,7 @@ Ses occupants pourront :
 | Carapace de tortue                     | Cache de la fresque   | Fu Hao fut exécutée et enfermée par des rites.                        | Les fresques du mausolée racontent son histoire.                                       |
 | Seconde copie au Qin                   | Cache de la fresque   | Les archives de la lignée Cheng peuvent contenir l'ouvrage.           | Cheng Jiao reste la cible grâce à la lettre.                                           |
 | Lettre de Cheng Jiao                   | Tente du chef         | Le prince a organisé le sabotage de l'alliance.                       | Prisonnier, registre, talisman et Sargaï peuvent obtenir un délai.                     |
+| Vieux contrats du chef                 | Double fond de son coffre de voyage | Qiao Wen employait déjà le clan il y a vingt ans (piste de l'Espionne, distincte de la mort de Djarga). | Un vieux brigand ou le chef prisonnier mènent au double fond. |
 | Vieille survivante                     | Forêt                 | Les mariées sont enlevées depuis des décennies.                       | La chamane confirme le phénomène.                                                      |
 | Trois tertres et cascade               | Forêt                 | Le mausolée est sous la colline centrale.                             | Le passage du fort mène directement à la caverne.                                      |
 | Fresques du mausolée                   | Mausolée              | Fu Hao fut trahie par son amant lié au Qin.                           | La chamane donne une version incomplète ; l'enquête continue à Quzhi.                  |
@@ -1583,7 +1423,7 @@ Ses occupants pourront :
 
 | PJ                | Occasion de mise en valeur                                                                                                                      |
 | ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------- |
-| [[👤 Espionne]]   | Infiltrer le camp, reconnaître les méthodes de la Griffe Brisée et rapprocher les registres de son histoire familiale ou du réseau de Qiao Wen. |
+| [[👤 Espionne]]   | Infiltrer le camp, reconnaître les méthodes de la Griffe Brisée et y relever le nom de Qiao Wen, premier maillon de son histoire familiale. |
 | [[👤 Soldat]]     | Reconstituer l'embuscade contre les cavaliers, organiser la défense du fort et distinguer mercenaires et soldats réguliers.                     |
 | [[👤 Exorciste]]  | Protéger le temple, interpréter la brume, guider le groupe vers les tertres et comprendre les limites de Fu Hao.                                |
 | [[👤 Archer]]     | Observer depuis les tours, affronter les tireurs ennemis, gagner le respect des Xiongnu et reconnaître Brasier des Steppes.                     |
@@ -1630,8 +1470,8 @@ Le butin et les récompenses mécaniques doivent rester secondaires par rapport 
 - Cheng Jiao constitue la piste politique principale ;
 - Hua Mingyue doit désormais épouser Sargaï si l'alliance est maintenue ;
 - le départ d'un fils de Chagok pour Jinyan est abandonné ou renégocié ;
-- Chagok exige que les responsables lui soient livrés morts ou vifs ;
-- la forêt doit être purifiée ;
+- les PJ doivent retrouver tous les responsables de la mort de Djarga, leur appliquer la vengeance xiongnu et ramener leur chef mort ou vif ;
+- la forêt doit être pacifiée ;
 - Fu Hao ne peut pas être réduite à un simple adversaire errant ;
 - les PJ disposent d'un contact à L'Hospitalité des Steppes ;
 - Quzhi devient leur destination logique.
@@ -1658,6 +1498,14 @@ Le butin et les récompenses mécaniques doivent rester secondaires par rapport 
 ---
 
 # ➡️ Fin de l'Acte I
+
+L'acte I se referme sur la mission que Chagok confie aux PJ, et cette mission ouvre l'acte II :
+
+1. pacifier la forêt ;
+2. retrouver tous les responsables de la mort de Djarga et leur appliquer la vengeance des Xiongnu ;
+3. retrouver celui qui est à leur tête et le ramener, mort ou vif.
+
+Si le camp de la Griffe Brisée n'a pas été visité, ou si son chef a échappé aux PJ, la mission du camp devient l'une des premières pistes de l'acte II.
 
 Les PJ étaient partis pour escorter une princesse et conclure un mariage. Ils quittent les steppes avec :
 

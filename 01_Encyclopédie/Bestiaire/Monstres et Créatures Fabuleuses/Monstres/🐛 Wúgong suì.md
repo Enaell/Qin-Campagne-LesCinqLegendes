@@ -5,7 +5,7 @@ public: mj
 ---
 # 🐛 Wúgong suì
 
-**Type / espèce :** [[🐛 Wúgong suì]]
+**Type / espèce :** [[_🧌🦄 Monstres et Créatures Fabuleuses]]
 
 ## Description
 

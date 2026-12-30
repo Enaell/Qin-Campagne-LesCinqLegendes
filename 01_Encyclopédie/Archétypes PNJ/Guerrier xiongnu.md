@@ -1,5 +1,5 @@
 ---
-type: regle
+type: pnj
 statut: relu
 public: mj
 ---
@@ -33,25 +33,10 @@ Cavalier et combattant standard des clans Xiongnu. Polyvalent, il sait combattre
 - [[🏯Xiongnu|Xiongnu]] — peuple et faction.
 - [[👑Chagok|Chagok]] — Chanyu auquel les guerriers du clan obéissent.
 
-## 📖 Rôle dans la campagne
-
-### Acte I
-
-Escorte, gardes du camp et éventuels alliés ou adversaires selon les négociations.
-
-### Acte II
-
-Peuvent accompagner Sargaï ou les PJ si l’alliance est solide.
-
-### Acte III
-
-Utilisables comme force alliée selon l’évolution de la guerre.
-
 ## 🔒 Secrets
 
-🔒 MJ uniquement
-
-Aucun pour le profil générique.
+> [!danger] 🔒 MJ uniquement
+> Aucun pour le profil générique.
 
 ## 🧭 Interprétation MJ proposée
 

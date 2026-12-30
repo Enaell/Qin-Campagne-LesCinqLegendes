@@ -34,7 +34,7 @@ Cette ouverture doit permettre de :
 
 ## ⏮️ Situation initiale
 
-Les PJ ont été convoqués à [[Jinyan]] par [[Yuan Shu]] avant le solstice de printemps.
+Les PJ ont été convoqués à [[Jinyan]] par [[Yuan Shu]] avant l'équinoxe de printemps.
 
 Ils savent uniquement :
 

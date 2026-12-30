@@ -4,9 +4,9 @@ statut: actif
 public: joueurs
 source: "LdB p. 258-260"
 ---
-# Bâton - [[⚙️Bàngshù (Bâton)|⚙️Bàngshù]]
+# Bâton - ⚙️Bàngshù
 
-Talent consacré aux bâtons de combat.
+Talent [[⚙️Bàngshù (Bâton)|⚙️Bàngshù]], consacré aux bâtons de combat.
 
 | Arme      | Dégâts | Solidité | Prix |
 | --------- | -----: | -------: | ---: |

@@ -60,7 +60,7 @@ Elle cherche à concilier :
 
 ### Création d'un groupe
 
-Cette période est celle où les individus qui composeront dans le futur le groupe connu sous le noms des Cinq Légendes se rencontre et mene à bien leur premiere mission ensemble. Cette mission est l'objet d'un one shot : [[One-shot — La libération de Sun Wu Kong]] 
+Cette période est celle où les individus qui composeront dans le futur le groupe connu sous le noms des Cinq Légendes se rencontre et mene à bien leur premiere mission ensemble. Cette mission est l'objet d'un one shot : [[One-shot — La libération de Sun WuKong]] 
 
 Cependant, même le déroulé de cette aventure n'est pas "écrit", c'est pendant cette dernière que des premiers liens ont pu se former entre les quatre futurs héros, comme :  
 

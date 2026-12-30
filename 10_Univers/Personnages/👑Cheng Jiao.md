@@ -65,6 +65,8 @@ Son avidité et sa soif de pouvoir lui valent des ennemis jurés : les PJ, les X
 >Sa mort brise son sceau. Elle est très probable, mais pas écrite d’avance : voir [[Sceaux et fins de campagne]].
 >
 >S’il meurt, sa défaite doit marquer une victoire amère : les PJ découvrent qu’en le tuant, ils ont contribué à affaiblir le sceau de Huò shé.
+>
+>Il est persuadé que l'idée de retourner les Xiongnu contre le Zhao vient de lui. En réalité, Huò shé attise sa paranoïa par son sceau, et Sung lui a fait parvenir par [[👤Qiao Wen]] les informations sur le convoi et le mariage entre la princesse du Zhao et l'héritier xiongnu. Il ignore que Qiao Wen travaille pour Sung.
 
 ## 🧭 Interprétation MJ proposée
 

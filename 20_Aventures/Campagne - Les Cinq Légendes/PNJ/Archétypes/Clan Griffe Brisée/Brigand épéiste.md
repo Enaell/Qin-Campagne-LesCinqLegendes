@@ -49,9 +49,8 @@ Pas de rôle fixé.
 
 ## 🔒 Secrets
 
-🔒 MJ uniquement
-
-Connaît peu de choses du complot et peut plus facilement fuir, se rendre ou parler que les élites.
+> [!danger] 🔒 MJ uniquement
+> Connaît peu de choses du complot et peut plus facilement fuir, se rendre ou parler que les élites.
 
 ## 🧭 Interprétation MJ proposée
 

@@ -179,11 +179,7 @@ Une fois les cartes disposées, quatre points remarquables entourent la carte ce
 - ⚙️ celui du Métal ;
 - 💧 celui de l'Eau.
 
-La dernière phrase de l'inscription fournit alors la clé :
-
-> **« Lorsque les contraires se regardent, leurs chemins se croisent dans son cœur. »**
-
-Les PJ doivent relier les éléments opposés.
+La clé tient alors en une idée : les PJ doivent relier les éléments opposés, et les deux chemins se croisent au cœur de la carte centrale. S'ils n'y pensent pas, Guo Yun peut le leur souffler (voir le troisième indice).
 
 ## Premier axe
 
@@ -278,6 +274,14 @@ Une fois les cartes correctement placées :
 > « Quatre cartes possèdent quelque chose que la cinquième n'a pas. »
 
 → Les quatre points remarquables.
+
+## Troisième indice
+
+Si les quatre points sont repérés mais que les PJ ne savent pas qu'en faire :
+
+> « Lorsque les contraires se regardent, leurs chemins se croisent dans son cœur. »
+
+→ Relier les éléments opposés.
 
 --- 
 # 🔀 En cas d'échec

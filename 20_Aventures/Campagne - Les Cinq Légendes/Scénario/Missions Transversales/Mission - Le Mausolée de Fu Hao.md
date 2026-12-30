@@ -20,7 +20,7 @@ Lors de cette première exploration, ils ignorent encore le nom de la femme en a
 
 Après l'enquête menée à [[🏰Quzhi|Quzhi]], les mêmes fresques prennent un sens nouveau. Les PJ peuvent identifier [[☄️Fu Hao — Démone|Fu Hao]], reconnaître [[🦋Shen Tai]] et comprendre pourquoi elle confond [[👑Cheng Jiao]] avec son ancien amant. Ils reviennent alors purifier les terres du nord et satisfaire l'une des conditions imposées par [[👑Chagok]].
 
-Cheng Jiao est la clef de la résolution : pour vaincre Fu Hao, sa vengeance doit être accomplie, donc Cheng Jiao doit être mort ou lui être livré. Pour l'apaiser, il doit être présent afin qu'elle puisse lui pardonner ; l'apaisement reste possible s'il est mort, mais plus difficile. Sans lui, mort ou vif, elle se reforme.
+Cheng Jiao est la clef la plus sûre de la résolution : s'il est mort ou livré, la vengeance de Fu Hao est accomplie et les PJ ont une réelle chance de la vaincre. Pour l'apaiser, il doit être présent afin qu'elle puisse lui pardonner ; l'apaisement reste possible s'il est mort, mais plus difficile. Sans lui, mort ou vif, le combat et l'exorcisme deviennent extrêmement difficiles, sans être tout à fait impossibles.
 
 ---
 
@@ -98,7 +98,7 @@ Les recherches menées dans les archives liées à Cheng Jiao apportent les info
 - la destruction de sa cité, son exécution et le déplacement de son corps ;
 - le lien de sang entre Shen Tai et Cheng Jiao.
 
-Les PJ peuvent désormais tenter de la vaincre ou de l'apaiser définitivement, à condition de régler le sort de Cheng Jiao.
+Les PJ peuvent désormais tenter de la vaincre ou de l'apaiser définitivement. Leurs chances dépendent beaucoup du sort de Cheng Jiao.
 
 ---
 
@@ -574,15 +574,26 @@ Avant d'entrer, faire préciser :
 - la manière dont les PJ comptent employer le nom de Fu Hao ;
 - leur objectif moral : détruire, apaiser, livrer Cheng Jiao ou obtenir une reddition.
 
+Si Cheng Jiao manque, faire sentir aux PJ ce que cela change **avant** qu'ils n'entrent, pour qu'ils choisissent en connaissance de cause.
+
 Les PJ connaissent désormais l'organisation des lieux. Récompenser leur première exploration : voies de repli préparées, revenantes évitées, positions choisies et ressources dissimulées.
 
 ---
 
 ## 16. Cheng Jiao est absent
 
-S'il s'est échappé ou n'a jamais été capturé, la vengeance de Fu Hao ne peut pas être accomplie. Les PJ peuvent disperser sa manifestation, mais ni la vaincre définitivement ni l'apaiser : elle se reforme.
+S'il s'est échappé ou n'a jamais été capturé, et que les PJ n'ont aucune preuve de sa mort, la vengeance de Fu Hao ne peut pas être accomplie et personne ne peut recevoir son pardon. La purification n'est pourtant pas fermée : un groupe qui revient de Quzhi sans lui peut tenter sa chance, mais le combat comme l'exorcisme deviennent **extrêmement difficiles**. Rien ne détourne la colère de Fu Hao, et tout repose sur son nom, la vérité et la force du rite.
 
-Pour achever la purification, ils doivent d'abord retrouver Cheng Jiao, vivant ou mort.
+### Perception de l'Exorciste
+
+> [!warning] 🪨 Sans Cheng Jiao
+> Avec Cheng Jiao, vivant ou mort, la chose paraît faisable. Sans lui, rien n'interdit d'essayer, mais il est impossible de dire si une telle colère peut seulement être dénouée.
+
+### Choix des PJ
+
+- tenter malgré tout : en cas de réussite, Fu Hao est exorcisée par la force et son sceau se brise ; en cas d'échec, sa manifestation se reforme ;
+- repartir chercher Cheng Jiao, vivant ou mort ;
+- remettre la purification à plus tard, au risque de voir Chagok s'impatienter.
 
 ## 17. Cheng Jiao est mort
 
@@ -650,14 +661,14 @@ Cette voie est la plus difficile sur le plan social et spirituel. Elle peut évi
 
 ## 19. Résoudre l'attachement
 
-Une purification complète exige toujours :
+Une purification complète demande :
 
 1. que les PJ connaissent et prononcent le nom de Fu Hao ;
 2. qu'ils révèlent la vérité sur sa trahison et celle de Shen Tai ;
-3. que sa vengeance soit accomplie (Cheng Jiao mort ou livré) ou qu'elle pardonne à Cheng Jiao ;
+3. que sa vengeance soit accomplie (Cheng Jiao mort ou livré) ou qu'elle pardonne à Cheng Jiao ; sans lui, seul un effort extrême au combat et dans le rite permet de s'en passer ;
 4. qu'un exorcisme, un renoncement ou une rupture volontaire mette fin à son attachement.
 
-Le pardon demande la présence de Cheng Jiao ; s'il est déjà mort, il reste possible mais plus difficile. La mort de Cheng Jiao ne remplace jamais les deux premières conditions.
+Le pardon demande la présence de Cheng Jiao ; s'il est déjà mort, il reste possible mais plus difficile. Les deux premières conditions restent obligatoires dans tous les cas, que Cheng Jiao soit vivant, mort ou absent.
 
 Les mécaniques précises seront ajoutées ultérieurement dans [[Combat_Fu_Hao]].
 
@@ -741,7 +752,7 @@ La possession définitive de [[🔱Cœur-de-Montagne]] dépendra de la résoluti
 | ------------------------------------------ | ---------------------------------------------------------------------------- |
 | Fu Hao peut-elle être battue avant Quzhi ? | Oui, mais sa manifestation se reforme.                                       |
 | Pourquoi l'exorcisme échoue-t-il ?         | Les PJ ignorent son nom véritable et l'histoire complète de son attachement. |
-| Cheng Jiao doit-il être vivant ?           | Non, mais il faut l'avoir, vivant ou mort : absent, elle se reforme.         |
+| Cheng Jiao doit-il être là ?               | Non, mais sans lui, mort ou vif, la purification est extrêmement difficile.  |
 | Fu Hao sait-elle qu'elle est morte ?       | Non. Elle confond les époques et vit encore sa trahison.                     |
 | Reconnaît-elle Cheng Jiao ?                | Elle reconnaît l'héritage de Shen Tai et croit voir Shen Tai lui-même.       |
 | Sa vengeance suffit-elle ?                 | Non. Après Cheng Jiao, sa haine se reporte sur le Qin et le Zhao.            |

@@ -86,7 +86,7 @@ Le camp possède tout ce dont une grande communauté nomade a besoin :
 Certaines grandes tentes font office :
 
 - de tavernes ;
-- de cantines ;
+- de réfectoires ;
 - de lieux de jeu ;
 - de points de réunion.
 
@@ -124,8 +124,6 @@ Au centre du camp se dresse une yourte beaucoup plus vaste que les autres.
 > Tout autour de lui se tiennent les représentants de plusieurs clans. Hommes et femmes participent aux discussions avec la même assurance, leurs vêtements et ornements permettant de distinguer leurs appartenances. Une vieille chamane demeure près du Chanyu, silencieuse, attentive.  
 >  
 > Une vingtaine de guerriers occupent les côtés de la tente. Des armes, étoffes, présents et trophées décorent l'intérieur. Pourtant, un objet attire davantage le regard que tous les autres : derrière Chagok est exposé un arc ancien dont la présence semble presque incongrue au milieu de ces richesses.
-
-Cet arc est [[🔱Brasier des Steppes]], ancienne arme de [[🏹Wei Song]].
 
 ## 👥 Personnages
 
@@ -178,6 +176,18 @@ Durant leur séjour, les PJ peuvent :
 - négocier avec les représentants des clans ;
 - préparer les futures épreuves du Naadam.
 
+## 🎭 Rôle dans la campagne
+
+### Acte I
+
+Le camp transforme la mission initiale.
+
+Les PJ ne sont plus simplement des escortes : ils deviennent les intermédiaires chargés d'empêcher une guerre et de fournir réparation aux Xiongnu.
+
+### Acte II
+
+Le clan offre des contacts à [[🏰Quzhi]], notamment autour de l'auberge Hospitalité des Steppes.
+
 ## 🔎 Informations et rumeurs
 
 ### Faciles à obtenir
@@ -203,42 +213,26 @@ Elle peut évoquer :
 
 ## 🔒 Secrets et enjeux de négociation
 
-🔒 **MJ uniquement**
-
-Après la mort de Djarga, Chagok modifie les termes de l'alliance.
-
-Ses exigences principales peuvent comprendre :
-
-- [[🎭Sargaï]] devient le nouvel héritier et le futur époux de [[🎭Hua Mingyue]] ;
-- les présents initialement promis doivent être remis ;
-- les responsables de l'embuscade doivent être livrés, morts ou vivants ;
-- les terres maudites doivent être purifiées ;
-- l'envoi d'un membre du clan comme hôte/otage au Zhao devient négociable ;
-- [[🔱Brasier des Steppes]] peut éventuellement être mis en jeu lors d'épreuves du Naadam ou offert en récompense d'un service exceptionnel.
-
-## 🎭 Rôle dans la campagne
-
-### Acte I
-
-Le camp transforme la mission initiale.
-
-Les PJ ne sont plus simplement des escortes : ils deviennent les intermédiaires chargés d'empêcher une guerre et de fournir réparation aux Xiongnu.
-
-### Acte II
-
-Le clan offre des contacts à [[🏰Quzhi]], notamment autour de l'auberge Hospitalité des Steppes.
+> [!danger] 🔒 MJ uniquement
+> L'arc exposé derrière [[👑Chagok]] est [[🔱Brasier des Steppes]], l'ancienne arme de [[🏹Wei Song]].
+>
+> Après la mort de Djarga, Chagok modifie les termes de l'alliance. Ses exigences principales peuvent comprendre :
+>
+> - [[🎭Sargaï]] devient le nouvel héritier et le futur époux de [[🎭Hua Mingyue]] ;
+> - les présents initialement promis doivent être remis ;
+> - les responsables de l'embuscade doivent être livrés, morts ou vivants ;
+> - les terres maudites doivent être purifiées ;
+> - l'envoi d'un membre du clan comme hôte/otage au Zhao devient négociable ;
+> - Brasier des Steppes peut éventuellement être mis en jeu lors d'épreuves du Naadam ou offert en récompense d'un service exceptionnel.
 
 ## 🧭 Interprétation MJ proposée
 
-Le camp doit briser l'image d'un petit groupe de « barbares » périphériques.
+> [!note] Proposition d'interprétation
+> Le camp doit briser l'image d'un petit groupe de « barbares » périphériques. Les PJ doivent découvrir une société nombreuse, organisée, mobile, militairement impressionnante, politiquement complexe et différente du Zhao sans être moins sophistiquée.
+>
+> Le contraste avec les villes du Zhongguo doit venir de la **forme** de l'organisation, pas d'une absence de civilisation.
 
-Les PJ doivent découvrir une société :
+## ⚠️ Points à trancher
 
-- nombreuse ;
-- organisée ;
-- mobile ;
-- militairement impressionnante ;
-- politiquement complexe ;
-- différente du Zhao sans être moins sophistiquée.
-
-Le contraste avec les villes du Zhongguo doit venir de la **forme** de l'organisation, pas d'une absence de civilisation.
+> [!question]
+> Dimensions de la cuvette et nombre approximatif de guerriers, pour juger les distances et les rapports de force.

@@ -13,4 +13,4 @@ Oiseau céleste pouvant être mâle (Feng) ou femelle (Huang), dont le nom gén�
 
 ## Particularités
 
-Aucun bloc chiffré n’apparaît avant la fin du corpus fourni.
+Aucun profil chiffré n’est fourni.

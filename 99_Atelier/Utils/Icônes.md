@@ -18,7 +18,7 @@
    
 - 🧝 **Héros légendaire**
 
-- 🐒 **Sun Wu Kong / trickster**
+- 🐒 **Sun WuKong / trickster**
 
 - 👤 Personnage Mineur
    

@@ -30,7 +30,7 @@ aventure: prequelle
 
 Aux yeux de ses disciples, il reste un maître patient, austère et profondément dévoué à la protection de la montagne. Pourtant, depuis plusieurs mois, son comportement change : il s'isole, consulte des archives interdites et modifie certains rites ancestraux.
 
-Il est celui qui fait officiellement appel au [[🛕Montagne du Tambour|Monastère de la Montagne du Tambour]] au début du [[One-shot — La libération de Sun Wu Kong]].
+Il est celui qui fait officiellement appel au [[🛕Montagne du Tambour|Monastère de la Montagne du Tambour]] au début du [[One-shot — La libération de Sun WuKong]].
 
 ---
 
@@ -431,4 +431,4 @@ Le but est que les PJ puissent, après avoir découvert la vérité, se demander
 - [[🔱Bâton aux Dix Mille Formes]]
 
 ### Scénario
-- [[One-shot — La libération de Sun Wu Kong]]
+- [[One-shot — La libération de Sun WuKong]]

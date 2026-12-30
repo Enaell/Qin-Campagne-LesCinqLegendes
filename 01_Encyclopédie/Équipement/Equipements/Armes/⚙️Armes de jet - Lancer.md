@@ -4,9 +4,9 @@ statut: actif
 public: joueurs
 source: "LdB p. 258-260"
 ---
-# Armes de jet - [[⚙️Lancer]]
+# Armes de jet - ⚙️Lancer
 
-Talent permettant d’utiliser certaines armes comme projectiles.
+Talent [[⚙️Lancer]], permettant d’utiliser certaines armes comme projectiles.
 
 | Arme | Dégâts | Portée C | Portée M | Portée L | Portée E | Solidité | Prix |
 |---|---:|---:|---:|---:|---:|---:|---:|

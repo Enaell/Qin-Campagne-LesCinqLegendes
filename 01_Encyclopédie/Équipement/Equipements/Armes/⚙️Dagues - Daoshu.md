@@ -4,9 +4,9 @@ statut: actif
 public: joueurs
 source: "LdB p. 258-260"
 ---
-# Dagues - [[⚙️Daoshù (Poignard)|⚙️DaoShù]]
+# Dagues - ⚙️Daoshù
 
-Talent utilisé pour les armes courtes et lames de type poignard/dague.
+Talent [[⚙️Daoshù (Poignard)|⚙️Daoshù]], utilisé pour les armes courtes et lames de type poignard/dague.
 
 | Arme | Dégâts | Solidité | Prix |
 |---|---:|---:|---:|

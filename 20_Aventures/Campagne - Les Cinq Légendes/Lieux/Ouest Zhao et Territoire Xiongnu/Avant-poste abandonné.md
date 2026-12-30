@@ -155,7 +155,7 @@ Elle contient :
 - des informations sur son jugement, son exécution et les précautions prises pour empêcher son retour ;
 - les restes d'un exemplaire de **La Chute des Cinq Légendes**, qui tombe en poussière lorsqu'on tente de le manipuler.
 
-Les inscriptions indiquent qu'une autre copie avait été remise à un seigneur lié au nouveau royaume de Qin.
+Les inscriptions indiquent qu'une autre copie avait été remise à un seigneur du royaume de Qin.
 
 ### Second mécanisme — Passage souterrain
 

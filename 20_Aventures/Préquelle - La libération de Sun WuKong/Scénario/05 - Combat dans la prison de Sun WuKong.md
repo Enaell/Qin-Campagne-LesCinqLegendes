@@ -8,7 +8,7 @@ aventure: prequelle
 
 ## 📌 Résumé
 
-Au fond de la [[🛕Montagne des Cinq Éléments]], [[🐍Huò shé]] possède [[☯️Guo Yun]] et tente de lier le **Cercle de Contrainte** au Chi de [[🐒Sun WuKong]]. Guo Yun, qui se transforme peu à peu en serpent démoniaque, est l'adversaire principal. De l'autre côté de l'abîme, un portail s'ouvre près de l'escalier et laisse entrer des **Taotiè**. Ceux-ci menacent à la fois le pont et le monastère situé au-dessus.
+Au fond de la [[🛕Montagne des Cinq Éléments]], [[🐍Huò shé]] possède [[☯️Guo Yun]] et tente de lier le **Cercle de Contrainte** au Chi de [[🐒Sun WuKong]]. Guo Yun, qui se transforme peu à peu en serpent démoniaque, est l'adversaire principal. De l'autre côté de l'abîme, un portail s'ouvre près de l'escalier et laisse entrer des **démons**, petits serpents et Taotiè. Ceux-ci menacent à la fois le pont et le monastère situé au-dessus.
 
 Les PJ peuvent empêcher la contrainte par plusieurs voies : garder ou enlever le Cercle, rompre le sceau de commandement, neutraliser un des trois ancrages, interrompre la canalisation, exorciser Guo Yun ou le vaincre. Fermer le portail règle l'afflux de démons, mais les créatures déjà passées doivent encore être arrêtées. La proximité du bâton avec Sun a son propre effet : **si elle s'est produite, son réveil et sa séparation progressive de la montagne sont irréversibles**, quelle que soit l'issue du rituel.
 
@@ -19,7 +19,7 @@ Après la confrontation, revenir à [[04 - Retour à la Montagne des Cinq Élém
 ## 🎯 Objectifs du combat
 
 - Faire de Guo Yun possédé une menace réelle à travers ses trois formes, sans effacer l'homme que les PJ peuvent encore sauver.
-- Permettre à [[☄️Fu Hao — Préquelle|☄️Fu Hao]] de tenir le pont tout en laissant aux Taotiè d'autres voies d'action.
+- Permettre à [[☄️Fu Hao — Préquelle|☄️Fu Hao]] de tenir le pont tout en laissant aux démons d'autres voies d'action.
 - Donner au portail une pression régulière et limitée : combattre les créatures fait gagner du temps, **fermer la brèche met fin aux arrivées**.
 - Rendre visibles les progrès du rituel et laisser plusieurs occasions concrètes de les contester.
 - Valoriser les préparatifs accomplis dans le chapitre précédent, les reliques des PJ et les objets tombés de la robe de Guo Yun.
@@ -28,12 +28,13 @@ Après la confrontation, revenir à [[04 - Retour à la Montagne des Cinq Élém
 
 - [[04 - Retour à la Montagne des Cinq Éléments]] — positions et choix établis avant le combat.
 - [[📊Stats Guo Yun possédé]] — trois stat blocs, transformations, pouvoirs et talismans récupérables.
+- [[👹 Míngshé]], [[👹 Gōushé]] — serpents mineurs.
 - [[👹 Taotiè tête volante]], [[👹 Taotiè entier]], [[_👹 Taotiè]] — profils complets des élites et nature des créatures.
 - [[🪨Exorcisme]], [[🌑Terreur]], [[🌑Vol]], [[🌑Arme naturelle]], [[🌑Armure naturelle]].
 - [[☄️Fu Hao — Préquelle|☄️Fu Hao]], [[🦋Shen Tai — Préquelle|🦋Shen Tai]], [[🏹Wei Song — Préquelle|🏹Wei Song]], [[🍶Sima Zian — Préquelle|🍶Sima Zian]], [[🐒Sun WuKong]], [[🔱Bâton aux Dix Mille Formes]].
 
 > [!note] 🧭 Règles propres à cette scène
-> Les caractéristiques et pouvoirs des deux Taotiè d'élite reprennent les profils donnés pour Qin. Les Taotiè fragiles, la cadence du portail, les cibles rituelles et la canalisation de Guo Yun sont des **aménagements de scénario**. Pour toute action non détaillée ici, appliquer les règles de Qin et résoudre les idées des joueurs selon le terrain et les moyens employés.
+> Les caractéristiques et pouvoirs des deux Taotiè d'élite reprennent les profils donnés pour Qin. Les Míngshé, les Gōushé, la cadence du portail, les cibles rituelles et la canalisation de Guo Yun sont des **aménagements de scénario**. Pour toute action non détaillée ici, appliquer les règles de Qin et résoudre les idées des joueurs selon le terrain et les moyens employés.
 
 ---
 
@@ -57,8 +58,8 @@ Avant d'appeler l'initiative, noter les faits réels. **Ne replacer personne pou
 
 | Zone | Présence initiale possible | Action liée au décor |
 |---|---|---|
-| **Escalier** | PJ infiltrés, disciples, Taotiè cherchant le temple | Tenir la montée, prévenir la communauté, reculer vers une niche. |
-| **Rive d'entrée** | Portail et premiers Taotiè | Attaquer les glyphes du seuil, fermer la brèche, défendre l'accès aux marches. |
+| **Escalier** | PJ infiltrés, disciples, démons cherchant le temple | Tenir la montée, prévenir la communauté, reculer vers une niche. |
+| **Rive d'entrée** | Portail et premiers démons | Attaquer les glyphes du seuil, fermer la brèche, défendre l'accès aux marches. |
 | **Pont naturel** | Fu Hao ou tout autre défenseur | Contrôler le passage, intercepter, repousser, secourir un allié. |
 | **Rive du fond** | Guo Yun, trois ancrages, objets tombés pendant sa mue | Couper les liaisons, combattre Guo Yun, récupérer les talismans. |
 | **Paroi de Sun** | Sun prisonnier ; emplacement du Cercle | Retirer ou poser l'anneau, éloigner le bâton, protéger Sun. |
@@ -163,45 +164,58 @@ Un PJ peut tenter un **Exorcisme au contact** de Guo Yun ou en suivant la ligne 
 La réussite libère **l'homme dans l'état de blessures qu'il a réellement subi**. Sa forme démoniaque se défait, mais il garde les dégâts subis depuis la dernière mue. Si ceux-ci dépassent ce qu'un corps humain peut survivre, Guo Yun a besoin de soins immédiats et son sort peut rester grave. Un groupe qui privilégie son sauvetage peut le maîtriser, l'écarter de la rive, détruire le sceau et traiter la possession avant de lui infliger des dommages massifs.
 
 > [!tip] 💡 Exorcisme des autres démons
-> Les Taotiè sont vulnérables à l'[[🪨Exorcisme]]. Appliquer les techniques que les PJ possèdent réellement. Une initiative rituelle non couverte par un sort précis peut repousser un Taotiè fragile pour un tour avec **Terre + Exorcisme, SR 4 + carte MJ**, ou une élite avec **SR 5 + carte MJ** ; le démon revient tant que le portail subsiste, sauf s'il a été détruit ou banni par un effet approprié.
+> Serpents mineurs et Taotiè sont vulnérables à l'[[🪨Exorcisme]]. Appliquer les techniques que les PJ possèdent réellement. Une initiative rituelle non couverte par un sort précis peut repousser un serpent mineur pour un tour avec **Terre + Exorcisme, SR 4 + carte MJ**, ou une élite avec **SR 5 + carte MJ** ; le démon revient tant que le portail subsiste, sauf s'il a été détruit ou banni par un effet approprié.
 
 ---
 
-# 👹 III — Le portail et les Taotiè
+# 👹 III — Le portail et les démons
 
 ## 4. Rythme d'arrivée et limite de présence
 
-Les [[_👹 Taotiè|Taotiè]] sont les descendants maudits des partisans de Chiyou. Les **têtes volantes**, privées de mâchoire inférieure, battent de leurs oreilles devenues des ailes. Les **entiers** ont conservé une silhouette humanoïde déformée, des griffes et des crocs. Ils arrivent affamés et violents ; l'Exorcisme atteint leur nature démoniaque. Les deux profils complets ci-dessous sont des **élites**. Les versions de faible Souffle vital sont leurs serviteurs les plus courants dans ce combat.
+Deux sortes de démons franchissent la brèche. Les **serpents mineurs**, Míngshé volants et Gōushé rampants, forment l'essentiel de l'afflux : ils sont fragiles et tombent vite. Les **Taotiè** sont les élites. Descendants maudits des partisans de Chiyou, ils arrivent affamés et violents : les **têtes volantes**, privées de mâchoire inférieure, battent de leurs oreilles devenues des ailes, et les **entiers** ont conservé une silhouette humanoïde déformée, des griffes et des crocs. L'Exorcisme atteint la nature démoniaque des uns comme des autres.
+
+> [!tip] 💡 Mettre le Brasier en valeur
+> Si [[🏹Wei Song — Préquelle|🏹Wei Song]] porte le [[📊Stats Brasier des Steppes - OneShot|Brasier des Steppes]], faire sortir les serpents par petits groupes plutôt qu'un par un, sans dépasser la limite de trois actifs. Sa Pluie de Flèches Incandescentes devient alors un vrai moment d'éclat et évite au groupe d'être submergé.
 
 ### 📖 À lire aux PJ lors de la première arrivée
 
-> Quelque chose bat des ailes dans l'ouverture. Une tête privée de mâchoire inférieure en sort, portée par deux oreilles membraneuses ; ses dents cherchent déjà une proie. Sous elle, une forme entière franchit le seuil à quatre pattes, puis se redresse. Ses griffes raclent les caractères encore lumineux de la rive.
+> Un cri clair, pareil au son d'une pierre que l'on frappe, résonne dans l'ouverture avant que vous ne voyiez quoi que ce soit. Un serpent jaillit de la brèche, porté par quatre ailes membraneuses qui brassent l'air humide, et s'élève au-dessus de l'abîme en cherchant une proie. Sous lui, un autre rampe hors du portail, le corps aussi épais qu'une cuisse, et ses écailles raclent les caractères encore lumineux de la rive. Au bout de sa queue, un crochet fourchu se balance lentement, puis se plante dans une fissure de la roche pour le hisser vers vous.
 
-**À l'ouverture :** un **Taotiè entier fragile** et une **tête volante fragile** sortent de la brèche, sauf si les PJ l'ont partiellement scellée en amont : commencer alors par un seul. Les têtes battent de leurs oreilles ailées et passent **au-dessus de l'abîme** ; les entiers ont besoin du pont, d'un détour dangereux par la roche ou de l'escalier.
+**À l'ouverture :** un **Gōushé** et un **Míngshé** sortent de la brèche, sauf si les PJ l'ont partiellement scellée en amont : commencer alors par un seul. Les Míngshé passent **au-dessus de l'abîme** ; les Gōushé ont besoin du pont, d'un détour dangereux par la roche ou de l'escalier.
 
-**Puis, tous les deux rounds tant que le portail reste ouvert :** annoncer d'abord le battement de la brèche ; au battement suivant, faire sortir **un seul** Taotiè fragile, entier ou tête volante selon les positions. Introduire **une élite** après que les PJ ont compris le fonctionnement du portail, généralement vers le troisième ou quatrième battement si le combat dure encore. Employer au plus **une élite active à la fois**, et **trois Taotiè fragiles actifs dans la cavité**. Les PJ doivent voir la pression grandir, sans gérer une horde de figurines.
+**Puis, tous les deux rounds tant que le portail reste ouvert :** annoncer d'abord le battement de la brèche ; au battement suivant, faire sortir **un seul** serpent, Míngshé ou Gōushé selon les positions. Introduire **un Taotiè d'élite** après que les PJ ont compris le fonctionnement du portail, généralement vers le troisième ou quatrième battement si le combat dure encore. Employer au plus **une élite active à la fois**, et **trois serpents actifs dans la cavité**. Les PJ doivent voir la pression grandir, sans gérer une horde de figurines.
 
 Si les limites sont atteintes, ne pas ajouter de nouveau combattant pour ce battement : décrire des silhouettes attendant dans la brèche. Elles entreront à mesure que la place se libère. Cela rend l'afflux **constant mais borné** ; la fin des arrivées dépend toujours de la fermeture du portail.
 
+### 📖 À lire aux PJ à l'arrivée d'une élite
+
+**Tête volante :**
+
+> La brèche palpite plus fort qu'auparavant. Une tête privée de mâchoire inférieure en sort, portée par deux oreilles membraneuses, et ses dents cherchent déjà une proie pendant qu'elle monte dans l'obscurité de la voûte.
+
+**Entier :**
+
+> La brèche palpite plus fort qu'auparavant. Une forme massive franchit le seuil à quatre pattes, puis se redresse, vaguement humaine et pourtant affreusement déformée. Ses griffes raclent les caractères de la rive tandis que les serpents s'écartent pour lui laisser le passage.
+
 ### 🧭 Priorités des démons
 
-1. **Têtes fragiles :** contourner le pont en volant ; harceler le porteur du Cercle ou celui qui agit sur un ancrage. L'une peut tenter de remonter l'escalier si le passage est libre.
-2. **Entiers fragiles :** forcer le pont, immobiliser Fu Hao ou prendre l'escalier si leur passage est tenu trop longtemps.
+1. **Míngshé :** contourner le pont en volant ; harceler le porteur du Cercle ou celui qui agit sur un ancrage. L'un d'eux peut tenter de remonter l'escalier si le passage est libre.
+2. **Gōushé :** forcer le pont, accrocher Fu Hao de leur queue pour la tirer hors de sa place ou prendre l'escalier si leur passage est tenu trop longtemps.
 3. **Élite entière :** éprouver la défense du pont ; si celle-ci reste solide, ordonner aux autres de prendre la montée et chercher un couvert pour soutenir leur percée.
 4. **Élite tête volante :** exploiter la hauteur de la cavité, menacer la rive de Sun depuis l'air ou franchir les défenseurs pour attaquer les glyphes qu'ils protègent.
 
-Les Taotiè veulent profiter de la brèche et de la confusion. Ils ne se sacrifient pas tous à l'attaque frontale de Fu Hao : après une tentative vaine, certains privilégient **le temple**. Ils n'emportent pas automatiquement le Cercle ni le bâton par simple apparition ; il leur faut les atteindre, les prendre, puis agir en conséquence.
+Les démons veulent profiter de la brèche et de la confusion. Ils ne se sacrifient pas tous à l'attaque frontale de Fu Hao : après une tentative vaine, certains privilégient **le temple**. Ils n'emportent pas automatiquement le Cercle ni le bâton par simple apparition ; il leur faut les atteindre, les prendre, puis agir en conséquence.
 
 ### ⏱️ La montée vers le temple
 
-Quand un Taotiè prend l'escalier, annoncer son départ. S'il n'est pas poursuivi ou intercepté : **au round suivant**, il dépasse les dernières niches ; **au round d'après**, il atteint les accès inférieurs du monastère. Un disciple déjà prévenu peut le retenir un round de plus. Une tête volante se faufile plus facilement, mais reste visible ou audible dans le conduit étroit ; un entier y gagne le couvert des virages et peut bloquer les PJ qui le poursuivent.
+Quand un démon prend l'escalier, annoncer son départ. S'il n'est pas poursuivi ou intercepté : **au round suivant**, il dépasse les dernières niches ; **au round d'après**, il atteint les accès inférieurs du monastère. Un disciple déjà prévenu peut le retenir un round de plus. Un démon volant se faufile plus facilement, mais reste visible ou audible dans le conduit étroit ; un démon à terre y gagne le couvert des virages et peut bloquer les PJ qui le poursuivent.
 
 Au temple, jouer une conséquence proportionnée : disciples contraints de barricader une galerie, blessés à secourir, huile renversée, ou talismans protecteurs à défendre. Les préparatifs des PJ avant la descente comptent. Si plusieurs démons sont passés, ne résoudre qu'un **incident concret**, puis laisser les joueurs décider s'ils remontent, chargent les disciples de la défense ou ferment d'abord la source.
 
 > [!tip] 💡 Décision visible
-> Lorsque Fu Hao tient le pont, montrer le changement de tactique des Taotiè **avant** qu'ils ne disparaissent dans l'escalier. Sa défense protège réellement la rive de Sun ; l'escalier devient alors un second objectif, avec assez de temps pour décider qui y répond.
+> Lorsque Fu Hao tient le pont, montrer le changement de tactique des démons **avant** qu'ils ne disparaissent dans l'escalier. Sa défense protège réellement la rive de Sun ; l'escalier devient alors un second objectif, avec assez de temps pour décider qui y répond.
 
-## 5. Profils des Taotiè
+## 5. Profils des démons
 
 ### 👹 Taotiè tête volante — élite
 
@@ -209,7 +223,7 @@ Au temple, jouer une conséquence proportionnée : disciples contraints de barri
 - **Chi :** **12** ; **Défense passive : 5 + carte** (base 8).
 - **Talents :** Mordre **3**, Esquive **2**, Discrétion **2**.
 - **Souffle vital :** **12** — **3 / 3 / 3 / 2 / 1**.
-- **Pouvoirs :** [[🌑Arme naturelle]] **3** (dents), [[🌑Terreur]] **9**, [[🌑Vol]].
+- **Pouvoirs :** [[🌑Arme naturelle]] **3** (dents), [[🌑Terreur]] **11**, [[🌑Vol]].
 - **Comportement :** franchit l'abîme et choisit un personnage occupé par le rituel ; reste vulnérable aux attaques à distance et à l'Exorcisme.
 
 ### 👹 Taotiè entier — élite
@@ -218,19 +232,17 @@ Au temple, jouer une conséquence proportionnée : disciples contraints de barri
 - **Chi :** **16** ; **Défense passive : 4 + carte** (base 7).
 - **Talents :** Griffer et mordre **3**, Esquive **2**.
 - **Souffle vital :** **20** — **8 / 6 / 3 / 2 / 1**.
-- **Pouvoirs :** [[🌑Arme naturelle]] **3** (griffes et crocs), [[🌑Terreur]] **7**.
-- **Comportement :** pousse sur le pont, se sert des corps plus petits comme écran ou change de route vers l'escalier.
+- **Pouvoirs :** [[🌑Arme naturelle]] **3** (griffes et crocs), [[🌑Terreur]] **9**.
+- **Comportement :** pousse sur le pont, se sert des serpents comme écran ou change de route vers l'escalier.
 
-### 👹 Taotiè fragiles — arrivées fréquentes
+### 👹 Serpents mineurs — arrivées fréquentes
 
-**Même profil que l'élite correspondante, y compris Aspects, Défense, Talents, Chi, Arme naturelle, Terreur et Vol pour la tête volante. Seul le Souffle vital change :**
+| Créature | Défense passive | Talents | Souffle vital | Pouvoirs |
+|---|---|---|---:|---|
+| **Míngshé** (volant) | 5 + carte | Mordre 3, Esquive 2, Discrétion 2 | **3** | Arme naturelle 3, Terreur 9, Vol |
+| **Gōushé** (rampant) | 4 + carte | Mordre 3, Esquive 2 | **5** | Arme naturelle 3, Terreur 7 |
 
-| Profil | Souffle vital | Suivi rapide |
-|---|---:|---|
-| **Tête volante fragile** | **3** | Trois cases de dégâts ; hors de combat lorsque les trois sont cochées. |
-| **Entier fragile** | **5** | Cinq cases de dégâts ; hors de combat lorsque les cinq sont cochées. |
-
-Pour ces serviteurs fragiles, tenir une simple jauge de cases sans niveaux de blessures : leur brièveté évite de gérer cinq états sur une créature qui tombe en quelques coups. Leur **Arme naturelle 3 et leur Terreur restent dangereuses** tant qu'ils sont debout. Tester la Terreur lors de la première confrontation à un type de Taotiè ; ne pas répéter le même Test pour chaque nouvel exemplaire de ce type. L'apparition d'une élite du même type ne force pas une nouvelle série de Tests.
+Aspects, Chi et description sont sur leurs fiches, liées dans les ressources. Pour ces serpents, tenir une simple jauge de cases sans niveaux de blessures : leur brièveté évite de gérer cinq états sur une créature qui tombe en quelques coups. Leur **Arme naturelle 3 et leur Terreur restent dangereuses** tant qu'ils sont debout. Tester la Terreur lors de la première confrontation à un type de démon ; ne pas répéter le même Test pour chaque nouvel exemplaire de ce type.
 
 ---
 
@@ -238,22 +250,22 @@ Pour ces serviteurs fragiles, tenir une simple jauge de cases sans niveaux de bl
 
 ## 6. Le pont et l'abîme
 
-Le pont est le passage le plus direct pour les Taotiè entiers. [[☄️Fu Hao — Préquelle|☄️Fu Hao]] peut l'occuper, repousser un assaillant, retenir un camarade, dresser sa masse en travers du passage ou profiter des irrégularités de la roche. [[🏹Wei Song — Préquelle|🏹Wei Song]] peut couvrir une ouverture depuis l'une des rives ; [[🦋Shen Tai — Préquelle|🦋Shen Tai]] peut se déplacer vers un démon qui a contourné la ligne ; toute autre solution cohérente est recevable.
+Le pont est le passage le plus direct pour les Gōushé et les Taotiè entiers. [[☄️Fu Hao — Préquelle|☄️Fu Hao]] peut l'occuper, repousser un assaillant, retenir un camarade, dresser sa masse en travers du passage ou profiter des irrégularités de la roche. [[🏹Wei Song — Préquelle|🏹Wei Song]] peut couvrir une ouverture depuis l'une des rives ; [[🦋Shen Tai — Préquelle|🦋Shen Tai]] peut se déplacer vers un démon qui a contourné la ligne ; toute autre solution cohérente est recevable.
 
-Un Taotiè entier peut se jeter à plusieurs contre le défenseur, pousser un corps abattu devant lui, ou tenter d'escalader les premiers mètres de paroi pour déboucher à son flanc. Une tête volante survole le vide et oblige quelqu'un à lever les yeux. **Décrire l'intention avant le Test** : une poussée près du bord n'entraîne pas une chute mortelle instantanée. Accorder la possibilité de s'agripper, de recevoir une aide ou d'utiliser une relique. Faire de l'abîme un risque que chacun peut exploiter, y compris les démons.
+Les démons à terre peuvent se jeter à plusieurs contre le défenseur, pousser un corps abattu devant eux, ou tenter d'escalader les premiers mètres de paroi pour déboucher à son flanc ; un Gōushé peut lui accrocher une cheville et tirer. Une tête volante ou un Míngshé survole le vide et oblige quelqu'un à lever les yeux. **Décrire l'intention avant le Test** : une poussée près du bord n'entraîne pas une chute mortelle instantanée. Accorder la possibilité de s'agripper, de recevoir une aide ou d'utiliser une relique. Faire de l'abîme un risque que chacun peut exploiter, y compris les démons.
 
-**Si les PJ fissurent ou détruisent le pont :** les Taotiè entiers n'atteignent plus facilement la rive de Sun, et des PJ qui s'y trouvent peuvent être isolés de l'escalier. Les têtes volantes restent mobiles. Guo Yun peut réagir par sa queue ou des sceaux, sans réparer automatiquement la pierre. Demander où se tient chacun avant que le passage cède.
+**Si les PJ fissurent ou détruisent le pont :** les Gōushé et les Taotiè entiers n'atteignent plus facilement la rive de Sun, et des PJ qui s'y trouvent peuvent être isolés de l'escalier. Les Míngshé et les têtes volantes restent mobiles. Guo Yun peut réagir par sa queue ou des sceaux, sans réparer automatiquement la pierre. Demander où se tient chacun avant que le passage cède.
 
 ## 7. Lampes, huile, inscriptions et hauteur
 
 | Élément | Usage des PJ | Usage des démons et risque |
 |---|---|---|
 | **Lampes de la rive d'entrée** | Éclairer la brèche, révéler une tête volante ou empêcher une approche discrète | Les renverser plonge un passage dans l'ombre ; un entier peut lancer un brasero vers le pont. |
-| **Jarres d'huile descendues du monastère** | Créer une zone que les entiers hésitent à traverser, éclairer l'escalier | Un feu gêne aussi une retraite et peut détruire des talismans utiles ; les démons peuvent la renverser. |
-| **Glyphes du Seuil** | Remonter la ligne jusqu'à l'ancrage et purifier depuis la rive d'entrée | Les Taotiè peuvent se tenir devant les marques et harceler l'exorciste. |
+| **Jarres d'huile descendues du monastère** | Créer une zone que les démons à terre hésitent à traverser, éclairer l'escalier | Un feu gêne aussi une retraite et peut détruire des talismans utiles ; les démons peuvent la renverser. |
+| **Glyphes du Seuil** | Remonter la ligne jusqu'à l'ancrage et purifier depuis la rive d'entrée | Les démons peuvent se tenir devant les marques et harceler l'exorciste. |
 | **Bandes de soie et talismans** | Corriger un caractère, attacher un contre-sceau, faire obstacle à une ligne de Chi | Guo Yun anime les bandes par **Sceaux rampants** ; une créature peut les arracher. |
-| **Reliefs et niches** | Couvert pour Wei Song ; prise pour sauver un PJ au bord de l'abîme | Une tête volante peut s'y dissimuler et surgir sur le flanc. |
-| **Objets tombés de Guo Yun** | Épée de bois, miroir, clochette et talismans : voir [[📊Stats Guo Yun possédé#🧾 Objets abandonnés pendant la transformation\|sa fiche]] | Les Taotiè peuvent les écarter ou les déchirer s'ils comprennent leur usage. |
+| **Reliefs et niches** | Couvert pour Wei Song ; prise pour sauver un PJ au bord de l'abîme | Un démon volant peut s'y dissimuler et surgir sur le flanc. |
+| **Objets tombés de Guo Yun** | Épée de bois, miroir, clochette et talismans : voir [[📊Stats Guo Yun possédé#🧾 Objets abandonnés pendant la transformation\|sa fiche]] | Les démons peuvent les écarter ou les déchirer s'ils comprennent leur usage. |
 
 ### 🎲 Résolution des initiatives de décor
 
@@ -290,19 +302,19 @@ S'il est sauvé, ses blessures sont réelles. S'il est vaincu par des coups mort
 | **Gardien / Prison / Seuil** | Actif / inerte pour un tour / rompu.                                                     |
 | **Sceau de commandement**    | Porté / subtilisé / recouvert / brisé.                                                   |
 | **Portail**                  | Ouvert / arrivée suspendue / fermé ; prochain battement dans deux rounds.                |
-| **Taotiè**                   | Au plus trois fragiles et une élite dans la cavité ; qui prend l'escalier ?              |
+| **Démons**                   | Au plus trois serpents et un Taotiè d'élite dans la cavité ; qui prend l'escalier ?      |
 | **Temple**                   | Un démon en montée / accès inférieurs menacés / disciples défendent.                     |
 
 ### Exemple de rythme, à adapter
 
-1. **Début :** Guo Yun emploie sa forme I ; un entier fragile et une tête fragile sortent. Les PJ voient le Cercle, le sceau et les lignes actives.
-2. **Premier échange :** Fu Hao retient un entier au pont ; une tête volante contourne, ou un démon choisit l'escalier. Guo Yun décide s'il pose le Cercle, canalise ou se défend.
+1. **Début :** Guo Yun emploie sa forme I ; un Gōushé et un Míngshé sortent. Les PJ voient le Cercle, le sceau et les lignes actives.
+2. **Premier échange :** Fu Hao retient un Gōushé au pont ; un Míngshé contourne, ou un démon choisit l'escalier. Guo Yun décide s'il pose le Cercle, canalise ou se défend.
 3. **Pression :** forme II lorsque sa première tentative est contrariée ; ses objets tombent et ouvrent des possibilités aux PJ. Le battement suivant du portail est annoncé.
 4. **Décision :** les PJ coupent un lien, ferment la brèche ou protègent le temple ; Guo Yun passe à sa forme finale si Huò shé doit employer davantage de puissance.
-5. **Issue :** résoudre séparément le Cercle, Guo Yun et les Taotiè déjà passés, puis revenir à l'épilogue du fichier 04.
+5. **Issue :** résoudre séparément le Cercle, Guo Yun et les démons déjà passés, puis revenir à l'épilogue du fichier 04.
 
 > [!tip] 💡 Ajuster la difficulté sans retirer les enjeux
-> Si les PJ sont submergés, faire consacrer à Guo Yun une action entière de **Canalisation corrompue** ou de mue au lieu d'une attaque ; les Taotiè du prochain battement restent visibles derrière le portail jusqu'à ce qu'une place se libère. Si les PJ dominent, avancer les choix tactiques des créatures ou présenter une seule élite. Ne pas restaurer une cible détruite ni annuler une victoire pour prolonger artificiellement le combat.
+> Si les PJ sont submergés, faire consacrer à Guo Yun une action entière de **Canalisation corrompue** ou de mue au lieu d'une attaque ; les démons du prochain battement restent visibles derrière le portail jusqu'à ce qu'une place se libère. Si les PJ dominent, avancer les choix tactiques des créatures ou présenter une seule élite. Ne pas restaurer une cible détruite ni annuler une victoire pour prolonger artificiellement le combat.
 
 ## ➡️ Fin de la confrontation
 

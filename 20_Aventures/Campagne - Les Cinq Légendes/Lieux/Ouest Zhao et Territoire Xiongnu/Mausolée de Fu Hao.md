@@ -469,6 +469,6 @@ Fu Hao est liée à la grande caverne et ne peut pas poursuivre personnellement 
 - Les fresques ne livrent pas seules son nom avant l'enquête.
 - La première victoire fait reculer le danger sans purifier le lieu.
 - La seconde visite récompense la connaissance et la préparation.
-- Cheng Jiao transforme la confrontation mais n'est jamais une clef obligatoire.
+- Cheng Jiao transforme la confrontation mais n'est jamais une clef obligatoire ; sans lui, mort ou vif, le combat et l'exorcisme deviennent cependant extrêmement difficiles.
 - Les mécaniques précises du combat restent dans [[Combat_Fu_Hao]].
 

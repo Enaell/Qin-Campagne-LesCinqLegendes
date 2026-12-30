@@ -5,7 +5,7 @@ public: mj
 ---
 # Feuille de route
 
-*Mise à jour : 26 décembre 2026.* Plan de travail du vault. Les étapes peuvent être modifiées, ajoutées ou déplacées : cocher ce qui est fait et dater la mise à jour.
+*Mise à jour : 30 décembre 2026.* Plan de travail du vault. Les étapes peuvent être modifiées, ajoutées ou déplacées : cocher ce qui est fait et dater la mise à jour.
 
 ## Fait
 
@@ -28,8 +28,8 @@ L'ordre suit la règle retenue : finir l'harmonisation, puis travailler les scé
 ### 1. Finir l'harmonisation
 
 - [x] Appliquer la [[Charte d'écriture]] aux textes à lire et aux passages narratifs : préquelle, énigmes, [[🛕Montagne du Tambour]], [[🛕Montagne des Cinq Éléments]] et acte 1 (26 décembre).
-- [ ] Mettre les fiches au format des gabarits : PNJ, lieux, blocs de statistiques. Blocs de statistiques : gabarits revus et fiches converties, à relire. Dirigeants : [[👑Chagok]], [[👑Cheng Jiao]] et [[👑Ying Zheng]] à relire ([[👑Zhao Daoxiangwang]] et [[👑Sung Cho-Kuan]] attendront leur refonte). Grandes fiches (les deux Montagnes, [[☯️Guo Yun]], [[Mausolée de Fu Hao]]) : titres hiérarchisés, à relire. Petits lieux (Quzhi, palais, Handan, Zhongguo) et résumé de [[🛕Montagne du Tambour]] : à relire. Six autres PNJ et les sept factions : à relire. Résumés de [[🛕Montagne des Cinq Éléments]] et [[☯️Guo Yun]] placés sous le titre du gabarit, à relire.
-- [ ] Relire pour la cohérence ce qui ne l'a pas encore été en entier : orthographes, dates, faits contradictoires.
+- [x] Mettre les fiches au format des gabarits : PNJ, lieux, factions, blocs de statistiques, dirigeants (relu et commité le 26 décembre). [[👑Zhao Daoxiangwang]] et [[👑Sung Cho-Kuan]] attendent leur refonte.
+- [x] Relire pour la cohérence ce qui ne l'a pas encore été en entier : orthographes, dates, faits contradictoires. Lieux et scénarios faits le 28 décembre, encyclopédie le 30 ; l'acte 3 et [[Combat_Fu_Hao]] seront relus à leur refonte.
 
 ### 2. Acte 2
 
@@ -39,8 +39,11 @@ L'ordre suit la règle retenue : finir l'harmonisation, puis travailler les scé
 
 ### 3. Missions transversales
 
+- [ ] [[Mission - Le camp de la Griffe Brisée]] : à valider, puis relecture avec l'acte 2.
 - [ ] [[Mission - Le Mausolée de Fu Hao]] : relecture avec l'acte 2.
 - [ ] [[Combat_Fu_Hao]] et statistiques de [[☄️Fu Hao — Démone]] : à revoir.
+
+- [ ] Semer les indices listés dans [[Suivi des indices]].
 
 ### 4. Acte 3
 

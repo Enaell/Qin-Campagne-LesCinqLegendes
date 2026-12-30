@@ -5,7 +5,7 @@ public: mj
 ---
 # 🐎 Cheval
 
-**Type / espèce :** [[_🐾 Faune du Zhongguo]] · [[🐎 Cheval]]
+**Type / espèce :** [[_🐾 Faune du Zhongguo]]
 
 ## Description
 

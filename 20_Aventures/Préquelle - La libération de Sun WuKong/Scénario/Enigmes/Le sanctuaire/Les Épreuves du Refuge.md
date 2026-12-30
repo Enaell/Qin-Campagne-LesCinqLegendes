@@ -876,10 +876,10 @@ Dans la partie supérieure gauche du plateau, le carré allant de **B6 à D8** e
        A   B   C   D   E   F   G   H
 
   8    ·   ■   ■   ■   ·   ·   ·   ·
-  7    ·   ■   .   ■   ·   ·   ·   ·
+  7    ·   ■   ○   ■   ·   ·   ·   ·
   6    ·   ■   ■   ■   ·   ·   ·   ·
   5    ·   ·   ·   ·   ·   ·   ·   ·
-  4    ■   ■   ■   .   ■   ■   ■   ■
+  4    ■   ■   ■   ○   ■   ■   ■   ■
   3    ·   ·   ·   ·   ·   ·   ·   ·
   2    ·   ·   ·   ·   ·   ·   ·   ·
   1    ·   ·   ·   ·   ·   ·   ·   ·

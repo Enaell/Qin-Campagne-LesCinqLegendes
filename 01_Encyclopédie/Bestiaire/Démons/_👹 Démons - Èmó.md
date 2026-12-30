@@ -24,3 +24,5 @@ Les èmó sont des êtres voués au mal. Ceux issus du Feng Du ont pour rôle de
 - [[_👹 Taotiè]]
 - [[👹 Chi Mei]]
 - [[👹 Wang Liang]]
+- [[👹 Míngshé]] (préquelle)
+- [[👹 Gōushé]] (préquelle)

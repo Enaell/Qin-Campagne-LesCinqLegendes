@@ -52,9 +52,8 @@ Pas de rôle fixé.
 
 ## 🔒 Secrets
 
-🔒 MJ uniquement
-
-Ils connaissent davantage l’organisation du clan que les brigands ordinaires, sans nécessairement connaître l’ensemble du complot.
+> [!danger] 🔒 MJ uniquement
+> Ils connaissent davantage l’organisation du clan que les brigands ordinaires, sans nécessairement connaître l’ensemble du complot.
 
 ## 🧭 Interprétation MJ proposée
 

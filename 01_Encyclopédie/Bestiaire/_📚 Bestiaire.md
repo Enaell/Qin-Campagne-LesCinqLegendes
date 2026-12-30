@@ -5,7 +5,7 @@ public: mj
 ---
 # 📚 Index du bestiaire
 
-Cet index regroupe les animaux, esprits, morts-vivants, démons et créatures fabuleuses extraits du corpus. Les fichiers de type ou d’espèce rassemblent leurs règles communes et renvoient vers les profils individuels.
+Cet index regroupe les animaux, esprits, morts-vivants, démons et créatures fabuleuses. Les fichiers de type ou d’espèce rassemblent leurs règles communes et renvoient vers les profils individuels.
 
 ## Faune du Zhongguo
 

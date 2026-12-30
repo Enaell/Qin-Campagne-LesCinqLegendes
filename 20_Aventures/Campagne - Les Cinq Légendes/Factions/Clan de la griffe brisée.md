@@ -70,6 +70,8 @@ Un brigand chargé d’un contrat peut connaître :
 2. éventuellement l’intermédiaire ayant apporté l’argent ;
 3. mais rarement le véritable commanditaire.
 
+Ses chefs se méfient de leurs employeurs : ils gardent des lettres, des contrats et des comptes, comme garantie ou pour faire tomber un commanditaire qui se retournerait contre eux.
+
 Cette compartimentation explique pourquoi l’Espionne a pu éliminer ou interroger plusieurs membres du clan sans remonter jusqu’à Qiao Wen, puis jusqu’à Sung Cho-Kuan.
 
 > [!danger] 🔒 MJ uniquement
@@ -78,7 +80,7 @@ Cette compartimentation explique pourquoi l’Espionne a pu éliminer ou interro
 ## ⚔️ Organisation militaire
 
 Le clan peut réunir des effectifs importants lorsqu’un contrat ou une opération le justifie.
-Le Camp de la Griffe Brisée utilisé durant l’Acte I accueille environ **une centaine de combattants**.
+Le Camp de la Griffe Brisée utilisé durant l’Acte I sert à une bande de près d'**une centaine de combattants**, dont quarante à soixante s'y trouvent en général.
 
 - [[Chef de la Griffe Brisée]]
 - [[Brigand d’élite de la Griffe Brisée]]
@@ -135,7 +137,7 @@ Il est volontairement installé suffisamment loin de [[Jinyan]] pour rendre diff
 ## 🤝 PNJ liés et relations
 
 - Espionne — sa famille fut massacrée par une bande appartenant au clan ; elle en traque les responsables depuis son enfance.
-- Qiao Wen — ancien facteur marchand ayant commandité le massacre de la famille de l’Espionne.
+- Qiao Wen — facteur marchand, contact de longue date du clan ; il a commandité le massacre de la famille de l’Espionne. Il n’est pas le commanditaire de l’attaque contre la délégation xiongnu.
 - Sung Cho-Kuan — responsable indirect du massacre et bénéficiaire actuel d’un réseau d’intermédiaires utilisant encore ponctuellement la Griffe Brisée.
 - [[👑Cheng Jiao]] — utilise le clan au début de la campagne afin de perturber l’alliance entre Zhao et Xiongnu tout en évitant d’exposer directement ses propres soldats.
 - [[Wan Yei]] — dirige l’escorte traîtresse remise aux PJ à Yanshan.
@@ -168,9 +170,7 @@ Pour l’Espionne, cette partie de la campagne transforme donc une vieille venge
 
 ### Acte II
 
-Les investigations autour de la Griffe Brisée peuvent permettre à l’Espionne de comprendre que les contrats du clan passent depuis des années par des **intermédiaires marchands**.
-
-Le nom de Qiao Wen peut alors réapparaître dans d’anciens registres, témoignages ou documents commerciaux.
+Au [[Mission - Le camp de la Griffe Brisée|camp de la bande]], à la fin de l’acte I ou au début de l’acte II, l’Espionne relève le nom de Qiao Wen dans de vieux contrats cachés par le chef. Cette piste est distincte de la mission confiée par Chagok. Les investigations suivantes peuvent lui permettre de comprendre que les contrats du clan passent depuis des années par des **intermédiaires marchands**, et de retrouver Qiao Wen dans d’anciens registres, témoignages ou documents commerciaux.
 
 Cette piste peut progressivement rapprocher les PJ de Sung Cho-Kuan sans révéler trop tôt qu’il fut lui-même impliqué dans le massacre.
 

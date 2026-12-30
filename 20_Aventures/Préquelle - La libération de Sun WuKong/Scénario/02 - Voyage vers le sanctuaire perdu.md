@@ -412,7 +412,7 @@ Ils peuvent :
 
 Si les PJ le poursuivent, l'éclaireur cherche **à fuir**, pas à combattre.
 
-S'il est acculé, utiliser provisoirement un petit démon du bestiaire adapté, éventuellement rethématisé en créature ophidienne.
+S'il est acculé, l'éclaireur se défend avec le profil du [[👹 Gōushé]], le même petit serpent que les PJ retrouveront au fond de la montagne.
 
 ## ➡️ Conséquences
 

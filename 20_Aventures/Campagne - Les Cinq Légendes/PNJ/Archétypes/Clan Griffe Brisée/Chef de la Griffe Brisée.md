@@ -34,7 +34,8 @@ Il dégage davantage l’impression d’un **mercenaire expérimenté** que d’
 ## 🤝 Relations
 
 - [[Clan de la griffe brisée|Clan de la Griffe Brisée]] — hommes qu’il dirige par peur, réputation et compétence.
-- [[👑Cheng Jiao|Cheng Jiao]] — commanditaire ou allié indirect selon l’organisation définitive du complot.
+- [[👑Cheng Jiao|Cheng Jiao]] — commanditaire de l’attaque contre la délégation xiongnu, par l’intermédiaire de ses hommes.
+- [[👤Qiao Wen]] — contact de longue date du clan.
 
 ## 📖 Rôle dans la campagne
 
@@ -52,9 +53,10 @@ Pas de rôle fixé.
 
 ## 🔒 Secrets
 
-🔒 MJ uniquement
-
-Le niveau exact de connaissance du chef concernant Cheng Jiao et Sung Cho-Kuan reste à déterminer.
+> [!danger] 🔒 MJ uniquement
+> - Il sait que l'attaque a été commandée par Cheng Jiao et ignore tout d'un lien avec Sung Cho-Kuan.
+> - Jeune recrue il y a une vingtaine d'années, il a pris part au massacre de la troupe de l'Espionne.
+> - Il a hérité de ses prédécesseurs l'habitude de garder des preuves contre ses employeurs ([[Mission - Le camp de la Griffe Brisée]]).
 
 ## 🧭 Interprétation MJ proposée
 
@@ -62,4 +64,4 @@ Le niveau exact de connaissance du chef concernant Cheng Jiao et Sung Cho-Kuan r
 
 ## ⚠️ Points à trancher
 
-Déterminer son nom propre et la nature exacte de son lien avec Cheng Jiao.
+Déterminer son nom propre.

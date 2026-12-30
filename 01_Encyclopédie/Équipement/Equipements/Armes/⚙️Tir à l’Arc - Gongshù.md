@@ -4,9 +4,9 @@ statut: actif
 public: joueurs
 source: "LdB p. 258-260"
 ---
-# Tir à l’Arc - [[⚙️Gongshù (tir à l’arc)|⚙️Gongshù]]
+# Tir à l’Arc - ⚙️Gongshù
 
-Talent consacré aux arcs.
+Talent [[⚙️Gongshù (tir à l’arc)|⚙️Gongshù]], consacré aux arcs.
 
 | Arme      | Dégâts | Portée C | Portée M | Portée L | Portée E | Solidité | Prix |
 | --------- | -----: | -------: | -------: | -------: | -------: | -------: | ---: |

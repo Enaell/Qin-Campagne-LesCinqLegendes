@@ -4,9 +4,9 @@ statut: actif
 public: joueurs
 source: "LdB p. 258-260"
 ---
-# Arme d'hast - [[⚙️Arme d'hast - Qiangshu|⚙️Qiangshu]]
+# Arme d'hast - ⚙️Qiangshù
 
-Talent consacré aux lances et armes d’hast.
+Talent [[⚙️Qiangshù (Armes d’hast)|⚙️Qiangshù]], consacré aux lances et armes d’hast.
 
 | Arme | Dégâts | Solidité | Prix |
 |---|---:|---:|---:|

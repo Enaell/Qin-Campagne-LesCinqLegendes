@@ -4,9 +4,9 @@ statut: actif
 public: joueurs
 source: "LdB p. 258-260"
 ---
-# Bouclier - [[⚙️Dùnshù (Bouclier)|⚙️Dùnshù]]
+# Bouclier - ⚙️Dùnshù
 
-Talent consacré aux boucliers.
+Talent [[⚙️Dùnshù (Bouclier)|⚙️Dùnshù]], consacré aux boucliers.
 
 | Bouclier | Dégâts | Solidité | Prix |
 |---|---:|---:|---:|

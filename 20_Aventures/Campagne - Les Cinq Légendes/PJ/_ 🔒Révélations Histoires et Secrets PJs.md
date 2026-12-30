@@ -121,17 +121,19 @@ Les années de vengeance de l’Espionne lui permirent de retrouver plusieurs me
 
 Le symbole qu’elle conserve correspond à une marque interne de la **Griffe Brisée**, pas à l’emblème officiel de la Guilde des marchands. C’est essentiel : elle ne peut donc pas reconnaître immédiatement [[👑Sung Cho-Kuan]] ou sa guilde comme responsables.
 
-Qiao Wen est toujours en vie : il peut accuser Cheng Jiao et relier Sung au passé de l’Espionne. Son réseau clandestin, en revanche, a été intégré depuis longtemps à la toile d’intermédiaires de [[👑Sung Cho-Kuan]]. La Griffe Brisée travaille toujours ponctuellement pour ces relais.
+Qiao Wen est toujours en vie : il peut relier Sung au passé de l’Espionne. Son réseau clandestin, en revanche, a été intégré depuis longtemps à la toile d’intermédiaires de [[👑Sung Cho-Kuan]]. La Griffe Brisée travaille toujours ponctuellement pour ces relais.
 
 C’est pourquoi l’Espionne retrouvera **le même signe sur certains bandits au début de la campagne**.
 
 Ce premier indice ne doit pas suffire.
 
+Le premier nom apparaît au camp de la Griffe Brisée, à la fin de l'acte I ou au début de l'acte II : celui de Qiao Wen, dans de vieux contrats cachés par le chef et dans la mémoire d'un vieux brigand ([[Mission - Le camp de la Griffe Brisée]]).
+
 La progression idéale est :
 
-**marque de la Griffe Brisée → intermédiaire ou maison commerciale → paiements/lettres liés à Cheng Jiao → guilde → [[👑Sung Cho-Kuan]].**
+**marque de la Griffe Brisée → Qiao Wen → maisons commerciales et haras → guilde → [[👑Sung Cho-Kuan]].**
 
-Les messages et cadeaux échangés avec [[👑Cheng Jiao]] constituent alors la preuve qui transforme une histoire personnelle vieille de vingt ans en élément du complot actuel.
+Cette piste reste indépendante de l'enquête sur la mort de Djarga : ni l'une ni l'autre n'a besoin de l'autre pour aboutir. Elles ne se rejoignent que tard, sur Sung, quand les messages et cadeaux échangés avec [[👑Cheng Jiao]] transforment une histoire personnelle vieille de vingt ans en élément du complot actuel. Les indices à placer avant le camp sont listés dans [[Suivi des indices]].
 
 [[👑Sung Cho-Kuan]], de son côté, **ignore totalement qu’elle est l’enfant survivante**. Son identité a disparu lorsqu’elle a rejoint la Montagne du Tambour et sa carrière ultérieure n’a aucun lien public avec sa famille.
 

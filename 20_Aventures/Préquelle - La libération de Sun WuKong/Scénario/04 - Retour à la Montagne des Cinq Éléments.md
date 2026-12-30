@@ -433,6 +433,6 @@ La première rencontre des cinq futurs [[_Héros de la légende|Héros de la lé
 
 - Guo Yun a été manipulé ; sa confiance peut être ébranlée et son sauvetage est possible.
 - Les PJ peuvent retarder le rituel ou conserver le bâton : leurs choix modifient véritablement la crise.
-- Sun reste conscient sous le Cercle et peut résister, mais ne mène pas le combat à la place des PJ.
+- Si le bâton l'a éveillé, Sun est conscient et peut résister, y compris sous le Cercle, mais il ne mène pas le combat à la place des PJ.
 - Huò shé veut obtenir assez de contrôle pour faire briser par Sun les protections qu'il ne peut lui-même traverser.
-- Le retour du bâton amorce la séparation irréversible de Sun et de la roche, jamais sa libération instantanée.
+- Si le bâton est revenu près de Sun, la séparation irréversible entre lui et la roche est amorcée, sans le libérer sur-le-champ.
