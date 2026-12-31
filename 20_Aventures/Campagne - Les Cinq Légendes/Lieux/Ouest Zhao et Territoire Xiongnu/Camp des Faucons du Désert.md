@@ -223,7 +223,7 @@ Elle peut évoquer :
 > - les responsables de l'embuscade doivent être livrés, morts ou vivants ;
 > - les terres maudites doivent être purifiées ;
 > - l'envoi d'un membre du clan comme hôte/otage au Zhao devient négociable ;
-> - Brasier des Steppes peut éventuellement être mis en jeu lors d'épreuves du Naadam ou offert en récompense d'un service exceptionnel.
+> - Brasier des Steppes est offert en récompense à la signature du pacte ; si les PJ insistent beaucoup, il peut se négocier avant, par exemple lors d'une épreuve de jeu xiongnu.
 
 ## 🧭 Interprétation MJ proposée
 

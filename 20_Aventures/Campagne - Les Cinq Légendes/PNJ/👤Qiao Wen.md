@@ -19,6 +19,8 @@ Qiao Wen est vivant et doit le rester : c'est un témoin clé.
 - Il fait le lien entre [[👑Sung Cho-Kuan]] et le passé de l'Espionne.
 - Son nom apparaît dans de vieux contrats gardés par le chef du clan, à la [[Mission - Le camp de la Griffe Brisée|visite du camp]].
 - Au début de la campagne, il a transmis à [[👑Cheng Jiao]] les informations de Sung sur le convoi et le mariage.
+- Les échanges entre Sung et Cheng Jiao passent aussi par lui, parmi d'autres intermédiaires ; le prince le prend pour un courtier à son compte.
+- L'acte II ne donne que sa trace, vers les haras ; les PJ le trouvent à l'acte III.
 - Il n'a ni commandité ni organisé l'attaque contre la délégation, et personne ne le tient pour responsable de la mort de [[👤Djarga]]. Bien plus tard, il pourrait au mieux témoigner qu'il a vendu des informations.
 
 ## 🔒 Secrets
@@ -36,4 +38,4 @@ Qiao Wen est vivant et doit le rester : c'est un témoin clé.
 ## ⚠️ Points à trancher
 
 > [!question]
-> Sa cachette et la façon de le trouver seront écrites avec le scénario de l'Acte II.
+> Sa cachette et la façon de le trouver seront écrites avec l'acte III.

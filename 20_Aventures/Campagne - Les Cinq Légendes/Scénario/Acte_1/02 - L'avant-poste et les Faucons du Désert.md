@@ -1333,11 +1333,9 @@ L'arc exposé derrière Chagok est [[🔱Brasier des Steppes]], l'arme autrefois
 
 L'arc fut transmis aux ancêtres de Chagok en gage d'amitié avec un ancien souverain du Zhao. Il ne le cède pas à un étranger après une simple demande.
 
-Il peut cependant proposer :
+Il le destine aux PJ en récompense, à la signature du pacte entre le Zhao et les Xiongnu.
 
-- de le mettre en jeu lors des épreuves du mariage ;
-- de le confier au champion qui prouvera qu'il en est digne ;
-- de le remettre aux PJ lorsqu'ils auront livré Cheng Jiao et gagné durablement sa confiance.
+S'ils insistent beaucoup pour l'obtenir avant, il peut accepter de le mettre en jeu : ils doivent alors le mériter lors d'une épreuve de jeu xiongnu.
 
 Cette scène doit créer une promesse, pas nécessairement une acquisition immédiate.
 

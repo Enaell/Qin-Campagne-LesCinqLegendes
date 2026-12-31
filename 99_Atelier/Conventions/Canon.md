@@ -29,7 +29,7 @@ Référence courte. En cas de doute sur les dates : [[🗓️ Chronologie des Ci
 - Les récits sur l'origine des quatre armes sont la légende. En vérité, les héros les ont trouvées au Refuge pendant la préquelle.
 - La préquelle a déjà été jouée une fois.
 - Fu Hao est un démon indépendant : elle ne sert ni Huò shé ni personne.
-- Les PJ ont une réelle chance de vaincre Fu Hao si sa vengeance est accomplie (Cheng Jiao mort ou livré). L'apaiser demande Cheng Jiao présent pour qu'elle lui pardonne (plus difficile s'il est mort). Sans lui, ni mort ni vivant, le combat et l'exorcisme sont extrêmement difficiles sans être impossibles : avec lui l'Exorciste pense pouvoir réussir, sans lui il peut essayer mais ignore si c'est seulement possible. Une victoire temporaire ne brise pas son sceau. (La fiche Combat_Fu_Hao, non traitée, sera revue.)
+- Les PJ ont une réelle chance de vaincre Fu Hao si sa vengeance est accomplie (Cheng Jiao mort ou livré). L'apaiser demande Cheng Jiao présent pour qu'elle lui pardonne (plus difficile s'il est mort). Sans lui, ni mort ni vivant, le combat et l'exorcisme sont extrêmement difficiles sans être impossibles : avec lui l'Exorciste pense pouvoir réussir, sans lui il peut essayer mais ignore si c'est seulement possible. Une victoire temporaire ne brise pas son sceau. L'apaiser équivaut à un exorcisme en douceur : vaincue, apaisée ou exorcisée de force, elle disparaît et laisse sa masse. Les PJ ne s'en privent qu'en la laissant, sans la battre ni l'exorciser. (La fiche Combat_Fu_Hao, non traitée, sera revue.)
 - Qiao Wen est vivant et doit le rester : lien entre Sung et le passé de l'Espionne. Il n'est pas responsable de la mort de Djarga.
 - L'acte II commence quand Chagok confie aux PJ leur nouvelle mission : pacifier la forêt, retrouver tous les responsables de la mort de Djarga pour leur appliquer la vengeance xiongnu, ramener mort ou vif celui qui est à leur tête.
 - Le camp de la Griffe Brisée est transversal (fin de l'acte I ou début de l'acte II). L'Espionne y relève le nom de Qiao Wen dans de vieux contrats cachés, premier maillon vers Sung, qui n'y est pas nommé.
@@ -47,6 +47,23 @@ Référence courte. En cas de doute sur les dates : [[🗓️ Chronologie des Ci
 - Le Brasier des Steppes est trouvé au Refuge pendant la préquelle. Après la mort de Wei Song, les premiers rois du Zhao l'offrent aux Xiongnu : pendant la campagne, le Chanyu le détient.
 - Le roi du Zhao a des héritiers officiels, mais aucun n’est de son sang, Hua Mingyue comprise : son sceau ne peut plus être transmis.
 - Commanditaire caché : Sung Cho-Kuan. Antagoniste apparent de l'Acte I : Cheng Jiao.
+- L'Alchimiste a été ajouté pour permettre de jouer la campagne à cinq. S'il est présent, il est l'héritier du Bâton aux Dix Mille Formes de Sun WuKong, et vit les harmonisations comme les autres, avec le passé de Sun WuKong.
+- Les PJ peuvent réunir toutes leurs armes au plus tard à la fin de l'acte II ; les scènes d'éveil viennent ensuite. Ils restent libres d'en manquer ou d'en refuser une : la campagne continue, avec des conséquences. On peut manquer une arme, jamais la scène d'harmonisation ([[Sceaux et fins de campagne#Armes manquées ou refusées]]). Le Brasier des Steppes, première arme rencontrée, est offert par Chagok à la signature du pacte (ou négocié avant si les PJ insistent beaucoup, par exemple par une épreuve xiongnu) ; les Ailes Écarlates sont à Quzhi, sous le palais de Cheng Jiao ; la Cape des Brumes est dans le coffre envoyé par Sung à Cheng Jiao ; Cœur-de-Montagne est dans la main de Fu Hao et se récupère après l'avoir combattue ; Sun WuKong peut donner le Bâton au camp xiongnu à la fin de l'acte II.
+- À l'acte II, la trahison de Sung n'est pas flagrante, mais de forts soupçons au moins pèsent sur la guilde.
+- Sun WuKong peut transmettre aux PJ un rituel qui brise le sceau de Cheng Jiao sans le tuer, que l'Alchimiste soit joué ou non.
+- Les échanges entre Sung Cho-Kuan et Cheng Jiao ont commencé avant l'envoi du convoi : les alchimistes de Quzhi ont fourni le poison administré au roi du Zhao. L'Alchimiste ayant relevé les anomalies avant son départ, ces échanges précèdent aussi le début de la campagne.
+- À l'acte III, l'Exorciste comprend aussi que le déséquilibre sera d'autant plus catastrophique si les sceaux sont brisés et que Huò shé arrive dans le monde avec ses démons.
+- L'acte II se découpe en quatre parties et un épilogue, avec Fu Hao après Quzhi ([[Cadrage de l'acte II]]).
+- Sung a deux plans de secours contre Cheng Jiao : les assassins du convoi, qui frappent si les PJ échouent à le tuer, et l'invitation du coffre, qui reste une piste pour l'acte III.
+- Cheng Jiao sait que Shen Tai, fondateur de Quzhi, est son ancêtre et repose sous le palais ; il ignore qu'il fut l'un des cinq et que sa vie est un sceau.
+- Les échanges de Sung avec Cheng Jiao passent par Qiao Wen, que le prince prend pour un courtier à son compte, et par d'autres intermédiaires : capturé, il ne peut désigner qu'eux et la guilde.
+- Cheng Jiao sait que des hauts placés de la guilde ont commandé le poison et soupçonne fortement que la maladie du roi y est liée : c'est aussi pour cela qu'il le fournit. Aucun document ne mentionne ce but. Ces relations expliquent qu'il accepte comme légitimes le convoi de cadeaux et l'invitation.
+- Le jeune dragon sous le palais est né de l'ambition de Cheng Jiao ; il somnole tant qu'on ne le dérange pas et se dissipe quand le sceau se brise.
+- La fillette enlevée de l'acte II est Xiao Mei ; le mendiant qui la cherche est un vieux voisin qui veillait sur elle.
+- Le pacte entre le Zhao et les Xiongnu est signé à l'épilogue de l'acte II, une fois les responsables remis.
+- L'acte II ne donne que la trace de Qiao Wen, vers les haras ; les PJ le trouvent à l'acte III.
+- *La chute des cinq légendes* existe à Quzhi en deux exemplaires : incomplet à la bibliothèque de la ville, complet dans les archives du palais.
+- Le premier jet de l'acte III ([[Acte III - Les héritiers du Serpent]]) ne fait pas canon : en cas de conflit, les décisions consignées ici et dans la campagne priment.
 
 ## Variantes assumées
 

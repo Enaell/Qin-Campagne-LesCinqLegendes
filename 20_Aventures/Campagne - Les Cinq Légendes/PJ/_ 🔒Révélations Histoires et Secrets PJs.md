@@ -181,6 +181,8 @@ L’Exorciste est donc probablement le PJ que [[👑Sung Cho-Kuan]] manipule de 
 
 Lorsqu’il découvrira la véritable nature des sceaux, il pourra également être le premier à comprendre que toutes les victoires du groupe ont peut-être contribué à quelque chose de beaucoup plus grave.
 
+À l’acte III, il doit aussi comprendre que le déséquilibre sera d’autant plus catastrophique si les sceaux sont brisés et que Huò shé arrive dans le monde avec ses démons.
+
 ---
 
 ## [[👤 Archer]] — vérités et secrets
@@ -231,6 +233,8 @@ La maladie du roi a deux causes qui se renforcent mutuellement.
 D’une part, [[🐍Huò shé]] exerce une influence croissante sur le descendant de [[🏹Wei Song]], affaiblissant le sceau et aggravant son état.
 
 D’autre part, dans cette version de la campagne, **[[👑Sung Cho-Kuan]] fait administrer au roi un poison lent**, destiné à accélérer sa mort tout en donnant l’apparence d’une aggravation naturelle de sa santé.
+
+Ce poison vient des alchimistes de [[🏰Quzhi]]. Les échanges entre Sung et [[👑Cheng Jiao]] ont commencé bien avant l’envoi du convoi de cadeaux ; comme l’Alchimiste a relevé les anomalies avant son départ, ils précèdent aussi le début de la campagne.
 
 Le poison est volontairement conçu pour être difficile à identifier : doses faibles, administration irrégulière et mélange avec les véritables remèdes du roi.
 

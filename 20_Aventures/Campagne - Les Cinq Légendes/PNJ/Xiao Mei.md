@@ -3,7 +3,7 @@ aliases: [Xiao Mei]
 type: pnj
 importance: mineur
 faction: []
-actes: [Acte I]
+actes: [Acte I, Acte II]
 statut: relu
 public: mj
 aventure: cinq-legendes
@@ -44,6 +44,11 @@ La scène permet :
 - de donner aux PJ une raison personnelle d'intervenir ;
 - d'introduire les disparitions avant le surnaturel ;
 - de permettre aux PJ de remarquer un signe distinctif sur un brigand qu'ils reverront plus tard parmi leur escorte.
+
+## 📖 Rôle dans l'Acte II
+Les brigands, revenus se venger après le départ des PJ, l'enlèvent avec d'autres filles du village. Elle est retenue à [[🏰Quzhi]] par Lao Li, un marchand d'esclaves, et les PJ peuvent la délivrer.
+
+Un vieux voisin qui veillait sur elle l'a suivie et mendie en ville en la cherchant. Il ne se doute pas que le chat Fripouille, qui l'accompagne, la rejoint chaque nuit avec un peu de nourriture.
 
 ## 🧭 Interprétation MJ proposée
 > [!note] Proposition d'interprétation
