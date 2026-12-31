@@ -15,7 +15,8 @@ Des générations après la [[_Accueil - Préquelle - La libération de Sun WuKo
 | Partie | Contenu | État |
 |---|---|---|
 | [[_Acte 1 - L'Escorte de la princesse\|Acte I — L’Escorte de la princesse]] | [[00_Ouverture - Audience de Jinyan\|Ouverture]] · [[01 - De Jinyan à la forêt maudite\|Scénario 1]] · [[02 - L'avant-poste et les Faucons du Désert\|Scénario 2]] | écrit |
-| [[Synopsis_Global\|Acte II — Quzhi et Fu Hao]] | capture de Cheng Jiao, affrontement avec Fu Hao | brouillon Word dans `Acte_2`, à retravailler |
+| [[Synopsis_Global\|Acte II — Quzhi et Fu Hao]] | capture de Cheng Jiao, affrontement avec Fu Hao | brouillon Word dans `Acte_2`, à retravailler : [[Cadrage de l'acte II\|cadrage]] |
+| [[Acte III - Les héritiers du Serpent\|Acte III — Les héritiers du Serpent]] | premier jet complet en cinq parties | à retravailler |
 | [[Complot_Capitale_Zhao\|Acte III — Complot dans la capitale]] | enquête au Zhao | à écrire |
 | [[Combat_Final_Huo_She\|Acte III — Combat final]] | affrontement avec Huò shé ou Sun WuKong | à écrire |
 | Transversal, actes I et II | [[Mission - Le camp de la Griffe Brisée]] · [[Mission - Le Mausolée de Fu Hao]] · [[Combat_Fu_Hao\|Rencontre avec Fu Hao]] | combat à revoir |

@@ -41,7 +41,7 @@ Il faut qu'au moins **quatre** soient brisées pour qu'il s'incarne ; avec quatr
 |---|---|---|
 | [[🐒Sun WuKong]] | lui-même | brisée volontairement, pour l'affronter de nouveau |
 | [[☄️Fu Hao]] | elle-même, devenue [[☄️Fu Hao — Démone\|jiang shi]] | cède si elle est détruite ou exorcisée |
-| [[🦋Shen Tai]] | [[👑Cheng Jiao]] | cède à sa mort |
+| [[🦋Shen Tai]] | [[👑Cheng Jiao]] | cède à sa mort, ou par un rituel que peut transmettre Sun WuKong |
 | [[🏹Wei Song]] | le roi [[👑Zhao Daoxiangwang]] | affaiblie par sa maladie et un poison |
 | [[🍶Sima Zian]] | [[👑Sung Cho-Kuan]] | cède par sa mort ou par le rituel |
 

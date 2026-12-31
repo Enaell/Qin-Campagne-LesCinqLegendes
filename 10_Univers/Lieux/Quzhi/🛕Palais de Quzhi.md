@@ -24,6 +24,8 @@ Objectif de l'enquête menée à Quzhi : atteindre le prince et les archives de 
 > Le corps de [[🦋Shen Tai]] est enterré dans une chambre mortuaire au plus profond du palais. Seuls ses descendants connaissent son emplacement et le moyen de déjouer les pièges qui la protègent.
 > 
 > Les [[🔱Ailes Ecarlates|Ailes Écarlates]] sont elles aussi dissimulées au cœur du palais, dans une chambre secrète protégée par des mécanismes.
+> 
+> Sous le tombeau somnole un jeune dragon, né de l'ambition de Cheng Jiao : il se dissipe quand le sceau du prince se brise.
 
 ## ⚠️ Points à trancher
 

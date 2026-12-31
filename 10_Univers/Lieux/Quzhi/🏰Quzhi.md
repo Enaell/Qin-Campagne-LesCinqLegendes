@@ -33,5 +33,6 @@ Destination des PJ à la fin de l'[[_Acte 1 - L'Escorte de la princesse|Acte I]]
 ## 🔒 Secrets
 
 > [!danger] 🔒 MJ uniquement
-> - Les archives de la lignée de Cheng Jiao conservent une copie de *La chute des cinq légendes*, qui nomme Fu Hao et [[🦋Shen Tai]].
+> - Les archives de la lignée de Cheng Jiao conservent l'exemplaire complet de *La chute des cinq légendes*, qui nomme Fu Hao et [[🦋Shen Tai]] ; celui de la bibliothèque de la ville est incomplet.
 > - La dépouille de Shen Tai repose sous le [[🛕Palais de Quzhi]].
+> - Les alchimistes de la cité ont fourni à [[👑Sung Cho-Kuan]] le poison administré au roi du Zhao.

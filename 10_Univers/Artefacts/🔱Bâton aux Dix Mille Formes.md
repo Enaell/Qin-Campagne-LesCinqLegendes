@@ -18,7 +18,7 @@ Le **Bâton aux Dix Mille Formes** est une arme divine capable de changer de tai
 ### 📍 Localisation
 
  Reposant jadis au fond des mers, dans le palais du Roi Dragon de l’Est, scellé sous d’immenses chaînes d’orichalque et gardé par des armées d’esprits marins, il accompagne désormais [[🐒Sun WuKong]] qui ne le quitte plus.  
-Pour obtenir l’arme, et uniquement dans le cas où ils seraient cinq, [[🐒Sun WuKong]] leur donnera au moment opportun et contre la réponse à une énigme ou leur victoire à un jeu proposé par le Singe malicieux.
+Pour obtenir l’arme, et uniquement dans le cas où ils seraient cinq, [[🐒Sun WuKong]] leur donnera au moment opportun et contre la réponse à une énigme ou leur victoire à un jeu proposé par le Singe malicieux. Le cinquième porteur est alors [[👤 Alchimiste]], héritier du bâton. Sun WuKong peut le lui donner au camp des Xiongnu, à la fin de l'acte II.
 
 > [!danger] 🔒 MJ uniquement
 > Au temps de la préquelle, le bâton repose au Refuge, où les textes le nomment le **Pilier céleste**, et les héros l'en sortent. Le palais du Roi Dragon appartient à la légende.

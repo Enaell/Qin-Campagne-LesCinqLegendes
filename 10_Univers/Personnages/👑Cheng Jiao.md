@@ -62,11 +62,15 @@ Son avidité et sa soif de pouvoir lui valent des ennemis jurés : les PJ, les X
 > [!danger] 🔒 MJ uniquement
 >Cheng Jiao est manipulé à plusieurs niveaux : Sung Cho-Kuan attise ses ambitions tandis que Huò shé exploite directement son obsession, sa colère et sa peur.
 >
->Sa mort brise son sceau. Elle est très probable, mais pas écrite d’avance : voir [[Sceaux et fins de campagne]].
+>Sa mort brise son sceau. Elle est très probable, mais pas écrite d’avance : [[🐒Sun WuKong]] peut aussi transmettre aux PJ un rituel qui brise le sceau sans le tuer. Voir [[Sceaux et fins de campagne]].
 >
 >S’il meurt, sa défaite doit marquer une victoire amère : les PJ découvrent qu’en le tuant, ils ont contribué à affaiblir le sceau de Huò shé.
 >
 >Il est persuadé que l'idée de retourner les Xiongnu contre le Zhao vient de lui. En réalité, Huò shé attise sa paranoïa par son sceau, et Sung lui a fait parvenir par [[👤Qiao Wen]] les informations sur le convoi et le mariage entre la princesse du Zhao et l'héritier xiongnu. Il ignore que Qiao Wen travaille pour Sung.
+>
+>Des échanges avec Sung ont commencé bien avant l'envoi du convoi de cadeaux : les alchimistes de Quzhi ont fourni le poison administré au roi du Zhao. Il sait que des hauts placés de la guilde l'ont commandé et soupçonne fortement que la maladie du roi y est liée : c'est aussi pour cela qu'il le fournit, même si aucun document ne mentionne ce but. Ces relations lui font accepter comme légitimes le convoi de cadeaux et l'invitation. Les échanges passent par Qiao Wen, que le prince prend pour un courtier à son compte, et par d'autres intermédiaires : capturé, il ne peut désigner qu'eux et la guilde.
+>
+>Il sait que Shen Tai, fondateur de Quzhi, est son ancêtre et repose sous le palais, mais il ignore qu'il fut l'un des cinq héros et que sa propre vie est un sceau.
 
 ## 🧭 Interprétation MJ proposée
 

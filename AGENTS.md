@@ -7,6 +7,7 @@ Vault Obsidian d'une campagne du jeu de rôle **Qin** : règles adaptées, lore,
 | Pour | Lire |
 |---|---|
 | Savoir où en est le travail et ce qui vient ensuite | `99_Atelier/Feuille de route.md` (à mettre à jour après chaque étape) |
+| Écrire l'acte II de la campagne | `20_Aventures/Campagne - Les Cinq Légendes/Scénario/Acte_2/Cadrage de l'acte II.md`, qui dit quoi lire ensuite |
 | Nommer un fichier, poser un lien | `99_Atelier/Conventions/Nommage et liens.md` |
 | Mettre en forme une note | `99_Atelier/Conventions/Charte éditoriale.md` |
 | Écrire un scénario, une description, un PNJ | `99_Atelier/Conventions/Charte d'écriture.md` |
@@ -52,6 +53,22 @@ Pour le reste, chercher par nom de fichier : il est identique au nom affiché da
 2. Les règles maison du vault.
 3. Le canon de la campagne.
 4. Le livre de base (p. ex. pour ce que le vault ne modifie pas).
+
+## Travailler avec l'auteur
+
+- **Répondre en français, en le tutoyant.**
+- **Contester une idée** quand quelque chose de plus pertinent apparaît, et dire pourquoi.
+- **Les décisions prises avec lui priment** sur les brouillons et les premiers jets.
+- **Passer les notes modifiées en `a-relire`** : l'auteur relit, puis commite lui-même.
+- **Finir en proposant l'étape suivante**, sous forme de question.
+
+Choix déjà faits :
+
+- [[Combat_Fu_Hao]] et les statistiques qui s'y rattachent seront refaits : ne pas les mettre à jour sans demande.
+- [[👤 Exorciste]] recevra plus tard une refonte, avec des règles propres.
+- Pas de règles de création de Yao ni de personnage à ajouter.
+- Les PNJ ne reçoivent que des Dons et des Faiblesses qui existent, les créatures que des pouvoirs qui existent.
+- Les joueurs n'ouvrent jamais le vault : un lien vers une note de MJ dans une note pour les joueurs ne pose pas de problème.
 
 ## Toujours
 
