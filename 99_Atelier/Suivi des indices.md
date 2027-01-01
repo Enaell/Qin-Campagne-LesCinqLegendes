@@ -24,7 +24,7 @@ Ce que chaque PJ découvre au fil des trois actes, et les indices à semer dans 
 | **I-II** · Camp de la Griffe | — | ✅ le nom de Qiao Wen | — | — | — |
 | **I-II** · Mausolée | — | ✳ une trace de Shen Tai et de la Montagne du Tambour | ✅ la nature de Fu Hao | ✳ le rôle de Wei Song sur les fresques | — |
 | **II** · Route et ville de Quzhi | 📝 au pont, un officier le reconnaît et attend un convoi | 📝 la trace de Qiao Wen, vers les haras | 📝 le prince semble malade ou maudit | ✳ des marchands de chevaux connus jadis | ✳ des ingrédients déjà vus dans les remèdes du roi |
-| **II** · Palais de Cheng Jiao | 📝 le coffre : de forts soupçons sur la guilde | 📝 les Ailes Écarlates | 📝 le Qi perturbé sous le palais | ✳ le sceau commercial des chevaux de Sung sur le convoi | 📝 le poison du roi, venu des alchimistes de Quzhi |
+| **II** · Palais de Cheng Jiao | 📝 le coffre : de forts soupçons sur la guilde ; l'intendant, ancien témoin contre Han Ru | 📝 les Ailes Écarlates | 📝 le Qi perturbé sous le palais | ✳ le sceau commercial des chevaux de Sung sur le convoi | 📝 le poison du roi, venu des alchimistes de Quzhi |
 | **II** · Retour au camp | — | — | 📝 le rituel de Wukong | 📝 l'arc, à la signature du pacte | 📝 le bâton |
 | **III** · Route | 📝 « le véritable maître du Zhao » | 📝 même révélation | 📝 une volonté derrière les démons | 📝 même révélation, sur son ancien employeur | 📝 même révélation |
 | **III** · Harmonisations | 📝 le héros de son arme | 📝 le héros de son arme | 📝 le héros de son arme | 📝 le héros de son arme | 📝 le passé de Sun WuKong |
@@ -39,7 +39,7 @@ Ce que chaque PJ découvre au fil des trois actes, et les indices à semer dans 
 
 - **Ce qu'il cherche :** savoir qui a détruit son mentor, et jusqu'où la guilde tient le Zhao.
 - ✳ **Aboutissement :** la preuve du faux dossier permet de réhabiliter Han Ru. Sa Loyauté du Chien est mise à l'épreuve si servir le Zhao oblige à agir contre ceux qui parlent en son nom.
-- **Manque :** Han Ru n'apparaît dans aucun scénario écrit, ni dans le brouillon de l'acte II, ni dans le premier jet de l'acte III.
+- **Manque :** Han Ru n'apparaît dans aucun scénario écrit, ni dans le brouillon de l'acte II, ni dans le premier jet de l'acte III. À l'acte II, l'intendant de la guilde fera le lien ([[Cadrage de l'acte II]]).
 
 ## 👤 Espionne — la piste de la Griffe Brisée
 

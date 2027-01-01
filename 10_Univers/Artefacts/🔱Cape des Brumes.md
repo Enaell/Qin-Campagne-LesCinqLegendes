@@ -20,7 +20,11 @@ Envoyée dans un coffre, comme cadeau en gage de bonne foi, par **Sung Cho-Kuan*
 
 Sung ignore qu'il descend de Sima Zian et que la cape vient de son ancêtre. Entrée en sa possession, elle est à ses yeux un objet de très grande valeur, propre à convaincre le prince de sa bonne foi.
 
-Le convoi transportant la cape devra être intercepté. Si les PJs ne s’intéressent pas à cette affaire, elle sera dérobée par **Sun WuKong**, qui leur remettra plus tard au camp des **Xiongnu**.
+Les PJ ont trois occasions de la récupérer :
+
+1. en interceptant le convoi avant Quzhi, ce qui n'a rien d'obligatoire ;
+2. dans le coffre, monté dans les appartements du prince ;
+3. en dernier recours, s'ils se désintéressent de l'affaire, [[🐒Sun WuKong]] la dérobe et la leur remet plus tard au camp des **Xiongnu**.
 
 ---
 ### 👁️ Description physique

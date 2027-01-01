@@ -1,6 +1,6 @@
 ---
 type: pnj
-statut: relu
+statut: pret
 public: mj
 aventure: cinq-legendes
 ---
@@ -14,6 +14,7 @@ Chef opérationnel du [[Clan de la griffe brisée|Clan de la Griffe Brisée]], i
 
 ## 🎭 Situation
 
+- **Nom :** Ma Kui
 - **Origine :** région frontalière Zhao–Qin
 - **Fonction :** chef brigand
 - **Faction :** [[Clan de la griffe brisée|Clan de la Griffe Brisée]]
@@ -61,7 +62,3 @@ Pas de rôle fixé.
 ## 🧭 Interprétation MJ proposée
 
 Éviter le brigand caricatural : le jouer comme un homme qui sait choisir ses combats et qui comprend que sa réputation est une arme aussi importante que sa guillotine volante.
-
-## ⚠️ Points à trancher
-
-Déterminer son nom propre.

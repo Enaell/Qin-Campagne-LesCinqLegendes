@@ -1,18 +1,19 @@
 ---
 type: convention
-statut: a-relire
+statut: actif
 public: mj
 ---
 # Points à trancher
 
-*Relevé du 31 décembre 2026.* Toutes les notes où une décision ou une écriture reste ouverte, classées par moment où elle sera utile. Le détail reste dans chaque note : une fois un point réglé, le retirer de sa note et d'ici ; tout nouveau point s'ajoute aux deux.
+*Relevé du 1er janvier 2027.* Toutes les notes où une décision ou une écriture reste ouverte, classées par moment où elle sera utile. Le détail reste dans chaque note : une fois un point réglé, le retirer de sa note et d'ici ; tout nouveau point s'ajoute aux deux.
 
 ## Avant ou pendant l'acte 2
 
 | Note | Ce qui reste ouvert |
 |---|---|
 | [[Synopsis_Global]] | Rôle de Daji ; rituel de Sung pour briser son sceau ; qui sait que les héritiers du roi ne sont pas de son sang ; documents et invitation du coffre à adapter ; anciennes pistes ni confirmées ni écartées ; termes du brouillon de l'acte 2 à aligner ; détail des actes II et III à écrire. |
-| [[Cadrage de l'acte II]] | Ce que Cheng Jiao, pris vivant, livre de ses soupçons ; nom porté ou non par l'invitation du coffre. |
+| [[Cadrage de l'acte II]] | Ce que Cheng Jiao, pris vivant, livre de ses soupçons ; nom porté ou non par l'invitation du coffre ; nom de l'intendant de la guilde. |
+| [[01 - La traque]] | Distances et durées jusqu'à la vallée de la Griffe et au pont ; durée du détour par le mausolée. |
 | [[Suivi des indices]] | Propositions à valider dans les fils des cinq PJ. |
 | [[Sceaux et fins de campagne]] | Rituel de Wukong pour le sceau de Cheng Jiao ; bâton donné avec ou sans condition ; pouvoir amoindri et prix de Sun WuKong pour une arme manquée. |
 | [[🛕Palais de Quzhi]] | Plan, garde et pièges de la chambre mortuaire. |
@@ -26,8 +27,7 @@ public: mj
 
 | Note | Ce qui reste ouvert |
 |---|---|
-| [[Chef de la Griffe Brisée]] | Son nom. Même point dans [[Clan de la griffe brisée]], [[Mission - Le camp de la Griffe Brisée]] et [[Canon]]. |
-| [[Camp de la Griffe Brisée]] | Nom du chef ; distance jusqu'à l'avant-poste et dimensions de la vallée. |
+| [[Camp de la Griffe Brisée]] | Distance jusqu'à l'avant-poste et dimensions de la vallée. |
 | [[Camp des Faucons du Désert]] | Dimensions de la cuvette et nombre de guerriers. |
 | [[Guerrier xiongnu]] | Créer ou non une variante « cavalier-archer », si le besoin se présente. |
 | [[Xiao Mei]] | Sort de sa mère, à relier ou non à Fu Hao. |

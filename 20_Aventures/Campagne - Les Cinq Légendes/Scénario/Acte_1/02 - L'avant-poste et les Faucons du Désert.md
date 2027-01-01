@@ -49,7 +49,7 @@ Le scénario, et avec lui l'acte I, se termine lorsque Chagok maintient l'allian
 - empêcher que le massacre ne déclenche une guerre entre les [[🏯Xiongnu]] et le Zhao ;
 - préserver autant que possible les termes négociés à [[Jinyan]] ;
 - accepter, refuser ou aménager les nouvelles exigences du Chanyu ;
-- obtenir une raison claire et légitime de se rendre à [[🏰Quzhi|Quzhi]].
+- obtenir une raison claire et légitime de se rendre à [[🏰Quzhi|Quzhi]] (ici ou, à défaut, au camp de la Griffe Brisée).
 
 ### Objectifs de campagne
 
@@ -1294,6 +1294,8 @@ Chagok charge les PJ de retrouver tous les responsables de la mort de son fils e
 - [[Wan Yei]] ;
 - [[Mok Shi Min]].
 
+Tant que ni la lettre ni un aveu ne désignent Cheng Jiao, personne ici ne sait qu'il a donné l'ordre : Chagok réclame celui qui a tout ordonné, sans pouvoir le nommer.
+
 Il considère Cheng Jiao comme la cible principale dès que la lettre est authentifiée. 
 Son exigence porte sur toutes les personnes ayant prononcé, exécuté ou transmis l'ordre de la mort de son fils. Même si le chef de la Griffe Brisée est désigné coupable et abattu, dès que la culpabilité de Cheng Jiao est connue, alors sa mort ou capture devient non négociable.
 Il ne considère pas Mok Shi Min ou Wan Yei comme responsable direct de la mort de son fils ni de ses hommes, mais seulement de la tentative de meurtre de la princesse du Zhao.
@@ -1313,7 +1315,7 @@ Chagok ne déclenche pas automatiquement un combat dans la yourte. Il peut :
 - donner un délai avant de décider d'une guerre ;
 - exiger une preuve supplémentaire ;
 - placer les PJ sous la garantie personnelle de Sargaï ;
-- autoriser une mission vers Quzhi avant de reprendre les négociations.
+- autoriser une mission pour remonter jusqu'au commanditaire (à Quzhi, si son nom est connu) avant de reprendre les négociations.
 
 La diplomatie doit produire des conséquences et des obligations, pas un échec instantané de la campagne.
 
@@ -1382,7 +1384,7 @@ Si les PJ ont déjà rencontré Fu Hao, la chamane les aide à interpréter ce q
 
 ### Sargaï ouvre la route de Quzhi
 
-Sargaï rejoint les PJ lorsqu'il en a la possibilité. S'ils évoquent Cheng Jiao ou [[🏰Quzhi|Quzhi]], il leur indique une auberge tenue par des Xiongnu : **L'Hospitalité des Steppes**.
+Sargaï, encore blessé, ne prend pas part à l'escorte au début de l'acte II ; il rejoint les PJ lorsqu'il en a la possibilité. S'ils évoquent Cheng Jiao ou [[🏰Quzhi|Quzhi]], il leur indique une auberge tenue par des Xiongnu : **L'Hospitalité des Steppes**.
 
 Ses occupants pourront :
 
@@ -1435,13 +1437,13 @@ Ses occupants pourront :
 
 - alliance Zhao–Xiongnu préservée ou temporairement suspendue plutôt que brisée ;
 - confiance de Sargaï ;
-- mandat de Chagok contre Cheng Jiao ;
+- mandat de Chagok contre le commanditaire, Cheng Jiao si son nom est connu ;
 - contacts xiongnu à Quzhi ;
 - possibilité de négocier une solution autre qu'un otage princier.
 
 ## Récompenses narratives
 
-- preuve du complot de Cheng Jiao ;
+- preuve du complot de Cheng Jiao, si le camp a été fouillé ;
 - connaissance de l'histoire de Fu Hao ;
 - première compréhension du rôle des Cinq Légendes ;
 - découverte du passage souterrain et du mausolée ;
@@ -1465,14 +1467,14 @@ Le butin et les récompenses mécaniques doivent rester secondaires par rapport 
 - Djarga est mort et Sargaï est devenu l'héritier de Chagok ;
 - Sargaï a rejoint son peuple ou son sort est connu ;
 - les PJ savent que l'embuscade a été organisée pour provoquer une guerre ;
-- Cheng Jiao constitue la piste politique principale ;
+- Cheng Jiao est la piste politique principale si la lettre a été trouvée ; sinon, la piste passe par le camp de la Griffe Brisée ;
 - Hua Mingyue doit désormais épouser Sargaï si l'alliance est maintenue ;
 - le départ d'un fils de Chagok pour Jinyan est abandonné ou renégocié ;
 - les PJ doivent retrouver tous les responsables de la mort de Djarga, leur appliquer la vengeance xiongnu et ramener leur chef mort ou vif ;
 - la forêt doit être pacifiée ;
 - Fu Hao ne peut pas être réduite à un simple adversaire errant ;
-- les PJ disposent d'un contact à L'Hospitalité des Steppes ;
-- Quzhi devient leur destination logique.
+- les PJ disposent d'un contact à L'Hospitalité des Steppes, si Cheng Jiao ou Quzhi ont été évoqués ;
+- Quzhi devient leur destination logique, dès que le nom de Cheng Jiao est connu.
 
 ## ✅ Issue favorable
 
@@ -1507,18 +1509,16 @@ Si le camp de la Griffe Brisée n'a pas été visité, ou si son chef a échapp�
 
 Les PJ étaient partis pour escorter une princesse et conclure un mariage. Ils quittent les steppes avec :
 
-- un prince du Qin à retrouver ;
+- un commanditaire à retrouver : un prince du Qin, s'ils connaissent déjà son nom ;
 - les responsables d'un massacre à livrer ;
 - une alliance au bord de la rupture ;
 - une forêt à libérer ;
 - deux armes légendaires désormais identifiées ;
 - et les premiers fragments d'une histoire beaucoup plus ancienne que le conflit entre Qin et Zhao.
 
-La piste principale conduit à :
+La piste principale conduit à [[🏰Quzhi]] si la lettre est connue ; sinon, d'abord au [[Mission - Le camp de la Griffe Brisée|camp de la Griffe Brisée]].
 
-[[🏰Quzhi]]
-
-Le contact recommandé est : **L'Hospitalité des Steppes**.
+Le contact recommandé à Quzhi est : **L'Hospitalité des Steppes**.
 
 La confrontation avec la puissance de la forêt peut être préparée dans :
 

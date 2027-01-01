@@ -5,7 +5,7 @@ public: mj
 ---
 # Feuille de route
 
-*Mise à jour : 31 décembre 2026.* Plan de travail du vault. Les étapes peuvent être modifiées, ajoutées ou déplacées : cocher ce qui est fait et dater la mise à jour.
+*Mise à jour : 1er janvier 2027.* Plan de travail du vault. Les étapes peuvent être modifiées, ajoutées ou déplacées : cocher ce qui est fait et dater la mise à jour.
 
 ## Fait
 
@@ -35,7 +35,9 @@ L'ordre suit la règle retenue : finir l'harmonisation, puis travailler les scé
 
 - [x] Relire le brouillon (`Acte_II - brouillon.docx`), le découper et lister les questions à trancher ([[Cadrage de l'acte II]], 31 décembre).
 - [x] Trancher les huit premiers points du cadrage (31 décembre) ; deux détails restent à fixer en écrivant.
+- [x] Trancher les questions ouvertes de la traque (1er janvier).
 - [ ] Rédiger partie par partie : la traque, la cité rebelle, le palais, la vengeance, l'épilogue, en alignant le brouillon sur les décisions.
+  - [ ] [[01 - La traque]] : départ et embranchement écrits, quatre scènes restent.
 - [ ] Créer les fiches, statistiques et énigmes qui manquent (liste dans le cadrage).
 
 ### 3. Missions transversales

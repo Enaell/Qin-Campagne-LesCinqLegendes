@@ -1,6 +1,6 @@
 ---
 type: accueil
-statut: relu
+statut: a-relire
 public: mj
 aventure: cinq-legendes
 ---
@@ -15,7 +15,7 @@ Des générations après la [[_Accueil - Préquelle - La libération de Sun WuKo
 | Partie | Contenu | État |
 |---|---|---|
 | [[_Acte 1 - L'Escorte de la princesse\|Acte I — L’Escorte de la princesse]] | [[00_Ouverture - Audience de Jinyan\|Ouverture]] · [[01 - De Jinyan à la forêt maudite\|Scénario 1]] · [[02 - L'avant-poste et les Faucons du Désert\|Scénario 2]] | écrit |
-| [[Synopsis_Global\|Acte II — Quzhi et Fu Hao]] | capture de Cheng Jiao, affrontement avec Fu Hao | brouillon Word dans `Acte_2`, à retravailler : [[Cadrage de l'acte II\|cadrage]] |
+| [[Synopsis_Global\|Acte II — Quzhi et Fu Hao]] | capture de Cheng Jiao, affrontement avec Fu Hao | brouillon Word dans `Acte_2`, à retravailler : [[Cadrage de l'acte II\|cadrage]] · en cours : [[01 - La traque\|La traque]] |
 | [[Acte III - Les héritiers du Serpent\|Acte III — Les héritiers du Serpent]] | premier jet complet en cinq parties | à retravailler |
 | [[Complot_Capitale_Zhao\|Acte III — Complot dans la capitale]] | enquête au Zhao | à écrire |
 | [[Combat_Final_Huo_She\|Acte III — Combat final]] | affrontement avec Huò shé ou Sun WuKong | à écrire |

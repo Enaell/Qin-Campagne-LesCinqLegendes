@@ -30,8 +30,10 @@ L'acte II commence quand Chagok confie aux PJ leur nouvelle mission : pacifier l
 
 Si les PJ sont venus avant l'audience sans mettre la main sur le chef ou sur tous les siens, la mission de Chagok les ramène sur leurs traces.
 
+Après l'audience, l'escorte compte une vingtaine d'archers montés, menés par Qadak, un officier que désigne [[🎭Sargaï]], encore blessé. Ils combattent à la manière des steppes, par harcèlement et replis, pour faire diversion sans risquer de pertes. Le camp réglé, le gros de la troupe rentre avec les prisonniers et le nom du commanditaire.
+
 > [!note] Proposition d'interprétation
-> Après l'audience, la bande sait que l'opération a échoué. Le chef, s'il vit, double ses guetteurs et prépare son départ : les chevaux restent sellés et des documents commencent à brûler, mais il garde la lettre, seule assurance contre un commanditaire qui voudrait se débarrasser de lui. Les PJ peuvent venir avec [[🎭Sargaï]] et une poignée de cavaliers. L'assaut devient alors possible, au risque que les Xiongnu tuent tout le monde avant qu'on ait pu interroger qui que ce soit.
+> Après l'audience, la bande sait que l'opération a échoué. Le chef, s'il vit, double ses guetteurs et prépare son départ : les chevaux restent sellés et des documents commencent à brûler, mais il garde la lettre, seule assurance contre un commanditaire qui voudrait se débarrasser de lui.
 
 ---
 
@@ -49,7 +51,7 @@ Cette situation est celle de la nuit passée à l'avant-poste, avant l'audience.
 Le groupe de la Griffe Brisée impliqué dans l'opération compte près d'une centaine d'hommes au total. Ils ne sont jamais tous rassemblés au même endroit :
 
 - dix ont participé au premier assaut contre le fort ;
-- une trentaine accompagne le chef pendant l'ultimatum ;
+- une trentaine accompagne le chef, [[Chef de la Griffe Brisée|Ma Kui]], pendant l'ultimatum ;
 - plusieurs petits groupes surveillent les routes vers la forêt et les steppes ;
 - quarante à soixante hommes restent généralement dans le camp de la vallée ;
 - jusqu'à cinquante combattants peuvent être rassemblés pour l'assaut de l'aube.
@@ -181,7 +183,7 @@ Le clan perd sa coordination. Wan Yei ou un lieutenant survivant peut reprendre 
 
 ### ...capturent le chef
 
-Il connaît le nom de Cheng Jiao, l'implication de Mok Shi Min et l'homme de confiance qui a apporté l'argent. Il tente d'échanger son témoignage contre sa vie, tout en minimisant sa responsabilité dans le massacre.
+Il connaît le nom de Cheng Jiao, l'implication de Mok Shi Min et l'homme de confiance qui a apporté l'argent. Il tente d'échanger son témoignage contre sa vie, tout en minimisant sa responsabilité dans le massacre. Il ne livre rien sans avoir la vie sauve, que Chagok refusera : les PJ devront mentir, désobéir ou se passer de son témoignage.
 
 ### ...ne peuvent pas atteindre la tente
 
@@ -246,8 +248,3 @@ Le nom ne doit pas dépendre d'un seul jet : si le chef s'enfuit, il emporte le 
 > - Qiao Wen avait soufflé à l'entourage de Cheng Jiao qu'une certaine bande faisait ce genre de travail. Cheng Jiao l'a contactée par ses propres hommes : au camp, personne ne sait que Qiao Wen y est pour quelque chose, et il n'est pas tenu pour responsable de la mort de Djarga.
 > - Ni la lettre, ni les comptes, ni les vieux contrats ne nomment [[👑Sung Cho-Kuan]] ou sa guilde. Personne ici ne le croit lié à l'affaire.
 > - La suite de la chaîne est détaillée dans [[_ 🔒Révélations Histoires et Secrets PJs]].
-
-## ⚠️ Points à trancher
-
-> [!question]
-> - Identité du [[Chef de la Griffe Brisée]].

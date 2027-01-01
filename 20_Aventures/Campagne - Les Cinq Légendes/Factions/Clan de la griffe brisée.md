@@ -1,6 +1,6 @@
 ---
 type: faction
-statut: relu
+statut: pret
 public: mj
 aventure: cinq-legendes
 ---
@@ -20,7 +20,7 @@ Aujourd’hui encore, la Griffe Brisée travaille ponctuellement pour les mêmes
 
 ## 👑 Direction
 
-**Chef actuel de la Griffe Brisée** — identité à définir.
+**Chef actuel de la Griffe Brisée** — [[Chef de la Griffe Brisée|Ma Kui]].
 
 Le clan n’est pas dirigé par une grande figure politique connue. Son chef actuel commande principalement les bandes opérant autour de [[Yanshan]], de la [[Forêt maudite de Fu Hao]] et du [[Camp de la Griffe Brisée]].
 
