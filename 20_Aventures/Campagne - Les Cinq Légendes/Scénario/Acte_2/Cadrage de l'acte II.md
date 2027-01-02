@@ -193,7 +193,7 @@ Le monde avance sans les PJ. Noter la nuit où le camp tombe : c'est le jour 0, 
 
 - **Camp à l'acte I :** chevauchée vers les Faucons (jour 1), audience (jour 2), départ à l'aube et retour au fortin (jour 3), route du pont (jours 4 et 5).
 - **Forêt :** deux jours de route, un sous les tertres, un pour se remettre. Un groupe qui repart sans se reposer gagne un jour.
-- Ces durées suivent [[01 - La traque]], encore à valider.
+- Ces durées suivent [[01 - La traque]].
 
 | Lieu | Le camp est tombé, coupables inconnus | Le fuyard a parlé, les PJ sont décrits |
 |---|---|---|

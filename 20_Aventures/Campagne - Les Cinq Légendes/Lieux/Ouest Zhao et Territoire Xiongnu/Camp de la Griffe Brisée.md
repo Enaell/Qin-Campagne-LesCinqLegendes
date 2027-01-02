@@ -22,7 +22,7 @@ Le lieu permet aux brigands de surveiller les routes entre [[Yanshan]], l'[[Avan
 ## 🧭 Situation
 
 - **Type :** camp militaire clandestin.
-- **Emplacement :** petite vallée encaissée entre deux collines, dont les feux se voient depuis l'[[Avant-poste abandonné]] quand les brigands ne se cachent plus.
+- **Emplacement :** petite vallée encaissée entre deux collines, à une heure de l'[[Avant-poste abandonné]], d'où l'on voit ses feux quand les brigands ne se cachent plus.
 - **Bande :** près de 100 hommes, soit environ 80 brigands ordinaires, près de 20 brigands d'élite et leur chef, [[👤Ma Kui - Chef de la Griffe Brisée|Ma Kui]].
 - **Présents au camp :** 40 à 60 hommes en général ; les autres surveillent les routes ou accompagnent les opérations (répartition dans [[02 - L'avant-poste et les Faucons du Désert]]).
 - **Défense :** sentinelles, petits postes d'éclaireurs, terrain dissimulé.
@@ -147,4 +147,4 @@ Incendie, chevaux affolés, fausse alerte ou attaque sur un poste extérieur peu
 ## ⚠️ Points à trancher
 
 > [!question]
-> - Distance entre le camp et l'avant-poste, et dimensions de la vallée.
+> - Dimensions de la vallée.

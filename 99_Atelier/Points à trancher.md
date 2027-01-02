@@ -13,7 +13,6 @@ public: mj
 |---|---|
 | [[Synopsis_Global]] | Rôle de Daji ; rituel de Sung pour briser son sceau ; qui sait que les héritiers du roi ne sont pas de son sang ; documents et invitation du coffre à adapter ; anciennes pistes ni confirmées ni écartées ; termes du brouillon de l'acte 2 à aligner ; détail des actes II et III à écrire. |
 | [[Cadrage de l'acte II]] | Ce que Cheng Jiao, pris vivant, livre de ses soupçons ; nom porté ou non par l'invitation du coffre ; nom de l'intendant de la guilde ; cachette du fuyard de la Griffe à Quzhi et nom de l'officier qu'il attend. |
-| [[01 - La traque]] | Distances et durées jusqu'à la vallée de la Griffe et au pont ; durée du détour par le mausolée. |
 | [[👤Qadak]] | Sa place à l'acte III. |
 | [[👤Chanua]] | Comment elle envoyait ses rapports aux Xiongnu. |
 | [[Suivi des indices]] | Propositions à valider dans les fils des cinq PJ. |
@@ -29,7 +28,7 @@ public: mj
 
 | Note | Ce qui reste ouvert |
 |---|---|
-| [[Camp de la Griffe Brisée]] | Distance jusqu'à l'avant-poste et dimensions de la vallée. |
+| [[Camp de la Griffe Brisée]] | Dimensions de la vallée. |
 | [[Camp des Faucons du Désert]] | Dimensions de la cuvette et nombre de guerriers. |
 | [[Guerrier xiongnu]] | Créer ou non une variante « cavalier-archer », si le besoin se présente. |
 | [[👤Xiao Mei]] | Sort de sa mère, à relier ou non à Fu Hao. |
