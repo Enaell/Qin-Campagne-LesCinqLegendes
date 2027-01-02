@@ -12,13 +12,15 @@ public: mj
 | Note | Ce qui reste ouvert |
 |---|---|
 | [[Synopsis_Global]] | Rôle de Daji ; rituel de Sung pour briser son sceau ; qui sait que les héritiers du roi ne sont pas de son sang ; documents et invitation du coffre à adapter ; anciennes pistes ni confirmées ni écartées ; termes du brouillon de l'acte 2 à aligner ; détail des actes II et III à écrire. |
-| [[Cadrage de l'acte II]] | Ce que Cheng Jiao, pris vivant, livre de ses soupçons ; nom porté ou non par l'invitation du coffre ; nom de l'intendant de la guilde. |
+| [[Cadrage de l'acte II]] | Ce que Cheng Jiao, pris vivant, livre de ses soupçons ; nom porté ou non par l'invitation du coffre ; nom de l'intendant de la guilde ; cachette du fuyard de la Griffe à Quzhi et nom de l'officier qu'il attend. |
 | [[01 - La traque]] | Distances et durées jusqu'à la vallée de la Griffe et au pont ; durée du détour par le mausolée. |
+| [[👤Qadak]] | Sa place à l'acte III. |
+| [[👤Chanua]] | Comment elle envoyait ses rapports aux Xiongnu. |
 | [[Suivi des indices]] | Propositions à valider dans les fils des cinq PJ. |
 | [[Sceaux et fins de campagne]] | Rituel de Wukong pour le sceau de Cheng Jiao ; bâton donné avec ou sans condition ; pouvoir amoindri et prix de Sun WuKong pour une arme manquée. |
 | [[🛕Palais de Quzhi]] | Plan, garde et pièges de la chambre mortuaire. |
 | [[👑Cheng Jiao]] | Adopter ou non la proposition « Faveur empoisonnée de Huò shé ». |
-| [[👤Fan Yuqi]] | Jusqu'où il suit Cheng Jiao quand l'influence de Huò shé devient visible. |
+| [[🎭Fan Yuqi]] | Jusqu'où il suit Cheng Jiao quand l'influence de Huò shé devient visible. |
 | [[👤Fen Shudi]] | Veut-il reprendre sa place ou seulement survivre au prince ? |
 | [[🎭Hua Mingyue]] | Sa réaction au remplacement de Djarga par Sargaï. |
 | [[🎭Sargaï]] | Son avis sur le mariage ; sait-il pour Jin Hang ? |
@@ -30,7 +32,7 @@ public: mj
 | [[Camp de la Griffe Brisée]] | Distance jusqu'à l'avant-poste et dimensions de la vallée. |
 | [[Camp des Faucons du Désert]] | Dimensions de la cuvette et nombre de guerriers. |
 | [[Guerrier xiongnu]] | Créer ou non une variante « cavalier-archer », si le besoin se présente. |
-| [[Xiao Mei]] | Sort de sa mère, à relier ou non à Fu Hao. |
+| [[👤Xiao Mei]] | Sort de sa mère, à relier ou non à Fu Hao. |
 | [[👤Djarga]] | Âge, caractère, compétences, liens : utiles seulement pour des souvenirs ou témoignages. |
 
 ## Combat contre Fu Hao

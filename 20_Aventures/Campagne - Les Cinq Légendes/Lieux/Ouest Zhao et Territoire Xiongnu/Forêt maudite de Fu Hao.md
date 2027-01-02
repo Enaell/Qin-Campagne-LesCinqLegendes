@@ -57,7 +57,7 @@ Une vieille voie traverse encore une partie du bois mais elle est de moins en mo
 C'est sur cette route que :
 
 - les escortes de mariage circulaient autrefois ;
-- les hommes de [[Wan Yei]] trahissent les PJ ;
+- les hommes de [[👤Wan Yei]] trahissent les PJ ;
 - les [[Épouse de Fu Hao - Revenante nuptiale]] tentent d'enlever [[🎭Hua Mingyue]].
 
 ## 🌫️ La brume

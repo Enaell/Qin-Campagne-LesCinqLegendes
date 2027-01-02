@@ -8,7 +8,7 @@ aventure: cinq-legendes
 
 ## 📌 Résumé
 
-Les PJ ont été convoqués à [[Jinyan]] par [[Yuan Shu]], gouverneur de la commanderie, sans connaître la véritable nature de leur mission.
+Les PJ ont été convoqués à [[Jinyan]] par [[Yuan Shu - Gouverneur de Jinyan|Yuan Shu]], gouverneur de la commanderie, sans connaître la véritable nature de leur mission.
 
 Lors d'une audience privée, ils découvrent qu'ils devront escorter [[🎭Hua Mingyue]], fille cadette du roi [[👑Zhao Daoxiangwang]], jusqu'au camp du Chanyu [[👑Chagok]] afin qu'elle épouse son fils aîné [[👤Djarga]].
 
@@ -21,7 +21,7 @@ La mission dépasse cependant largement une simple escorte : les PJ devront éga
 Cette ouverture doit permettre de :
 
 - présenter [[Jinyan]] comme le principal centre du pouvoir du Zhao dans la région ;
-- introduire [[Yuan Shu]] et [[🎭Hua Mingyue]] ;
+- introduire [[Yuan Shu - Gouverneur de Jinyan|Yuan Shu]] et [[🎭Hua Mingyue]] ;
 - expliquer clairement la mission confiée aux PJ ;
 - présenter les enjeux politiques et économiques de l'alliance avec les [[🏯Xiongnu]] ;
 - donner aux PJ leurs premières responsabilités diplomatiques ;
@@ -34,7 +34,7 @@ Cette ouverture doit permettre de :
 
 ## ⏮️ Situation initiale
 
-Les PJ ont été convoqués à [[Jinyan]] par [[Yuan Shu]] avant l'équinoxe de printemps.
+Les PJ ont été convoqués à [[Jinyan]] par [[Yuan Shu - Gouverneur de Jinyan|Yuan Shu]] avant l'équinoxe de printemps.
 
 Ils savent uniquement :
 
@@ -54,7 +54,7 @@ Pendant cette ouverture, le MJ peut accéder directement aux descriptions suivan
 - [[Jinyan#👁️ Première impression|📖 Jinyan — Première impression]]
 - [[Résidence du gouverneur de Jinyan#👁️ Extérieur|📖 Résidence du gouverneur — Extérieur]]
 - [[Résidence du gouverneur de Jinyan#Salle d'audience|📖 Salle d'audience]]
-- [[Yuan Shu#👁️ Apparence et comportement visible|📖 Yuan Shu — Apparence et comportement]]
+- [[Yuan Shu - Gouverneur de Jinyan#👁️ Apparence et comportement visible|📖 Yuan Shu — Apparence et comportement]]
 - [[🎭Hua Mingyue#👁️ Apparence et comportement visible|📖 Hua Mingyue — Apparence et comportement]]
 
 ---
@@ -532,13 +532,13 @@ Les PJ sont libres de :
 > [!danger] 🔒 MJ uniquement
 > 
 > À ce moment de la campagne :
-> - [[Yuan Shu]] agit sincèrement pour protéger la commanderie ;
+> - [[Yuan Shu - Gouverneur de Jinyan|Yuan Shu]] agit sincèrement pour protéger la commanderie ;
 > - [[🎭Hua Mingyue]] ignore le véritable complot ;
 >- [[👑Sung Cho-Kuan]] connaît l'existence de l'expédition et son itinéraire général ;
 >- Sung Cho-Kuan a manipulé [[👑Cheng Jiao]] afin qu'il cherche à saboter l'alliance entre le Zhao et les Xiongnu ;
->- [[Mok Shi Min]] participe au complot à [[Yanshan]] ;
+>- [[👤Mok Shi Min]] participe au complot à [[Yanshan]] ;
 >- le commandant de Yanshan est loyal au Zhao mais a été éloigné de la ville par une fausse menace militaire ;
->- [[Wan Yei]] et les hommes qui constitueront l'escorte traîtresse sont déjà en place ;
+>- [[👤Wan Yei]] et les hommes qui constitueront l'escorte traîtresse sont déjà en place ;
 >- l'itinéraire choisi rapproche également les PJ de [[☄️Fu Hao — Démone|☄️Fu Hao]] ;
 >- Sung Cho-Kuan espère ainsi pousser les PJ à provoquer successivement la chute de Cheng Jiao et celle de Fu Hao ;
 >- Yuan Shu ne soupçonne rien de cette manipulation et n'a identifié aucun responsable précis.

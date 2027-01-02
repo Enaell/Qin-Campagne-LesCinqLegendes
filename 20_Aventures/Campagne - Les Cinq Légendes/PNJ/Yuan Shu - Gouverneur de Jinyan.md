@@ -1,7 +1,7 @@
 ---
 aliases: [Yuan Shu]
 type: pnj
-importance: mineur
+importance: simple
 faction: [Zhao]
 actes: [Acte I]
 statut: pret
@@ -9,7 +9,7 @@ public: mj
 aventure: cinq-legendes
 ---
 
-# 🏛️ Yuan Shu
+# Yuan Shu - Gouverneur de Jinyan
 
 ## 📌 Résumé
 Gouverneur de [[Jinyan]], Yuan Shu convoque les PJ et leur présente officiellement la mission d'escorte de [[🎭Hua Mingyue]]. Il expose les termes politiques de l'alliance et fournit les moyens nécessaires au départ.

@@ -34,7 +34,7 @@ Fils illégitime de l’ancien roi du Qin et d’une concubine issue de la lign�
 
 Réfugié dans la **forteresse de Quzhi**, il s’est proclamé dirigeant de la commanderie et rêve d’affirmer sa légitimité sur le trône de Qin. Pour ce faire, il sème le chaos aux frontières du Zhao et sabote l’alliance avec les Xiongnu.
 
-Pour sa propre sécurité, il ne sort presque plus de son palais, et seules certaines personnes triées sur le volet, comme [[👤Fan Yuqi]] ou [[👤Bruine de Printemps]] dont il s'est amouraché, sont autorisés à en passer les portes.
+Pour sa propre sécurité, il ne sort presque plus de son palais, et seules certaines personnes triées sur le volet, comme [[🎭Fan Yuqi]] ou [[👤Bruine de Printemps]] dont il s'est amouraché, sont autorisés à en passer les portes.
 
 Son avidité et sa soif de pouvoir lui valent des ennemis jurés : les PJ, les Xiongnu et [[☄️Fu Hao]]. Il a très peu de chances de leur survivre.
 

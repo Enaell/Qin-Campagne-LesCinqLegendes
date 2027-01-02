@@ -15,7 +15,7 @@ Gouverneur de [[🏰Quzhi]]. Toujours en fonction, mais dépossédé du pouvoir 
 ## 🤝 Relations
 
 - Cheng Jiao — l'a évincé sans le destituer.
-- [[👤Fan Yuqi]] — commande la garnison, fidèle au prince.
+- [[🎭Fan Yuqi]] — commande la garnison, fidèle au prince.
 
 ## 🧭 Interprétation MJ proposée
 

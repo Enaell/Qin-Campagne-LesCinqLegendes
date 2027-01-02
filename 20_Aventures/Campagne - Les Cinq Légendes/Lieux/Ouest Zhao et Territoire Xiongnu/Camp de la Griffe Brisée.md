@@ -23,7 +23,7 @@ Le lieu permet aux brigands de surveiller les routes entre [[Yanshan]], l'[[Avan
 
 - **Type :** camp militaire clandestin.
 - **Emplacement :** petite vallée encaissée entre deux collines, dont les feux se voient depuis l'[[Avant-poste abandonné]] quand les brigands ne se cachent plus.
-- **Bande :** près de 100 hommes, soit environ 80 brigands ordinaires, près de 20 brigands d'élite et leur chef, [[Chef de la Griffe Brisée|Ma Kui]].
+- **Bande :** près de 100 hommes, soit environ 80 brigands ordinaires, près de 20 brigands d'élite et leur chef, [[👤Ma Kui - Chef de la Griffe Brisée|Ma Kui]].
 - **Présents au camp :** 40 à 60 hommes en général ; les autres surveillent les routes ou accompagnent les opérations (répartition dans [[02 - L'avant-poste et les Faucons du Désert]]).
 - **Défense :** sentinelles, petits postes d'éclaireurs, terrain dissimulé.
 
@@ -100,7 +100,7 @@ Cette lettre constitue l'une des preuves les plus importantes de l'Acte I.
 
 ## 👥 Personnages et groupes
 
-- [[Chef de la Griffe Brisée]].
+- [[👤Ma Kui - Chef de la Griffe Brisée]].
 - [[Brigand d’élite de la Griffe Brisée|Brigands d'élite]], spécialisés en [[⚙️Bianshù (Armes Flexibles)]] et guillotines volantes.
 - [[Brigand épéiste|Brigands épéistes]].
 - [[Brigand archer|Brigands archers]].

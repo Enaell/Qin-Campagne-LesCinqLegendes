@@ -14,7 +14,7 @@ La **Commanderie de [[🏰Quzhi]]** est une cité-forteresse du royaume de [[�
 
 Quzhi n’est pas seulement le refuge d’un prince rebelle : c’est une forteresse redoutable, dont la garnison reste loyale à la cité avant tout. 
 
-La ville vit cependant dans un équilibre fragile : entre une population restée fidèle par tradition, une armée soudée autour de [[👤Fan Yuqi]], et les ambitions de Cheng Jiao qui cherche à s’affirmer face à Qin et Zhao. Quzhi est devenue une **faction hybride** : mi-cité fidèle à ses racines militaires, mi-nid de conspirations attisées par [[👑Sung Cho-Kuan]] et la corruption du Roi Démon.
+La ville vit cependant dans un équilibre fragile : entre une population restée fidèle par tradition, une armée soudée autour de [[🎭Fan Yuqi]], et les ambitions de Cheng Jiao qui cherche à s’affirmer face à Qin et Zhao. Quzhi est devenue une **faction hybride** : mi-cité fidèle à ses racines militaires, mi-nid de conspirations attisées par [[👑Sung Cho-Kuan]] et la corruption du Roi Démon.
 
 ## 👑 Direction
 

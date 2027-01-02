@@ -1,5 +1,6 @@
 ---
 type: pnj
+importance: majeur
 statut: relu
 public: mj
 aventure: cinq-legendes

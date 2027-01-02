@@ -9,7 +9,7 @@ public: mj
 aventure: cinq-legendes
 ---
 [[Brigand d’élite de la Griffe Brisée - Stat Bloc]]
-# 🗡️ Wan Yei
+# 👤 Wan Yei
 
 ## 📌 Résumé
 Wan Yei dirige l'escorte remise aux PJ à [[Yanshan]]. Cette escorte est en réalité composée de traîtres destinés à attaquer le convoi dans la forêt et à faire échouer l'alliance entre le [[🏯Zhao]] et les [[🏯Xiongnu]].

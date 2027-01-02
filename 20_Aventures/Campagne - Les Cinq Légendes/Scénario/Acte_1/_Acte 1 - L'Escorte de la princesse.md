@@ -63,8 +63,8 @@ L'Acte I doit faire passer les PJ par trois perceptions successives :
 ### Antagonistes apparents
 
 - [[👑Cheng Jiao]] — commanditaire de l'opération visant à faire échouer l'alliance.
-- [[Mok Shi Min]] — complice local à Yanshan.
-- [[Wan Yei]] — responsable de l'escorte traîtresse.
+- [[👤Mok Shi Min]] — complice local à Yanshan.
+- [[👤Wan Yei]] — responsable de l'escorte traîtresse.
 - [[Clan de la griffe brisée|Clan de la Griffe Brisée]] — brigands et mercenaires employés dans le complot.
 - [[☄️Fu Hao — Démone|☄️Fu Hao]] — puissance surnaturelle qui enlève les futures mariées.
 
@@ -99,7 +99,7 @@ L'Acte I doit faire passer les PJ par trois perceptions successives :
 - [[👑Chagok]] charge les PJ de pacifier la forêt, de retrouver tous les responsables de la mort de Djarga pour leur appliquer la vengeance xiongnu, et de ramener mort ou vif celui qui est à leur tête.
 - Les PJ savent qu'une puissance surnaturelle liée à une ancienne trahison hante la forêt.
 - Ils ont pu découvrir que cette puissance est [[☄️Fu Hao — Démone|☄️Fu Hao]] et qu'elle appartient à l'histoire des [[_Héros de la légende|Cinq Légendes]].
-- Ils disposent d'un contact Xiongnu à [[🏰Quzhi]] : **L'Hospitalité des Steppes**, si la ville a été évoquée.
+- Ils disposent d'un contact Xiongnu à [[🏰Quzhi]] : **L'Hospitalité des Steppes**, tenue par [[👤Chanua]], si la ville a été évoquée.
 - L'arc légendaire [[🔱Brasier des Steppes]] est introduit visuellement chez [[👑Chagok]], sans être nécessairement acquis.
 
 **L'Acte II commence avec cette mission.** Selon leurs choix, les PJ auront fouillé le camp de la Griffe Brisée avant l'audience, ou le feront en ouverture de l'acte II. Le passage doit paraître naturel : **les PJ ne se rendent pas à Quzhi parce que le scénario leur ordonne de le faire, mais parce que Cheng Jiao est désormais la piste politique la plus solide dont ils disposent.**

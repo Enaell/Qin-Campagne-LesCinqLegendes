@@ -22,7 +22,7 @@ Sa prospérité repose sur les caravanes, le commerce des chevaux et des produit
 - **Royaume :** [[🏯Zhao]]
 - **Type :** grande ville, capitale de commanderie.
 - **Population :** plusieurs dizaines de milliers d'habitants, auxquels s'ajoutent voyageurs et caravanes.
-- **Autorité :** [[Yuan Shu]], gouverneur civil de la commanderie.
+- **Autorité :** [[Yuan Shu - Gouverneur de Jinyan|Yuan Shu]], gouverneur civil de la commanderie.
 - **Activité dominante :** administration, commerce caravanier, chevaux, artisanat et redistribution des marchandises.
 - **Environnement :** hauts plateaux du Zhao, terres plus sèches à mesure que l'on se dirige vers le nord et l'ouest.
 
@@ -125,7 +125,7 @@ L'un des lieux les plus importants économiquement. La qualité des montures ven
 
 ## 👥 Personnages
 
-- [[Yuan Shu]] — gouverneur de la commanderie.
+- [[Yuan Shu - Gouverneur de Jinyan|Yuan Shu]] — gouverneur de la commanderie.
 - [[🎭Hua Mingyue]] — séjourne à Jinyan avant son départ vers les Xiongnu.
 - [[👑Sung Cho-Kuan]] — a personnellement escorté la princesse jusqu'à la ville.
 - [[👤Jin Hang]] — officier lié à la mission de la princesse.
@@ -182,7 +182,7 @@ Après les pertes militaires subies par le Zhao, les autorités ont encore davan
 🔒 **MJ uniquement**
 
 - [[👑Sung Cho-Kuan]] a conçu la mission d'escorte comme une pièce de son plan visant les porteurs des sceaux.
-- [[Yuan Shu]] soupçonne l'existence d'une fuite ou d'un traître, sans connaître l'identité du véritable manipulateur.
+- [[Yuan Shu - Gouverneur de Jinyan|Yuan Shu]] soupçonne l'existence d'une fuite ou d'un traître, sans connaître l'identité du véritable manipulateur.
 - La discrétion demandée aux PJ jusqu'à Yanshan ne suffit pas : leurs adversaires connaissent déjà l'existence du convoi.
 
 ## 🎭 Rôle dans la campagne

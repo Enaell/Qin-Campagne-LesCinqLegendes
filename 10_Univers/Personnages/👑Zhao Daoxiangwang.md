@@ -1,5 +1,6 @@
 ---
 type: pnj
+importance: majeur
 statut: pret
 public: mj
 aventure: commun

@@ -30,27 +30,37 @@ aventure: commun
 
 ### PNJ Majeurs
 
+[[🎭Fan Yuqi]]
 [[🎭Hua Mingyue]]
 [[🎭Sargaï]]
 [[🦊Daji]]
 ### PNJ Mineurs
 
 [[👤Bruine de Printemps]]
+[[👤Chanua]]
 [[👤Djarga]]
-[[👤Fan Yuqi]]
 [[👤Fen Shudi]]
 [[👤Jin Hang]]
 [[👤Lü Buwei]]
-[[Wan Yei]]
-[[Xiao Mei]]
-[[Yuan Shu]]
+[[👤Qadak]]
+[[👤Ma Kui - Chef de la Griffe Brisée]]
+[[👤Mok Shi Min]]
+[[👤Qiao Wen]]
+[[👤Wan Yei]]
+[[👤Xiao Mei]]
+
+### PNJ Simples
+
+[[Du Shen - Officier du pont]]
+[[Yuan Shu - Gouverneur de Jinyan]]
+
 ### Archétypes
 
 [[Brigand archer]]
 [[Brigand d’élite de la Griffe Brisée]]
 [[Brigand épéiste]]
-[[Chef de la Griffe Brisée]]
 
 [[Épouse de Fu Hao - Revenante nuptiale]]
 
 [[Guerrier xiongnu]]
+[[Soldat du Qin]]

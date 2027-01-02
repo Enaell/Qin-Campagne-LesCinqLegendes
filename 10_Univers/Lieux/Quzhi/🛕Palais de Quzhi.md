@@ -12,7 +12,7 @@ Résidence de [[👑Cheng Jiao]] à [[🏰Quzhi]]. Pour sa sécurité, le prince
 
 ## 🧭 Situation
 
-L'accès est réservé à quelques personnes choisies, comme [[👤Fan Yuqi]] ou [[👤Bruine de Printemps]].
+L'accès est réservé à quelques personnes choisies, comme [[🎭Fan Yuqi]] ou [[👤Bruine de Printemps]].
 
 ## 🎭 Rôle dans la campagne
 

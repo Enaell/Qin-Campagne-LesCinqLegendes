@@ -30,7 +30,7 @@ L'acte II commence quand Chagok confie aux PJ leur nouvelle mission : pacifier l
 
 Si les PJ sont venus avant l'audience sans mettre la main sur le chef ou sur tous les siens, la mission de Chagok les ramène sur leurs traces.
 
-Après l'audience, l'escorte compte une vingtaine d'archers montés, menés par Qadak, un officier que désigne [[🎭Sargaï]], encore blessé. Ils combattent à la manière des steppes, par harcèlement et replis, pour faire diversion sans risquer de pertes. Le camp réglé, le gros de la troupe rentre avec les prisonniers et le nom du commanditaire.
+Après l'audience, l'escorte compte une vingtaine d'archers montés, menés par Qadak, un officier que désigne [[🎭Sargaï]], encore blessé. Ils combattent à la manière des steppes, par harcèlement et replis, pour faire diversion sans risquer de pertes. Le camp réglé, le gros de la troupe rentre avec le nom du commanditaire. Chagok n'accepte comme prisonniers que Ma Kui et les intermédiaires, dont la tête lui suffit aussi, ou ceux que les PJ veulent faire interroger.
 
 > [!note] Proposition d'interprétation
 > Après l'audience, la bande sait que l'opération a échoué. Le chef, s'il vit, double ses guetteurs et prépare son départ : les chevaux restent sellés et des documents commencent à brûler, mais il garde la lettre, seule assurance contre un commanditaire qui voudrait se débarrasser de lui.
@@ -51,7 +51,7 @@ Cette situation est celle de la nuit passée à l'avant-poste, avant l'audience.
 Le groupe de la Griffe Brisée impliqué dans l'opération compte près d'une centaine d'hommes au total. Ils ne sont jamais tous rassemblés au même endroit :
 
 - dix ont participé au premier assaut contre le fort ;
-- une trentaine accompagne le chef, [[Chef de la Griffe Brisée|Ma Kui]], pendant l'ultimatum ;
+- une trentaine accompagne le chef, [[👤Ma Kui - Chef de la Griffe Brisée|Ma Kui]], pendant l'ultimatum ;
 - plusieurs petits groupes surveillent les routes vers la forêt et les steppes ;
 - quarante à soixante hommes restent généralement dans le camp de la vallée ;
 - jusqu'à cinquante combattants peuvent être rassemblés pour l'assaut de l'aube.
@@ -184,6 +184,23 @@ Le clan perd sa coordination. Wan Yei ou un lieutenant survivant peut reprendre 
 ### ...capturent le chef
 
 Il connaît le nom de Cheng Jiao, l'implication de Mok Shi Min et l'homme de confiance qui a apporté l'argent. Il tente d'échanger son témoignage contre sa vie, tout en minimisant sa responsabilité dans le massacre. Il ne livre rien sans avoir la vie sauve, que Chagok refusera : les PJ devront mentir, désobéir ou se passer de son témoignage.
+
+### ...laissent fuir le chef
+
+Ma Kui gagne Quzhi et y attend l'homme de confiance du prince. Les PJ peuvent le retrouver avant qu'il ne parle ([[Cadrage de l'acte II#Le fuyard de la Griffe|la course contre lui]]). Passé ce délai, leur signalement est connu du pont jusqu'au palais.
+
+### ...se font repérer longtemps avant l'attaque
+
+Ma Kui voit venir le danger et dépêche un lieutenant à Quzhi, au galop, pour prévenir l'homme de confiance du prince. Il reste ensuite se battre à la tête de ses hommes, jusqu'à comprendre qu'il n'a aucune chance. Le messager joue alors le même rôle qu'un chef en fuite.
+
+Les PJ doivent pouvoir s'en apercevoir : un cavalier seul quitte la vallée vers le sud pendant que le camp s'arme. Sa direction est déjà un indice, celle du Qin.
+
+- **À l'acte II,** ils peuvent le poursuivre ([[01 - La traque#3. Après le camp|la traque]]).
+- **À l'acte I,** le poursuivre revient à abandonner [[🎭Sargaï]], la princesse et le fort. Ils gardent l'indice, et le retrouveront peut-être à Quzhi.
+
+### ...prennent le camp, quoi qu'il arrive
+
+Noter le jour : des éclaireurs du prince viendront constater la chute du camp ([[Cadrage de l'acte II#L'alerte à Quzhi|l'alerte]]).
 
 ### ...ne peuvent pas atteindre la tente
 

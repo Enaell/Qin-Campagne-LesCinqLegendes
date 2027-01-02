@@ -85,7 +85,7 @@ Une partie des assassins peut chercher à rejoindre le camp de la Griffe Brisée
 
 #### Wan Yei est prisonnier
 
-Il constitue une source importante, mais pas une preuve suffisante à lui seul. Il connaît le rôle de [[Mok Shi Min]] et le plan opérationnel, pas l'ensemble de la chaîne de commandement.
+Il constitue une source importante, mais pas une preuve suffisante à lui seul. Il connaît le rôle de [[👤Mok Shi Min]] et le plan opérationnel, pas l'ensemble de la chaîne de commandement.
 
 #### Jin Hang n'est pas avec les PJ
 
@@ -161,7 +161,7 @@ Cette chronologie se modifie naturellement si les PJ attaquent le camp, fuient p
 ### PNJ
 
 - [[🎭Hua Mingyue]] — [[📊Hua Mingyue|statistiques]]
-- [[👤Jin Hang]] — [[Jin Hang - Stat Bloc|statistiques]]
+- [[👤Jin Hang]] — [[📊Jin Hang|statistiques]]
 - [[🎭Sargaï]] — [[📊Sargaï|statistiques]]
 - [[👤Djarga|Djarga]]
 - [[👑Chagok]] — [[📊Chagok|statistiques]]
@@ -176,7 +176,7 @@ Cette chronologie se modifie naturellement si les PJ attaquent le camp, fuient p
 - [[🏯Xiongnu]]
 - [[🏮Cheng Jiao et Quzhi]]
 - [[Clan de la griffe brisée|Clan de la Griffe Brisée]]
-- [[Chef de la Griffe Brisée]] — [[Chef de la Griffe Brisée - Stat Bloc|statistiques]]
+- [[👤Ma Kui - Chef de la Griffe Brisée]] — [[📊Ma Kui|statistiques]]
 - [[Brigand épéiste]] — [[Brigand épéiste - Stat Bloc|statistiques]]
 - [[Brigand archer]] — [[Brigand archer - Stat Bloc|statistiques]]
 - [[Brigand d’élite de la Griffe Brisée]] — [[Brigand d’élite de la Griffe Brisée - Stat Bloc|statistiques]]
@@ -664,7 +664,7 @@ Après l'assaut, les feux de la vallée deviennent visibles. Les brigands ne che
 
 ### ⏮️ Situation
 
-Au milieu de la nuit, une trentaine d'hommes se déploie hors de portée immédiate des murs. Le [[Chef de la Griffe Brisée]] s'avance sous une protection symbolique de négociation, accompagné de quelques gardes.
+Au milieu de la nuit, une trentaine d'hommes se déploie hors de portée immédiate des murs. Le [[👤Ma Kui - Chef de la Griffe Brisée|Chef de la Griffe Brisée]] s'avance sous une protection symbolique de négociation, accompagné de quelques gardes.
 
 Il exige :
 
@@ -1260,7 +1260,7 @@ Si Chagok accepte que le Zhao n'a pas organisé le massacre, il préserve l'alli
 | **Tous les présents promis sont remis**             | Non négociable                                               | Les objets perdus pendant l'attaque peuvent être remplacés dans un délai fixé.                             |
 | **Vengeance sur les responsables, leur chef ramené** | Non négociable                                              | Pour les exécutants, une preuve certaine de leur mort suffit ; celui qui a tout ordonné doit être ramené.  |
 | **Les terres du nord sont purifiées**               | Non négociable                                               | Chagok peut accorder du temps et des guides si les PJ expliquent le lien avec Cheng Jiao.                  |
-| **Les accords commerciaux sont maintenus**          | Souhaité si le Zhao est innocent                             | Les modalités précédemment données par [[Yuan Shu]] restent la base.                                       |
+| **Les accords commerciaux sont maintenus**          | Souhaité si le Zhao est innocent                             | Les modalités précédemment données par [[Yuan Shu - Gouverneur de Jinyan\|Yuan Shu]] restent la base.                                       |
 | **Concession territoriale**                         | Toujours utile à l'alliance                                  | Les limites exactes peuvent rester à fixer après la purification.                                          |
 
 ### 1. Le mariage avec Sargaï
@@ -1290,11 +1290,13 @@ Les cadeaux doivent être remis intégralement. Si certains ont été perdus, Ch
 Chagok charge les PJ de retrouver tous les responsables de la mort de son fils et de leur appliquer la vengeance des Xiongnu ; celui qui est à leur tête doit être ramené, mort ou vif, quel que soit son rang. Selon les découvertes des PJ, cela peut viser :
 
 - [[👑Cheng Jiao]] ;
-- le [[Chef de la Griffe Brisée]] ;
-- [[Wan Yei]] ;
-- [[Mok Shi Min]].
+- le [[👤Ma Kui - Chef de la Griffe Brisée|Chef de la Griffe Brisée]] ;
+- [[👤Wan Yei]] ;
+- [[👤Mok Shi Min]].
 
 Tant que ni la lettre ni un aveu ne désignent Cheng Jiao, personne ici ne sait qu'il a donné l'ordre : Chagok réclame celui qui a tout ordonné, sans pouvoir le nommer.
+
+Il ne tient à revoir que ceux qui ont commandé l'attaque : le chef de la bande, les intermédiaires et celui qui a donné l'ordre, eux ou leur tête. Les autres coupables meurent là où on les trouve : il n'accepte d'autres prisonniers que pour les interroger et n'en exige aucun.
 
 Il considère Cheng Jiao comme la cible principale dès que la lettre est authentifiée. 
 Son exigence porte sur toutes les personnes ayant prononcé, exécuté ou transmis l'ordre de la mort de son fils. Même si le chef de la Griffe Brisée est désigné coupable et abattu, dès que la culpabilité de Cheng Jiao est connue, alors sa mort ou capture devient non négociable.
@@ -1518,7 +1520,7 @@ Les PJ étaient partis pour escorter une princesse et conclure un mariage. Ils q
 
 La piste principale conduit à [[🏰Quzhi]] si la lettre est connue ; sinon, d'abord au [[Mission - Le camp de la Griffe Brisée|camp de la Griffe Brisée]].
 
-Le contact recommandé à Quzhi est : **L'Hospitalité des Steppes**.
+Le contact recommandé à Quzhi est : **L'Hospitalité des Steppes**, tenue par [[👤Chanua]].
 
 La confrontation avec la puissance de la forêt peut être préparée dans :
 

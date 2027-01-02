@@ -155,7 +155,7 @@ Le nouvel objectif ne leur est pas dicté, il doit naître de leur compréhensio
 
 Les PJ retrouvent [[Jinyan]], la cité où leur mission a commencé. La situation politique a évolué : les rumeurs sur Cheng Jiao et les Xiongnu circulent, la santé du roi continue de se dégrader et l'influence de la guilde paraît toujours plus importante.
 
-[[Yuan Shu]] est un interlocuteur naturel. Il peut écouter les PJ, examiner les éléments découverts à [[🏰Quzhi]] et expliquer les difficultés politiques qu'entraînerait une accusation directe contre Sung. Le gouverneur n'est pas un nouveau donneur de quête : il apporte des informations, peut aider les PJ à contacter des personnalités loyales au roi et les avertir des dangers qu'ils courent.
+[[Yuan Shu - Gouverneur de Jinyan|Yuan Shu]] est un interlocuteur naturel. Il peut écouter les PJ, examiner les éléments découverts à [[🏰Quzhi]] et expliquer les difficultés politiques qu'entraînerait une accusation directe contre Sung. Le gouverneur n'est pas un nouveau donneur de quête : il apporte des informations, peut aider les PJ à contacter des personnalités loyales au roi et les avertir des dangers qu'ils courent.
 
 L'enjeu est désormais de passer des soupçons aux preuves exploitables. Un homme aussi puissant que Sung ne peut être arrêté sur de simples accusations, surtout si une partie des ministres, officiers et administrateurs dépend de ses ressources.
 

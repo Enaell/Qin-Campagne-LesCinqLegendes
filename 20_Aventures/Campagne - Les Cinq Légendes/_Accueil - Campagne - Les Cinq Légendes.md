@@ -1,6 +1,6 @@
 ---
 type: accueil
-statut: a-relire
+statut: relu
 public: mj
 aventure: cinq-legendes
 ---
@@ -31,11 +31,11 @@ Des générations après la [[_Accueil - Préquelle - La libération de Sun WuKo
 
 | Rôle | Fiches |
 |---|---|
-| Alliance Zhao–Xiongnu | [[🎭Hua Mingyue]] · [[👤Jin Hang]] · [[🎭Sargaï]] · [[👤Djarga]] · [[👑Chagok]] · [[Yuan Shu]] · [[👑Zhao Daoxiangwang]] |
-| Complot | [[👑Sung Cho-Kuan]] · [[👑Cheng Jiao]] · [[Wan Yei]] · [[Mok Shi Min]] |
+| Alliance Zhao–Xiongnu | [[🎭Hua Mingyue]] · [[👤Jin Hang]] · [[🎭Sargaï]] · [[👤Djarga]] · [[👑Chagok]] · [[Yuan Shu - Gouverneur de Jinyan\|Yuan Shu]] · [[👑Zhao Daoxiangwang]] · [[👤Qadak]] |
+| Complot | [[👑Sung Cho-Kuan]] · [[👑Cheng Jiao]] · [[👤Wan Yei]] · [[👤Mok Shi Min]] |
 | Surnaturel | [[☄️Fu Hao — Démone\|Fu Hao]] · [[🐒Sun WuKong]] · [[🐍Huò shé]] |
-| Autres | [[👤Fan Yuqi]] · [[👤Fen Shudi]] · [[👤Qiao Wen]] · [[👤Bruine de Printemps]] · [[Xiao Mei]] |
-| Brigands et revenantes | [[Chef de la Griffe Brisée]] · [[Brigand d’élite de la Griffe Brisée]] · [[Brigand épéiste]] · [[Brigand archer]] · [[Épouse de Fu Hao - Revenante nuptiale]] |
+| Autres | [[🎭Fan Yuqi]] · [[👤Fen Shudi]] · [[👤Qiao Wen]] · [[👤Bruine de Printemps]] · [[👤Xiao Mei]] · [[👤Chanua]] · [[Du Shen - Officier du pont]] |
+| Brigands et revenantes | [[👤Ma Kui - Chef de la Griffe Brisée]] · [[Brigand d’élite de la Griffe Brisée]] · [[Brigand épéiste]] · [[Brigand archer]] · [[Épouse de Fu Hao - Revenante nuptiale]] |
 
 ## Factions et lieux
 

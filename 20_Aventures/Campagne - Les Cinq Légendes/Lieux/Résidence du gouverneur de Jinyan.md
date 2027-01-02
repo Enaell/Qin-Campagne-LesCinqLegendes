@@ -8,7 +8,7 @@ aventure: cinq-legendes
 
 ## 📌 Résumé
 
-La résidence de [[Yuan Shu]] constitue à la fois sa demeure, le siège administratif de la commanderie et le lieu où sont reçues les délégations importantes.
+La résidence de [[Yuan Shu - Gouverneur de Jinyan|Yuan Shu]] constitue à la fois sa demeure, le siège administratif de la commanderie et le lieu où sont reçues les délégations importantes.
 
 Les PJ y sont convoqués au début de la campagne afin d'apprendre la véritable nature de leur mission : escorter [[🎭Hua Mingyue]] jusqu'aux [[🏯Xiongnu]].
 
@@ -73,6 +73,6 @@ En interrogeant les fonctionnaires ou en consultant des documents avec autorisat
 
 ## 🔒 Secrets
 > [!danger] 🔒 MJ uniquement
->Le gouverneur possède des rapports contradictoires sur la situation de Yanshan, mais rien qui suffise encore à accuser [[Mok Shi Min]] ou le commandant local.
+>Le gouverneur possède des rapports contradictoires sur la situation de Yanshan, mais rien qui suffise encore à accuser [[👤Mok Shi Min]] ou le commandant local.
 >
 >Il préfère donc transmettre la mission aux PJ et limiter le nombre de personnes connaissant l'identité de la princesse.

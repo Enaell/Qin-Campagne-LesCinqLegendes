@@ -20,7 +20,7 @@ Aujourd’hui encore, la Griffe Brisée travaille ponctuellement pour les mêmes
 
 ## 👑 Direction
 
-**Chef actuel de la Griffe Brisée** — [[Chef de la Griffe Brisée|Ma Kui]].
+**Chef actuel de la Griffe Brisée** — [[👤Ma Kui - Chef de la Griffe Brisée|Ma Kui]].
 
 Le clan n’est pas dirigé par une grande figure politique connue. Son chef actuel commande principalement les bandes opérant autour de [[Yanshan]], de la [[Forêt maudite de Fu Hao]] et du [[Camp de la Griffe Brisée]].
 
@@ -82,7 +82,7 @@ Cette compartimentation explique pourquoi l’Espionne a pu éliminer ou interro
 Le clan peut réunir des effectifs importants lorsqu’un contrat ou une opération le justifie.
 Le Camp de la Griffe Brisée utilisé durant l’Acte I sert à une bande de près d'**une centaine de combattants**, dont quarante à soixante s'y trouvent en général.
 
-- [[Chef de la Griffe Brisée]]
+- [[👤Ma Kui - Chef de la Griffe Brisée]]
 - [[Brigand d’élite de la Griffe Brisée]]
 - [[Brigand épéiste]], [[Brigand archer]]
 
@@ -140,8 +140,8 @@ Il est volontairement installé suffisamment loin de [[Jinyan]] pour rendre diff
 - Qiao Wen — facteur marchand, contact de longue date du clan ; il a commandité le massacre de la famille de l’Espionne. Il n’est pas le commanditaire de l’attaque contre la délégation xiongnu.
 - Sung Cho-Kuan — responsable indirect du massacre et bénéficiaire actuel d’un réseau d’intermédiaires utilisant encore ponctuellement la Griffe Brisée.
 - [[👑Cheng Jiao]] — utilise le clan au début de la campagne afin de perturber l’alliance entre Zhao et Xiongnu tout en évitant d’exposer directement ses propres soldats.
-- [[Wan Yei]] — dirige l’escorte traîtresse remise aux PJ à Yanshan.
-- [[Xiao Mei]] — enfant du [[Village de pêcheurs]] confrontée aux exactions du clan.
+- [[👤Wan Yei]] — dirige l’escorte traîtresse remise aux PJ à Yanshan.
+- [[👤Xiao Mei]] — enfant du [[Village de pêcheurs]] confrontée aux exactions du clan.
 
 ## 📖 Rôle dans la campagne
 

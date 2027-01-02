@@ -8,7 +8,7 @@ statut: pret
 public: mj
 aventure: cinq-legendes
 ---
-[[Jin Hang - Stat Bloc|Stat Bloc]]
+[[📊Jin Hang|Stat Bloc]]
 # ⚔️ Jin Hang
 
 ## 📌 Résumé
@@ -38,7 +38,7 @@ En présence de [[🎭Hua Mingyue]], il devient sensiblement **plus réservé et
 
 ### Acte I
 #### Yanshan
-Arrivé en avance pour annoncer la venue de la princesse, il est présenté aux PJ par [[Mok Shi Min]]. Il doit ensuite prévenir Jinyan du bon déroulement du plan.
+Arrivé en avance pour annoncer la venue de la princesse, il est présenté aux PJ par [[👤Mok Shi Min]]. Il doit ensuite prévenir Jinyan du bon déroulement du plan.
 
 Pendant la nuit, il retrouve secrètement Hua Mingyue. Si les PJ les découvrent, il leur demande de les aider à trouver une solution pour éviter le mariage, tout en admettant que leur devoir peut exiger leur séparation.
 

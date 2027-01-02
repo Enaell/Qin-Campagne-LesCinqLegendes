@@ -13,17 +13,17 @@ Cité-forteresse du [[🏯Qin]], sur un axe stratégique entre le [[🏯Zhao]] e
 ## 🧭 Situation
 
 - Murailles tenues par des fantassins lourds et des archers, rompus aux sièges et à la défense des cols.
-- Une garnison de vétérans, fidèle à la cité et à son général [[👤Fan Yuqi]].
+- Une garnison de vétérans, fidèle à la cité et à son général [[🎭Fan Yuqi]].
 - Une administration héritée du légisme, mais livrée aux fidèles et aux opportunistes du prince.
 - Des bandits et des mercenaires font office d'agents d'autorité.
 
 ## 👥 Personnes et factions présentes
 
 - [[👑Cheng Jiao]], maître de la commanderie.
-- [[👤Fan Yuqi]], général.
+- [[🎭Fan Yuqi]], général.
 - [[👤Fen Shudi]], gouverneur en titre, sans pouvoir réel.
 - [[👤Bruine de Printemps]], au Phénix Blanc.
-- La communauté xiongnu, autour de l'auberge **L'Hospitalité des Steppes**.
+- La communauté xiongnu, autour de l'auberge **L'Hospitalité des Steppes**, tenue par [[👤Chanua]].
 - Organisation détaillée : [[🏮Cheng Jiao et Quzhi]].
 
 ## 🎭 Rôle dans la campagne

@@ -1,6 +1,6 @@
 ---
 type: scenario
-statut: a-relire
+statut: relu
 public: mj
 aventure: cinq-legendes
 ---
@@ -64,6 +64,10 @@ for i, p in enumerate(P):
 - **La traque :** le camp de la Griffe est le passage obligé avant le pont, la forêt un détour facultatif (section 1).
 - **Le chef de la Griffe :** il s'appelle Ma Kui.
 - **L'intendant de la guilde :** ancien témoin contre Han Ru, il est retenu au palais jusqu'après la visite de [[👤Lü Buwei]] (section 2).
+- **Les prisonniers :** Chagok ne veut revoir que les commanditaires : Ma Kui, les intermédiaires et Cheng Jiao, eux ou leur tête. Pas d'autres prisonniers, sauf pour un interrogatoire, et aucun n'est exigé.
+- **Le fuyard de la Griffe :** Ma Kui, ou un messager qu'il dépêche, gagne Quzhi et attend l'officier qui lui donnera accès au prince. D'ici là, les PJ peuvent le rattraper (section 2).
+- **Les éclaireurs du prince :** cet officier est parti voir ce que devient la Griffe. Il rentre au soir du sixième jour après la chute du camp.
+- **Le temps :** le monde avance sans les PJ. Traîner ou faire un détour après la chute du camp leur coûte leur avance.
 
 ## 🗺️ Découpage
 
@@ -82,13 +86,13 @@ Cheng Jiao vivant est réclamé de plusieurs côtés à la fois :
 - **Chagok**, au titre de la vengeance xiongnu ;
 - **Fu Hao**, pour se venger ou lui pardonner ;
 - **[[🐒Sun WuKong]]**, qui veut le sceau brisé, par sa mort ou par le rituel ;
-- **[[👤Fan Yuqi]] et [[👤Bruine de Printemps]]**, qui veulent le sauver.
+- **[[🎭Fan Yuqi]] et [[👤Bruine de Printemps]]**, qui veulent le sauver.
 
 C'est le choix le plus fort de l'acte. Les PJ voyagent avec leur prisonnier vers la forêt et ont le temps d'hésiter.
 
 ### La pression du temps
 
-Deux échéances du brouillon rythment la cité : l'arrivée du convoi de la guilde, puis la visite du premier ministre du Qin, après laquelle la sécurité se resserre.
+Deux échéances du brouillon rythment la cité : l'arrivée du convoi de la guilde, puis la visite du premier ministre du Qin, après laquelle la sécurité se resserre. Une troisième s'y ajoute : [[#L'alerte à Quzhi|le retour des éclaireurs]], le sixième jour après la chute du camp.
 
 ## 1. La traque
 
@@ -105,7 +109,7 @@ Deux échéances du brouillon rythment la cité : l'arrivée du convoi de la gui
 | Forêt et mausolée choisis | détour avant le pont, dès le départ ou après le camp | une séance de plus |
 
 - La forêt reste facultative : seule une visite après Cheng Jiao règle le sort de Fu Hao.
-- Le détour ne coûte rien : le convoi reste derrière les PJ.
+- Le détour ne coûte rien tant que le camp n'a pas été attaqué. Ensuite, il en coûte quatre, et les PJ arrivent après l'alerte. Le convoi, lui, reste toujours derrière eux.
 - Personne n'a besoin de fuir : les documents du camp suffisent à mener à Cheng Jiao et à Quzhi.
 
 ### La mission sans nom
@@ -115,15 +119,15 @@ Tant que ni la lettre ni un aveu ne désignent Cheng Jiao, ni [[👑Chagok]] ni 
 ### L'escorte
 
 - **Jusqu'au camp :** une vingtaine d'archers montés, à la manière des steppes. Harcèlement et replis font diversion, sans risquer de pertes xiongnu.
-- **Après le camp :** le gros de la troupe rentre avec les prisonniers et le nom du commanditaire.
+- **Après le camp :** le gros de la troupe rentre avec le nom du commanditaire et les rares captifs que Chagok accepte.
 - **Jusqu'au pont :** 4 ou 5 cavaliers, qui s'arrêtent à distance pour ne pas alerter la garde.
-- **[[🎭Sargaï]],** encore blessé, ne part pas ; il désigne Qadak, un de ses officiers.
+- **[[🎭Sargaï]],** encore blessé, ne part pas ; il désigne [[👤Qadak]], un de ses officiers et ancien mentor.
 - **Au départ :** un bref serment au nom de Djarga, devant la chamane.
-- **Avant le pont :** Qadak leur remet un petit faucon sculpté dans l'os, avec le nom de L'Hospitalité des Steppes, et remarque que leurs tenues attireront l'œil. Chanua reconnaît le faucon et leur fait confiance d'emblée ; trouvé au pont, il prouve leur lien avec les Xiongnu.
+- **Avant le pont :** Qadak leur remet un petit faucon sculpté dans l'os, avec le nom de L'Hospitalité des Steppes, et remarque que leurs tenues attireront l'œil. [[👤Chanua]] reconnaît le faucon et leur fait confiance d'emblée ; trouvé au pont, il prouve leur lien avec les Xiongnu.
 
 ### Le pont
 
-- **La garnison :** 50 soldats en tout. L'officier reconnaît un PJ lié à l'armée du Zhao.
+- **La garnison :** 50 [[Soldat du Qin - Stat Bloc|soldats]] en tout. [[Du Shen - Officier du pont|L'officier]] reconnaît un PJ lié à l'armée du Zhao.
 - **La question :** il demande où en est le convoi du Zhao destiné au prince, n'insiste pas si les PJ démentent et les laisse passer, car il en a l'ordre. Son second laisse filtrer la rumeur d'un présent très rare.
 - **Le but :** annoncer le convoi, qui porte la [[🔱Cape des Brumes|Cape des Brumes]], et amener les joueurs à se demander pourquoi le Qin attend un convoi du Zhao, avec qui il est en guerre. Rester léger.
 - **Han Ru** n'est pas évoqué ici.
@@ -135,6 +139,8 @@ Les soldats et les moyens d'alerte sont là pour dissuader la violence, sans l'i
 | explications crédibles | ils passent |
 | explications confuses, faucon découvert ou tenues suspectes (ni paysans ni marchands, par exemple les tenues de l'escorte) | ils passent, mais un cavalier part les signaler à Quzhi |
 | violence | le tambour prévient l'autre rive, un feu de signal alerte la ville |
+
+Si la ville est déjà en alerte, l'accueil change ([[#L'alerte à Quzhi|tableau]]).
 
 - **Fils :** Soldat (l'officier le reconnaît), Espionne (le nom de Qiao Wen au camp).
 
@@ -156,6 +162,47 @@ Il conduit le convoi. Ancien témoin à charge contre Han Ru, enrichi depuis, il
 - **Ensuite :** l'homme ne le dénonce pas tout de suite, sûr de pouvoir le faire quand il voudra.
 - **Les assassins de Sung** peuvent entrer au palais dans sa suite.
 - ✳ **Capturé,** il ne connaît qu'un intermédiaire, pas Sung.
+
+### Le fuyard de la Griffe
+
+Ne concerne que la partie où un homme de la Griffe a échappé aux PJ et peut les décrire.
+
+- **Qui s'enfuit :**
+  - Ma Kui lui-même, s'il échappe aux PJ ;
+  - ou un de ses lieutenants. Si les PJ ont été très peu discrets, Ma Kui voit venir l'attaque de loin et dépêche un messager au galop, puis reste se battre à la tête de ses hommes, avant de comprendre qu'il n'a aucune chance.
+- **Où il va :** à Quzhi. Il n'a pas accès au prince et doit attendre l'homme de confiance qui a apporté l'argent au camp, un officier du prince alors absent de la ville.
+- **Ce qui l'arrête :** les PJ peuvent le rejoindre sur la route ([[01 - La traque#3. Après le camp|la poursuite]]) ou le retrouver en ville avant le retour de l'officier.
+- ✳ **Sa cachette :** chez Lao Li, qui sait comment joindre le commanditaire (§ 108). Chanua, qui connaît la pègre, peut mettre les PJ sur sa piste.
+
+### Les éclaireurs du prince
+
+Sans nouvelles de la Griffe, Cheng Jiao envoie l'homme de confiance et quelques cavaliers au camp. Ils rentrent le sixième soir et rapportent que le camp est tombé et que la lettre a disparu, sans pouvoir décrire personne. Si le fuyard les attend, tout se recoupe et les PJ sont décrits.
+
+✳ Les PJ peuvent croiser ces cavaliers sur la route du sud, les éviter, les suivre ou les arrêter. S'ils ne rentrent pas, le fuyard attend en vain et le prince reste sans nouvelles.
+
+### L'alerte à Quzhi
+
+Le monde avance sans les PJ. Noter la nuit où le camp tombe : c'est le jour 0, à l'acte I comme à l'acte II. L'officier rentre **au soir du jour 6** ; dès l'aube du jour 7, l'alerte est partout.
+
+| Parcours des PJ | Ils passent le pont et entrent en ville | Temps pour trouver le fuyard |
+|---|---|---|
+| camp pris à l'acte II, puis le pont | au matin du jour 3 | près de quatre jours |
+| camp pris à l'acte I, puis les Xiongnu, puis le pont | au matin du jour 6 | un jour |
+| camp pris à l'acte II, puis la forêt, puis le pont | au matin du jour 7 | trop tard |
+| tout autre détour ou repos prolongé | un jour de retard par jour perdu | à déduire |
+
+- **Camp à l'acte I :** chevauchée vers les Faucons (jour 1), audience (jour 2), départ à l'aube et retour au fortin (jour 3), route du pont (jours 4 et 5).
+- **Forêt :** deux jours de route, un sous les tertres, un pour se remettre. Un groupe qui repart sans se reposer gagne un jour.
+- Ces durées suivent [[01 - La traque]], encore à valider.
+
+| Lieu | Le camp est tombé, coupables inconnus | Le fuyard a parlé, les PJ sont décrits |
+|---|---|---|
+| Le pont | bagages fouillés, questions sur ce qu'ils ont vu au nord | ✳ l'officier les laisse passer sans rien laisser paraître et un cavalier les devance |
+| Les portes de la ville | voyageurs venus du nord interrogés plus longuement | leur signalement circule : il leur faut d'autres tenues et une couverture solide, ou entrer séparément |
+| L'auberge de Chanua | une visite de la garde, sans cible précise | surveillée |
+| Le palais | garde renforcée autour du prince | ceux qu'il recrute avant la visite sont examinés de près |
+
+L'alerte rend la mission plus difficile sans la fermer : chaque lieu garde au moins un passage. Le fuyard ne décrit que ceux qu'il a vus.
 
 ### Les lieux (plan du brouillon)
 
@@ -190,8 +237,8 @@ Il conduit le convoi. Ancien témoin à charge contre Han Ru, enrichi depuis, il
 ## 3. Le palais
 
 - **Fonction :** atteindre le prince, ouvrir le coffre, descendre au tombeau, ressortir avec lui.
-- **Matière :** brouillon § 64 à 66 (habitudes du prince), 227 à 230 et 275 à 321 ; [[🛕Palais de Quzhi]] ; [[📊Cheng Jiao]] ; [[Fan Yuqi - Stat Bloc]].
-- **La garde :** 200 soldats, dont une centaine dehors, et 30 à l'intérieur au premier étage ; six tours. Au deuxième étage, la nuit, Fan Yuqi, cinq gardes d'élite et un alchimiste ; au troisième, le prince, deux maîtres assassins, deux guerriers et un maître alchimiste.
+- **Matière :** brouillon § 64 à 66 (habitudes du prince), 227 à 230 et 275 à 321 ; [[🛕Palais de Quzhi]] ; [[📊Cheng Jiao]] ; [[📊Fan Yuqi]].
+- **La garde :** 200 soldats, dont une centaine dehors, et 30 à l'intérieur au premier étage ; six tours. Au deuxième étage, la nuit, Fan Yuqi, cinq gardes d'élite et un alchimiste ; au troisième, le prince, deux maîtres assassins, deux guerriers et un maître alchimiste. En cas d'alerte, voir la section 2.
 - **Accès discret :** un passage secret mène d'une tour à la caserne, connu du prince, du magistrat et du général.
 - **Le coffre :** serrure à combinaison qui se bloque après trop d'essais ; le forcer détruit les documents, pas l'artefact.
 - **Sous le palais :** fresque des cinq éléments, couloir qui bascule, dalles du zodiaque, cercueil de Shen Tai, bassin de lave, éventails sur un pilier, jeune dragon en dessous.
@@ -227,6 +274,7 @@ Il conduit le convoi. Ancien témoin à charge contre Han Ru, enrichi depuis, il
 | « Pjs », « Chine », « mongols », « checkpoint » | « PJ », Zhongguo, nomades, poste de contrôle |
 | des pigeons voyageurs avertissent Quzhi (§ 16) | pas de pigeons, leur usage n'étant pas attesté : un cavalier, ou un feu de signal |
 | des cors avertissent l'autre rive (§ 16) | un tambour |
+| Chanua envoie ses rapports par un faucon messager (§ 114) | ✳ pas d'oiseau messager, comme pour les pigeons |
 | tests notés « SR 7 » ou « (9) » | `Aspect + Talent — difficulté` |
 | objets du marché payés en pièces d'or | le barème des pièces et du tael |
 | Fen Shudi, Pinceau et Chanua décrits deux ou trois fois | une fiche par PNJ, à laquelle le scénario renvoie |
@@ -237,8 +285,8 @@ Deux textes sont inachevés : le quartier des artisans (§ 186) et la liste des 
 
 | À créer | Détail |
 |---|---|
-| Fiches de PNJ | Chanua, Pinceau Perspicace, Lao Li, l'officier du pont, le vieux voisin de Xiao Mei, Qadak (officier xiongnu de l'escorte), l'intendant de la guilde |
-| Statistiques | soldats et officiers du Qin, gardes d'élite, maîtres assassins, alchimistes, assassins du convoi, brigands de la ville, jeune dragon. Existent déjà : prince, général, Fu Hao, revenantes, brigands de la Griffe, [[Guerrier xiongnu - Stat Bloc]] |
+| Fiches de PNJ | Pinceau Perspicace, Lao Li, le vieux voisin de Xiao Mei, l'intendant de la guilde |
+| Statistiques | gardes d'élite, maîtres assassins, alchimistes, assassins du convoi, brigands de la ville, jeune dragon. Existent déjà : prince, général, Fu Hao, revenantes, brigands de la Griffe, [[Guerrier xiongnu - Stat Bloc]], soldats et officiers du Qin |
 | Énigmes | fresque des cinq éléments, coffre, dalles du zodiaque, accès aux éventails : le brouillon les nomme, aucune n'est écrite |
 | Plans | le palais n'a qu'une image d'inspiration (un château aux légendes en anglais, § 275), à adapter |
 | Contexte | le brouillon annonce un « nouveau dragon » et un « roi illégitime » (§ 8-9) sans les développer |
@@ -285,3 +333,4 @@ Trois images : une vue de la ville (avant le § 32), le plan des quartiers (avan
 > 1. **Le prince pris vivant :** livre-t-il ce qu'il soupçonne sur la maladie du roi ? ✳ Il se tait de lui-même, car parler serait avouer un régicide. Les PJ peuvent le faire céder au prix d'une épreuve difficile, ce qui leur donne une avance pour sauver le roi à l'acte III.
 > 2. **L'invitation :** porte-t-elle un nom ? ✳ Non, seulement le sceau de la guilde : le prince sait d'où elle vient, les PJ ne peuvent que soupçonner.
 > 3. **Nom à donner :** l'intendant de la guilde.
+> 4. **Le fuyard de la Griffe :** sa cachette à Quzhi (✳ chez Lao Li) et le nom de l'officier qu'il attend.

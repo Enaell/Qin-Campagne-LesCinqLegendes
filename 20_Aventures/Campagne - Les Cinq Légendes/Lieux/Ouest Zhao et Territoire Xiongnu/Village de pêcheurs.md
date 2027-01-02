@@ -10,7 +10,7 @@ aventure: cinq-legendes
 
 Petit hameau d'une trentaine d'habitants situé sur la route entre [[Jinyan]] et [[Yanshan]], le village vit principalement de la pêche et de quelques activités agricoles.
 
-Les PJ y rencontrent pour la première fois directement le [[Clan de la griffe brisée|Clan de la Griffe Brisée]], ainsi que [[Xiao Mei]] et le mystérieux **Singe Ivre**.
+Les PJ y rencontrent pour la première fois directement le [[Clan de la griffe brisée|Clan de la Griffe Brisée]], ainsi que [[👤Xiao Mei]] et le mystérieux **Singe Ivre**.
 
 ## 🎭 Fonction narrative
 
@@ -74,7 +74,7 @@ C'est ici que le **Singe Ivre**, en réalité [[🐒Sun WuKong]], vient rencontr
 
 ## 👥 Personnages
 
-- [[Xiao Mei]] — enfant recueillie par les habitants après la disparition de sa mère.
+- [[👤Xiao Mei]] — enfant recueillie par les habitants après la disparition de sa mère.
 - Membres du [[Clan de la griffe brisée|Clan de la Griffe Brisée]] — extorquent le village.
 - [[🐒Sun WuKong]] — apparaît sous l'identité du Singe Ivre.
 
@@ -102,7 +102,7 @@ Il est impossible d'y acheter de l'équipement sophistiqué.
 ### En discutant avec les habitants
 
 - Des personnes ont disparu après être parties vers les bois.
-- La mère de [[Xiao Mei]] fait partie des disparus.
+- La mère de [[👤Xiao Mei]] fait partie des disparus.
 - Les brigands évitent de s'approcher de Jinyan.
 - Certains villageois ont entendu parler d'une brume étrange plus au nord.
 

@@ -1,12 +1,14 @@
 ---
+aliases: [Fan Yuqi]
 type: pnj
+importance: majeur
 statut: relu
 public: mj
 aventure: cinq-legendes
 ---
-# 🛡️ Fan Yuqi
+# 🎭 Fan Yuqi
 
-[[Fan Yuqi - Stat Bloc|Stat Bloc]]
+[[📊Fan Yuqi|Stat Bloc]]
 
 ## 📌 Résumé
 

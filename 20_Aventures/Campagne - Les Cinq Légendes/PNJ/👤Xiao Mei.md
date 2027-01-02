@@ -9,7 +9,7 @@ public: mj
 aventure: cinq-legendes
 ---
 
-# 🧒 Xiao Mei
+# 👤 Xiao Mei
 
 ## 📌 Résumé
 Fillette d'environ huit à dix ans rencontrée dans le village de pêcheurs sur la route de Yanshan. Sa mère a disparu quelques mois auparavant et les habitants la nourrissent depuis.

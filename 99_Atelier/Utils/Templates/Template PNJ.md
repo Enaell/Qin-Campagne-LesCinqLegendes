@@ -10,6 +10,8 @@ actes: []
 ---
 # 👤 Nom
 
+%% Nom du fichier, emoji et importance (majeur, mineur, simple) : voir « Nommage et liens ». Un PNJ simple renvoie au bloc partagé de son rôle. %%
+
 **Stat Bloc :** [[📊 Nom]]
 
 ## 📌 Résumé

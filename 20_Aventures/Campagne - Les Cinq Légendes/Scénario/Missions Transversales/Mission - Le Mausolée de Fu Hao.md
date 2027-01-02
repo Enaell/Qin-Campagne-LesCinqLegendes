@@ -57,6 +57,9 @@ Cheng Jiao est la clef la plus sûre de la résolution : s'il est mort ou livré
 | Chagok exige la purification avant Quzhi | Négociable | Reconnaissance possible, mais la chamane conseille d'abord d'apprendre l'histoire de l'esprit |
 | Les PJ reviennent de Quzhi | Décisive | Lecture complète des fresques et résolution finale |
 
+> [!warning] À l'acte II, si le camp de la Griffe est déjà tombé
+> Le détour coûte environ quatre jours aux PJ, route et repos compris. Ils atteindront le pont après que l'alerte a été donnée à Quzhi ([[Cadrage de l'acte II#L'alerte à Quzhi|l'alerte]]).
+
 > [!tip] 💡 Principe de conduite
 > Ne pas empêcher une exploration précoce et ne pas protéger Fu Hao par une invulnérabilité arbitraire. La limite vient de ce que les PJ **ignorent**, pas de ce qu'ils ont le droit de combattre.
 
@@ -120,7 +123,7 @@ Les PJ peuvent désormais tenter de la vaincre ou de l'apaiser définitivement. 
 - [[🦋Shen Tai]]
 - [[👑Cheng Jiao]] — [[📊Cheng Jiao|statistiques]]
 - [[🎭Hua Mingyue]] — [[📊Hua Mingyue|statistiques]]
-- [[👤Jin Hang]] — [[Jin Hang - Stat Bloc|statistiques]]
+- [[👤Jin Hang]] — [[📊Jin Hang|statistiques]]
 - [[🌟 Les Cinq Légendes — repères historiques et narratifs]]
 - [[🗓️ Chronologie des Cinq Légendes (−500 → −453 av. J.-C.)]]
 

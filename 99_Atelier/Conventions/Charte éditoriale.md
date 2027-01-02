@@ -37,6 +37,7 @@ Ce qui suit vaut pour toutes les notes. La manière de rédiger est dans [[Chart
 | `public` | mj, joueurs |
 | `aventure` | `prequelle` ou `cinq-legendes` pour les notes d’une aventure ; `commun` ou absente ailleurs |
 | `aliases`, `tags` | listes ; `tags` sans crochets |
+| `importance` | majeur, mineur, simple ; pour les PNJ ([[Nommage et liens#Personnages]]) |
 | `source` | « LdB p. N » si la note en dérive |
 
 Clés sans accent (`region`, pas `région`).

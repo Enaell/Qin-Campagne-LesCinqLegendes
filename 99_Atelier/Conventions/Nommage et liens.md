@@ -13,8 +13,9 @@ Les emojis **restent dans les noms** : ils indiquent la nature d'une note dès q
 |---|---|
 | Personnage joueur, PNJ mineur | 👤 |
 | PNJ majeur | 🎭 |
+| PNJ simple | aucun |
 | Souverain, chef de faction | 👑 |
-| Bloc de stats | 📊 |
+| Bloc de stats propre à un personnage | 📊 |
 | Royaume | 🏯 |
 | Clan, guilde | 🏮 |
 | Ville | 🏰 |
@@ -31,9 +32,25 @@ Les emojis **restent dans les noms** : ils indiquent la nature d'une note dès q
 
 - **Espace après l'emoji** : oui dans `01_Encyclopédie/Bestiaire` et pour les PJ de la campagne, non ailleurs. C'est l'usage actuel.
 - Toujours la forme emoji complète (`⚔️`, pas `⚔`), sinon le lien casse.
-- Version d'un personnage : `emoji Nom — Version`, par exemple `☄️Fu Hao — Préquelle`.
 - Un héros légendaire garde son emoji propre : ☄️ Fu Hao, 🦋 Shen Tai, 🏹 Wei Song, 🍶 Sima Zian, 🐒 Sun WuKong.
 - Jamais deux notes pour le même sujet (une avec emoji, une sans).
+
+## Personnages
+
+Trois niveaux de PNJ, notés dans la propriété `importance`. C'est l'importance dans l'histoire qui décide, pas la présence d'un bloc de stats.
+
+| Niveau | Ce qui le définit | Fiche | Bloc de stats |
+|---|---|---|---|
+| `majeur` 🎭 | incontournable, au cœur de l'histoire ou de la quête principale | propre | propre : `📊Nom` |
+| `mineur` 👤 | il compte au-delà d'une seule scène | propre, plus ou moins détaillée | propre de préférence, seulement s'il peut combattre |
+| `simple`, sans emoji | il sert à jouer une scène et ne sort pas du lot | courte, avec un nom et de quoi jouer la scène | partagé avec ceux du même rôle : `Rôle - Stat Bloc`, dans les archétypes |
+
+- Les emojis de nature priment sur ceux d'importance : 👑 pour un souverain ou un chef de faction, 🐍, 🦊, et ceux des héros légendaires. `importance` dit alors le niveau.
+- **Un PNJ qui a un nom le porte dans le nom du fichier**, suivi de son rôle si c'est utile : `👤Ma Kui - Chef de la Griffe Brisée`. Le rôle est toujours indiqué pour un PNJ simple (`Du Shen - Officier du pont`). On l'omet quand le nom suffit : `🎭Hua Mingyue`.
+- **Deux séparateurs :** « - » devant un rôle, « — » devant une version du même personnage (`☄️Fu Hao — Démone`, `☄️Fu Hao — Préquelle`).
+- Ce qui distingue un PNJ simple de son archétype, une Faiblesse par exemple, s'écrit dans sa fiche et non dans le bloc partagé.
+- Un profil générique sans nom (`Soldat du Qin`) reste un archétype : pas d'emoji, pas d'`importance`.
+- Dans le Bestiaire, 🎭 signale un Yao nommé et n'indique pas un PNJ majeur.
 
 ## Liens
 

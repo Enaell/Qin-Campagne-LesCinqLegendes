@@ -1,6 +1,6 @@
 ---
 type: pnj
-statut: relu
+statut: pret
 public: mj
 aventure: cinq-legendes
 ---
@@ -33,7 +33,7 @@ La guillotine volante est le signe le plus évident que les PJ ont affaire à **
 
 ## 🤝 Relations
 
-- [[Chef de la Griffe Brisée]] — supérieur direct.
+- [[👤Ma Kui - Chef de la Griffe Brisée]] — supérieur direct.
 - [[Clan de la griffe brisée|Clan de la Griffe Brisée]] — faction.
 
 ## 📖 Rôle dans la campagne

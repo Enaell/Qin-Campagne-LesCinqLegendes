@@ -4,7 +4,7 @@ statut: pret
 public: mj
 aventure: cinq-legendes
 ---
-# 📊 Chef de la Griffe Brisée
+# 📊 Ma Kui
 
 ## 🪷 Aspects
 

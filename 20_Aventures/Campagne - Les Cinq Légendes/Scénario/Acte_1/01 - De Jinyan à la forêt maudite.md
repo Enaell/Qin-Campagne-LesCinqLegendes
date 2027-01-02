@@ -15,7 +15,7 @@ aventure: cinq-legendes
 
 Le voyage révèle progressivement que la région n'est plus aussi sûre que les autorités le prétendent. Au [[Village de pêcheurs]], des hommes du [[Clan de la griffe brisée|Clan de la Griffe Brisée]] rackettent les habitants tandis que des disparitions sont attribuées à la forêt. Le soir, [[🐒Sun WuKong|le Singe Ivre]] jauge les PJ, leur transmet les premières clefs du Yi Jing et les avertit, à mots couverts, d'une double menace.
 
-À [[Yanshan]], le conseiller [[Mok Shi Min]] leur confie une escorte dirigée par [[Wan Yei]]. Le commandant loyal de la ville a été éloigné par une fausse alerte et les hommes remis aux PJ sont des mercenaires infiltrés. Certains appartiennent au même clan que les brigands croisés au village.
+À [[Yanshan]], le conseiller [[👤Mok Shi Min]] leur confie une escorte dirigée par [[👤Wan Yei]]. Le commandant loyal de la ville a été éloigné par une fausse alerte et les hommes remis aux PJ sont des mercenaires infiltrés. Certains appartiennent au même clan que les brigands croisés au village.
 
 Dans la [[Forêt maudite de Fu Hao]], les traîtres passent à l'action. Leur embuscade est presque aussitôt bouleversée par l'arrivée de [[👻 Fantôme de Soldat|fantômes de soldats]] et d'[[Épouse de Fu Hao - Revenante nuptiale|épouses revenantes]] envoyés par [[☄️Fu Hao — Démone|Fu Hao]]. Les deux forces ne sont pas alliées : les mercenaires veulent faire échouer l'alliance, tandis que les revenantes veulent enlever la princesse.
 
@@ -33,7 +33,7 @@ Ce scénario doit permettre de :
 - faire apparaître [[🐒Sun WuKong]] sous l'identité du **Singe Ivre** ;
 - transmettre les premières clefs liées au Yin, au Yang, au Yi Jing et aux Bagua ;
 - installer des indices convergents contre l'escorte fournie à [[Yanshan]] ;
-- révéler que [[Mok Shi Min]] dissimule volontairement la dégradation de la situation ;
+- révéler que [[👤Mok Shi Min]] dissimule volontairement la dégradation de la situation ;
 - faire découvrir la relation secrète entre [[🎭Hua Mingyue]] et [[👤Jin Hang]], si les PJ s'y intéressent ;
 - confronter le groupe à deux menaces indépendantes au cours de la même embuscade ;
 - conduire naturellement les survivants vers l'[[Avant-poste abandonné]].
@@ -100,11 +100,11 @@ La composition exacte du premier convoi dépend des demandes formulées pendant 
 ### PNJ
 
 - [[🎭Hua Mingyue]] — [[📊Hua Mingyue|statistiques]]
-- [[Xiao Mei]]
+- [[👤Xiao Mei]]
 - [[🐒Sun WuKong]]
-- [[Mok Shi Min]]
-- [[Wan Yei]]
-- [[👤Jin Hang]] — [[Jin Hang - Stat Bloc|statistiques]]
+- [[👤Mok Shi Min]]
+- [[👤Wan Yei]]
+- [[👤Jin Hang]] — [[📊Jin Hang|statistiques]]
 
 ### Factions, créatures et adversaires
 
@@ -136,14 +136,14 @@ La composition exacte du premier convoi dépend des demandes formulées pendant 
 > [!danger] 🔒 MJ uniquement
 >
 > - [[👑Sung Cho-Kuan]] a encouragé [[👑Cheng Jiao]] à s'opposer à l'alliance, sans apparaître lui-même dans l'opération. Il souhaite que les PJ soient conduits aussi bien contre Cheng Jiao que contre [[☄️Fu Hao — Démone|Fu Hao]].
-> - Cheng Jiao a fait financer le sabotage de l'alliance. Ses intermédiaires ont recruté des membres du [[Clan de la griffe brisée|Clan de la Griffe Brisée]] et ont acheté la coopération de [[Mok Shi Min]].
+> - Cheng Jiao a fait financer le sabotage de l'alliance. Ses intermédiaires ont recruté des membres du [[Clan de la griffe brisée|Clan de la Griffe Brisée]] et ont acheté la coopération de [[👤Mok Shi Min]].
 > - **Mok Shi Min est le seul responsable de Yanshan impliqué dans le complot.** Le commandant de la ville est loyal au Zhao. Il a été éloigné avec l'essentiel de ses troupes par une fausse menace militaire dirigée vers la commanderie de NaoHan.
 > - Mok Shi Min a étouffé les rapports sur la brume et les disparitions. Il a constitué l'escorte avec des mercenaires présentés comme des soldats ou des auxiliaires locaux.
-> - [[Wan Yei]] doit attendre que le convoi soit isolé dans la forêt, capturer la princesse, ou la tuer s'il ne peut pas la prendre, et faire passer l'attaque pour une conséquence du brigandage ou de la malédiction locale.
+> - [[👤Wan Yei]] doit attendre que le convoi soit isolé dans la forêt, capturer la princesse, ou la tuer s'il ne peut pas la prendre, et faire passer l'attaque pour une conséquence du brigandage ou de la malédiction locale.
 > - [[☄️Fu Hao — Démone|Fu Hao]] n'est alliée ni à Cheng Jiao, ni à Mok Shi Min, ni aux brigands. Elle perçoit en Hua Mingyue une femme sacrifiée à un mariage politique et veut la soustraire à cette union en la conservant auprès d'elle.
 > - [[👤Jin Hang]] part officiellement vers Jinyan, mais son inquiétude et les incohérences observées dans l'escorte le poussent à revenir sur ses pas et à suivre le convoi à distance.
 
-### 🎭 Motivation proposée pour [[Wan Yei]]
+### 🎭 Motivation proposée pour [[👤Wan Yei]]
 
 > [!note] Proposition d'interprétation
 > Wan Yei est un lieutenant ambitieux de la Griffe Brisée, attiré par l'argent et par la perspective d'étendre l'influence du clan. Il n'est pas fidèle au Qin et ne connaît pas Cheng Jiao personnellement. Cette motivation le rend dangereux mais pragmatique : s'il comprend que la mission est perdue, il peut fuir, négocier ou se rendre plutôt que mourir pour une cause qui n'est pas la sienne.
@@ -260,7 +260,7 @@ Le lendemain, après plusieurs heures de route, des voix fortes puis les cris d'
 ### 🎯 Fonction de la scène
 
 - montrer les conséquences concrètes de l'affaiblissement de l'autorité locale ;
-- présenter [[Xiao Mei]] et le [[Clan de la griffe brisée|Clan de la Griffe Brisée]] ;
+- présenter [[👤Xiao Mei]] et le [[Clan de la griffe brisée|Clan de la Griffe Brisée]] ;
 - fournir le premier indice permettant d'identifier les faux soldats de Yanshan ;
 - donner aux PJ un conflit qu'ils peuvent résoudre de plusieurs façons.
 
@@ -286,7 +286,7 @@ Puis compléter avec :
 
 ### 🎭 PNJ présents
 
-- [[Xiao Mei]] — enfant recueillie par le village depuis la disparition de sa mère.
+- [[👤Xiao Mei]] — enfant recueillie par le village depuis la disparition de sa mère.
 - Un ancien du village — cherche avant tout à empêcher un massacre.
 - Un [[Brigand d’élite de la Griffe Brisée]] — dirige le racket et tente de sauver la face.
 - Cinq [[Brigand épéiste|brigands épéistes]] environ.
@@ -560,16 +560,16 @@ Mettre particulièrement en valeur :
 - des habitants qui observent le convoi avec curiosité et inquiétude ;
 - des préparatifs cérémoniels soigneusement organisés, contrastant avec le désordre militaire.
 
-Les PJs sont très vite dirigés vers la [[Yanshan#Maison administrative|Maison administrative]] où les attend [[Mok Shi Min#👁️ Apparence et comportement visible|Mok Shi Min]]. 
+Les PJs sont très vite dirigés vers la [[Yanshan#Maison administrative|Maison administrative]] où les attend [[👤Mok Shi Min#👁️ Apparence et comportement visible|Mok Shi Min]]. 
 
 ### 🎭 PNJ présents
 
-- [[Mok Shi Min]] — conseiller chargé de la ville pendant l'absence du commandant.
-- [[Wan Yei]] — chef de l'escorte préparée pour les PJ.
+- [[👤Mok Shi Min]] — conseiller chargé de la ville pendant l'absence du commandant.
+- [[👤Wan Yei]] — chef de l'escorte préparée pour les PJ.
 - [[👤Jin Hang]] — jeune capitaine arrivé en avance pour annoncer la venue de la princesse.
 - des fonctionnaires et soldats loyaux, mais mal informés ou placés sous l'autorité de Mok Shi Min.
 
-### 🎭 Interprétation de [[Mok Shi Min]]
+### 🎭 Interprétation de [[👤Mok Shi Min]]
 
 - **Attitude :** courtoise, efficace et légèrement empressée.
 - **Objectif apparent :** assurer au plus vite la réussite de la mission.
@@ -593,7 +593,7 @@ Sa meilleure défense consiste à être utile. Il remet rapidement tout ce qui �
 - réserves pour la suite du trajet ;
 - accessoires et présents secondaires ;
 - quelques suivants supplémentaires ;
-- une première escorte commandée par [[Wan Yei]].
+- une première escorte commandée par [[👤Wan Yei]].
 
 Mok Shi Min explique que la seconde moitié de l'escorte poursuit des brigands aperçus sur la route et rejoindra le convoi plus tard.
 
@@ -750,7 +750,7 @@ Jin Hang a été envoyé à Yanshan plusieurs jours avant la princesse pour :
 - coordonner la transformation du groupe en délégation officielle avant la rencontre avec les Xiongnu ;
 - confirmer que la route et le rendez-vous avec les éclaireurs sont maintenus.
 
-L'arrivée de Hua Mingyue met officiellement fin à cette mission. Jin Hang a reçu l'ordre de repartir vers [[Jinyan]] afin d'informer [[Yuan Shu]] que la princesse a atteint Yanshan et que le convoi royal a été constitué.
+L'arrivée de Hua Mingyue met officiellement fin à cette mission. Jin Hang a reçu l'ordre de repartir vers [[Jinyan]] afin d'informer [[Yuan Shu - Gouverneur de Jinyan|Yuan Shu]] que la princesse a atteint Yanshan et que le convoi royal a été constitué.
 
 ### 🎭 Interprétation de Jin Hang
 
@@ -892,7 +892,7 @@ Selon les événements du village :
 
 La réussite des PJ au village n'est donc jamais annulée : ils reconnaissent une **organisation**, pas obligatoirement un individu précis.
 
-### 🎭 Interprétation de [[Wan Yei]]
+### 🎭 Interprétation de [[👤Wan Yei]]
 
 - **Attitude :** militaire en apparence, ferme sans être ouvertement provocatrice.
 - **Objectif :** conserver la confiance du groupe jusqu'au cœur de la forêt.
@@ -1031,7 +1031,7 @@ Lorsque la brume a suffisamment resserré le convoi — ou lorsque Wan Yei compr
 
 | Force                                     | Objectif                                       | Cibles prioritaires                                   | Moral                                                |
 | ----------------------------------------- | ---------------------------------------------- | ----------------------------------------------------- | ---------------------------------------------------- |
-| [[Wan Yei]] et les mercenaires            | Empêcher le mariage et supprimer les témoins   | Hua Mingyue, PJ dangereux, messagers                  | Fuient ou négocient si l'opération échoue.           |
+| [[👤Wan Yei]] et les mercenaires            | Empêcher le mariage et supprimer les témoins   | Hua Mingyue, PJ dangereux, messagers                  | Fuient ou négocient si l'opération échoue.           |
 | [[👻 Fantôme de Soldat]]                  | Répandre la violence imposée par Fu Hao        | Toute personne armée                                  | Ne raisonnent pas et frappent les deux camps.        |
 | [[Épouse de Fu Hao - Revenante nuptiale]] | Capturer Hua Mingyue vivante                   | Porteurs, gardes et obstacles proches de la princesse | Se retirent plutôt que d'être détruites inutilement. |
 | PJ et alliés loyaux                       | Protéger la princesse et rompre l'encerclement | Menaces immédiates et voie de fuite                   | Dépend des décisions du groupe.                      |
@@ -1216,8 +1216,8 @@ Ces accroches sont facultatives. Elles servent à répartir naturellement les oc
 ## Récompenses immédiates
 
 - confiance accrue de [[🎭Hua Mingyue]] si les PJ respectent sa dignité et son secret ;
-- reconnaissance de [[Xiao Mei]] et du [[Village de pêcheurs]] ;
-- prisonniers ou témoignages reliant l'escorte à [[Mok Shi Min]] ;
+- reconnaissance de [[👤Xiao Mei]] et du [[Village de pêcheurs]] ;
+- prisonniers ou témoignages reliant l'escorte à [[👤Mok Shi Min]] ;
 - meilleure compréhension de la menace surnaturelle ;
 - clefs du Yin, du Yang et des Bagua transmises par le Singe Ivre ;
 - possibilité de conserver Wan Yei comme prisonnier ou source d'information.

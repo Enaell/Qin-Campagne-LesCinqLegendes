@@ -30,7 +30,7 @@ Pour en créer une : [[_Accueil - Modèle d'aventure|modèle d'aventure]].
 
 - [[_📚 Bestiaire|Bestiaire]]
 - [[_Equipements, Matériels, Services|Équipement, matériel et services]]
-- [[Guerrier xiongnu]], archétype réutilisable
+- [[Guerrier xiongnu]] · [[Soldat du Qin]], archétypes réutilisables
 
 ## Univers
 

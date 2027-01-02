@@ -60,7 +60,7 @@ Témoin clé et guide des PJ vers le camp de [[👑Chagok]]. Sa survie empêche 
 #### Camp Xiongnu
 Il rapporte les événements à son père avant l'audience des PJ, puis confirme ou infirme leur version des faits à la demande de Chagok.
 
-Après les négociations, si les PJ annoncent vouloir se rendre à [[🏰Quzhi]], il leur indique l'auberge Xiongnu **l'Hospitalité des Steppes** comme point de contact.
+Après les négociations, si les PJ annoncent vouloir se rendre à [[🏰Quzhi]], il leur indique l'auberge Xiongnu **l'Hospitalité des Steppes**, tenue par [[👤Chanua]], comme point de contact.
 
 ### Acte II
 

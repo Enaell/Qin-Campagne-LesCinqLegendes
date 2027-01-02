@@ -23,7 +23,7 @@ Sa position lui permet de profiter du commerce avec les [[🏯Xiongnu]], mais le
 - **Royaume :** [[🏯Zhao]]
 - **Type :** petite ville fortifiée de frontière.
 - **Population :** quelques milliers d'habitants.
-- **Autorité actuelle :** [[Mok Shi Min]] en l'absence du commandant.
+- **Autorité actuelle :** [[👤Mok Shi Min]] en l'absence du commandant.
 - **Économie :** passage caravanier, chevaux, petites foires, ravitaillement.
 - **Environnement :** terres sèches annonçant les steppes ; routes dangereuses.
 
@@ -73,7 +73,7 @@ La caserne et plusieurs baraquements occupent une portion importante de la ville
 
 ### Maison administrative
 
-Résidence modeste du responsable de la ville et lieu où [[Mok Shi Min]] reçoit les PJ.
+Résidence modeste du responsable de la ville et lieu où [[👤Mok Shi Min]] reçoit les PJ.
 
 > **À lire aux PJ :**  
 > La maison administrative est un bâtiment solide, sans luxe particulier, construit autour d'une petite cour gardée par quelques soldats. Dans la salle de réception, cartes, registres et rapports militaires occupent davantage de place que les objets décoratifs. Mok Shi Min vous y accueille avec une courtoisie presque rassurante, comme si les inquiétudes de la frontière n'étaient qu'une routine sans importance.
@@ -91,9 +91,9 @@ La proximité des terres dangereuses encourage les habitants à multiplier petit
 
 ## 👥 Personnages
 
-- [[Mok Shi Min]] — responsable temporaire de la ville.
+- [[👤Mok Shi Min]] — responsable temporaire de la ville.
 - [[👤Jin Hang]] — officier présent avant le passage de la princesse.
-- [[Wan Yei]] — chef de la future escorte traîtresse.
+- [[👤Wan Yei]] — chef de la future escorte traîtresse.
 - [[🎭Hua Mingyue]] — passe une nuit à Yanshan avec les PJ.
 
 ## 💰 Ressources et services
@@ -134,7 +134,7 @@ Les produits de luxe sont rares et chers.
 
 ## 🔒 Secrets
 > [!danger] 🔒 MJ uniquement
->- [[Mok Shi Min]] participe à la préparation de l'embuscade.
+>- [[👤Mok Shi Min]] participe à la préparation de l'embuscade.
 >- L'escorte remise aux PJ est infiltrée par des hommes liés au [[Clan de la griffe brisée|Clan de la Griffe Brisée]].
 >- Les disparitions liées aux futurs mariages ont pour origine la malédiction de [[☄️Fu Hao — Démone|☄️Fu Hao]].
 >- Une tentative d'alliance semblable a déjà été frappée par la malédiction environ quarante ans auparavant.

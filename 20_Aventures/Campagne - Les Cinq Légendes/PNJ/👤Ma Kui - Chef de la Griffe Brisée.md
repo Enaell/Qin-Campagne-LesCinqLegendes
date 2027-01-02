@@ -1,12 +1,14 @@
 ---
+aliases: [Ma Kui, Chef de la Griffe Brisée]
 type: pnj
+importance: mineur
 statut: pret
 public: mj
 aventure: cinq-legendes
 ---
-# 🗡️ Chef de la Griffe Brisée
+# 👤 Ma Kui - Chef de la Griffe Brisée
 
-[[Chef de la Griffe Brisée - Stat Bloc|Stat Bloc]]
+[[📊Ma Kui|Stat Bloc]]
 
 ## 📌 Résumé
 

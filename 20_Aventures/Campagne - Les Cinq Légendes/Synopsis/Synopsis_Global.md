@@ -78,7 +78,7 @@ L’essentiel : retrouver et capturer Cheng Jiao dans la ville de [[🏰Quzhi]],
 
 Brouillon : `Scénario/Acte_2/Acte_II - brouillon.docx`. Découpage et base d'écriture : [[Cadrage de l'acte II]]. Éléments repris des fiches, à recouper avec lui :
 
-- **Quzhi :** Cheng Jiao y est retranché, protégé par [[👤Fan Yuqi]]. Les Xiongnu y offrent un contact. Le corps de Shen Tai et les [[🔱Ailes Ecarlates|Ailes Écarlates]] reposent au fond du [[🛕Palais de Quzhi]].
+- **Quzhi :** Cheng Jiao y est retranché, protégé par [[🎭Fan Yuqi]]. Les Xiongnu y offrent un contact. Le corps de Shen Tai et les [[🔱Ailes Ecarlates|Ailes Écarlates]] reposent au fond du [[🛕Palais de Quzhi]].
 - **La cape :** Sung envoie la [[🔱Cape des Brumes|Cape des Brumes]] à Cheng Jiao ; le convoi cache des assassins, au cas où les PJ échoueraient. L’invitation glissée dans le coffre est son second plan de secours, et une piste pour l’acte III. Ce plan avance en parallèle et les PJ doivent pouvoir le déjouer. Si les PJ ignorent l’affaire, Sun WuKong dérobe la cape et la leur remet plus tard.
 - **La Griffe Brisée :** ses contrats passent par des intermédiaires marchands ; la piste de l'Espionne vers [[👤Qiao Wen]] se poursuit, à part de la mort de Djarga. L’acte II n’en donne que la trace, vers les haras.
 

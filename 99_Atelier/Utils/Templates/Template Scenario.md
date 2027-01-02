@@ -933,7 +933,7 @@ Préférer :
 
 ```md
 [[Yanshan#👁️ Première impression]]
-[[Mok Shi Min#👁️ Apparence et comportement visible]]
+[[👤Mok Shi Min#👁️ Apparence et comportement visible]]
 [[Clan de la Griffe Brisée]]
 ```
 
