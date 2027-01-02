@@ -9,7 +9,7 @@ aventure: cinq-legendes
 > [!danger] 🔒 MJ uniquement
 
 > [!abstract] Résumé
-> La base pour écrire l'acte II : quoi lire, ce qui est décidé, le découpage, la matière de chaque partie, ce qui manque et ce que l'acte III attend. La traque est en cours d'écriture ([[01 - La traque]]). Les lignes marquées ✳ sont des propositions non validées.
+> La base pour écrire l'acte II : quoi lire, ce qui est décidé, le découpage, la matière de chaque partie, ce qui manque et ce que l'acte III attend. La traque est écrite ([[01 - La traque]]). Les lignes marquées ✳ sont des propositions non validées.
 
 ## 📚 Avant d'écrire
 
@@ -125,23 +125,12 @@ Tant que ni la lettre ni un aveu ne désignent Cheng Jiao, ni [[👑Chagok]] ni 
 - **Au départ :** un bref serment au nom de Djarga, devant la chamane.
 - **Avant le pont :** Qadak leur remet un petit faucon sculpté dans l'os, avec le nom de L'Hospitalité des Steppes, et remarque que leurs tenues attireront l'œil. [[👤Chanua]] reconnaît le faucon et leur fait confiance d'emblée ; trouvé au pont, il prouve leur lien avec les Xiongnu.
 
-### Le pont
+### Le pont et l'arrivée
 
-- **La garnison :** 50 [[Soldat du Qin - Stat Bloc|soldats]] en tout. [[Du Shen - Officier du pont|L'officier]] reconnaît un PJ lié à l'armée du Zhao.
-- **La question :** il demande où en est le convoi du Zhao destiné au prince, n'insiste pas si les PJ démentent et les laisse passer, car il en a l'ordre. Son second laisse filtrer la rumeur d'un présent très rare.
+Écrits dans [[01 - La traque#5. Le pont|la traque, scènes 5 et 6]] : la question du convoi, la fouille, les réactions de la garnison, puis la ville vue de loin. Son état final liste ce qu'il faut reprendre dans la cité.
+
 - **Le but :** annoncer le convoi, qui porte la [[🔱Cape des Brumes|Cape des Brumes]], et amener les joueurs à se demander pourquoi le Qin attend un convoi du Zhao, avec qui il est en guerre. Rester léger.
 - **Han Ru** n'est pas évoqué ici.
-
-Les soldats et les moyens d'alerte sont là pour dissuader la violence, sans l'interdire :
-
-| Attitude des PJ | Réaction |
-|---|---|
-| explications crédibles | ils passent |
-| explications confuses, faucon découvert ou tenues suspectes (ni paysans ni marchands, par exemple les tenues de l'escorte) | ils passent, mais un cavalier part les signaler à Quzhi |
-| violence | le tambour prévient l'autre rive, un feu de signal alerte la ville |
-
-Si la ville est déjà en alerte, l'accueil change ([[#L'alerte à Quzhi|tableau]]).
-
 - **Fils :** Soldat (l'officier le reconnaît), Espionne (le nom de Qiao Wen au camp).
 
 ## 2. La cité rebelle
@@ -197,7 +186,7 @@ Le monde avance sans les PJ. Noter la nuit où le camp tombe : c'est le jour 0, 
 
 | Lieu | Le camp est tombé, coupables inconnus | Le fuyard a parlé, les PJ sont décrits |
 |---|---|---|
-| Le pont | bagages fouillés, questions sur ce qu'ils ont vu au nord | ✳ l'officier les laisse passer sans rien laisser paraître et un cavalier les devance |
+| Le pont | tout est fouillé ([[01 - La traque#5. Le pont\|scène 5]]) | on les laisse passer, et un cavalier les devance |
 | Les portes de la ville | voyageurs venus du nord interrogés plus longuement | leur signalement circule : il leur faut d'autres tenues et une couverture solide, ou entrer séparément |
 | L'auberge de Chanua | une visite de la garde, sans cible précise | surveillée |
 | Le palais | garde renforcée autour du prince | ceux qu'il recrute avant la visite sont examinés de près |

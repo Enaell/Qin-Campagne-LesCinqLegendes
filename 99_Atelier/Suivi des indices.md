@@ -23,7 +23,7 @@ Ce que chaque PJ découvre au fil des trois actes, et les indices à semer dans 
 | **I** · Forêt, avant-poste, Faucons | ✅ reconstitue l'embuscade | ✅ infiltre le camp | ✅ brume, tertres, limites de Fu Hao | ✅ respect des Xiongnu, l'arc de Wei Song | ✅ soigne Sargaï, analyse les plantes |
 | **I-II** · Camp de la Griffe | — | ✅ le nom de Qiao Wen | — | — | — |
 | **I-II** · Mausolée | — | ✳ une trace de Shen Tai et de la Montagne du Tambour | ✅ la nature de Fu Hao | ✳ le rôle de Wei Song sur les fresques | — |
-| **II** · Route et ville de Quzhi | 📝 au pont, un officier le reconnaît et attend un convoi | 📝 la trace de Qiao Wen, vers les haras | 📝 le prince semble malade ou maudit | ✳ des marchands de chevaux connus jadis | ✳ des ingrédients déjà vus dans les remèdes du roi |
+| **II** · Route et ville de Quzhi | ✅ au pont, un officier le reconnaît et attend un convoi | 📝 la trace de Qiao Wen, vers les haras | 📝 le prince semble malade ou maudit | ✳ des marchands de chevaux connus jadis | ✳ des ingrédients déjà vus dans les remèdes du roi |
 | **II** · Palais de Cheng Jiao | 📝 le coffre : de forts soupçons sur la guilde ; l'intendant, ancien témoin contre Han Ru | 📝 les Ailes Écarlates | 📝 le Qi perturbé sous le palais | ✳ le sceau commercial des chevaux de Sung sur le convoi | 📝 le poison du roi, venu des alchimistes de Quzhi |
 | **II** · Retour au camp | — | — | 📝 le rituel de Wukong | 📝 l'arc, à la signature du pacte | 📝 le bâton |
 | **III** · Route | 📝 « le véritable maître du Zhao » | 📝 même révélation | 📝 une volonté derrière les démons | 📝 même révélation, sur son ancien employeur | 📝 même révélation |

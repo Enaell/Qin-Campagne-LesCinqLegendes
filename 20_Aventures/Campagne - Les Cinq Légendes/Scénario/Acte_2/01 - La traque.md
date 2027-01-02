@@ -2,7 +2,7 @@
 type: scenario
 acte: 2
 numero: 1
-statut: brouillon
+statut: pret
 public: mj
 aventure: cinq-legendes
 ---
@@ -35,7 +35,7 @@ La forêt ajoute une séance et reste facultative.
 ## 🔗 Ressources utiles
 
 - **Missions :** [[Mission - Le camp de la Griffe Brisée]] · [[Mission - Le Mausolée de Fu Hao]]
-- **Lieux :** [[Camp des Faucons du Désert]] · [[Avant-poste abandonné]] · [[Camp de la Griffe Brisée]]
+- **Lieux :** [[Camp des Faucons du Désert]] · [[Avant-poste abandonné]] · [[Camp de la Griffe Brisée]] · [[🏰Quzhi]]
 - **PNJ :** [[👑Chagok]] · [[🎭Sargaï]] · [[👤Qadak]] · [[👤Ma Kui - Chef de la Griffe Brisée|Ma Kui]] · [[👤Chanua]] · [[Du Shen - Officier du pont]]
 - **Chiffres :** [[📊Qadak]] · [[Guerrier xiongnu - Stat Bloc]] · [[📊Ma Kui]] · [[Officier du Qin - Stat Bloc]] · [[Soldat du Qin - Stat Bloc]]
 - **Objet du convoi :** [[🔱Cape des Brumes]]
@@ -322,10 +322,181 @@ Les PJ descendent seuls vers le pont.
 
 ---
 
-## ➡️ Scènes à écrire
+## 5. Le pont
 
-5. **Le pont :** le péage, la question du convoi, les réactions de la garnison, avec une variante si l'alerte est donnée.
-6. **Quzhi au loin :** les murailles et les tentes qui débordent de la caserne, avec la même variante.
+### 🎯 Fonction de la scène
 
-L'état à la fin du scénario s'écrira avec la dernière scène.
+Faire entrer les PJ dans le Qin et piquer leur curiosité : pourquoi un prince du Qin attend-il un convoi du Zhao, son ennemi ? La scène est légère. La garnison dissuade la violence, sans l'interdire.
 
+### ⏮️ Situation
+
+- Le pont est fait de barques amarrées flanc contre flanc et couvertes de planches, sur 300 mètres environ. La garnison peut trancher les amarres si une armée se présente.
+- Cinquante hommes le gardent : dix sur la rive nord, cinq en patrouille sur le pont, trente-cinq sur la rive sud, dont beaucoup se reposent.
+- L'alerte se donne par un tambour, un sur chaque rive, pour prévenir l'autre, et par un feu de signal sur la rive sud, pour prévenir la ville. Des cavaliers attendent sur les deux rives.
+- Chaque voyageur donne son nom et la raison de son voyage, puis paie une taxe : 3 pièces par tête et 2 par cheval.
+- [[Du Shen - Officier du pont|Du Shen]] a l'ordre de laisser passer les gens du Zhao. Il ignore tout de leur mission, mais il reconnaît celui dont la renommée est la plus haute, de préférence un PJ lié à l'armée du Zhao.
+
+### 📖 À lire aux PJ
+
+> La piste débouche sur une rive piétinée par les sabots et les roues. Le pont que vous aviez aperçu de loin est une longue file de barques, serrées flanc contre flanc, retenues par des chaînes et couvertes de planches. Le courant la creuse en son milieu, et tout entière elle gémit et se soulève comme une bête qui respire. De ce côté-ci du fleuve, une dizaine de soldats fouillent sans hâte la charrette d'un marchand de peaux, tandis que, sur l'autre rive, une troupe plus nombreuse se chauffe autour de ses feux. Un grand tambour se dresse à chaque bout du pont. L'un des hommes vous aperçoit et donne un coup de coude à son voisin. Un officier se détourne alors de la charrette et vient à votre rencontre, un second sur ses talons.
+
+Enchaîner avec [[Du Shen - Officier du pont#👁️ Apparence et comportement visible|son portrait]], puis avec sa question, avant que les PJ aient ouvert la bouche : « Où en est le convoi destiné au prince ? »
+
+### 💬 La question du convoi
+
+| Les PJ | Ce que fait Du Shen |
+|---|---|
+| démentent | il n'insiste pas, leur fait payer la taxe et les traite en voyageurs ordinaires |
+| éludent ou s'étonnent | il y voit un démenti, et son second sourit |
+| prétendent devancer le convoi | il les dispense de taxe et envoie un cavalier les annoncer au palais ; le mensonge tient jusqu'à l'arrivée du vrai convoi |
+
+Pendant qu'on note leurs noms, le second laisse échapper sa rumeur, sans test : une des pièces attendues n'aurait pas sa pareille sous le Ciel.
+
+**Si les PJ demandent de quel prince il parle :** « Il n'y en a qu'un à Quzhi. Le prince Cheng Jiao. »
+
+**S'ils demandent pourquoi le Qin attend des gens du Zhao :** « On ne me dit pas pourquoi. On me dit qui laisser passer. »
+
+**S'ils demandent qui envoie ce convoi :** « Des gens de chez vous. Je comptais sur vous pour me l'apprendre. »
+
+> [!caution] 🚫 À éviter
+> Ni l'officier ni son second ne savent que le convoi vient de la guilde. Ne nommer ni elle ni Han Ru, et ne pas insister si les joueurs ne relèvent pas.
+
+### 🔎 Informations accessibles
+
+Le second et les soldats s'ennuient et parlent volontiers de ceux qui passent :
+
+- un officier du prince et quelques cavaliers sont partis vers le nord il y a peu ; à partir du jour 7, ils sont déjà rentrés ;
+- si un homme de la Griffe est en fuite et a pris de l'avance : il est passé seul, sur un cheval à moitié mort. Il avait le mot, on l'a laissé filer vers Quzhi.
+
+| Action | Test | Difficulté | Réussite |
+|---|---|---|---|
+| Tenir sa couverture | [[🔥Feu]] + [[🔥Comédie]] ou [[🔥Éloquence]] | Moyen si elle a été préparée, Difficile sinon | ils passent sans éveiller de soupçon ; en cas d'échec, ils passent et un cavalier part les signaler |
+| Soustraire un objet à la fouille | [[💧Eau]] + [[💧Larcins]] | Moyen | l'objet n'est pas trouvé |
+| Juger les deux officiers | [[🪨Terre]] + [[🪨Empathie]] | Facile | le chef désapprouve ses ordres ; le second connaît la réputation du PJ reconnu et le craint |
+| Évaluer la garde | [[⚙️Métal]] + [[⚙️Art de la Guerre]] | Moyen | le nombre d'hommes, les moyens d'alerte et le point faible du pont, ses amarres |
+
+### 🧳 Ce que la fouille peut révéler
+
+Les soldats ne fouillent à fond que si une réponse sonne faux, ou si l'alerte est donnée. Les armes ne sont pas confisquées ici.
+
+| Objet trouvé | Réaction |
+|---|---|
+| le faucon d'os | ils passent, mais un cavalier signale leur lien avec les Xiongnu |
+| les documents de Jinyan | ils confirment que les PJ viennent du Zhao : Du Shen les laisse passer, plus froid encore |
+| la lettre de Cheng Jiao | Du Shen reconnaît le sceau du prince, la rend sans oser l'ouvrir et les laisse passer aussitôt ; il le consigne dans son rapport, que le palais lira le lendemain |
+| des tenues ou des armes trop belles pour leur couverture | même effet qu'un test de couverture manqué |
+
+### 🔀 Si les PJ...
+
+#### ...arrivent derrière le fuyard
+
+La garde s'est écartée devant lui sur un mot et arrête les PJ pour le péage. Crier qu'il s'agit d'un brigand ne sert à rien : « Il a le mot. Vous, non. » Payer et répondre vite suffit à passer, mais l'avance est perdue.
+
+#### ...ont pris le fuyard vivant
+
+Il connaît le mot. S'ils le lui arrachent, il ouvre le pont sans taxe ni fouille, une seule fois. Du Shen s'étonnera de l'entendre dans la bouche de gens du Zhao et le consignera.
+
+#### ...évitent le pont
+
+| Moyen | Test | Difficulté | En cas d'échec |
+|---|---|---|---|
+| traverser à la nage, de nuit | [[💧Eau]] + [[💧Natation]] | Très difficile | emporté en aval ; les chevaux et le matériel lourd sont perdus |
+| passer de barque en barque, sous les planches | [[💧Eau]] + [[💧Discrétion]] | Difficile | repérés par la patrouille ; les chevaux restent derrière |
+
+#### ...arrivent après l'alerte
+
+À partir du jour 7 ([[Cadrage de l'acte II#L'alerte à Quzhi|le décompte]]) :
+
+- **Le camp est tombé, coupables inconnus :** tous les bagages sont fouillés et la difficulté pour cacher un objet monte d'un cran. Du Shen demande d'abord : « Vous venez du nord. Qu'y avez-vous vu ? »
+- **Les PJ sont décrits :** Du Shen ne parle ni du convoi ni de la taxe. Il les laisse passer, trop poli, et un cavalier quitte la rive sud avant même qu'ils soient à mi-pont. Tous peuvent le voir, sans test. Le second, qui craint le PJ reconnu, évite son regard et se tient hors de portée de ses armes.
+
+### ⚔️ Si un combat éclate
+
+- **Adversaires :** les [[Soldat du Qin - Stat Bloc|soldats]] de la rive nord, dix hommes, et Du Shen ([[Officier du Qin - Stat Bloc|statistiques]]). La patrouille du pont arrive en quelques tours, et les hommes de la rive sud commencent à traverser au bout d'une minute environ.
+- **Terrain :** le pont lui-même. Son plancher, large de 4 mètres, bouge sous les pieds. Deux ou trois combattants seulement s'y tiennent de front.
+- **Tactique :** tenir le pont et donner l'alerte avant de chercher à tuer. Les lances barrent le passage et les arbalètes tirent derrière elles. Si les PJ forcent le passage, on tranche les amarres.
+- **Fuite et reddition :** la garde ne poursuit pas loin sur la rive nord. Elle désarme ceux qui se rendent et les envoie à Quzhi sous escorte.
+- **Conséquences :** le feu de signal brûle et la ville connaît leur signalement, comme si le fuyard avait parlé. Le pont leur est fermé, mais pas Quzhi : il leur reste la nuit, le fleuve ou un déguisement.
+
+### ➡️ Sortie de scène
+
+Les PJ prennent la route de Quzhi, sur la rive du Qin.
+
+---
+
+## 6. Quzhi au loin
+
+### 🎯 Fonction de la scène
+
+Montrer la puissance de la cité, laisser aux PJ un dernier moment pour préparer leur entrée et clore le scénario. La scène est courte.
+
+### ⏮️ Situation
+
+- La ville est à 6 kilomètres du pont, soit un peu plus d'une heure de marche. Les PJ l'aperçoivent avant midi.
+- La caserne est trop petite pour l'armée de [[🎭Fan Yuqi]], qui campe devant la porte nord.
+- Seule la porte de l'est est ouverte aux voyageurs. Les trois autres sont réservées aux armées, aux messagers et aux délégations.
+
+### 📖 À lire aux PJ
+
+> Passé le fleuve, la route devient large et droite, et les bornes s'y succèdent à intervalles si réguliers que vous finissez par les compter. Les voyageurs se font plus nombreux à mesure que la matinée avance, sans que personne élève la voix. Du haut d'une dernière butte, Quzhi se découvre enfin. Ses murailles barrent la plaine comme une falaise que l'on aurait taillée à l'équerre, et de lourdes tours en gardent les angles. Ce n'est pourtant pas la pierre qui retient le regard. Devant la porte du nord s'étale une seconde ville, faite de toile, de fumée et de piquets à chevaux, si vaste que ses derniers feux se perdent dans la brume. Une armée entière attend là, et la route passe à portée de voix de ses sentinelles.
+
+### 🔎 Informations accessibles
+
+Sans test : la file des voyageurs contourne le camp vers l'est, où elle s'arrête presque. Les gens qui attendent parlent à voix basse :
+
+- on fouille et on interroge chaque voyageur, depuis que quelqu'un a tenté de tuer le prince ;
+- la nuit venue, plus personne n'a le droit d'être dehors ;
+- un oiseleur remonte la route avec des cages vides : les gardes abattent tout oiseau assez fort pour porter un message. De quoi comprendre, plus tard, le silence de Chanua.
+
+| Action | Test | Difficulté | Réussite |
+|---|---|---|---|
+| Évaluer l'armée | [[⚙️Métal]] + [[⚙️Art de la Guerre]] | Moyen | deux à trois mille hommes, installés depuis des mois et non de passage |
+| Lire les étendards | [[🔥Feu]] + [[🔥Héraldique]] | Moyen | ceux d'un général et d'un prince ; celui du roi de Qin n'y est pas |
+
+### 🧭 Avant les portes
+
+Laisser les joueurs s'organiser. Quelques questions suffisent :
+
+1. **Entrez-vous ensemble ou séparément ?**
+2. **Que faites-vous de vos armes et de vos chevaux ?** Un bosquet, une ferme isolée ou un relais peuvent les garder.
+3. **Votre couverture tient-elle toujours,** après ce qui s'est passé au pont ?
+
+### 🔀 Selon ce qui s'est passé au pont
+
+- **Rien à signaler :** la route est calme.
+- **Un cavalier est parti les signaler :** il les dépasse au galop sans tourner la tête, et la ville les saura en chemin.
+- **Ils se sont annoncés comme l'avant-garde du convoi :** deux cavaliers viennent à leur rencontre pour les conduire à la porte réservée aux délégations. Ils peuvent jouer le jeu ou disparaître avant la ville.
+- **L'alerte est donnée ou ils se sont battus :** une patrouille à cheval remonte la route et dévisage les voyageurs. Quitter la route suffit à l'éviter, au prix de quelques heures.
+
+### ➡️ Sortie de scène
+
+Les PJ se présentent à une porte de la ville, ou cherchent un autre moyen d'entrer. La suite appartient à la cité rebelle.
+
+---
+
+## ➡️ État à la fin du scénario
+
+Normalement :
+
+- les PJ sont devant Quzhi, avec le nom d'une auberge et, sauf exception, le faucon d'os ;
+- ils savent que le prince Cheng Jiao règne sur la ville et attend un convoi du Zhao ;
+- Qadak est reparti vers le Chanyu avec leur message.
+
+À noter pour la suite :
+
+| Point | Ce qu'il change |
+|---|---|
+| Le nombre de jours depuis la chute du camp | le moment où l'alerte est donnée |
+| Un homme de la Griffe est en fuite, pris ou mort | la course contre lui dans la cité |
+| Leur couverture, et qui a été reconnu | les contrôles aux portes, puis le recrutement au palais |
+| Un cavalier les a signalés, et pour quelle raison | ce que la ville sait d'eux |
+| Ils se sont fait passer pour le convoi | ils sont attendus au palais, jusqu'à l'arrivée du vrai |
+| Qui détient la lettre de Cheng Jiao | une preuve à montrer, ou un danger |
+
+### ⚠️ S'ils arrivent sans le nom du commanditaire
+
+Sans lettre ni aveu, ils savent au moins, grâce au pont, qui commande à Quzhi. Les promesses de terres et le talisman du camp portent des marques du Qin : à eux de faire le lien.
+
+## ➡️ Suite
+
+La cité rebelle, deuxième partie de l'acte II, à écrire ([[Cadrage de l'acte II#2. La cité rebelle|sa matière]]).

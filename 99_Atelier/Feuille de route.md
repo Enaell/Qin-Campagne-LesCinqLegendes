@@ -38,7 +38,7 @@ L'ordre suit la règle retenue : finir l'harmonisation, puis travailler les scé
 - [x] Trancher les questions ouvertes de la traque (1er janvier).
 - [x] Fixer la convention des PNJ majeurs, mineurs et simples, et l'appliquer aux fiches existantes ([[Nommage et liens#Personnages]], 2 janvier).
 - [ ] Rédiger partie par partie : la traque, la cité rebelle, le palais, la vengeance, l'épilogue, en alignant le brouillon sur les décisions.
-  - [ ] [[01 - La traque]] : scènes 1 à 4 écrites, le pont et Quzhi au loin restent ; fiches de Qadak, de Chanua et de l'officier du pont écrites, avec les statistiques des soldats du Qin.
+  - [x] [[01 - La traque]] : les six scènes sont écrites et validées (2 janvier) ; fiches de Qadak, de Chanua et de l'officier du pont écrites, avec les statistiques des soldats du Qin.
 - [ ] Créer les fiches, statistiques et énigmes qui manquent (liste dans le cadrage).
 
 ### 3. Missions transversales
